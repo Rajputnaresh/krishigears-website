@@ -516,7 +516,7 @@ export default function Home() {
       </section>
 
       {/* ========== COMMERCIAL CONTRACTOR & CHC FLEET SPOTLIGHT ========== */}
-      <section data-testid="commercial-contractor-section" className="kg-section bg-[#0F1010] border-y border-[#27272A]">
+      <section data-testid="commercial-contractor-section" className="kg-section bg-surface-dark border-y border-zinc-800">
         <div className="max-w-[1400px] mx-auto">
           <div className="flex items-end justify-between flex-wrap gap-4 mb-10">
             <div>
@@ -534,7 +534,7 @@ export default function Home() {
               href="https://farmingtools.in/blogs/krishigears-farming-knowledge-hub/commercial-contractors-guide-trenchers-solar-earthing-augers-back-rotary-weeders-2026-fleet-blueprint"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-xs font-bold text-amber-400 hover:text-amber-300 inline-flex items-center gap-1.5 border border-amber-500/30 bg-amber-950/20 px-4 py-2.5 rounded-lg transition min-h-[44px]"
+              className="text-xs font-bold text-amber-400 hover:text-amber-300 inline-flex items-center gap-1.5 border border-amber-500/30 bg-amber-500/10 hover:bg-amber-500/20 px-4 py-2.5 rounded-lg transition min-h-[44px]"
             >
               Read Commercial Contractor Fleet Guide &rarr;
             </a>
@@ -542,11 +542,11 @@ export default function Home() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {/* Card 1: 15 HP Portable Trencher */}
-            <div className="bg-[#191919] border border-[#27272A] hover:border-lime-500/40 rounded-2xl p-6 flex flex-col justify-between transition-all duration-200 hover:-translate-y-1 hover:shadow-[0_16px_32px_-8px_rgba(163,230,53,0.12)]">
+            <div className="kg-card kg-contractor-card rounded-2xl p-6 flex flex-col justify-between transition-all duration-200 hover:-translate-y-1 hover:shadow-[0_16px_32px_-8px_rgba(163,230,53,0.12)]">
               <div>
-                <div className="relative h-48 bg-[#0F1010] rounded-xl overflow-hidden mb-5 border border-[#27272A] flex items-center justify-center p-3">
+                <div className="relative h-48 bg-zinc-950/70 rounded-xl overflow-hidden mb-5 border border-zinc-800 flex items-center justify-center p-3 kg-contractor-img-box">
                   <img
-                    src="https://cdn.shopify.com/s/files/1/0776/7028/5470/files/DOUBLE-CHAIN-T-1.jpg?v=1795216178"
+                    src="https://cdn.shopify.com/s/files/1/0776/7028/5470/files/krishigears-kg-tr15d-commercial-chain-trencher_4040a923-087f-4085-9c46-e2600abc0ff6.jpg?v=1795271962"
                     alt="KrishiGears Portable Chain Trencher"
                     className="max-h-full max-w-full object-contain"
                   />
@@ -571,9 +571,9 @@ export default function Home() {
                   </li>
                 </ul>
               </div>
-              <div className="pt-4 border-t border-[#27272A] flex flex-col gap-3">
+              <div className="pt-4 border-t border-zinc-800 flex flex-col gap-3">
                 <div className="flex items-baseline justify-between">
-                  <span className="text-[11px] text-zinc-400">Direct Retail / B2B Price</span>
+                  <span className="text-[11px] text-zinc-400 font-medium">Direct Retail / B2B Price</span>
                   <span className="text-base font-black text-lime-400 font-mono tabular-nums">₹1,85,000 <span className="text-[10px] text-zinc-400 font-normal">incl. GST</span></span>
                 </div>
                 <div className="grid grid-cols-2 gap-2">
@@ -581,7 +581,7 @@ export default function Home() {
                     href="https://farmingtools.in/products/krishigears-kg-tr15d-commercial-chain-trencher"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="px-3 py-2 bg-lime-400 hover:bg-lime-300 text-zinc-950 text-xs font-bold rounded-lg transition min-h-[44px] inline-flex items-center justify-center text-center"
+                    className="px-3 py-2 bg-lime-400 hover:bg-lime-300 text-zinc-950 text-xs font-bold rounded-lg transition min-h-[44px] inline-flex items-center justify-center text-center shadow-sm"
                   >
                     Buy Direct &rarr;
                   </a>
@@ -589,7 +589,7 @@ export default function Home() {
                     href="https://wa.me/916006078815?text=Hi%20KrishiGears%2C%20I%20need%20a%20dealer/contractor%20quotation%20for%20the%20Portable%20Chain%20Trencher."
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="px-3 py-2 border border-zinc-700 hover:border-lime-500/50 text-zinc-200 hover:text-white bg-zinc-800/80 text-xs font-semibold rounded-lg transition min-h-[44px] inline-flex items-center justify-center gap-1 text-center"
+                    className="px-3 py-2 border border-zinc-700 hover:border-lime-500/50 text-zinc-200 hover:text-white bg-zinc-800 hover:bg-zinc-700 text-xs font-semibold rounded-lg transition min-h-[44px] inline-flex items-center justify-center gap-1 text-center"
                   >
                     <WhatsAppIcon className="h-3.5 w-3.5 text-lime-400 shrink-0" /> Quote
                   </a>
@@ -598,11 +598,11 @@ export default function Home() {
             </div>
 
             {/* Card 2: 7 HP Deep Earthing Auger Rig (20-Ft Depth) */}
-            <div className="bg-[#191919] border border-[#27272A] hover:border-lime-500/40 rounded-2xl p-6 flex flex-col justify-between transition-all duration-200 hover:-translate-y-1 hover:shadow-[0_16px_32px_-8px_rgba(163,230,53,0.12)]">
+            <div className="kg-card kg-contractor-card rounded-2xl p-6 flex flex-col justify-between transition-all duration-200 hover:-translate-y-1 hover:shadow-[0_16px_32px_-8px_rgba(163,230,53,0.12)]">
               <div>
-                <div className="relative h-48 bg-[#0F1010] rounded-xl overflow-hidden mb-5 border border-[#27272A] flex items-center justify-center p-3">
+                <div className="relative h-48 bg-zinc-950/70 rounded-xl overflow-hidden mb-5 border border-zinc-800 flex items-center justify-center p-3 kg-contractor-img-box">
                   <img
-                    src="https://cdn.shopify.com/s/files/1/0776/7028/5470/files/krishigears-kg-eea700-deep-earthing-auger.jpg?v=1795255822"
+                    src="https://cdn.shopify.com/s/files/1/0776/7028/5470/files/krishigears-kg-eea700-deep-earthing-auger_bd4e258d-7a81-4fd7-9aa4-42a959d60850.jpg?v=1795271982"
                     alt="KrishiGears 7 HP Deep Earthing Auger Rig"
                     className="max-h-full max-w-full object-contain"
                   />
@@ -627,9 +627,9 @@ export default function Home() {
                   </li>
                 </ul>
               </div>
-              <div className="pt-4 border-t border-[#27272A] flex flex-col gap-3">
+              <div className="pt-4 border-t border-zinc-800 flex flex-col gap-3">
                 <div className="flex items-baseline justify-between">
-                  <span className="text-[11px] text-zinc-400">Direct Retail / B2B Price</span>
+                  <span className="text-[11px] text-zinc-400 font-medium">Direct Retail / B2B Price</span>
                   <span className="text-base font-black text-lime-400 font-mono tabular-nums">₹48,500 <span className="text-[10px] text-zinc-400 font-normal">incl. GST</span></span>
                 </div>
                 <div className="grid grid-cols-2 gap-2">
@@ -637,7 +637,7 @@ export default function Home() {
                     href="https://farmingtools.in/products/krishigears-kg-eea700-deep-earthing-auger"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="px-3 py-2 bg-lime-400 hover:bg-lime-300 text-zinc-950 text-xs font-bold rounded-lg transition min-h-[44px] inline-flex items-center justify-center text-center"
+                    className="px-3 py-2 bg-lime-400 hover:bg-lime-300 text-zinc-950 text-xs font-bold rounded-lg transition min-h-[44px] inline-flex items-center justify-center text-center shadow-sm"
                   >
                     Buy Direct &rarr;
                   </a>
@@ -645,7 +645,7 @@ export default function Home() {
                     href="https://wa.me/916006078815?text=Hi%20KrishiGears%2C%20I%20need%20a%20quotation%20for%20the%20KG-EEA700%207HP%20Deep%20Earthing%20Auger%20Rig."
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="px-3 py-2 border border-zinc-700 hover:border-lime-500/50 text-zinc-200 hover:text-white bg-zinc-800/80 text-xs font-semibold rounded-lg transition min-h-[44px] inline-flex items-center justify-center gap-1 text-center"
+                    className="px-3 py-2 border border-zinc-700 hover:border-lime-500/50 text-zinc-200 hover:text-white bg-zinc-800 hover:bg-zinc-700 text-xs font-semibold rounded-lg transition min-h-[44px] inline-flex items-center justify-center gap-1 text-center"
                   >
                     <WhatsAppIcon className="h-3.5 w-3.5 text-lime-400 shrink-0" /> Quote
                   </a>
@@ -654,11 +654,11 @@ export default function Home() {
             </div>
 
             {/* Card 3: 120-180 HP Tractor-Mounted Chain Trencher */}
-            <div className="bg-[#191919] border border-[#27272A] hover:border-lime-500/40 rounded-2xl p-6 flex flex-col justify-between transition-all duration-200 hover:-translate-y-1 hover:shadow-[0_16px_32px_-8px_rgba(163,230,53,0.12)]">
+            <div className="kg-card kg-contractor-card rounded-2xl p-6 flex flex-col justify-between transition-all duration-200 hover:-translate-y-1 hover:shadow-[0_16px_32px_-8px_rgba(163,230,53,0.12)]">
               <div>
-                <div className="relative h-48 bg-[#0F1010] rounded-xl overflow-hidden mb-5 border border-[#27272A] flex items-center justify-center p-3">
+                <div className="relative h-48 bg-zinc-950/70 rounded-xl overflow-hidden mb-5 border border-zinc-800 flex items-center justify-center p-3 kg-contractor-img-box">
                   <img
-                    src="https://cdn.shopify.com/s/files/1/0776/7028/5470/files/krishigears-kg-tt200-tractor-chain-trencher.jpg?v=1795255812"
+                    src="https://cdn.shopify.com/s/files/1/0776/7028/5470/files/krishigears-kg-tt200-tractor-chain-trencher_801ae1ef-f140-4815-b271-3b36374a83de.jpg?v=1795271972"
                     alt="KrishiGears Heavy Tractor-Mounted Chain Trencher"
                     className="max-h-full max-w-full object-contain"
                   />
@@ -683,9 +683,9 @@ export default function Home() {
                   </li>
                 </ul>
               </div>
-              <div className="pt-4 border-t border-[#27272A] flex flex-col gap-3">
+              <div className="pt-4 border-t border-zinc-800 flex flex-col gap-3">
                 <div className="flex items-baseline justify-between">
-                  <span className="text-[11px] text-zinc-400">Direct Retail / B2B Price</span>
+                  <span className="text-[11px] text-zinc-400 font-medium">Direct Retail / B2B Price</span>
                   <span className="text-base font-black text-lime-400 font-mono tabular-nums">₹4,00,000 <span className="text-[10px] text-zinc-400 font-normal">incl. GST</span></span>
                 </div>
                 <div className="grid grid-cols-2 gap-2">
@@ -693,7 +693,7 @@ export default function Home() {
                     href="https://farmingtools.in/products/krishigears-kg-tt200-tractor-chain-trencher"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="px-3 py-2 bg-lime-400 hover:bg-lime-300 text-zinc-950 text-xs font-bold rounded-lg transition min-h-[44px] inline-flex items-center justify-center text-center"
+                    className="px-3 py-2 bg-lime-400 hover:bg-lime-300 text-zinc-950 text-xs font-bold rounded-lg transition min-h-[44px] inline-flex items-center justify-center text-center shadow-sm"
                   >
                     Buy Direct &rarr;
                   </a>
@@ -701,7 +701,7 @@ export default function Home() {
                     href="https://wa.me/916006078815?text=Hi%20KrishiGears%2C%20I%20need%20a%20tender/contractor%20quotation%20for%20the%20KG-TT200%20Tractor%20Chain%20Trencher."
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="px-3 py-2 border border-zinc-700 hover:border-lime-500/50 text-zinc-200 hover:text-white bg-zinc-800/80 text-xs font-semibold rounded-lg transition min-h-[44px] inline-flex items-center justify-center gap-1 text-center"
+                    className="px-3 py-2 border border-zinc-700 hover:border-lime-500/50 text-zinc-200 hover:text-white bg-zinc-800 hover:bg-zinc-700 text-xs font-semibold rounded-lg transition min-h-[44px] inline-flex items-center justify-center gap-1 text-center"
                   >
                     <WhatsAppIcon className="h-3.5 w-3.5 text-lime-400 shrink-0" /> Quote
                   </a>
@@ -710,11 +710,11 @@ export default function Home() {
             </div>
 
             {/* Card 4: 16-Tray Commercial Stainless Food Dehydrator */}
-            <div className="bg-[#191919] border border-[#27272A] hover:border-lime-500/40 rounded-2xl p-6 flex flex-col justify-between transition-all duration-200 hover:-translate-y-1 hover:shadow-[0_16px_32px_-8px_rgba(163,230,53,0.12)]">
+            <div className="kg-card kg-contractor-card rounded-2xl p-6 flex flex-col justify-between transition-all duration-200 hover:-translate-y-1 hover:shadow-[0_16px_32px_-8px_rgba(163,230,53,0.12)]">
               <div>
-                <div className="relative h-48 bg-[#0F1010] rounded-xl overflow-hidden mb-5 border border-[#27272A] flex items-center justify-center p-3">
+                <div className="relative h-48 bg-zinc-950/70 rounded-xl overflow-hidden mb-5 border border-zinc-800 flex items-center justify-center p-3 kg-contractor-img-box">
                   <img
-                    src="https://cdn.shopify.com/s/files/1/0776/7028/5470/files/krishigears-kg-fd16-commercial-tray-dehydrator.jpg?v=1795255834"
+                    src="https://cdn.shopify.com/s/files/1/0776/7028/5470/files/krishigears-kg-fd16-commercial-tray-dehydrator_34943ccf-a967-4ec8-9cf3-960be9b3e704.jpg?v=1795271992"
                     alt="KrishiGears 16-Tray Commercial Food Dehydrator"
                     className="max-h-full max-w-full object-contain"
                   />
@@ -739,9 +739,9 @@ export default function Home() {
                   </li>
                 </ul>
               </div>
-              <div className="pt-4 border-t border-[#27272A] flex flex-col gap-3">
+              <div className="pt-4 border-t border-zinc-800 flex flex-col gap-3">
                 <div className="flex items-baseline justify-between">
-                  <span className="text-[11px] text-zinc-400">Direct Retail / B2B Price</span>
+                  <span className="text-[11px] text-zinc-400 font-medium">Direct Retail / B2B Price</span>
                   <span className="text-base font-black text-lime-400 font-mono tabular-nums">₹34,900 <span className="text-[10px] text-zinc-400 font-normal">incl. GST</span></span>
                 </div>
                 <div className="grid grid-cols-2 gap-2">
@@ -749,7 +749,7 @@ export default function Home() {
                     href="https://farmingtools.in/products/krishigears-kg-fd16-commercial-food-dehydrator"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="px-3 py-2 bg-lime-400 hover:bg-lime-300 text-zinc-950 text-xs font-bold rounded-lg transition min-h-[44px] inline-flex items-center justify-center text-center"
+                    className="px-3 py-2 bg-lime-400 hover:bg-lime-300 text-zinc-950 text-xs font-bold rounded-lg transition min-h-[44px] inline-flex items-center justify-center text-center shadow-sm"
                   >
                     Buy Direct &rarr;
                   </a>
@@ -757,7 +757,7 @@ export default function Home() {
                     href="https://wa.me/916006078815?text=Hi%20KrishiGears%2C%20I%20need%20a%20commercial%20quote%20for%20the%2016-Tray%20Stainless%20Steel%20Food%20Dehydrator."
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="px-3 py-2 border border-zinc-700 hover:border-lime-500/50 text-zinc-200 hover:text-white bg-zinc-800/80 text-xs font-semibold rounded-lg transition min-h-[44px] inline-flex items-center justify-center gap-1 text-center"
+                    className="px-3 py-2 border border-zinc-700 hover:border-lime-500/50 text-zinc-200 hover:text-white bg-zinc-800 hover:bg-zinc-700 text-xs font-semibold rounded-lg transition min-h-[44px] inline-flex items-center justify-center gap-1 text-center"
                   >
                     <WhatsAppIcon className="h-3.5 w-3.5 text-lime-400 shrink-0" /> Quote
                   </a>
@@ -766,11 +766,11 @@ export default function Home() {
             </div>
 
             {/* Card 5: 10 HP Back Rotary Diesel Weeder */}
-            <div className="bg-[#191919] border border-[#27272A] hover:border-lime-500/40 rounded-2xl p-6 flex flex-col justify-between transition-all duration-200 hover:-translate-y-1 hover:shadow-[0_16px_32px_-8px_rgba(163,230,53,0.12)]">
+            <div className="kg-card kg-contractor-card rounded-2xl p-6 flex flex-col justify-between transition-all duration-200 hover:-translate-y-1 hover:shadow-[0_16px_32px_-8px_rgba(163,230,53,0.12)]">
               <div>
-                <div className="relative h-48 bg-[#0F1010] rounded-xl overflow-hidden mb-5 border border-[#27272A] flex items-center justify-center p-3">
+                <div className="relative h-48 bg-zinc-950/70 rounded-xl overflow-hidden mb-5 border border-zinc-800 flex items-center justify-center p-3 kg-contractor-img-box">
                   <img
-                    src="https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-186-backrotary.webp?v=1795180532"
+                    src="https://cdn.shopify.com/s/files/1/0776/7028/5470/files/krishigears-kg-186-back-rotary-diesel-weeder_03b24545-a526-4527-90d7-2469e5bcb23a.jpg?v=1795339908"
                     alt="KrishiGears KG-186 Back Rotary Diesel Weeder"
                     className="max-h-full max-w-full object-contain"
                   />
@@ -795,9 +795,9 @@ export default function Home() {
                   </li>
                 </ul>
               </div>
-              <div className="pt-4 border-t border-[#27272A] flex flex-col gap-3">
+              <div className="pt-4 border-t border-zinc-800 flex flex-col gap-3">
                 <div className="flex items-baseline justify-between">
-                  <span className="text-[11px] text-zinc-400">Direct Retail / B2B Price</span>
+                  <span className="text-[11px] text-zinc-400 font-medium">Direct Retail / B2B Price</span>
                   <span className="text-base font-black text-lime-400 font-mono tabular-nums">₹74,900 <span className="text-[10px] text-zinc-400 font-normal">incl. GST</span></span>
                 </div>
                 <div className="grid grid-cols-2 gap-2">
@@ -805,7 +805,7 @@ export default function Home() {
                     href="https://farmingtools.in/products/krishigears-kg-186-back-rotary-diesel-weeder"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="px-3 py-2 bg-lime-400 hover:bg-lime-300 text-zinc-950 text-xs font-bold rounded-lg transition min-h-[44px] inline-flex items-center justify-center text-center"
+                    className="px-3 py-2 bg-lime-400 hover:bg-lime-300 text-zinc-950 text-xs font-bold rounded-lg transition min-h-[44px] inline-flex items-center justify-center text-center shadow-sm"
                   >
                     Buy Direct &rarr;
                   </a>
@@ -813,7 +813,7 @@ export default function Home() {
                     href="https://wa.me/916006078815?text=Hi%20KrishiGears%2C%20I%20want%20a%20B2B%20dealership%20quote%20for%20the%2010HP%20Back%20Rotary%20Diesel%20Weeder."
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="px-3 py-2 border border-zinc-700 hover:border-lime-500/50 text-zinc-200 hover:text-white bg-zinc-800/80 text-xs font-semibold rounded-lg transition min-h-[44px] inline-flex items-center justify-center gap-1 text-center"
+                    className="px-3 py-2 border border-zinc-700 hover:border-lime-500/50 text-zinc-200 hover:text-white bg-zinc-800 hover:bg-zinc-700 text-xs font-semibold rounded-lg transition min-h-[44px] inline-flex items-center justify-center gap-1 text-center"
                   >
                     <WhatsAppIcon className="h-3.5 w-3.5 text-lime-400 shrink-0" /> Quote
                   </a>

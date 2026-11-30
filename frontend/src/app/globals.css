@@ -301,6 +301,23 @@ html.sunlight [data-testid="categories-section"] img {
     opacity: 0.25 !important;
 }
 
+/* Commercial Contractor & Fleet Section in Sunlight Mode */
+html.sunlight [data-testid="commercial-contractor-section"] {
+    background-color: #FFFFFF !important;
+    border-color: #000000 !important;
+}
+
+html.sunlight .kg-contractor-card {
+    background-color: #FAFAFA !important;
+    border-color: #000000 !important;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06) !important;
+}
+
+html.sunlight .kg-contractor-img-box {
+    background-color: #F4F4F5 !important;
+    border-color: #D4D4D8 !important;
+}
+
 html.sunlight [data-testid="floating-call-btn"] {
     background-color: #F4F4F5 !important;
     border-color: #000000 !important;
