@@ -13,9 +13,9 @@ test('static spares fitment route exports valid canonical, title, h1 and breadcr
   const content = fs.readFileSync(ROUTE_PATH, 'utf-8');
 
   assert(content.includes('https://krishigears.com/spare-parts/168f-170f-gx35-fitment-guide'), 'Canonical URL missing');
-  assert(content.includes('168F, 170F & GX35 Engine Spares Fitment Guide'), 'Meta title missing');
-  assert(!content.includes('title: "168F, 170F & GX35 Engine Spares Fitment Guide (2026) | KrishiGears"'), 'Meta title must not duplicate brand suffix');
-  assert(content.includes('title: "168F, 170F & GX35 Engine Spares Fitment Guide (2026)"'), 'Meta title base without suffix missing');
+  assert(content.includes('168F, 170F & GX35 Spares Guide (2026)'), 'Meta title missing');
+  assert(!content.includes('title: "168F, 170F & GX35 Spares Guide (2026) | KrishiGears"'), 'Meta title must not duplicate brand suffix');
+  assert(content.includes('title: "168F, 170F & GX35 Spares Guide (2026)"'), 'Meta title base without suffix missing');
 
   // Rendered document.title single suffix verification
   const htmlPath = path.join(ROOT, "frontend/.next/server/app/spare-parts/168f-170f-gx35-fitment-guide.html");

@@ -99,6 +99,7 @@ export default async function ProductDetailPage({
       "priceCurrency": "INR",
       "price": rawPrice,
       "priceValidUntil": "2027-12-31",
+      "validFrom": "2026-01-01",
       "availability": "https://schema.org/InStock",
       "itemCondition": "https://schema.org/NewCondition",
       "seller": {

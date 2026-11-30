@@ -41,7 +41,7 @@ class SEO(unittest.TestCase):
         self.assertEqual(before, p.read_bytes())
         spec = importlib.util.spec_from_file_location('legacy', ROOT/'build_and_deploy_master_geo_sitemap.py')
         module = importlib.util.module_from_spec(spec); spec.loader.exec_module(module)
-        self.assertEqual(module.build_sitemap([]), 3030)
+        self.assertEqual(module.build_sitemap([]), 3236)
         self.assertEqual(before, p.read_bytes())
         self.assertFalse((ROOT/'frontend/src/app/sitemap.ts').exists())
         urls = [e.text for e in ET.fromstring(before).findall('s:url/s:loc', NS)]

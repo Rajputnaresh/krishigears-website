@@ -15,7 +15,7 @@ test('specifications retain source values, normalize labels and omit absent fact
 test('explicit rotary facts win and FAQ data is complete', () => {
   const specs = productSpecifications({ name: 'Back Rotary', specs: { 'Rotary type': 'Front rotary' } });
   assert.equal(specs.find(s => s.name === 'Rotary type').value, 'Front rotary');
-  assert.equal(POWER_WEEDER_FAQS.length, 4);
+  assert.equal(POWER_WEEDER_FAQS.length, 5);
   assert(POWER_WEEDER_FAQS.every(f => f.question && f.answer));
 });
 

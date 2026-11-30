@@ -24,7 +24,7 @@ class TestFitmentGuideAndClaimsHygiene(unittest.TestCase):
 
         # Canonical & Title
         self.assertIn("https://krishigears.com/spare-parts/168f-170f-gx35-fitment-guide", content)
-        self.assertIn('title: "168F, 170F & GX35 Engine Spares Fitment Guide (2026)"', content)
+        self.assertIn('title: "168F, 170F & GX35 Spares Guide (2026)"', content)
         self.assertNotIn('title: "168F, 170F & GX35 Engine Spares Fitment Guide (2026) | KrishiGears"', content)
         self.assertIn("168F, 170F and GX35 Engine Spares and Fitment Authority Guide", content)
 

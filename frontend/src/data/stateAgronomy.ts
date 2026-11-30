@@ -245,7 +245,7 @@ export const STATE_AGRONOMY: Record<string, StateAgronomy> = {
     recommended_weeder: "KG-170F 7HP Petrol & KG-177F 9HP Diesel with wetland cage wheels and ditching blades",
     subsidy_scheme: "Matir Katha / Financial Support for Farm Mechanization (FSSM)",
     subsidy_pct: "40% to 50% DBT subsidy on power weeders and tillers",
-    dispatch_hub: "Jaipur Logistics Hub -> Kolkata / Howrah / Siliguri Depots (36-48h)",
+    dispatch_hub: "Jaipur Logistics Hub -> Kolkata / Howrah / Siliguri Depots (Scheduled Freight)",
     faqs: [
       {
         question: "How do West Bengal farmers apply for power weeder subsidy under FSSM?",
@@ -264,7 +264,7 @@ export const STATE_AGRONOMY: Record<string, StateAgronomy> = {
     recommended_weeder: "KG-177F 9HP Diesel & KG-170F 7HP Petrol with heavy-duty rotary tines",
     subsidy_scheme: "Krushak Odisha / Farm Mechanization DBT (Balaram / SAFAL)",
     subsidy_pct: "40% to 50% DBT subsidy for general; up to 60% for women/SC/ST farmers",
-    dispatch_hub: "Jaipur Logistics Facility -> Bhubaneswar, Cuttack & Sambalpur Transporters (48h)",
+    dispatch_hub: "Jaipur Logistics Facility -> Bhubaneswar, Cuttack & Sambalpur Transporters (Road Freight)",
     faqs: [
       {
         question: "How can Odisha farmers get farm machinery subsidy via Krushak Odisha?",
@@ -302,7 +302,7 @@ export const STATE_AGRONOMY: Record<string, StateAgronomy> = {
     recommended_weeder: "KG-170F 7HP Petrol & KG-177F 9HP Diesel Multi-Purpose Weeder",
     subsidy_scheme: "Jharkhand Krishi Yantrikaran Protsahan Yojana",
     subsidy_pct: "50% DBT subsidy on certified power weeders and tillers",
-    dispatch_hub: "Jaipur Central Hub -> Ranchi, Jamshedpur & Dhanbad Logistics Depots (48h)",
+    dispatch_hub: "Jaipur Central Hub -> Ranchi, Jamshedpur & Dhanbad Logistics Depots (Road Freight)",
     faqs: [
       {
         question: "How can Jharkhand farmers apply for machinery subsidy?",
