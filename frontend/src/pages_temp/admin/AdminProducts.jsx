@@ -325,10 +325,10 @@ function ProductEditor({ open, setOpen, product, onSaved }) {
           </Section>
 
           {/* Badges */}
-          <Section title="Badges" subtitle="Short labels shown on the card (e.g. SRFMTTI Tested, Subsidy Approved, Premium).">
+          <Section title="Badges" subtitle="Short labels shown on the card (e.g. Heavy Duty, Commercial Grade, Premium).">
             <ArrayEditor
               values={form.badges.length ? form.badges : [""]}
-              placeholder="e.g. SRFMTTI Tested"
+              placeholder="e.g. Heavy Duty"
               testidPrefix="pe-badge"
               onChange={(i, v) => {
                 const arr = form.badges.length ? [...form.badges] : [""];

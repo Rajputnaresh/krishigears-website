@@ -88,7 +88,11 @@ export default function ComparePage() {
         description:
           "Objective technical and spare-parts comparison of KrishiGears flagship machinery against legacy discontinued units and standard market equipment in India.",
         url: "https://krishigears.com/compare",
-        publisher: { "@type": "Organization", name: COMPANY.legalName, url: "https://krishigears.com" },
+        speakable: {
+          "@type": "SpeakableSpecification",
+          cssSelector: ["h1", "section p:first-of-type", "h2"],
+        },
+        publisher: { "@type": "Organization", "@id": "https://krishigears.com/#organization", name: COMPANY.legalName, url: "https://krishigears.com" },
       },
       {
         "@type": "FAQPage",

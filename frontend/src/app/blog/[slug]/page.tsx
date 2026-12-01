@@ -136,12 +136,17 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
         },
         publisher: {
           '@type': 'Organization',
+          '@id': 'https://krishigears.com/#organization',
           name: 'KrishiGears',
           url: 'https://krishigears.com',
           logo: {
             '@type': 'ImageObject',
             url: 'https://krishigears.com/logo512.png',
           },
+        },
+        speakable: {
+          '@type': 'SpeakableSpecification',
+          cssSelector: ['h1', 'article p:first-of-type', 'article h2'],
         },
         mainEntityOfPage: {
           '@type': 'WebPage',

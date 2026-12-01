@@ -111,6 +111,10 @@ const glossaryJsonLd = {
       "@id": "https://krishigears.com/glossary#definedtermset",
       "name": "Agricultural Machinery Technical Glossary & Engineering Standards",
       "description": "Authoritative engineering glossary covering farm equipment fitment, engine lubrication standards, FMTTI testing parameters, and SMAM subsidies.",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": ["h1", "section p:first-of-type", "h2"]
+      },
       "hasDefinedTerm": glossaryTerms.map((item) => ({
         "@type": "DefinedTerm",
         "name": item.term,
