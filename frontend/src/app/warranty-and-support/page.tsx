@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "KrishiGears 12-Month Warranty & Service Policy",
-    description: "Our commitment to quality: FMTTI test standards, genuine spare parts, and comprehensive dealer warranty support.",
+    description: "Our commitment to quality: model-verified specifications, genuine spare parts, and comprehensive dealer warranty support.",
     url: "https://krishigears.com/warranty-and-support",
     siteName: "KrishiGears",
     images: [{ url: "/images/products/weeder.webp", width: 800, height: 600, alt: "KrishiGears 12-Month Warranty & Service Policy" }],

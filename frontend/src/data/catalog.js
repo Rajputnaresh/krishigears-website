@@ -1789,7 +1789,7 @@ export const PRODUCTS = [
     "model": "KG-TR15D",
     "brand": "KrishiGears",
     "badges": [
-      "15 HP Petrol",
+      "15 HP Diesel",
       "Self-Propelled",
       "Tungsten Chain",
       "Contractor Grade"
@@ -1800,9 +1800,9 @@ export const PRODUCTS = [
       "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg_tr15d_trencher.jpg"
     ],
     "specs": {
-      "Engine": "15 HP / 420cc Commercial 4-Stroke Petrol",
-      "Excavation Speed": "60 Meters/Hour in Hardpan Soil",
-      "Trench Dimensions": "100mm Width x 600mm Adjustable Depth",
+      "Engine": "15 HP / 455cc Commercial 4-Stroke OHV Diesel (Electric Start)",
+      "Excavation Speed": "1 to 3 Meters/Min (~60–100 Meters/Hour)",
+      "Trench Dimensions": "100mm–250mm Width x Up to 1200mm (4 Ft) Adjustable Depth",
       "Chain Teeth": "27 Tungsten Carbide Rock & Soil Cutters",
       "Drive System": "Self-Propelled Heavy-Duty Roller Chain Drive",
       "Applications": "Drip Irrigation, Optical Fiber & Electrical Conduits"
@@ -1822,7 +1822,7 @@ export const PRODUCTS = [
     ],
     "benefits": [
       "Reduces manual excavation labor by 90%",
-      "Consistent 600mm depth prevents pipe crushing and damage",
+      "Clean 100–250mm trench profile up to 1200mm depth prevents pipe crushing and backfill waste",
       "Self-propelled operation allows single-operator deployment"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears PAN-India spare parts support.",

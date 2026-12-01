@@ -32,7 +32,36 @@ export async function generateMetadata({
     : 'https://krishigears.com/images/products/weeder.webp';
 
   const gstRate = getProductGSTRate(product);
-  const title = clampTitle(`${product.name} Wholesale Price`, 44);
+  const compactBase = (p: typeof product) => {
+    const clean = p.name.replace(/^KrishiGears\s+/i, '').replace(/\bModel\s*-\s*/gi, '').replace(/\bModel\s+/gi, '');
+    return clampTitle(clean.length <= 34 ? `${clean} Wholesale` : clean, 44);
+  };
+  let title = compactBase(product);
+  const colliding = PRODUCTS.filter((other) => compactBase(other) === title);
+  if (colliding.length > 1) {
+    const modelStr = String(product.model || '').trim();
+    const specParens = product.name.match(/\([^)]+\)/)?.[0]?.replace(/[()]/g, '') || '';
+    const slugCode = product.slug.split('-').slice(-1)[0].toUpperCase();
+    const withoutSlugTag = modelStr && !title.includes(modelStr)
+      ? clampTitle(`${title.slice(0, Math.max(12, 44 - modelStr.length - 1))} ${modelStr}`, 45)
+      : specParens && !title.includes(specParens)
+      ? clampTitle(`${title.slice(0, Math.max(12, 44 - specParens.length - 1))} ${specParens}`, 45)
+      : title;
+    const stillColliding = colliding.filter((other) => {
+      const m2 = String(other.model || '').trim();
+      const s2 = other.name.match(/\([^)]+\)/)?.[0]?.replace(/[()]/g, '') || '';
+      const t2 = compactBase(other);
+      const o2 = m2 && !t2.includes(m2)
+        ? clampTitle(`${t2.slice(0, Math.max(12, 44 - m2.length - 1))} ${m2}`, 45)
+        : s2 && !t2.includes(s2)
+        ? clampTitle(`${t2.slice(0, Math.max(12, 44 - s2.length - 1))} ${s2}`, 45)
+        : t2;
+      return o2 === withoutSlugTag;
+    });
+    title = stillColliding.length > 1
+      ? clampTitle(`${withoutSlugTag.slice(0, 44 - slugCode.length - 3)} [${slugCode}]`, 45)
+      : withoutSlugTag;
+  }
   const description = clampDescription(`${product.name} (Model: ${product.model || product.slug}). Compare specifications, ${gstRate}% GST, and request a supplier-confirmed quotation with fast dispatch.`, 155);
 
   return {

@@ -2,11 +2,14 @@ import { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, Wrench, ShieldCheck, Layers } from "lucide-react";
 import { COMPANY } from "@/data/catalog";
+import { clampTitle, clampDescription } from "@/lib/seo-metadata";
 
 export const metadata: Metadata = {
-  title: "KrishiGears vs Balwaan, KisanKraft & Market Weeders (2026 Comparison)",
-  description:
-    "Objective 2026 comparison of KrishiGears KG-186-BR, KG-7500, KG-GX35, KG-TR15D & KG-EEA700 against discontinued Balwaan/Neptune units & standard market farm machines — with 168F/170F/GX35 spares continuity.",
+  title: clampTitle("KrishiGears vs Balwaan & Market Weeders 2026", 45),
+  description: clampDescription(
+    "2026 comparison of KrishiGears KG-186-BR, KG-7500, KG-GX35, KG-TR15D & KG-EEA700 vs legacy Balwaan/Neptune units & market farm machines with 168F/170F/GX35 spares.",
+    155
+  ),
   alternates: { canonical: "https://krishigears.com/compare" },
   keywords: [
     "balwaan vs krishigears power weeder",
@@ -41,9 +44,9 @@ const COMPARISON_ROWS = [
   },
   {
     category: "Portable Self-Propelled Chain Trencher",
-    krishigears: "KrishiGears KG-TR15D (15 HP / 420cc, 27 Tungsten Cutters)",
+    krishigears: "KrishiGears KG-TR15D (15 HP / 455cc Diesel, Electric Start)",
     price: "₹3,50,000 (SC) / ₹3,90,000 (DC)",
-    advantage: "Dedicated 100mm x 600mm solar cable, OFC & drip mainline trencher vs manual labor (~60 m/hr).",
+    advantage: "Dedicated 100–250mm x up to 1200mm solar cable, OFC & drip mainline trencher (~60–100 m/hr) with tungsten-carbide chain.",
     href: "/products/kg-tr15d-trencher",
   },
   {

@@ -33,7 +33,7 @@ const itemListJsonLd = {
   "@context": "https://schema.org",
   "@type": "ItemList",
   "name": "KrishiGears Commercial Farm Machinery & Genuine Spare Parts",
-  "description": "FMTTI-tested agricultural power weeders, tillers, and OEM spare parts wholesale catalog",
+  "description": "Wholesale catalog of KrishiGears agricultural power weeders, chain trenchers, earthing rigs, and OEM spare parts",
   "numberOfItems": PRODUCTS.length,
   "itemListElement": PRODUCTS.map((prod, idx) => ({
     "@type": "ListItem",

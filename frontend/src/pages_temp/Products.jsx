@@ -67,7 +67,7 @@ export default function Products() {
                     {prod.name}
                   </h3>
                   <p className="text-xs text-zinc-400 mt-2 line-clamp-2">
-                    {prod.features?.[0] || "Heavy-duty commercial agricultural machine built to FMTTI standards."}
+                    {prod.features?.[0] || "Heavy-duty commercial agricultural machine with GST invoice and model-verified specs."}
                   </p>
                 </div>
                 <div className="mt-3 pt-2.5 border-t border-zinc-800/70 text-sm font-semibold text-lime-400">Wholesale quotation on request</div>
@@ -113,9 +113,9 @@ export default function Products() {
               </p>
             </div>
             <div className="space-y-2 border border-zinc-850 p-4 rounded-lg bg-zinc-900/30">
-              <h3 className="font-bold text-white text-sm">Are KrishiGears models compliant with Government Subsidy schemes?</h3>
+              <h3 className="font-bold text-white text-sm">Are KrishiGears models supported for Government Subsidy documentation?</h3>
               <p className="text-zinc-400 text-xs leading-relaxed">
-                Yes, our power weeders and intercultivators are designed to meet FMTTI / SRFMTTI testing guidelines. We provide certified commercial test reports and engine serial documentation for State DBT Agriculture portals.
+                Yes, we supply GST tax invoices with HSN codes and serialized engine documentation for State DBT Agriculture portals. Confirm model-specific test report eligibility for your state scheme before booking.
               </p>
             </div>
             <div className="space-y-2 border border-zinc-850 p-4 rounded-lg bg-zinc-900/30">

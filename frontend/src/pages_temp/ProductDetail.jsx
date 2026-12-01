@@ -334,13 +334,13 @@ export default function ProductDetail() {
                 <FileText className="h-4 w-4" /> Download Tech Spec PDF
               </button>
               <a
-                href={`https://api.whatsapp.com/send?phone=${COMPANY.whatsapp}&text=${encodeURIComponent(`Hello KrishiGears, please share the FMTTI / SRFMTTI Test Compliance Certificate copy for ${product.name} for tender/subsidy verification.`)}&utm_source=krishigears_web&utm_medium=fmtti_cert_btn`}
+                href={`https://api.whatsapp.com/send?phone=${COMPANY.whatsapp}&text=${encodeURIComponent(`Hello KrishiGears, please share the specification datasheet & GST quote (and confirm any available test report status) for ${product.name}.`)}&utm_source=krishigears_web&utm_medium=spec_inquiry_btn`}
                 target="_blank"
                 rel="noreferrer"
                 className="px-4 py-2.5 bg-zinc-900 hover:bg-zinc-800 text-zinc-200 border border-zinc-700 hover:border-zinc-500 rounded-md text-xs font-bold uppercase tracking-wider inline-flex items-center gap-2 transition shrink-0"
-                title="Request FMTTI Test Certificate for Tenders"
+                title="Request Spec Sheet & Subsidy Documentation Check"
               >
-                <Award className="h-4 w-4 text-lime-400" /> FMTTI Certificate Copy
+                <Award className="h-4 w-4 text-lime-400" /> Datasheet &amp; Docs Check
               </a>
             </div>
           </div>

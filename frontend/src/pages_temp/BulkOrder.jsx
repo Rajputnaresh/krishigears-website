@@ -125,7 +125,7 @@ export default function BulkOrder() {
               <span className="text-lime-400 font-bold text-xs uppercase tracking-widest">FPOs & Institutions</span>
               <h3 className="text-white font-bold text-lg">Tender & Custom Specs</h3>
               <p className="text-zinc-400 text-xs leading-relaxed">
-                Dedicated institutional quotations for Farmer Producer Organizations, custom hiring centers (CHCs), and government tenders with complete SRFMTTI/FMTTI testing certifications.
+                Dedicated institutional quotations for Farmer Producer Organizations, custom hiring centers (CHCs), and government tenders with GST proforma invoices and engine serial documentation.
               </p>
             </div>
           </div>
