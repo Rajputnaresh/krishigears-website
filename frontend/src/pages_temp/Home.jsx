@@ -202,7 +202,7 @@ export default function Home() {
           <div className="flex flex-col items-center text-center gap-3">
             <ShieldCheck className="h-8 w-8 text-lime-500" />
             <div>
-              <div className="font-bold text-sm">FMTTI Tested</div>
+              <div className="font-bold text-sm">Model-Verified</div>
               <div className="text-xs text-zinc-400 uppercase tracking-wider">Quality Assured</div>
             </div>
           </div>
@@ -283,7 +283,7 @@ export default function Home() {
               {[
                 { v: "GST", l: "Registered Business" },
                 { v: "PAN India", l: "Delivery & Support" },
-                { v: "FMTTI", l: "Tested Equipment" },
+                { v: "Verified", l: "Model Specifications" },
                 { v: "Genuine", l: "Spare Parts Only" },
               ].map((b) => (
                 <div key={b.l} className="border border-zinc-800 p-4 bg-surface-dark">
@@ -361,7 +361,7 @@ export default function Home() {
           <div className="hidden lg:block">
             <div className="grid grid-cols-2 gap-4">
               {[
-                { v: "Pan-India", l: "Enquiry Coverage" }, { v: "B2B", l: "Factory Supply" }, { v: "OEM", l: "Spec Components" }, { v: "FMTTI", l: "Tested Durability" },
+                { v: "Pan-India", l: "Enquiry Coverage" }, { v: "B2B", l: "OEM & Wholesale" }, { v: "168F–186F", l: "Verified Spares" }, { v: "GST", l: "Compliant Invoicing" },
               ].map((s) => (
                 <div key={s.l} className="border border-lime-500/30 bg-black/70 backdrop-blur p-6">
                   <div className="font-display font-black text-4xl text-lime-500">{s.v}</div>

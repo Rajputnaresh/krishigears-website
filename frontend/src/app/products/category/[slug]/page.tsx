@@ -1,6 +1,7 @@
 import { productSpecifications, POWER_WEEDER_FAQS, CATEGORY_FAQS } from "@/lib/product-specifications.mjs";
 import { Metadata } from 'next';
 import { notFound } from 'next/navigation';
+import { clampTitle, clampDescription } from "@/lib/seo-metadata";
 import Page from "@/pages_temp/CategoryPage.jsx";
 import { CATEGORIES, PRODUCTS } from "@/data/catalog";
 import equipmentEnquiries from "@/data/equipmentEnquiries.json";
@@ -40,20 +41,22 @@ export async function generateMetadata({
   const isSpareParts = slug === "power-weeder-spare-parts";
   // No brand inside the title: the layout template appends " | KrishiGears",
   // so embedding it here produced "… | KrishiGears | KrishiGears".
-  const title = isSpareParts
-    ? "Power Weeder Spare Parts Wholesale Suppliers & Price List"
+  const rawTitle = isSpareParts
+    ? "Power Weeder Spares Wholesale & Price List"
     : slug === "commercial-contractor-fleet"
-    ? "15 HP Chain Trenchers, 20-Ft Earthing Rigs & Food Dehydrators (B2B)"
+    ? "Chain Trenchers, Earthing Rigs & Dehydrators"
     : slug === "earth-augers"
-    ? "Earth Augers & 20-Ft Solar Earthing Bore Rigs Wholesale India"
-    : `${category.name} B2B Price & Wholesale Dealership`;
-  const description = slug === "power-weeders"
+    ? "Earth Augers & 20-Ft Solar Earthing Rigs B2B"
+    : `${category.name} B2B Price & Dealership`;
+  const title = clampTitle(rawTitle, 45);
+  const rawDescription = slug === "power-weeders"
     ? "Compare power weeder engine, HP, displacement, transmission and tilling dimensions. Supplier-confirmed quotations for dealer and bulk orders across India."
     : slug === "commercial-contractor-fleet"
     ? "KrishiGears contractor fleet: KG-TR15D 15 HP portable chain trencher (₹3,50,000), KG-TT200 tractor trencher, KG-EEA700 20-ft earthing rig & SUS304 commercial dehydrators."
     : isSpareParts
-    ? "Wholesale supplier of genuine OEM power weeder and tiller spare parts: carburetors, recoil starters, Viton oil seals and gearboxes. Mixed MOQ, order-per-sale procurement."
+    ? "Wholesale genuine OEM power weeder and tiller spare parts: carburetors, recoil starters, Viton oil seals & gearboxes. Mixed MOQ, order-per-sale procurement."
     : `B2B supply of KrishiGears ${category.name} for Indian dealers, FPOs & contractors. Model-verified specs, GST invoicing & dealer margin support on quotation.`;
+  const description = clampDescription(rawDescription, 155);
 
   return {
     title,

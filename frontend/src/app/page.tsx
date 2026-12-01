@@ -461,7 +461,7 @@ export default function Home() {
           <div className="flex flex-col items-center text-center gap-2 sm:gap-3 p-2">
             <ShieldCheck className="h-6 w-6 sm:h-8 sm:w-8 text-lime-500" />
             <div>
-              <div className="font-bold text-sm sm:text-sm text-zinc-100">FMTTI Tested</div>
+              <div className="font-bold text-sm sm:text-sm text-zinc-100">Model-Verified</div>
               <div className="text-sm sm:text-sm text-zinc-300 uppercase tracking-wider font-semibold">{t('trust.tested', 'Quality Assured')}</div>
             </div>
           </div>
@@ -852,7 +852,7 @@ export default function Home() {
               {[
                 { v: "GST", l: t('about.gst', 'Registered Business') },
                 { v: "PAN India", l: t('about.deliverySupport', 'Delivery & Support') },
-                { v: "FMTTI", l: t('about.testedEquipment', 'Tested Equipment') },
+                { v: "Verified", l: t('about.testedEquipment', 'Model Specifications') },
                 { v: "Genuine", l: t('about.sparesOnly', 'Spare Parts Only') },
               ].map((b) => (
                 <div key={b.l} className="border border-zinc-700/80 p-4 bg-surface-dark">
@@ -916,7 +916,7 @@ export default function Home() {
           <div className="hidden lg:block">
             <div className="grid grid-cols-2 gap-4">
               {[
-                { v: "Pan-India", l: "Enquiry Coverage" }, { v: "B2B", l: "Factory Supply" }, { v: "OEM", l: "Spec Components" }, { v: "FMTTI", l: "Tested Durability" },
+                { v: "Pan-India", l: "Enquiry Coverage" }, { v: "B2B", l: "OEM & Wholesale" }, { v: "168F–186F", l: "Verified Spares" }, { v: "GST", l: "Compliant Invoicing" },
               ].map((s) => (
                 <div key={s.l} className="border border-lime-500/30 bg-black/80 backdrop-blur p-6">
                   <div className="font-display font-black text-4xl text-lime-400">{s.v}</div>

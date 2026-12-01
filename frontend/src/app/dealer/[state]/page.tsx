@@ -2,7 +2,7 @@ import { Metadata } from "next";
 import Page from "@/pages_temp/DealerState.jsx";
 import { getDistrictsForState } from "@/lib/dealer-districts";
 import { getStateAgronomy } from "@/data/stateAgronomy";
-import { clampDescription } from "@/lib/seo-metadata";
+import { clampTitle, clampDescription } from "@/lib/seo-metadata";
 
 const STATE_NAMES: Record<string, string> = {
   "andhra-pradesh": "Andhra Pradesh",
@@ -68,9 +68,9 @@ export async function generateMetadata({
   const agronomy = getStateAgronomy(stateSlug);
 
   return {
-    title: `Dealership in ${stateName} | Wholesale Power Weeders & Spares`,
+    title: clampTitle(`${stateName} Dealer Hub | Power Weeders & Spares`, 46),
     description: clampDescription(
-      `Become an authorized KrishiGears dealer in ${stateName}. Factory-direct wholesale pricing on 7HP/9HP power weeders, genuine OEM spare parts, protected territory, and ${agronomy.subsidy_scheme} DBT support.`,
+      `Become an authorized KrishiGears dealer in ${stateName}. B2B wholesale pricing on 7HP/9HP power weeders, genuine OEM spare parts, protected territory, and ${agronomy.subsidy_scheme} DBT support.`,
       155
     ),
     alternates: {
