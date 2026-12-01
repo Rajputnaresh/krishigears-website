@@ -2376,7 +2376,7 @@ Equipment dealers who operate a dedicated 1-bay service workshop retain over 85%
 - **Direct Gear-Driven (Commercial Standard):** Zero power loss, hardened alloy gears, ideal for multi-acre contract tilling.
 
 ### 2. State Subsidy Compatibility & Invoicing
-Farmers purchasing weeders through state portals (SMAM, DBT Agriculture) require official GST-compliant tax invoices, engine/chassis number verification, and FMTTI test reports. KrishiGears supplies complete documentation to dealers for swift claim approvals.
+Farmers purchasing weeders through state portals (SMAM, DBT Agriculture) require official GST-compliant tax invoices, engine/chassis number verification, and portal-accepted test documentation where applicable. KrishiGears checks model-specific documentation availability with dealers before portal lock-in.
 
 ### 3. Spare Parts Continuity
 A low initial purchase price is counterproductive if replacement tines, recoil springs, or carburetors cannot be sourced during active tilling season. KrishiGears coordinates genuine OEM-spec replacement spares procured per verified order.
@@ -2394,7 +2394,7 @@ A low initial purchase price is counterproductive if replacement tines, recoil s
     content: `The Sub-Mission on Agricultural Mechanization (SMAM) and central/state DBT agriculture portals offer financial assistance between 40% (general category) and 50% (SC/ST/small and marginal farmers, women farmers) for purchasing power weeders, power tillers, and brush cutters.
 
 > **Quick Answer: How to Apply for SMAM Subsidy in 2026**
-> To register for SMAM farm machinery subsidy in 2026, visit your official state DBT agriculture portal (or central agrimachinery.nic.in), log in using your Aadhaar-linked mobile number, select "Sub-Mission on Agricultural Mechanization (SMAM)", choose your machinery category (Power Weeder / Power Tiller), and upload your land record (7/12 / Khatoni / Jamabandi) alongside an authorized dealer commercial quotation and FMTTI test report.
+> To register for SMAM farm machinery subsidy in 2026, visit your official state DBT agriculture portal (or central agrimachinery.nic.in), log in using your Aadhaar-linked mobile number, select "Sub-Mission on Agricultural Mechanization (SMAM)", choose your machinery category (Power Weeder / Power Tiller), and upload your land record (7/12 / Khatoni / Jamabandi) alongside an authorized dealer commercial quotation and model-specific eligibility documentation.
 
 ## Step-by-Step SMAM Online Registration Process
 
@@ -2419,7 +2419,7 @@ A low initial purchase price is counterproductive if replacement tines, recoil s
 2. **Land Records (Khatoni / 7/12 / ROR / Jamabandi):** Demonstrating agricultural land ownership in the applying district.
 3. **Caste Certificate:** Required for SC/ST farmers seeking the 50% maximum allocation.
 4. **Cancelled Cheque / Bank Passbook Copy:** Showing IFSC code and active account holder name for DBT credit.
-5. **Commercial Quotation & FMTTI Compliance Certificate:** Provided directly by authorized KrishiGears dealership counters.
+5. **Commercial Quotation & Model Eligibility Check:** Issued by authorized KrishiGears dealership counters after verifying the exact model listing on the active portal.
 
 ## State-by-State DBT Portals
 
@@ -2437,17 +2437,17 @@ Authorized KrishiGears dealers provide complete paper trails, machine serial mat
 ## Frequently Asked Field Questions & Expert Answers
 
 ### Q: How much subsidy is available for power weeders under SMAM 2026?
-**Expert Resolution:** Under SMAM 2026 guidelines, small, marginal, women, and SC/ST farmers receive up to 50% subsidy (typically ₹25,000 to ₹35,000 depending on machine horsepower), while general category farmers receive 40% subsidy on FMTTI-tested power weeders and tillers.
+**Expert Resolution:** Under SMAM 2026 guidelines, small, marginal, women, and SC/ST farmers receive up to 50% subsidy (typically ₹25,000 to ₹35,000 depending on machine horsepower), while general category farmers receive 40% subsidy on portal-listed power weeders and tillers with recognized test reports.
 
 ### Q: What documents are required for SMAM portal online registration?
-**Expert Resolution:** Mandatory documents include: 1) Aadhaar card linked to mobile, 2) Land record copy (7/12, Khatoni, ROR, or Jamabandi), 3) Bank passbook copy or cancelled cheque for DBT credit, 4) Caste certificate (if claiming 50% SC/ST quota), and 5) Dealer quotation with FMTTI compliance test certificate.
+**Expert Resolution:** Mandatory documents include: 1) Aadhaar card linked to mobile, 2) Land record copy (7/12, Khatoni, ROR, or Jamabandi), 3) Bank passbook copy or cancelled cheque for DBT credit, 4) Caste certificate (if claiming 50% SC/ST quota), and 5) Authorized dealer GST quotation and model-specific portal eligibility check.
 
 ### Q: How do I register on the DBT agriculture subsidy portal?
 **Expert Resolution:** Visit your state DBT agriculture portal (e.g., RajKisan Sathi in Rajasthan, MahaDBT in Maharashtra, or agrimachinery.nic.in centrally), select 'Farmer Registration', authenticate using Aadhaar OTP, select 'Sub-Mission on Agricultural Mechanization (SMAM)', choose 'Power Weeder / Power Tiller', and upload your land record and dealer quotation.
 
 ---
 
-**Need an official subsidy quotation?** KrishiGears issues verified proforma invoices and FMTTI compliance documents procured per verified order — GST invoicing and direct dealer support on request.
+**Need an official subsidy quotation?** KrishiGears issues verified GST proforma invoices and checks model-specific subsidy documentation per verified order — GST invoicing and direct dealer support on request.
 `
   },
   "power-weeder-subsidy-rajasthan-2026": {
@@ -2473,10 +2473,10 @@ Applications for farm machinery subsidy in Rajasthan are processed online throug
 2. **Aadhaar Card:** Mobile-linked for OTP verification.
 3. **Caste Certificate:** If claiming 50% SC/ST quota.
 4. **Cancelled Cheque / Passbook:** Must show IFSC code and active account details.
-5. **Commercial Quotation with FMTTI Details:** Issued by an authorized KrishiGears dealer.
+5. **Commercial Quotation & Portal Eligibility Check:** Issued by an authorized KrishiGears dealer for the selected model.
 
 ## 4. Why Buy KrishiGears Under Rajasthan Subsidy?
-KrishiGears agricultural machinery is manufactured to rigorous FMTTI / SRFMTTI standards. When purchasing through our authorized dealer network, you receive:
+Subsidy eligibility depends on the specific model's active state portal listing and recognized test documentation; request a model-specific GST proforma and eligibility check prior to portal lock-in. When purchasing through our authorized dealer network, you receive:
 - **Verified Chassis & Engine Serials:** Perfectly matching GST invoice documentation.
 - **Commercial Test Report Copy:** Readily recognized by Block Agricultural Extension Officers.
 - **Factory Protected Warranty:** 1-year engine and gearbox manufacturer warranty.
@@ -2487,13 +2487,13 @@ Contact KrishiGears sales or your local authorized dealer for an official profor
 ## Frequently Asked Field Questions & Expert Answers
 
 ### Q: How much subsidy is provided for power weeders in Rajasthan in 2026?
-**Expert Resolution:** Eligible farmers in Rajasthan receive 40% to 50% subsidy (up to ₹20,000–₹35,000 depending on machine HP) under the SMAM scheme on FMTTI-compliant power weeders and tillers.
+**Expert Resolution:** Eligible farmers in Rajasthan receive 40% to 50% subsidy (up to ₹20,000–₹35,000 depending on machine HP) under the SMAM scheme on portal-listed power weeders and tillers with recognized test reports.
 
 ### Q: Which official portal is used to apply for power weeder subsidy in Rajasthan?
 **Expert Resolution:** Applications must be submitted through Raj Kisan Sathi (rajkisan.rajasthan.gov.in) using Aadhaar e-KYC, mobile OTP verification, and valid agricultural land records.
 
 ### Q: How do I get an approved dealer quotation for Rajasthan subsidy approval?
-**Expert Resolution:** KrishiGears and authorized district dealers provide official commercial quotations, FMTTI test certificate compliance packs, and GST invoices for immediate block officer verification.
+**Expert Resolution:** KrishiGears and authorized district dealers provide official commercial quotations, model-specific eligibility checks, and GST invoices for immediate block officer verification.
 `
   },
 
@@ -2520,10 +2520,10 @@ Applications for farm machinery subsidy in Madhya Pradesh are processed online t
 2. **Aadhaar Card:** Mobile-linked for OTP verification.
 3. **Caste Certificate:** If claiming 50% SC/ST quota.
 4. **Cancelled Cheque / Passbook:** Must show IFSC code and active account details.
-5. **Commercial Quotation with FMTTI Details:** Issued by an authorized KrishiGears dealer.
+5. **Commercial Quotation & Portal Eligibility Check:** Issued by an authorized KrishiGears dealer for the selected model.
 
 ## 4. Why Buy KrishiGears Under Madhya Pradesh Subsidy?
-KrishiGears agricultural machinery is manufactured to rigorous FMTTI / SRFMTTI standards. When purchasing through our authorized dealer network, you receive:
+Subsidy eligibility depends on the specific model's active state portal listing and recognized test documentation; request a model-specific GST proforma and eligibility check prior to portal lock-in. When purchasing through our authorized dealer network, you receive:
 - **Verified Chassis & Engine Serials:** Perfectly matching GST invoice documentation.
 - **Commercial Test Report Copy:** Readily recognized by Block Agricultural Extension Officers.
 - **Factory Protected Warranty:** 1-year engine and gearbox manufacturer warranty.
@@ -2534,13 +2534,13 @@ Contact KrishiGears sales or your local authorized dealer for an official profor
 ## Frequently Asked Field Questions & Expert Answers
 
 ### Q: How much subsidy is provided for power weeders in Madhya Pradesh in 2026?
-**Expert Resolution:** Eligible farmers in Madhya Pradesh receive 40% to 50% subsidy (up to ₹20,000–₹35,000 depending on machine HP) under the SMAM scheme on FMTTI-compliant power weeders and tillers.
+**Expert Resolution:** Eligible farmers in Madhya Pradesh receive 40% to 50% subsidy (up to ₹20,000–₹35,000 depending on machine HP) under the SMAM scheme on portal-listed power weeders and tillers with recognized test reports.
 
 ### Q: Which official portal is used to apply for power weeder subsidy in Madhya Pradesh?
 **Expert Resolution:** Applications must be submitted through e-Krishi Yantra Anudan (dbt.mpdage.org) using Aadhaar e-KYC, mobile OTP verification, and valid agricultural land records.
 
 ### Q: How do I get an approved dealer quotation for Madhya Pradesh subsidy approval?
-**Expert Resolution:** KrishiGears and authorized district dealers provide official commercial quotations, FMTTI test certificate compliance packs, and GST invoices for immediate block officer verification.
+**Expert Resolution:** KrishiGears and authorized district dealers provide official commercial quotations, model-specific eligibility checks, and GST invoices for immediate block officer verification.
 `
   },
 
@@ -2567,10 +2567,10 @@ Applications for farm machinery subsidy in Maharashtra are processed online thro
 2. **Aadhaar Card:** Mobile-linked for OTP verification.
 3. **Caste Certificate:** If claiming 50% SC/ST quota.
 4. **Cancelled Cheque / Passbook:** Must show IFSC code and active account details.
-5. **Commercial Quotation with FMTTI Details:** Issued by an authorized KrishiGears dealer.
+5. **Commercial Quotation & Portal Eligibility Check:** Issued by an authorized KrishiGears dealer for the selected model.
 
 ## 4. Why Buy KrishiGears Under Maharashtra Subsidy?
-KrishiGears agricultural machinery is manufactured to rigorous FMTTI / SRFMTTI standards. When purchasing through our authorized dealer network, you receive:
+Subsidy eligibility depends on the specific model's active state portal listing and recognized test documentation; request a model-specific GST proforma and eligibility check prior to portal lock-in. When purchasing through our authorized dealer network, you receive:
 - **Verified Chassis & Engine Serials:** Perfectly matching GST invoice documentation.
 - **Commercial Test Report Copy:** Readily recognized by Block Agricultural Extension Officers.
 - **Factory Protected Warranty:** 1-year engine and gearbox manufacturer warranty.
@@ -2581,13 +2581,13 @@ Contact KrishiGears sales or your local authorized dealer for an official profor
 ## Frequently Asked Field Questions & Expert Answers
 
 ### Q: How much subsidy is provided for power weeders in Maharashtra in 2026?
-**Expert Resolution:** Eligible farmers in Maharashtra receive 40% to 50% subsidy (up to ₹20,000–₹35,000 depending on machine HP) under the SMAM scheme on FMTTI-compliant power weeders and tillers.
+**Expert Resolution:** Eligible farmers in Maharashtra receive 40% to 50% subsidy (up to ₹20,000–₹35,000 depending on machine HP) under the SMAM scheme on portal-listed power weeders and tillers with recognized test reports.
 
 ### Q: Which official portal is used to apply for power weeder subsidy in Maharashtra?
 **Expert Resolution:** Applications must be submitted through MahaDBT Portal (mahadbt.maharashtra.gov.in) using Aadhaar e-KYC, mobile OTP verification, and valid agricultural land records.
 
 ### Q: How do I get an approved dealer quotation for Maharashtra subsidy approval?
-**Expert Resolution:** KrishiGears and authorized district dealers provide official commercial quotations, FMTTI test certificate compliance packs, and GST invoices for immediate block officer verification.
+**Expert Resolution:** KrishiGears and authorized district dealers provide official commercial quotations, model-specific eligibility checks, and GST invoices for immediate block officer verification.
 `
   },
 
@@ -2614,10 +2614,10 @@ Applications for farm machinery subsidy in Uttar Pradesh are processed online th
 2. **Aadhaar Card:** Mobile-linked for OTP verification.
 3. **Caste Certificate:** If claiming 50% SC/ST quota.
 4. **Cancelled Cheque / Passbook:** Must show IFSC code and active account details.
-5. **Commercial Quotation with FMTTI Details:** Issued by an authorized KrishiGears dealer.
+5. **Commercial Quotation & Portal Eligibility Check:** Issued by an authorized KrishiGears dealer for the selected model.
 
 ## 4. Why Buy KrishiGears Under Uttar Pradesh Subsidy?
-KrishiGears agricultural machinery is manufactured to rigorous FMTTI / SRFMTTI standards. When purchasing through our authorized dealer network, you receive:
+Subsidy eligibility depends on the specific model's active state portal listing and recognized test documentation; request a model-specific GST proforma and eligibility check prior to portal lock-in. When purchasing through our authorized dealer network, you receive:
 - **Verified Chassis & Engine Serials:** Perfectly matching GST invoice documentation.
 - **Commercial Test Report Copy:** Readily recognized by Block Agricultural Extension Officers.
 - **Factory Protected Warranty:** 1-year engine and gearbox manufacturer warranty.
@@ -2628,13 +2628,13 @@ Contact KrishiGears sales or your local authorized dealer for an official profor
 ## Frequently Asked Field Questions & Expert Answers
 
 ### Q: How much subsidy is provided for power weeders in Uttar Pradesh in 2026?
-**Expert Resolution:** Eligible farmers in Uttar Pradesh receive 40% to 50% subsidy (up to ₹20,000–₹35,000 depending on machine HP) under the SMAM scheme on FMTTI-compliant power weeders and tillers.
+**Expert Resolution:** Eligible farmers in Uttar Pradesh receive 40% to 50% subsidy (up to ₹20,000–₹35,000 depending on machine HP) under the SMAM scheme on portal-listed power weeders and tillers with recognized test reports.
 
 ### Q: Which official portal is used to apply for power weeder subsidy in Uttar Pradesh?
 **Expert Resolution:** Applications must be submitted through UP Agriculture Portal (upagriculture.com) using Aadhaar e-KYC, mobile OTP verification, and valid agricultural land records.
 
 ### Q: How do I get an approved dealer quotation for Uttar Pradesh subsidy approval?
-**Expert Resolution:** KrishiGears and authorized district dealers provide official commercial quotations, FMTTI test certificate compliance packs, and GST invoices for immediate block officer verification.
+**Expert Resolution:** KrishiGears and authorized district dealers provide official commercial quotations, model-specific eligibility checks, and GST invoices for immediate block officer verification.
 `
   },
 
@@ -2661,10 +2661,10 @@ Applications for farm machinery subsidy in Bihar are processed online through **
 2. **Aadhaar Card:** Mobile-linked for OTP verification.
 3. **Caste Certificate:** If claiming 50% SC/ST quota.
 4. **Cancelled Cheque / Passbook:** Must show IFSC code and active account details.
-5. **Commercial Quotation with FMTTI Details:** Issued by an authorized KrishiGears dealer.
+5. **Commercial Quotation & Portal Eligibility Check:** Issued by an authorized KrishiGears dealer for the selected model.
 
 ## 4. Why Buy KrishiGears Under Bihar Subsidy?
-KrishiGears agricultural machinery is manufactured to rigorous FMTTI / SRFMTTI standards. When purchasing through our authorized dealer network, you receive:
+Subsidy eligibility depends on the specific model's active state portal listing and recognized test documentation; request a model-specific GST proforma and eligibility check prior to portal lock-in. When purchasing through our authorized dealer network, you receive:
 - **Verified Chassis & Engine Serials:** Perfectly matching GST invoice documentation.
 - **Commercial Test Report Copy:** Readily recognized by Block Agricultural Extension Officers.
 - **Factory Protected Warranty:** 1-year engine and gearbox manufacturer warranty.
@@ -2675,13 +2675,13 @@ Contact KrishiGears sales or your local authorized dealer for an official profor
 ## Frequently Asked Field Questions & Expert Answers
 
 ### Q: How much subsidy is provided for power weeders in Bihar in 2026?
-**Expert Resolution:** Eligible farmers in Bihar receive 40% to 50% subsidy (up to ₹20,000–₹35,000 depending on machine HP) under the SMAM scheme on FMTTI-compliant power weeders and tillers.
+**Expert Resolution:** Eligible farmers in Bihar receive 40% to 50% subsidy (up to ₹20,000–₹35,000 depending on machine HP) under the SMAM scheme on portal-listed power weeders and tillers with recognized test reports.
 
 ### Q: Which official portal is used to apply for power weeder subsidy in Bihar?
 **Expert Resolution:** Applications must be submitted through DBT Agriculture Bihar (dbtagriculture.bihar.gov.in) using Aadhaar e-KYC, mobile OTP verification, and valid agricultural land records.
 
 ### Q: How do I get an approved dealer quotation for Bihar subsidy approval?
-**Expert Resolution:** KrishiGears and authorized district dealers provide official commercial quotations, FMTTI test certificate compliance packs, and GST invoices for immediate block officer verification.
+**Expert Resolution:** KrishiGears and authorized district dealers provide official commercial quotations, model-specific eligibility checks, and GST invoices for immediate block officer verification.
 `
   },
 
@@ -2708,10 +2708,10 @@ Applications for farm machinery subsidy in Gujarat are processed online through 
 2. **Aadhaar Card:** Mobile-linked for OTP verification.
 3. **Caste Certificate:** If claiming 50% SC/ST quota.
 4. **Cancelled Cheque / Passbook:** Must show IFSC code and active account details.
-5. **Commercial Quotation with FMTTI Details:** Issued by an authorized KrishiGears dealer.
+5. **Commercial Quotation & Portal Eligibility Check:** Issued by an authorized KrishiGears dealer for the selected model.
 
 ## 4. Why Buy KrishiGears Under Gujarat Subsidy?
-KrishiGears agricultural machinery is manufactured to rigorous FMTTI / SRFMTTI standards. When purchasing through our authorized dealer network, you receive:
+Subsidy eligibility depends on the specific model's active state portal listing and recognized test documentation; request a model-specific GST proforma and eligibility check prior to portal lock-in. When purchasing through our authorized dealer network, you receive:
 - **Verified Chassis & Engine Serials:** Perfectly matching GST invoice documentation.
 - **Commercial Test Report Copy:** Readily recognized by Block Agricultural Extension Officers.
 - **Factory Protected Warranty:** 1-year engine and gearbox manufacturer warranty.
@@ -2722,13 +2722,13 @@ Contact KrishiGears sales or your local authorized dealer for an official profor
 ## Frequently Asked Field Questions & Expert Answers
 
 ### Q: How much subsidy is provided for power weeders in Gujarat in 2026?
-**Expert Resolution:** Eligible farmers in Gujarat receive 40% to 50% subsidy (up to ₹20,000–₹35,000 depending on machine HP) under the SMAM scheme on FMTTI-compliant power weeders and tillers.
+**Expert Resolution:** Eligible farmers in Gujarat receive 40% to 50% subsidy (up to ₹20,000–₹35,000 depending on machine HP) under the SMAM scheme on portal-listed power weeders and tillers with recognized test reports.
 
 ### Q: Which official portal is used to apply for power weeder subsidy in Gujarat?
 **Expert Resolution:** Applications must be submitted through i-Khedut Portal (ikhedut.gujarat.gov.in) using Aadhaar e-KYC, mobile OTP verification, and valid agricultural land records.
 
 ### Q: How do I get an approved dealer quotation for Gujarat subsidy approval?
-**Expert Resolution:** KrishiGears and authorized district dealers provide official commercial quotations, FMTTI test certificate compliance packs, and GST invoices for immediate block officer verification.
+**Expert Resolution:** KrishiGears and authorized district dealers provide official commercial quotations, model-specific eligibility checks, and GST invoices for immediate block officer verification.
 `
   },
 
@@ -2755,10 +2755,10 @@ Applications for farm machinery subsidy in Haryana are processed online through 
 2. **Aadhaar Card:** Mobile-linked for OTP verification.
 3. **Caste Certificate:** If claiming 50% SC/ST quota.
 4. **Cancelled Cheque / Passbook:** Must show IFSC code and active account details.
-5. **Commercial Quotation with FMTTI Details:** Issued by an authorized KrishiGears dealer.
+5. **Commercial Quotation & Portal Eligibility Check:** Issued by an authorized KrishiGears dealer for the selected model.
 
 ## 4. Why Buy KrishiGears Under Haryana Subsidy?
-KrishiGears agricultural machinery is manufactured to rigorous FMTTI / SRFMTTI standards. When purchasing through our authorized dealer network, you receive:
+Subsidy eligibility depends on the specific model's active state portal listing and recognized test documentation; request a model-specific GST proforma and eligibility check prior to portal lock-in. When purchasing through our authorized dealer network, you receive:
 - **Verified Chassis & Engine Serials:** Perfectly matching GST invoice documentation.
 - **Commercial Test Report Copy:** Readily recognized by Block Agricultural Extension Officers.
 - **Factory Protected Warranty:** 1-year engine and gearbox manufacturer warranty.
@@ -2769,13 +2769,13 @@ Contact KrishiGears sales or your local authorized dealer for an official profor
 ## Frequently Asked Field Questions & Expert Answers
 
 ### Q: How much subsidy is provided for power weeders in Haryana in 2026?
-**Expert Resolution:** Eligible farmers in Haryana receive 40% to 50% subsidy (up to ₹20,000–₹35,000 depending on machine HP) under the SMAM scheme on FMTTI-compliant power weeders and tillers.
+**Expert Resolution:** Eligible farmers in Haryana receive 40% to 50% subsidy (up to ₹20,000–₹35,000 depending on machine HP) under the SMAM scheme on portal-listed power weeders and tillers with recognized test reports.
 
 ### Q: Which official portal is used to apply for power weeder subsidy in Haryana?
 **Expert Resolution:** Applications must be submitted through AgriHaryana Portal (agriharyana.gov.in) using Aadhaar e-KYC, mobile OTP verification, and valid agricultural land records.
 
 ### Q: How do I get an approved dealer quotation for Haryana subsidy approval?
-**Expert Resolution:** KrishiGears and authorized district dealers provide official commercial quotations, FMTTI test certificate compliance packs, and GST invoices for immediate block officer verification.
+**Expert Resolution:** KrishiGears and authorized district dealers provide official commercial quotations, model-specific eligibility checks, and GST invoices for immediate block officer verification.
 `
   },
 
@@ -2802,10 +2802,10 @@ Applications for farm machinery subsidy in Karnataka are processed online throug
 2. **Aadhaar Card:** Mobile-linked for OTP verification.
 3. **Caste Certificate:** If claiming 50% SC/ST quota.
 4. **Cancelled Cheque / Passbook:** Must show IFSC code and active account details.
-5. **Commercial Quotation with FMTTI Details:** Issued by an authorized KrishiGears dealer.
+5. **Commercial Quotation & Portal Eligibility Check:** Issued by an authorized KrishiGears dealer for the selected model.
 
 ## 4. Why Buy KrishiGears Under Karnataka Subsidy?
-KrishiGears agricultural machinery is manufactured to rigorous FMTTI / SRFMTTI standards. When purchasing through our authorized dealer network, you receive:
+Subsidy eligibility depends on the specific model's active state portal listing and recognized test documentation; request a model-specific GST proforma and eligibility check prior to portal lock-in. When purchasing through our authorized dealer network, you receive:
 - **Verified Chassis & Engine Serials:** Perfectly matching GST invoice documentation.
 - **Commercial Test Report Copy:** Readily recognized by Block Agricultural Extension Officers.
 - **Factory Protected Warranty:** 1-year engine and gearbox manufacturer warranty.
@@ -2816,13 +2816,13 @@ Contact KrishiGears sales or your local authorized dealer for an official profor
 ## Frequently Asked Field Questions & Expert Answers
 
 ### Q: How much subsidy is provided for power weeders in Karnataka in 2026?
-**Expert Resolution:** Eligible farmers in Karnataka receive 40% to 50% subsidy (up to ₹20,000–₹35,000 depending on machine HP) under the SMAM scheme on FMTTI-compliant power weeders and tillers.
+**Expert Resolution:** Eligible farmers in Karnataka receive 40% to 50% subsidy (up to ₹20,000–₹35,000 depending on machine HP) under the SMAM scheme on portal-listed power weeders and tillers with recognized test reports.
 
 ### Q: Which official portal is used to apply for power weeder subsidy in Karnataka?
 **Expert Resolution:** Applications must be submitted through Raitha Siri / K-Kisan Portal (raitamitra.karnataka.gov.in) using Aadhaar e-KYC, mobile OTP verification, and valid agricultural land records.
 
 ### Q: How do I get an approved dealer quotation for Karnataka subsidy approval?
-**Expert Resolution:** KrishiGears and authorized district dealers provide official commercial quotations, FMTTI test certificate compliance packs, and GST invoices for immediate block officer verification.
+**Expert Resolution:** KrishiGears and authorized district dealers provide official commercial quotations, model-specific eligibility checks, and GST invoices for immediate block officer verification.
 `
   },
 
@@ -2849,10 +2849,10 @@ Applications for farm machinery subsidy in Telangana are processed online throug
 2. **Aadhaar Card:** Mobile-linked for OTP verification.
 3. **Caste Certificate:** If claiming 50% SC/ST quota.
 4. **Cancelled Cheque / Passbook:** Must show IFSC code and active account details.
-5. **Commercial Quotation with FMTTI Details:** Issued by an authorized KrishiGears dealer.
+5. **Commercial Quotation & Portal Eligibility Check:** Issued by an authorized KrishiGears dealer for the selected model.
 
 ## 4. Why Buy KrishiGears Under Telangana Subsidy?
-KrishiGears agricultural machinery is manufactured to rigorous FMTTI / SRFMTTI standards. When purchasing through our authorized dealer network, you receive:
+Subsidy eligibility depends on the specific model's active state portal listing and recognized test documentation; request a model-specific GST proforma and eligibility check prior to portal lock-in. When purchasing through our authorized dealer network, you receive:
 - **Verified Chassis & Engine Serials:** Perfectly matching GST invoice documentation.
 - **Commercial Test Report Copy:** Readily recognized by Block Agricultural Extension Officers.
 - **Factory Protected Warranty:** 1-year engine and gearbox manufacturer warranty.
@@ -2863,13 +2863,13 @@ Contact KrishiGears sales or your local authorized dealer for an official profor
 ## Frequently Asked Field Questions & Expert Answers
 
 ### Q: How much subsidy is provided for power weeders in Telangana in 2026?
-**Expert Resolution:** Eligible farmers in Telangana receive 40% to 50% subsidy (up to ₹20,000–₹35,000 depending on machine HP) under the SMAM scheme on FMTTI-compliant power weeders and tillers.
+**Expert Resolution:** Eligible farmers in Telangana receive 40% to 50% subsidy (up to ₹20,000–₹35,000 depending on machine HP) under the SMAM scheme on portal-listed power weeders and tillers with recognized test reports.
 
 ### Q: Which official portal is used to apply for power weeder subsidy in Telangana?
 **Expert Resolution:** Applications must be submitted through DBT Agriculture Portal (agri.telangana.gov.in) using Aadhaar e-KYC, mobile OTP verification, and valid agricultural land records.
 
 ### Q: How do I get an approved dealer quotation for Telangana subsidy approval?
-**Expert Resolution:** KrishiGears and authorized district dealers provide official commercial quotations, FMTTI test certificate compliance packs, and GST invoices for immediate block officer verification.
+**Expert Resolution:** KrishiGears and authorized district dealers provide official commercial quotations, model-specific eligibility checks, and GST invoices for immediate block officer verification.
 `
   },
 
@@ -2896,10 +2896,10 @@ Applications for farm machinery subsidy in Tamil Nadu are processed online throu
 2. **Aadhaar Card:** Mobile-linked for OTP verification.
 3. **Caste Certificate:** If claiming 50% SC/ST quota.
 4. **Cancelled Cheque / Passbook:** Must show IFSC code and active account details.
-5. **Commercial Quotation with FMTTI Details:** Issued by an authorized KrishiGears dealer.
+5. **Commercial Quotation & Portal Eligibility Check:** Issued by an authorized KrishiGears dealer for the selected model.
 
 ## 4. Why Buy KrishiGears Under Tamil Nadu Subsidy?
-KrishiGears agricultural machinery is manufactured to rigorous FMTTI / SRFMTTI standards. When purchasing through our authorized dealer network, you receive:
+Subsidy eligibility depends on the specific model's active state portal listing and recognized test documentation; request a model-specific GST proforma and eligibility check prior to portal lock-in. When purchasing through our authorized dealer network, you receive:
 - **Verified Chassis & Engine Serials:** Perfectly matching GST invoice documentation.
 - **Commercial Test Report Copy:** Readily recognized by Block Agricultural Extension Officers.
 - **Factory Protected Warranty:** 1-year engine and gearbox manufacturer warranty.
@@ -2910,13 +2910,13 @@ Contact KrishiGears sales or your local authorized dealer for an official profor
 ## Frequently Asked Field Questions & Expert Answers
 
 ### Q: How much subsidy is provided for power weeders in Tamil Nadu in 2026?
-**Expert Resolution:** Eligible farmers in Tamil Nadu receive 40% to 50% subsidy (up to ₹20,000–₹35,000 depending on machine HP) under the SMAM scheme on FMTTI-compliant power weeders and tillers.
+**Expert Resolution:** Eligible farmers in Tamil Nadu receive 40% to 50% subsidy (up to ₹20,000–₹35,000 depending on machine HP) under the SMAM scheme on portal-listed power weeders and tillers with recognized test reports.
 
 ### Q: Which official portal is used to apply for power weeder subsidy in Tamil Nadu?
 **Expert Resolution:** Applications must be submitted through Uzhavan App & AED Portal (aed.tn.gov.in) using Aadhaar e-KYC, mobile OTP verification, and valid agricultural land records.
 
 ### Q: How do I get an approved dealer quotation for Tamil Nadu subsidy approval?
-**Expert Resolution:** KrishiGears and authorized district dealers provide official commercial quotations, FMTTI test certificate compliance packs, and GST invoices for immediate block officer verification.
+**Expert Resolution:** KrishiGears and authorized district dealers provide official commercial quotations, model-specific eligibility checks, and GST invoices for immediate block officer verification.
 `
   },
   "portable-chain-trencher-farm-pipe-laying-guide": {

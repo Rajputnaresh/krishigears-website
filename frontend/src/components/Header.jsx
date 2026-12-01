@@ -271,7 +271,7 @@ export default function Header() {
               <DropdownMenuItem asChild>
                 <Link href="/glossary" data-testid="nav-glossary" className="text-sm text-zinc-300 hover:text-lime-400 cursor-pointer flex flex-col items-start py-2">
                   <span className="font-semibold text-white">Technical Glossary</span>
-                  <span className="text-[11px] text-zinc-400">FMTTI specs & machinery terms</span>
+                  <span className="text-[11px] text-zinc-400">Machinery specs, PTO &amp; subsidy terms</span>
                 </Link>
               </DropdownMenuItem>
               <div className="h-px bg-zinc-800/80 my-1" />

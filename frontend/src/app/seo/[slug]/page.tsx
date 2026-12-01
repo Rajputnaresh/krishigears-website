@@ -88,5 +88,23 @@ export default async function SeoLandingPage({ params }: { params: Promise<{ slu
 
   if (!isKnown) notFound();
 
-  return <Page />;
+  const seoBreadcrumbJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://krishigears.com" },
+      { "@type": "ListItem", "position": 2, "name": "Locations", "item": "https://krishigears.com/locations" },
+      { "@type": "ListItem", "position": 3, "name": slug.replace(/-/g, " "), "item": `https://krishigears.com/seo/${slug}` }
+    ]
+  };
+
+  return (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(seoBreadcrumbJsonLd).replace(/</g, "\\u003c") }}
+      />
+      <Page />
+    </>
+  );
 }

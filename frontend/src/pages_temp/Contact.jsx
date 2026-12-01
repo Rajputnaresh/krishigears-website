@@ -152,7 +152,7 @@ export default function Contact() {
               </p>
             </div>
             <div className="space-y-2 border border-zinc-850 p-4 rounded-lg bg-zinc-900/30">
-              <h3 className="font-bold text-white text-sm">FMTTI & Subsidy Documentation Desk</h3>
+              <h3 className="font-bold text-white text-sm">Subsidy &amp; Technical Documentation Desk</h3>
               <p className="text-zinc-400 text-xs leading-relaxed">
                 If you require test compliance certificates or dealer quotations for state subsidy portals (SMAM, MahaDBT, Raj Kisan Sathi, Krishi Yantrikaran), contact <a href={`mailto:${COMPANY.email}`} className="text-lime-400 hover:underline">{COMPANY.email}</a> to check which documents are available for the exact model and current scheme.
               </p>

@@ -1,9 +1,10 @@
 import { Metadata } from 'next';
 import Page from "@/pages_temp/Blog.jsx";
+import { BLOG_POSTS_ARRAY } from "@/data/blogPosts";
 
 export const metadata: Metadata = {
   title: "Troubleshooting & Field Service Hub",
-  description: "Access 100 practical troubleshooting and service guides for power weeders, diesel engines, carburetors, brush cutters, and dealership management in India.",
+  description: "74 verified technical guides for power weeders, chain trenchers, solar earthing rigs, dehydrators, brush cutters, chainsaws, pressure washers, foggers & SMAM subsidies.",
   alternates: {
     canonical: "https://krishigears.com/blog",
   },
@@ -16,6 +17,8 @@ export const metadata: Metadata = {
   },
 };
 
+const latestGuides = BLOG_POSTS_ARRAY.slice(-12).reverse();
+
 const blogJsonLd = {
   "@context": "https://schema.org",
   "@graph": [
@@ -25,6 +28,18 @@ const blogJsonLd = {
       "name": "KrishiGears Engineering & Service Hub",
       "description": "Comprehensive troubleshooting guides and field maintenance specifications for Indian farmers and machinery dealers.",
       "url": "https://krishigears.com/blog"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://krishigears.com/blog#featured-guides",
+      "name": "2026 Agricultural & Contractor Machinery Technical Guides",
+      "numberOfItems": latestGuides.length,
+      "itemListElement": latestGuides.map((post, idx) => ({
+        "@type": "ListItem",
+        "position": idx + 1,
+        "name": post.title,
+        "url": `https://krishigears.com/blog/${post.slug}`
+      }))
     },
     {
       "@type": "BreadcrumbList",

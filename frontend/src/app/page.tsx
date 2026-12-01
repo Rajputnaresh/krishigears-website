@@ -70,45 +70,6 @@ export default function Home() {
     apiClient.get("/reviews").then((r) => setReviews(Array.isArray(r.data) ? r.data : [])).catch(() => setReviews([]));
   }, []);
 
-  const organizationJsonLd = {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Organization",
-        "@id": "https://krishigears.com/#organization",
-        "name": "KrishiGears",
-        "legalName": "KRISHIGEARS INDIA PRIVATE LIMITED",
-        "url": "https://krishigears.com",
-        "logo": "https://krishigears.com/logo512.png",
-        "taxID": "08AANCK2216L1ZA",
-        "vatID": "08AANCK2216L1ZA",
-        "identifier": "U46539RJ2026PTC117758",
-        "email": "sales@krishigears.com",
-        "telephone": "+916006078815",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "Flat No.: T5-202, Mahima Shubh Nilay Apartments, Jaisinghpura, Ajmer Road",
-          "addressLocality": "Jaipur",
-          "addressRegion": "Rajasthan",
-          "postalCode": "302026",
-          "addressCountry": "IN"
-        },
-        "sameAs": [
-          "https://farmingtools.in"
-        ]
-      },
-      {
-        "@type": "WebSite",
-        "@id": "https://krishigears.com/#website",
-        "url": "https://krishigears.com",
-        "name": "KrishiGears",
-        "publisher": {
-          "@id": "https://krishigears.com/#organization"
-        }
-      }
-    ]
-  };
-
   return (
     <div className="bg-background text-foreground pb-24 md:pb-12">
       {/* ========== HERO ========== */}
@@ -924,6 +885,46 @@ export default function Home() {
                 </div>
               ))}
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ========== 2026 TECHNICAL GUIDES & COMPARISON HUB ========== */}
+      <section className="kg-section border-t border-zinc-900 bg-zinc-950/60">
+        <div className="max-w-[1400px] mx-auto space-y-6">
+          <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
+            <div>
+              <div className="kg-eyebrow">Engineering &amp; Buyer Resources</div>
+              <h2 className="kg-h2 mt-2 text-zinc-100">
+                2026 Machinery <span className="text-lime-500">Comparison &amp; Technical Guides.</span>
+              </h2>
+            </div>
+            <div className="flex flex-wrap gap-3 text-xs font-bold">
+              <Link href="/compare" className="px-4 py-2 rounded-md bg-lime-500 text-black hover:bg-lime-400">
+                Compare KrishiGears Models →
+              </Link>
+              <Link href="/glossary" className="px-4 py-2 rounded-md border border-zinc-700 text-zinc-200 hover:border-lime-500">
+                Machinery Glossary →
+              </Link>
+              <Link href="/products/category/commercial-contractor-fleet" className="px-4 py-2 rounded-md border border-zinc-700 text-zinc-200 hover:border-lime-500">
+                Contractor Fleet →
+              </Link>
+            </div>
+          </div>
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            {[
+              { href: "/blog/grass-cutter-machine-brush-cutter-price-india-2026-guide", title: "Grass & Brush Cutter Price Guide", desc: "KG-GX35 4-stroke vs KG-BC520 2-stroke & 80T blade fitment" },
+              { href: "/blog/high-pressure-washer-machine-commercial-car-tractor-wash-guide-india", title: "High Pressure Washer Guide", desc: "1550W–2800W induction washers for tractors, dairy & car wash" },
+              { href: "/blog/petrol-chainsaw-lakdi-katne-ki-machine-india-buyers-guide-2026", title: "Petrol Chainsaw Buyers Guide", desc: "54.5cc–72cc lakdi katne ki machine & 18\"–24\" bar sizing" },
+              { href: "/blog/thermal-fogging-machine-mosquito-poultry-agriculture-guide-india", title: "Thermal Fogging Machine Guide", desc: "Pulse-jet KG-FG180 vs cold ULV for mosquito & poultry control" },
+              { href: "/blog/portable-chain-trencher-india-kg-tr15d-solar-drip-cabling-guide", title: "Portable Chain Trencher (KG-TR15D)", desc: "455cc OHV diesel, 100–250mm × 1200mm solar & drip cabling" },
+              { href: "/blog/power-weeder-subsidy-west-bengal-matir-katha-wbfms-2026", title: "WB Matir Katha & SMAM Subsidy", desc: "WBFMS 2026 power weeder subsidy & 5% GST invoice checklist" },
+            ].map((g) => (
+              <Link key={g.href} href={g.href} className="border border-zinc-800 rounded-xl p-4 bg-zinc-900/40 hover:border-lime-500/60 transition block space-y-1">
+                <div className="font-bold text-white text-sm">{g.title} →</div>
+                <p className="text-xs text-zinc-400">{g.desc}</p>
+              </Link>
+            ))}
           </div>
         </div>
       </section>

@@ -643,7 +643,7 @@ export default async function LocationCategoryPage({ params }: { params: Promise
               <div className="text-2xl mb-2">📋</div>
               <h3 className="font-bold text-white text-sm mb-1">Required Documentation</h3>
               <p className="text-zinc-400 text-xs leading-relaxed">
-                7/12 land extract or RoR record, Aadhaar card, bank passbook, and official KrishiGears GST quotation with FMTTI testing serial numbers.
+                7/12 land extract or RoR record, Aadhaar card, bank passbook, and official KrishiGears GST quotation and model-specific state portal eligibility check.
               </p>
             </div>
 
@@ -654,6 +654,15 @@ export default async function LocationCategoryPage({ params }: { params: Promise
                 Authorized dealers provide complete assistance with portal invoice upload, batch verification, and physical inspection clearance.
               </p>
             </div>
+          </div>
+
+          <div className="mt-5 flex flex-wrap gap-3 text-xs">
+            <Link href="/compare" className="px-3.5 py-2 rounded-lg border border-zinc-700 text-lime-400 hover:border-lime-500 font-semibold">
+              Compare KrishiGears Models →
+            </Link>
+            <Link href="/glossary" className="px-3.5 py-2 rounded-lg border border-zinc-700 text-zinc-200 hover:border-lime-500 font-semibold">
+              Machinery &amp; SMAM Glossary →
+            </Link>
           </div>
         </section>
 
