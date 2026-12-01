@@ -1,6 +1,17 @@
 {
   "hero": [
     {
+      "sku": "KG-7500",
+      "title": "KrishiGears KG-7500 7 HP Self-Propelled Petrol Power Weeder (170F)",
+      "brand": "KrishiGears",
+      "category": "Power Weeders",
+      "gst_pct": 5,
+      "retail_inr": 32000,
+      "trade_cost_inr": 25600,
+      "moq_2_4_inr": 30400,
+      "moq_5_plus_inr": 28800
+    },
+    {
       "sku": "KG-186-BR",
       "title": "KrishiGears KG-186 10 HP Back Rotary Diesel Weeder",
       "brand": "KrishiGears",
