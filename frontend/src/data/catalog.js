@@ -1797,7 +1797,7 @@ export const PRODUCTS = [
     "price": 350000,
     "comparePrice": null,
     "images": [
-      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg_tr15d_trencher.jpg"
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/krishigears-kg-tr15d-commercial-chain-trencher_4040a923-087f-4085-9c46-e2600abc0ff6.jpg?v=1795271962"
     ],
     "specs": {
       "Engine": "15 HP / 455cc Commercial 4-Stroke OHV Diesel (Electric Start)",
@@ -1845,7 +1845,7 @@ export const PRODUCTS = [
     "price": 400000,
     "comparePrice": null,
     "images": [
-      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/krishigears-kg-tt200-tractor-chain-trencher.jpg?v=1795255812"
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/krishigears-kg-tt200-tractor-chain-trencher_801ae1ef-f140-4815-b271-3b36374a83de.jpg?v=1795271972"
     ],
     "specs": {
       "Tractor Power Required": "120 - 180 HP PTO with Creeper Gearbox",
@@ -1895,7 +1895,7 @@ export const PRODUCTS = [
     "price": 48500,
     "comparePrice": null,
     "images": [
-      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/krishigears-kg-eea700-deep-earthing-auger.jpg?v=1795255822"
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/krishigears-kg-eea700-deep-earthing-auger_bd4e258d-7a81-4fd7-9aa4-42a959d60850.jpg?v=1795271982"
     ],
     "specs": {
       "Engine": "7 HP / 212cc 4-Stroke Commercial OHV Petrol Engine",
@@ -1944,7 +1944,7 @@ export const PRODUCTS = [
     "price": 34900,
     "comparePrice": null,
     "images": [
-      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/krishigears-kg-fd16-commercial-tray-dehydrator.jpg?v=1795255834"
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/krishigears-kg-fd16-commercial-tray-dehydrator_34943ccf-a967-4ec8-9cf3-960be9b3e704.jpg?v=1795271992"
     ],
     "specs": {
       "Tray Capacity": "16 Removable SUS304 Food-Grade Stainless Steel Trays (400 x 380 mm)",
@@ -1993,7 +1993,7 @@ export const PRODUCTS = [
     "price": 15400,
     "comparePrice": 18500,
     "images": [
-      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg_ea70_earth_auger.jpg"
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-ea70-3de94fe1_d0b35ee9-e08c-4154-86e3-01f454092317.jpg?v=1795339979"
     ],
     "specs": {
       "Engine": "3.5 HP / 70cc High-Torque 2-Stroke Petrol",

@@ -62,7 +62,9 @@ export async function generateMetadata({
       ? clampTitle(`${withoutSlugTag.slice(0, 44 - slugCode.length - 3)} [${slugCode}]`, 45)
       : withoutSlugTag;
   }
-  const description = clampDescription(`${product.name} (Model: ${product.model || product.slug}). Compare specifications, ${gstRate}% GST, and request a supplier-confirmed quotation with fast dispatch.`, 155);
+  const hasDescCollision = colliding.length > 1 && colliding.some((other) => other.slug !== product.slug && String(other.model || '') === String(product.model || ''));
+  const modelLabel = hasDescCollision ? `${product.model || product.slug} (${product.slug.toUpperCase()})` : (product.model || product.slug);
+  const description = clampDescription(`${product.name} (${modelLabel}). ${gstRate}% GST wholesale quote, specs & tracked PAN-India dispatch.`, 155);
 
   return {
     title,
