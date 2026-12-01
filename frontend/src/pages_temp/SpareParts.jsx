@@ -106,7 +106,9 @@ export default function SpareParts() {
         <div className="max-w-[1200px] mx-auto relative">
           <div className="kg-eyebrow">{COMPANY.name} · Spares & Attachments</div>
           <h1 className="kg-h1 mt-4 text-balance max-w-3xl">
-            Power Weeder Spare Parts in {location} — OEM Wholesale Supply
+            {rawSlug
+              ? `Power Weeder Spare Parts Dispatch for ${location}`
+              : "Power Weeder Spare Parts — National OEM Wholesale Hub"}
           </h1>
           <h2 className="text-xl text-zinc-300 mt-2 font-normal">
             {vernacularHeadline}
@@ -121,7 +123,13 @@ export default function SpareParts() {
               href="/products/category/power-weeder-spare-parts"
               className="bg-lime-500 hover:bg-lime-400 text-black font-extrabold px-7 py-4 rounded-md inline-flex items-center gap-2 transition shadow-lg shadow-lime-500/20"
             >
-              Browse Spare Parts Catalogue →
+              National Spares Wholesale Catalog →
+            </Link>
+            <Link
+              href="/spare-parts/168f-170f-gx35-fitment-guide"
+              className="border border-zinc-700 hover:border-lime-500 hover:text-lime-400 px-6 py-4 font-bold rounded-md text-zinc-100"
+            >
+              168F / 170F / GX35 Fitment Guide
             </Link>
             <EnquiryDialog product={`Spare Parts Bulk Order in ${location}`} trigger={
               <button data-testid="parts-enquiry" className="border border-zinc-700 hover:border-lime-500 hover:text-lime-500 px-7 py-4 font-bold rounded-md">Submit RFQ / Bulk Order</button>

@@ -1,12 +1,13 @@
 import Page from "@/pages_temp/SpareParts.jsx";
-import { clampDescription } from "@/lib/seo-metadata";
+import Link from "next/link";
+import { clampTitle, clampDescription } from "@/lib/seo-metadata";
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const districtSlug = slug.includes("-in-") ? slug.split("-in-").pop()! : slug.replace(/^power-weeder-spare-parts-in-/, "").replace(/^power-weeder-spare-parts-/, "");
   const districtName = districtSlug ? districtSlug.replace(/-/g, ' ').replace(/\b\w/g, l => l.toUpperCase()) : "India";
-  const title = `Power Weeder Spare Parts in ${districtName} | Wholesale & Fitment`;
-  const description = clampDescription(`Wholesale power weeder spare parts and fitment in ${districtName}. Genuine engine parts, carburetors, blades, and transmission spares procured per verified order.`, 155);
+  const title = clampTitle(`${districtName} Power Weeder Spares Desk`, 45);
+  const description = clampDescription(`${districtName} power weeder spare parts & 168F/170F/186F/GX35 fitment check. Procured per verified order across India.`, 155);
 
   return {
     title,
@@ -61,6 +62,20 @@ export default async function SparePartsPage({ params }: { params: Promise<{ slu
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
       />
       <Page />
+      <aside className="max-w-[1200px] mx-auto px-6 py-6 mb-6 rounded-xl border border-zinc-800 bg-zinc-950 flex flex-wrap items-center justify-between gap-4 text-sm text-zinc-300">
+        <div>
+          <span className="text-lime-400 font-bold">National Spares Catalogue ({districtName}):</span>{" "}
+          Browse all OEM &amp; aftermarket spare parts or verify 168F / 170F / GX35 shaft &amp; engine dimensions before ordering.
+        </div>
+        <div className="flex flex-wrap gap-3">
+          <Link href="/products/category/power-weeder-spare-parts" className="px-4 py-2 rounded-md bg-lime-500 text-black font-bold hover:bg-lime-400 transition">
+            National Spares Hub →
+          </Link>
+          <Link href="/spare-parts/168f-170f-gx35-fitment-guide" className="px-4 py-2 rounded-md border border-zinc-700 hover:border-lime-500 text-zinc-200 font-semibold transition">
+            168F / 170F Fitment Guide
+          </Link>
+        </div>
+      </aside>
     </>
   );
 }

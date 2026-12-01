@@ -249,6 +249,13 @@ export default function Header() {
             </DropdownMenuTrigger>
             <DropdownMenuContent className="bg-zinc-950/95 backdrop-blur-2xl backdrop-saturate-[180%] border-zinc-800/90 w-64 text-zinc-200 shadow-2xl z-[60]">
               <DropdownMenuItem asChild>
+                <Link href="/compare" data-testid="nav-compare" className="text-sm text-zinc-300 hover:text-lime-400 cursor-pointer flex flex-col items-start py-2">
+                  <span className="font-semibold text-white">Compare Machinery (2026)</span>
+                  <span className="text-[11px] text-zinc-400">KrishiGears vs Balwaan &amp; Neptune specs</span>
+                </Link>
+              </DropdownMenuItem>
+              <div className="h-px bg-zinc-800/80 my-1" />
+              <DropdownMenuItem asChild>
                 <Link href="/locations" data-testid="nav-locations" className="text-sm text-zinc-300 hover:text-lime-400 cursor-pointer flex flex-col items-start py-2">
                   <span className="font-semibold text-white">740 District Directory</span>
                   <span className="text-[11px] text-zinc-400">All-India delivery & regional hubs</span>
@@ -418,6 +425,14 @@ export default function Header() {
                     className="p-2.5 bg-zinc-900/80 border border-zinc-800 rounded text-xs font-semibold text-lime-400 hover:text-lime-300"
                   >
                     All Products →
+                  </Link>
+                  <Link
+                    href="/compare"
+                    onClick={() => setOpen(false)}
+                    data-testid="m-nav-compare"
+                    className="p-2.5 bg-zinc-900/80 border border-lime-500/30 rounded text-xs font-semibold text-lime-300 hover:text-lime-200"
+                  >
+                    Compare 2026 →
                   </Link>
                   {CATEGORIES.slice(0, 7).map((cat) => (
                     <Link
