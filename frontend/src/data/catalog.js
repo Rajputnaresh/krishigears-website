@@ -1775,7 +1775,7 @@ export const PRODUCTS = [
       "Tungsten Chain",
       "Contractor Grade"
     ],
-    "price": 185000,
+    "price": 390000,
     "comparePrice": null,
     "images": [
       "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg_tr15d_trencher.jpg"
