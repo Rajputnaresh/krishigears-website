@@ -153,7 +153,7 @@ export default function CategoryPage() {
                 </span>
               </div>
               <p className="text-xs text-zinc-300 leading-relaxed max-w-3xl">
-                KrishiGears agricultural power machinery qualifies for direct beneficiary subsidies under the Sub-Mission on Agricultural Mechanization (SMAM) and state agriculture portals. Authorized dealers are provided complete documentation to facilitate customer approvals:
+                Eligible KrishiGears agricultural power machinery models may qualify for direct beneficiary subsidies subject to current SMAM and state agriculture portal norms. Authorized dealers receive model-specific GST invoices, HSN specifications, and applicable test dossiers where available:
               </p>
               <div className="overflow-x-auto">
                 <table className="w-full text-left text-xs border-collapse">

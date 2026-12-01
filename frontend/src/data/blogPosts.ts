@@ -27,7 +27,7 @@ export const BLOG_POSTS: Record<string, BlogPostData> = {
       "Power Weeder Spare Parts Price List",
       "Brush Cutter Spare Parts Wholesale"
     ],
-    content: `Local machinery repair workshops, service centres, and retail dealerships often struggle with inconsistent quality and high failure rates from unbranded aftermarket spare parts. KrishiGears operates a dedicated OEM-spec spare parts supply hub out of Jaipur, Rajasthan, fulfilling bulk spare parts orders across India.
+    content: `Local machinery repair workshops, service centres, and retail dealerships often struggle with inconsistent quality and high failure rates from unbranded aftermarket spare parts. KrishiGears coordinates OEM-spec spare parts procurement per verified order from Jaipur, Rajasthan, fulfilling bulk spare parts orders across India.
 
 ## 1. Fast-Moving Wholesale Spare Parts Catalog
 
@@ -3078,6 +3078,219 @@ A mechanized earth auger drills a uniform, deep post hole in under 45 seconds. K
 
 - One-Man / Two-Man Handheld Augers: Maximum field agility; easily carried across uneven terrace farms, forested plots, and steep hill orchards.
 - Trolley-Mounted Augers: Features a reinforced steel cart with pneumatic wheels that absorbs engine vibration and drilling torque reaction, allowing a single operator to drill 250+ holes per day without spinal fatigue.`
+  },
+  "portable-chain-trencher-india-kg-tr15d-solar-drip-cabling-guide": {
+    slug: "portable-chain-trencher-india-kg-tr15d-solar-drip-cabling-guide",
+    title: "Portable Chain Trencher Machine in India: KG-TR15D for Solar & Drip Cabling (2026)",
+    excerpt: "Compare the KrishiGears KG-TR15D 15 HP (455cc OHV Diesel) self-propelled portable chain trencher against tractor PTO trenchers and JCB backhoes for solar DC cables, OFC fiber, and HDPE drip lines.",
+    cover_image: "/images/products/earth-auger.webp",
+    created_at: "2026-12-01T10:00:00Z",
+    tags: ["Cable Trencher Machine", "KG-TR15D", "Solar EPC Trenching", "Drip Irrigation Trencher", "KG-TT200"],
+    meta_title: "Chain Trencher KG-TR15D India Guide (2026)",
+    meta_description: "Compare KrishiGears KG-TR15D 15 HP 455cc diesel portable chain trencher (100-250mm x 1200mm) vs KG-TT200 & JCB backhoes for solar cables, OFC & HDPE drip.",
+    content: `Solar EPC contractors, telecom OFC crews, and drip irrigation installers across India lose days of project time when excavating narrow 100mm to 250mm trenches with oversized JCB backhoes or slow manual labor. A JCB bucket disturbs excess soil, struggles between tight solar module rows, and multiplies backfilling labor.
+
+## 1. KG-TR15D vs KG-TT200 vs Backhoe Loader Comparison
+
+| Machine / Method | Engine / Power | Trench Width & Depth | Best Application | Retail Benchmark (Incl. GST) |
+| :--- | :--- | :--- | :--- | :--- |
+| **KrishiGears KG-TR15D** | 15 HP (455cc OHV Diesel, Electric Start) | 100–250 mm width x up to 1,200 mm depth | Solar DC/AC cable alleys, OFC fiber, HDPE drip mainlines | Single Chain ₹3,50,000 / Double Chain ₹3,90,000 |
+| **KrishiGears KG-TT200** | Tractor PTO (120–180 HP Creeper) | Up to 800 mm width x 2,000 mm depth | Highway OFC ducts, canal utilities, deep municipal lines | ₹4,00,000 |
+| **JCB / Manual Crew** | 76 HP Backhoe / Manual | 450–600 mm+ excess spoil | Wide civil foundations only | High rental & restoration cost |
+
+## 2. Step-by-Step Site Deployment Checklist
+
+1. **Mark Conduit Alignment**: String-line the trench route along solar array corridors or drip sub-mains, ensuring overhead clearances and underground utility sweeps are marked.
+2. **Select Chain & Cutter Width**: Configure single-chain (100–150mm) for 2-inch HDPE and DC cable conduits, or double-chain (200–250mm) for armored AC cables and dual drainage lines.
+3. **Set Boom Depth & Creeper Feed**: Lower the tungsten-carbide chain boom gradually into the ground and maintain steady ground speed so spoil ejects cleanly along one side of the trench for fast backfilling.
+
+## Frequently Asked Questions (Solar & Drip Contractors)
+
+### Q: Why choose KG-TR15D over a JCB backhoe for solar plant cable trenching?
+**Expert Resolution:** KG-TR15D cuts clean 100–250mm narrow trenches directly between installed solar mounting structures where heavy backhoes cannot enter, reducing backfill compaction time and spoil waste.
+
+### Q: What is the difference between Single Chain and Double Chain KG-TR15D?
+**Expert Resolution:** Single Chain (₹3,50,000 benchmark) handles narrow cable and drip lateral trenches, while Double Chain (₹3,90,000 benchmark) provides wider clearance for larger HDPE mainlines and dual armored cables.
+
+### Q: Does KrishiGears supply trencher replacement chains and carbide teeth?
+**Expert Resolution:** Yes. Replacement digging chains, tungsten-carbide cutter teeth, and wear sprockets are procured per confirmed model order with GST invoicing and dispatch timing shared on quotation.`
+  },
+  "commercial-stainless-steel-food-dehydrator-machine-india-guide": {
+    slug: "commercial-stainless-steel-food-dehydrator-machine-india-guide",
+    title: "Commercial Stainless Steel Food Dehydrator Machine in India: 12, 24 & 48 Tray Guide",
+    excerpt: "Complete buyer guide for FPOs and agro-processors comparing SUS304 stainless steel commercial vegetable, fruit, ginger, turmeric, and spice dehydrators (KG-FD16 series).",
+    cover_image: "/images/products/seeder.webp",
+    created_at: "2026-12-01T10:05:00Z",
+    tags: ["Food Dehydrator Machine", "Vegetable Dryer Machine", "KG-FD16", "SUS304 Dehydrator", "Agro Processing"],
+    meta_title: "Commercial SS Food Dehydrator Guide (2026)",
+    meta_description: "Compare KrishiGears KG-FD16 SUS304 commercial food & vegetable dehydrator prices (12, 24 & 48 trays from Rs 26,000), PID temp guide & FPO GST ITC.",
+    content: `Open-air sun drying exposes sliced onion, ginger, turmeric, moringa leaves, and seasonal fruits to dust, insects, fungal spoilage, and unpredictable rain losses. Commercial SUS304 stainless steel convection dehydrators give FPOs, SHGs, and food MSMEs hygienic, export-grade moisture control year-round.
+
+## 1. KG-FD16 Commercial Tray Dehydrator Lineup (SUS304)
+
+| Configuration | Tray Capacity | Temperature Control | Ideal Buyer | Retail Benchmark (Incl. GST) |
+| :--- | :--- | :--- | :--- | :--- |
+| **KG-FD16 Compact** | 12 Stainless Trays | PID Digital (30°C–90°C) | Farm startups, SHGs, herbal & moringa drying | ₹26,000 |
+| **KG-FD16 Mid-Commercial** | 24 Stainless Trays | PID Digital + Dual Circulation | Spice MSMEs, dehydrated onion & garlic units | ₹48,000 |
+| **KG-FD16 Industrial** | 48 Stainless Trays | Multi-Zone PID Convection | FPO processing centers & contract dryers | ₹88,000 |
+
+## 2. Standard Crop Drying Operating Steps
+
+1. **Wash & Uniformly Slice**: Blanch or pre-treat raw produce where required and slice to uniform 3–5mm thickness so moisture evaporates evenly across every tray.
+2. **Load Trays Without Overlapping**: Spread produce in single breathable layers across food-grade SUS304 mesh trays to allow horizontal hot-air circulation.
+3. **Set PID Temperature & Timer**: Use 45°C–55°C for leafy herbs and moringa, 55°C–65°C for fruits and tomato slices, and 60°C–70°C for ginger, turmeric, and onion flakes until target moisture is reached.
+
+## Frequently Asked Questions (Food & Vegetable Dryers)
+
+### Q: What is the price of a commercial food dehydrator machine in India?
+**Expert Resolution:** Verified KrishiGears SUS304 stainless steel tray dehydrator benchmarks start at ₹26,000 (12 trays), ₹48,000 (24 trays), and ₹88,000 (48 trays) inclusive of GST, with institutional bulk quotes available per order.
+
+### Q: Why does SUS304 stainless steel matter for vegetable and spice drying?
+**Expert Resolution:** SUS304 food-grade stainless steel resists corrosion from acidic fruits, onion/garlic vapors, and turmeric moisture while meeting FSSAI hygiene inspection norms.
+
+### Q: Can FPOs claim GST input tax credit on commercial dehydrators?
+**Expert Resolution:** Yes, all commercial dehydrator orders carry an official tax invoice issued by KRISHIGEARS INDIA PRIVATE LIMITED (GSTIN: 08AANCK2216L1ZA) for business ITC and MSME/FPO documentation.`
+  },
+  "solar-earthing-bore-auger-machine-20ft-deep-hole-guide": {
+    slug: "solar-earthing-bore-auger-machine-20ft-deep-hole-guide",
+    title: "Solar Earthing Bore Auger Machine (20 Ft Depth): KG-EEA700 vs Handheld Earth Augers",
+    excerpt: "Technical guide for solar EPC contractors and electrical teams choosing between the 7 HP vertical guided KG-EEA700 deep earthing rig and handheld 63cc/70cc post hole diggers.",
+    cover_image: "/images/products/earth-auger.webp",
+    created_at: "2026-12-01T10:10:00Z",
+    tags: ["Solar Earthing Auger", "Post Hole Digger", "KG-EEA700", "KG-EA70", "KG-EA63"],
+    meta_title: "20 Ft Solar Earthing Auger KG-EEA700 Guide",
+    meta_description: "Compare KrishiGears KG-EEA700 7 HP vertical guided 20-ft solar earthing rig (Rs 48,500) vs KG-EA63 & KG-EA70 handheld post hole diggers for solar & fencing.",
+    content: `Utility solar parks, telecom towers, and substation lightning arresters require vertical 10-foot to 20-foot chemical earthing pits to hit stable low-resistance soil strata. Standard 2-stroke handheld earth augers top out at 3–5 feet and stall or twist dangerously under deep clay torque.
+
+## 1. Earthing Rig vs Handheld Auger Comparison
+
+| Model | Engine & Frame | Maximum Bore Depth | Bit Compatibility | Retail Benchmark (Incl. GST) |
+| :--- | :--- | :--- | :--- | :--- |
+| **KrishiGears KG-EEA700** | 7 HP (212cc 4-Stroke) + 6-ft Upright Guide Tower | **Up to 20 Ft** (modular 5-ft connecting rods) | 4-inch (100mm) tungsten-carbide bit | ₹48,500 |
+| **KrishiGears KG-EA70** | 3.5 HP (70cc) Handheld / Commercial | 3–5 Ft | 4 to 12 inch (20mm shaft) | ₹15,400 |
+| **KrishiGears KG-EA63** | 3.0 HP (63cc) Handheld | 2.5–4 Ft | 4 to 8 inch (20mm shaft) | ₹12,490 |
+
+## 2. How to Drill a Clean 20-Ft Solar Earthing Bore with KG-EEA700
+
+1. **Anchor & Plumb the Guide Tower**: Position the welded vertical tower over the marked pit location and stabilize the base legs on level ground.
+2. **Bore the First 5-Ft Pilot Section**: Engage the 7 HP gearbox smoothly to drive the carbide bit and first 5-ft rod down, clearing loose soil every 1.5–2 feet.
+3. **Couple Modular 5-Ft Rods**: Lock successive 5-ft extension rods with high-tensile pins until reaching the 10-ft, 15-ft, or 20-ft target depth for copper-bonded electrode placement and chemical backfill.
+
+## Frequently Asked Questions (Earthing & Post Hole Diggers)
+
+### Q: Why can't a regular 63cc earth auger drill 15 to 20 feet deep for solar earthing?
+**Expert Resolution:** Handheld 2-stroke augers lack vertical tower stabilization and low-gear reduction torque; lifting 15–20 ft of soil-loaded rods manually risks operator wrist/back injury and bent shafts.
+
+### Q: Which bit sizes fit KrishiGears KG-EA63 and KG-EA70?
+**Expert Resolution:** Both accept standard 20mm shaft double-spiral bits in 4, 6, 8, 10, and 12 inch diameters depending on soil density.
+
+### Q: Are extension rods and carbide tips replaceable on KG-EEA700?
+**Expert Resolution:** Yes, modular 5-ft connecting rods, locking pins, and carbide pilot bits can be ordered per model for pan-India courier dispatch.`
+  },
+  "back-rotary-vs-front-rotary-power-weeder-india-sugarcane-guide": {
+    slug: "back-rotary-vs-front-rotary-power-weeder-india-sugarcane-guide",
+    title: "Back Rotary vs Front Rotary Power Weeder in India: KG-186 10 HP Diesel vs KG-7500",
+    excerpt: "Learn when Indian farmers and dealers need a 10 HP rear-rotary diesel power tiller (KG-186-BR) vs a 7 HP front-rotary petrol weeder (KG-7500) for sugarcane, cotton, and orchards.",
+    cover_image: "/images/products/weeder.webp",
+    created_at: "2026-12-01T10:15:00Z",
+    tags: ["Back Rotary Power Weeder", "Power Tiller Price", "KG-186-BR", "KG-7500", "Sugarcane Weeder"],
+    meta_title: "Back Rotary vs Front Rotary Power Weeder",
+    meta_description: "Compare 10 HP diesel back-rotary power weeder KG-186-BR (Rs 74,900) vs 7 HP petrol front-rotary KG-7500 (Rs 32,000) for sugarcane, black soil & orchards.",
+    content: `Choosing between a front-rotary power weeder (where blades replace the front drive wheels) and a rear-rotary PTO power weeder (where pneumatic drive wheels pull an independent rear rotavator box) is the single most important decision for sugarcane, orchard, and black cotton soil farmers.
+
+## 1. Technical Comparison: Rear-Rotary vs Front-Rotary
+
+| Parameter | KrishiGears KG-186-BR (Back Rotary) | KrishiGears KG-7500 / KG-750 (Front Rotary) |
+| :--- | :--- | :--- |
+| **Engine & Fuel** | 10 HP (460cc 186F Diesel) | 7 HP (212cc 170F Petrol, Full Gear) |
+| **Traction & Stability** | Independent drive wheels + rear PTO rotor (minimal machine bounce) | Blades drive forward directly (lighter, tighter turning) |
+| **Best Crops & Soil** | Sugarcane ratoon, hard black cotton soil, deep horticulture | Vegetable beds, cotton rows, nurseries, 1–4 acre loam |
+| **Retail Benchmark** | ₹74,900 (incl. GST) | ₹32,000 – ₹34,500 (incl. GST) |
+
+## 2. Matching the Machine to Your Soil & Acreage
+
+1. **Evaluate Soil Hardness**: If you work dry black cotton soil, clay clods, or sugarcane trash, choose the heavier 10 HP diesel KG-186-BR so independent wheel traction stops rotor jumping.
+2. **Measure Row Width & Turning Space**: For narrow vegetable ridges or orchard drip rows requiring tight headland turns, choose a 7 HP gear-drive petrol weeder with adjustable 24–42 inch tines.
+3. **Confirm Spare & Attachment Continuity**: Verify standard 170F or 186F shaft splines and ridger/cage-wheel attachments before ordering.
+
+## Frequently Asked Questions (Power Tillers & Weeders)
+
+### Q: Why does a rear-rotary power weeder stop machine jumping in hard soil?
+**Expert Resolution:** Because traction wheels pull the chassis forward steadily while a separate rear PTO gearbox drives the rotary blades, eliminating the forward bucking common when front blades hit hard clay.
+
+### Q: Are 5% GST invoices provided for power weeders and tillers?
+**Expert Resolution:** Agricultural soil-working tillers and weeders carry 5% GST under HSN 8432 on official KRISHIGEARS INDIA PRIVATE LIMITED tax invoices.
+
+### Q: Can dealers mix 7 HP petrol and 10 HP diesel models in an initial order?
+**Expert Resolution:** Yes, starter dealer onboarding begins at 2 units with exact delivered pricing and dispatch terms confirmed on quotation.`
+  },
+  "gehu-dhan-katne-ki-machine-power-reaper-guide-india": {
+    slug: "gehu-dhan-katne-ki-machine-power-reaper-guide-india",
+    title: "Gehu & Dhan Katne Ki Machine: KrishiGears Power Reaper vs Brush Cutter Guide (2026)",
+    excerpt: "Compare 7 HP 4-ft self-propelled crop reapers (KG-CR120 & KG-4G120) against 4-stroke GX35 brush cutters with 80T paddy blades for wheat, rice, and fodder harvesting.",
+    cover_image: "/images/products/reaper.webp",
+    created_at: "2026-12-01T10:20:00Z",
+    tags: ["Gehu Katne Ki Machine", "Power Reaper", "Ghas Katne Ki Machine", "KG-CR120", "KG-GX35"],
+    meta_title: "Gehu & Dhan Katne Ki Machine Reaper Guide",
+    meta_description: "Compare gehu katne ki machine (KG-CR120 & KG-4G120 4-ft reapers Rs 64,500) vs KG-GX35 80T brush cutter (Rs 10,990) for wheat, paddy & fodder harvest.",
+    content: `Peak wheat (rabi) and paddy (kharif) harvesting windows face acute labor shortages across Punjab, Haryana, UP, MP, Bihar, and West Bengal. Selecting between a walk-behind 4-foot power reaper and a backpack/side-pack brush cutter depends on plot size, crop height, and bund terrain.
+
+## 1. Crop Harvester Comparison (Wheat, Paddy & Grass)
+
+| Machine | Engine & Cutting Width | Output / Terrain | Best For | Retail Benchmark (Incl. GST) |
+| :--- | :--- | :--- | :--- | :--- |
+| **KrishiGears KG-CR120** | 7 HP Self-Propelled, 4-Foot (1200mm) Bar | ~0.8–1 Acre/hr on level fields | Commercial wheat, paddy & soybean harvesting | ₹64,500 |
+| **KrishiGears KG-4G120** | 7 HP Heavy Front-Mount Reaper | Heavy dense crop stands | Custom hiring & large flat plots | ₹64,500 |
+| **KrishiGears KG-GX35** | 35.8cc 4-Stroke Pure Petrol + 80T TCT Blade | Terraced hills, wet bunds, orchards | Small holdings, fodder grass & bund clearing | ₹10,990 |
+
+## 2. Pre-Harvest Machine Setup Steps
+
+1. **Inspect Cutter Bar & Star Wheels**: On KG-CR120 / KG-4G120 reapers, check knife section alignment, ledger plate clearance, and conveyor belt tension before entering the field.
+2. **Install Crop Guard on Brush Cutters**: When harvesting wheat or paddy with a KG-GX35 brush cutter, mount the 80T tungsten-carbide blade and crop collector shield so stalks lay neatly in one direction.
+3. **Keep Field Wear Spares Ready**: Stock spare serrated knife sections, conveyor belts, or 80T blades matched to your exact model before harvest week.
+
+## Frequently Asked Questions (Kisan Hinglish & English FAQ)
+
+### Q: 1 से 2 एकड़ गेहूं या धान की कटाई के लिए ब्रश कटर लें या 4-फीट पावर रीपर?
+**Expert Resolution:** छोटे, सीढ़ीदार या मेड़ वाले खेतों व चारे (ghas katne ki machine) के लिए 80T ब्लेड वाला KG-GX35 4-स्ट्रोक ब्रश कटर सबसे किफायती है। 5+ एकड़ समतल खेत या किराये (CHC) काम के लिए 4-फीट KG-CR120 पावर रीपर बहुत तेज़ कटाई और सफ़ाई से पूली बनाता है।
+
+### Q: Do KrishiGears power reapers shatter dry wheat grains?
+**Expert Resolution:** No, synchronized star wheels and front windrow conveyor belts guide standing stalks gently onto the cutter bar and lay cut bundles cleanly to the side with minimal grain loss.`
+  },
+  "mini-rice-mill-6n40-6n100-commercial-agro-processing-guide": {
+    slug: "mini-rice-mill-6n40-6n100-commercial-agro-processing-guide",
+    title: "Mini Rice Mill (6N40, 6N100, KG-RM40) & Dairy Chaff Cutter Guide for FPOs (2026)",
+    excerpt: "Compare KrishiGears combined rice & flour mills (KG-RM40, 6N40-E, 6N80, 6N100, KG-CTNM15) and 2 HP electric chaff cutters (KG-CC06) for rural entrepreneurship and dairy farms.",
+    cover_image: "/images/products/chaff-cutter.webp",
+    created_at: "2026-12-01T10:25:00Z",
+    tags: ["Rice Mill Machine", "Kadba Kutti Machine", "KG-RM40", "6N100", "KG-CC06"],
+    meta_title: "Mini Rice Mill 6N40 6N100 & Chaff Guide",
+    meta_description: "Compare mini rice mill machine prices in India (KG-RM40 Rs 29,990, 6N40-E Rs 24,000, 6N100 Rs 26,520, KG-CTNM15) & KG-CC06 2HP chaff cutter for FPOs.",
+    content: `Village-level paddy milling and mechanized dairy fodder chopping remain two of the highest-utilization agro-processing investments in rural India. Pairing a single-phase combined rice mill with a reversible chaff cutter enables FPOs and custom service centers to earn year-round milling fees.
+
+## 1. Verified Mini Rice Mill & Chaff Cutter Matrix
+
+| Model | Category & Power | Key Advantage | Retail Benchmark (Incl. GST) |
+| :--- | :--- | :--- | :--- |
+| **KrishiGears KG-RM40** | 3 HP Combined Rice & Flour Mill | Compact paddy de-husking + masala/flour pulverizer | ₹29,990 |
+| **KrishiGears 6N40-E** | 6N40 Mini Rice Mill | Economical entry-level village paddy mill | ₹24,000 |
+| **KrishiGears RAPL-RM-6N80 / 6N100** | 6N80 / 6N100 Series Rice Mill | Continuous grain polishing & bran separation | ₹23,590 – ₹26,520 |
+| **KrishiGears KG-CTNM15** | 15-Ton/Day Industrial Rice Mill | Complete commercial FPO & agro-park milling line | ₹10,85,000 |
+| **KrishiGears KG-CC06** | 2 HP Electric Chaff Cutter | Uniform green/dry kadba kutti fodder cutting | ₹18,900 |
+
+## 2. Commissioning & Daily Maintenance Steps
+
+1. **Verify Single-Phase vs Three-Phase Supply**: Confirm stable 220V–240V wiring and MCB protection for 2 HP–3 HP motors, or three-phase commercial lines for industrial 15-ton/day units.
+2. **Inspect Screens, Rollers & Cutter Blades**: Check rice mill hexagonal mesh screens and chaff cutter high-carbon steel blades for foreign stones before feeding paddy or dry stalks.
+3. **Order Verified Wear Spares by Model**: Keep replacement mesh sieves, V-belts, and blade sets matched strictly to your exact model code.
+
+## Frequently Asked Questions (Rice Mills & Chaff Cutters)
+
+### Q: एक छोटे गांव या FPO के लिए 6N40 और KG-RM40 राइस मिल में क्या अंतर है?
+**Expert Resolution:** 6N40 एक किफायती धान कूटने की मिनी राइस मिल है, जबकि KG-RM40 3 HP कंबाइंड राइस व आटा/मसाला मिल होने से एक ही मशीन से धान, गेहूं और मसाले पीसने की अतिरिक्त कमाई देता है।
+
+### Q: What is the benefit of the KG-CC06 2 HP electric chaff cutter for dairy farms?
+**Expert Resolution:** Chopping green and dry fodder uniformly reduces dairy feed wastage and speeds up daily herd preparation compared to manual gandasa cutting.`
   },
 };
 

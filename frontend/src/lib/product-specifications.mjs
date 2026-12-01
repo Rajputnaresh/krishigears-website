@@ -140,7 +140,7 @@ export const CATEGORY_FAQS = {
   "commercial-contractor-fleet": [
     {
       question: "What is the best portable chain trencher in India for solar cables and drip irrigation?",
-      answer: "The KrishiGears KG-TR15D 15 HP (420cc petrol) Self-Propelled Portable Chain Trencher is built for solar farm DC/AC cable trenching, optical fiber cable (OFC) laying, and HDPE drip irrigation mainlines up to 600mm depth and 100mm width (single-chain ₹3,50,000; double-chain ₹3,90,000 retail benchmark)."
+      answer: "The KrishiGears KG-TR15D 15 HP (455cc OHV Diesel, Electric Start) Self-Propelled Portable Chain Trencher is built for solar farm DC/AC cable trenching, optical fiber cable (OFC) laying, and HDPE drip irrigation mainlines up to 1200mm depth and 100–250mm width (single-chain ₹3,50,000; double-chain ₹3,90,000 retail benchmark)."
     },
     {
       question: "When should contractors choose the KG-TT200 Tractor Trencher over KG-TR15D?",
@@ -158,11 +158,19 @@ export const CATEGORY_FAQS = {
   "earth-augers": [
     {
       question: "What is the difference between standard fence earth augers and the KG-EEA700 deep earthing rig?",
-      answer: "Handheld/trolley 52cc–70cc earth augers (KG-EA63, KG-EA70) drill 2.5 to 5 ft pits for saplings and fencing, whereas the KrishiGears KG-EEA700 7 HP vertical guided rig bores up to 20 ft deep for solar, telecom, and electrical earthing."
+      answer: "Handheld/trolley 52cc–70cc earth augers (KG-EA63, KG-EA70) drill 2.5 to 5 ft pits for saplings and fencing, whereas the KrishiGears KG-EEA700 7 HP vertical guided rig bores up to 20 ft deep for solar, telecom, and electrical earthing (₹48,500 retail benchmark)."
+    },
+    {
+      question: "How do KrishiGears KG-EA63 and KG-EA70 handheld augers compare?",
+      answer: "KG-EA63 (63cc, ₹12,490 retail benchmark) suits soft-to-medium loam soils for plantation pits, while KG-EA70 (70cc 3.5 HP, ₹15,400 retail benchmark) delivers higher torque for denser clay and 8–12 inch fence post holes."
     },
     {
       question: "Which earth auger drill bit diameters can be ordered with KrishiGears augers?",
-      answer: "We supply double-spiral tungsten carbide earth auger bits in 4-inch (100mm), 6-inch (150mm), 8-inch (200mm), 10-inch, and 12-inch diameters after verifying shaft pin size."
+      answer: "We supply double-spiral tungsten carbide earth auger bits in 4-inch (100mm), 6-inch (150mm), 8-inch (200mm), 10-inch, and 12-inch diameters after verifying the standard 20mm shaft and lock-pin fitment."
+    },
+    {
+      question: "How are KrishiGears earth augers and auger bits dispatched and billed?",
+      answer: "All earth augers and bits are procured per confirmed B2B or contractor order with compliant GST tax invoices; freight charges and dispatch timelines are confirmed in writing on your quotation."
     }
   ],
   "farm-machinery": [

@@ -2,6 +2,8 @@ import Page from "@/pages_temp/SpareParts.jsx";
 import Link from "next/link";
 import { clampTitle, clampDescription } from "@/lib/seo-metadata";
 
+export const revalidate = 86400;
+
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const districtSlug = slug.includes("-in-") ? slug.split("-in-").pop()! : slug.replace(/^power-weeder-spare-parts-in-/, "").replace(/^power-weeder-spare-parts-/, "");

@@ -1,5 +1,7 @@
 import { Metadata } from 'next';
 import { notFound } from 'next/navigation';
+
+export const revalidate = 86400;
 import locationsData from '@/data/locations.json';
 import { STATE_SUBSIDIES, CROP_GUIDES, DEFAULT_CROP_GUIDE, DEFAULT_SUBSIDY } from '@/data/enrichment';
 import { COMPANY, PRODUCTS, farmingtoolsCategoryUrl } from '@/data/catalog';

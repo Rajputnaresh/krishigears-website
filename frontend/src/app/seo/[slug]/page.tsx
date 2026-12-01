@@ -6,6 +6,7 @@ import { notFound } from "next/navigation";
 import { clampTitle, clampDescription } from "@/lib/seo-metadata";
 
 export const dynamicParams = true;
+export const revalidate = 86400;
 
 export async function generateStaticParams() {
   const params: Array<{ slug: string }> = [];

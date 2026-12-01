@@ -200,6 +200,25 @@ export default function ComparePage() {
       </section>
 
       <section className="space-y-4">
+        <h2 className="kg-h2 text-white">2026 Technical Buyer &amp; Spec Guides</h2>
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          {[
+            { href: "/blog/portable-chain-trencher-india-kg-tr15d-solar-drip-cabling-guide", title: "Portable Chain Trencher (KG-TR15D)", desc: "455cc diesel, 100–250mm × 1200mm solar & drip cabling guide" },
+            { href: "/blog/commercial-stainless-steel-food-dehydrator-machine-india-guide", title: "Commercial Food Dehydrator (KG-FD16)", desc: "SUS304 12/24/48-tray PID spice & vegetable dryer ROI" },
+            { href: "/blog/solar-earthing-bore-auger-machine-20ft-deep-hole-guide", title: "20-Ft Solar Earthing Rig (KG-EEA700)", desc: "Deep vertical bore earthing vs handheld 63cc–70cc augers" },
+            { href: "/blog/back-rotary-vs-front-rotary-power-weeder-india-sugarcane-guide", title: "Back-Rotary vs Front-Rotary Weeder", desc: "KG-186 10 HP diesel vs KG-7500 7 HP petrol comparison" },
+            { href: "/blog/gehu-dhan-katne-ki-machine-power-reaper-guide-india", title: "Gehu & Dhan Katne Ki Machine", desc: "KG-CR120 / KG-4G120 4-ft reapers vs 80T brush cutters" },
+            { href: "/blog/mini-rice-mill-6n40-6n100-commercial-agro-processing-guide", title: "Mini Rice Mill & Chaff Cutter Guide", desc: "KG-RM40, 6N40-E, 6N80, 6N100 & KG-CC06 FPO pricing" },
+          ].map((g) => (
+            <Link key={g.href} href={g.href} className="border border-zinc-800 rounded-xl p-4 bg-zinc-900/30 hover:border-lime-500/60 transition block space-y-1">
+              <div className="font-bold text-white text-sm">{g.title} →</div>
+              <p className="text-xs text-zinc-400">{g.desc}</p>
+            </Link>
+          ))}
+        </div>
+      </section>
+
+      <section className="space-y-4">
         <h2 className="kg-h2 text-white">Frequently Asked Comparison &amp; Spares Questions</h2>
         <div className="grid md:grid-cols-2 gap-4">
           {COMPARE_FAQS.map((f) => (
