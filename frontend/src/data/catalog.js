@@ -353,6 +353,51 @@ const warranty6 = "6 months manufacturer warranty + KrishiGears after-sales serv
 export const PRODUCTS = [
   {
     "brand": "KrishiGears",
+    "slug": "kg-7500",
+    "category": "power-weeders",
+    "featured": true,
+    "name": "KrishiGears KG-7500 Self-Propelled 7 HP Petrol Power Weeder",
+    "model": "KG-7500",
+    "badges": [
+      "First Branded Edition",
+      "New 2026"
+    ],
+    "images": [
+      "/images/catalog/kg-7500.webp",
+      "/images/catalog/kg-7500-field.webp",
+      "/images/catalog/kg-7500-front.webp",
+      "/images/catalog/kg-7500-nameplate.webp"
+    ],
+    "specs": {
+      "Engine Model": "170F (4-Stroke OHV Petrol)",
+      "Prime Mover": "6.97 HP (7 HP) @ 3600 RPM",
+      "Type": "Self-Propelled Walk-Behind",
+      "Dimensions (MM)": "840 × 450 × 660",
+      "Blades": "4-Row Rotary Tiller + Side Discs",
+      "Mfg Date": "November 2026"
+    },
+    "features": [
+      "First official Krishi Gears serialized nameplate edition",
+      "170F 4-Stroke OHV petrol engine rated 6.97 HP (7 HP) @ 3600 RPM",
+      "Self-propelled walk-behind drive with lugged agricultural traction tyres",
+      "4-row hardened rotary tiller blades with crop-guard side discs",
+      "Official GST Tax Invoice (HSN 8432 · 5% GST) & 24-48 hr pan-India spares"
+    ],
+    "applications": [
+      "Vegetable row weeding (tomato, chilli, brinjal, onion)",
+      "Cotton, maize & pulses inter-cultivation",
+      "Orchard basin tillage & fertilizer incorporation",
+      "Dryland & medium-loam soil bed preparation"
+    ],
+    "benefits": [
+      "Cuts inter-cultivation manual labor cost by up to 70%",
+      "Compact 840 × 450 × 660 mm chassis for tight crop rows",
+      "Standardized 170F engine spares stocked in-house for 24-48 hr dispatch"
+    ],
+    "warranty": warrantyStd
+  },
+  {
+    "brand": "KrishiGears",
     "slug": "kg-170f",
     "category": "power-weeders",
     "name": "KrishiGears KG-170F Petrol Power Weeder (7 HP)",
