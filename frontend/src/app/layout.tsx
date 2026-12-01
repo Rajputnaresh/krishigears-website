@@ -124,6 +124,19 @@ const organizationJsonLd = {
         "latitude": 26.8538,
         "longitude": 75.7196
       }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://krishigears.com/#website",
+      "url": "https://krishigears.com",
+      "name": "KrishiGears",
+      "publisher": { "@id": "https://krishigears.com/#organization" },
+      "inLanguage": ["en-IN", "hi-IN", "mr-IN"],
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://krishigears.com/products?search={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
     }
   ]
 };

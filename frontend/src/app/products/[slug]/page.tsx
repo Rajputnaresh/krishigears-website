@@ -188,6 +188,23 @@ export default async function ProductDetailPage({
     ],
   };
 
+  const rawVideo = String((product as any).video || "");
+  const ytMatch = rawVideo.match(/(?:youtu\.be\/|youtube\.com\/(?:embed\/|v\/|watch\?v=|watch\?.+&v=))([\w-]{11})/);
+  const ytId = ytMatch ? ytMatch[1] : null;
+  const videoJsonLd = ytId
+    ? {
+        "@context": "https://schema.org",
+        "@type": "VideoObject",
+        "name": `${product.name} Field Operation Demo`,
+        "description": `${product.name} (${product.model || product.slug}) machinery operation and demonstration video by KrishiGears.`,
+        "thumbnailUrl": [`https://i.ytimg.com/vi/${ytId}/hqdefault.jpg`],
+        "uploadDate": "2026-11-22T00:00:00+05:30",
+        "contentUrl": `https://www.youtube.com/watch?v=${ytId}`,
+        "embedUrl": `https://www.youtube.com/embed/${ytId}`,
+        "publisher": { "@id": "https://krishigears.com/#organization" },
+      }
+    : null;
+
   return (
     <>
       <script
@@ -198,6 +215,12 @@ export default async function ProductDetailPage({
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd).replace(/</g, "\\u003c") }}
       />
+      {videoJsonLd && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(videoJsonLd).replace(/</g, "\\u003c") }}
+        />
+      )}
       <Page key={slug} />
     </>
   );

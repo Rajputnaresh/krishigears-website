@@ -2,7 +2,7 @@
   {
     "slug": "earthing-earth-augers",
     "name": "Earthing Earth Augers",
-    "title": "Earth Auger for Electrical Earthing Bore Preparation | Contractor Enquiry",
+    "title": "Earthing Bore Auger Contractor Enquiry",
     "description": "Discuss earth auger requirements for electrical earthing bore preparation. Confirm approved bore dimensions, ground conditions, intended machine use and site safety before procurement.",
     "audience": "Electrical and infrastructure contractors",
     "intro": "Looking for an earth auger to prepare bores for an electrical earthing system? KrishiGears invites project-specific enquiries from professional contractors. Bore preparation is not the same as installing, designing or testing the electrical earthing system.",
@@ -14,8 +14,10 @@
       { "label": "Machine-specific information", "detail": "Confirm manufacturer limits, approved bits, operator controls, guarding, instructions and replacement parts." },
       { "label": "Commercial confirmation", "detail": "Request the actual proposed model and verified brand, configuration, availability, warranty and dispatch terms." }
     ],
-    "examples": [],
-    "exampleNote": "We are evaluating suitable configurations by enquiry; a horticultural auger or other machine is not presented as electrically approved equipment.",
+    "examples": [
+      { "name": "KrishiGears KG-EEA700 — 7 HP Deep Earthing Vertical Bore Rig (Up to 20 Ft)", "attributes": "212cc 4-stroke vertical guided bore drilling rig with 5-ft modular connecting rods and 4-inch carbide bit (₹48,500 retail benchmark). Bore drilling equipment only — not an electrical installation certification.", "source": "/products/kg-eea700-earthing-auger" }
+    ],
+    "exampleNote": "Bore drilling equipment is supplied for approved site bore preparation only; electrical earthing design, testing, and compliance remain with qualified electrical personnel.",
     "safetyTitle": "Electrical and excavation safety",
     "safety": "Before any ground disturbance, the responsible contractor must arrange utility identification and clearance and a site-specific safe-work assessment. Electrical earthing design, installation, measurement and regulatory compliance remain with qualified personnel. Follow the actual machine's safety manual and approved site procedure. Equipment enquiry is not electrical advice or installation approval.",
     "request": "Include your organization, project location, intended bore requirements, site and soil conditions, planned quantities and timeline.",
@@ -35,7 +37,7 @@
   {
     "slug": "portable-trenchers",
     "name": "Portable Trenchers",
-    "title": "Portable Walk-Behind Trenchers | Chain Trencher Contractor Enquiry",
+    "title": "Portable Chain Trencher Contractor Quote",
     "description": "Compare portable stand-alone chain trencher configurations for contractor and dealer enquiries. Review supplier-reported TR15D dimensions and confirm exact equipment and availability.",
     "audience": "Irrigation, landscaping and infrastructure contractors",
     "intro": "Planning linear excavations for an approved site project? Enquire about standalone portable chain trenchers, with machine selection based on the professionally planned trench profile, access, ground conditions and transport requirements.",
@@ -48,8 +50,8 @@
       { "label": "Service and quotation", "detail": "Request the exact supplied brand and variant, availability, warranty, freight and dispatch terms." }
     ],
     "examples": [
-      { "name": "KrishiGears KG-TR15D — Single-Chain Commercial Trencher", "attributes": "Trench width: 150 mm; depth: 900 mm; 4-stroke 15 HP engine; listed weight: 220 kg.", "source": "/bulk-order?product=KrishiGears+KG-TR15D+Single-Chain+Trencher" },
-      { "name": "KrishiGears KG-TR15D — Double-Chain Commercial Trencher", "attributes": "Trench width: 300 mm; depth: 600 mm; heavy-duty double chain; listed weight: 220 kg.", "source": "/bulk-order?product=KrishiGears+KG-TR15D+Double-Chain+Trencher" }
+      { "name": "KrishiGears KG-TR15D — Portable Self-Propelled Chain Trencher (15 HP / 455cc OHV Diesel, Electric Start)", "attributes": "100–250mm width × up to 1200mm depth, tungsten-carbide chain (~60–100 m/hr). Retail benchmark: Single-Chain ₹3,50,000 / Double-Chain ₹3,90,000.", "source": "/products/kg-tr15d-trencher" },
+      { "name": "KrishiGears KG-TT200 — Tractor-Mounted PTO Chain Trencher (120–180 HP PTO)", "attributes": "Up to 800mm width × 2000mm depth for highway OFC, canal utilities, and municipal mainlines (₹4,00,000 retail benchmark).", "source": "/products/kg-tt200-tractor-trencher" }
     ],
     "exampleNote": "KrishiGears technical dimensions are provided for specification comparison. Request variant confirmation, commercial wholesale terms, service and dispatch before ordering.",
     "safetyTitle": "Underground utilities and jobsite safety",
@@ -70,7 +72,7 @@
   {
     "slug": "food-dehydrators",
     "name": "Food Dehydrators",
-    "title": "Commercial Food Dehydrators | Tray Dryer & Food Processor Enquiry",
+    "title": "Commercial Food Dehydrator B2B Enquiry",
     "description": "Evaluate commercial tray food dehydrator requirements for produce processors and FPOs. Compare supplier-reported 12-, 24- and 48-tray references, loading area, power and controls.",
     "audience": "FPOs, food processors and produce businesses",
     "intro": "For produce and food-processing businesses, choosing a commercial food dehydrator starts with the product, batch requirements and facility—not just the number of trays. Share your needs for a model and quotation review.",
@@ -83,9 +85,9 @@
       { "label": "Support and quotation", "detail": "Request exact model and brand, manuals, warranty, parts availability and commercial terms." }
     ],
     "examples": [
-      { "name": "12-Tray Commercial Food Dehydrator (SA-SSTD12)", "attributes": "Usable trays: 12 stainless steel food-grade mesh trays; electrical power: 1000 W.", "source": "/bulk-order?product=Commercial+Food+Dehydrator+12-Tray" },
-      { "name": "24-Tray Commercial Food Dehydrator (SA-SSTD24)", "attributes": "Usable trays: 24 stainless steel food-grade mesh trays; electrical power: 2000 W.", "source": "/bulk-order?product=Commercial+Food+Dehydrator+24-Tray" },
-      { "name": "48-Tray Commercial Food Dehydrator (SA-SSTD48)", "attributes": "Usable trays: 48 stainless steel food-grade mesh trays; electrical power: 4000 W.", "source": "/bulk-order?product=Commercial+Food+Dehydrator+48-Tray" }
+      { "name": "KrishiGears KG-FD16 — 12-Tray SUS304 Stainless Steel Commercial Food Dehydrator", "attributes": "Usable trays: 12 food-grade SUS304 stainless steel mesh trays; PID digital control (30°C–90°C); 1000 W.", "source": "/products/kg-fd16-dehydrator" },
+      { "name": "KrishiGears KG-FD16 — 24-Tray SUS304 Stainless Steel Commercial Food Dehydrator", "attributes": "Usable trays: 24 food-grade SUS304 stainless steel mesh trays; PID digital control (30°C–90°C); 2000 W.", "source": "/products/kg-fd16-dehydrator" },
+      { "name": "KrishiGears KG-FD16 — 48-Tray SUS304 Stainless Steel Commercial Food Dehydrator", "attributes": "Usable trays: 48 food-grade SUS304 stainless steel mesh trays; PID digital control (30°C–90°C); 4000 W.", "source": "/products/kg-fd16-dehydrator" }
     ],
     "exampleNote": "Commercial tray specifications are provided for project evaluation. Confirm electrical phase requirements, usable tray area, sanitation documentation and wholesale dispatch timing with our engineering team.",
     "safetyTitle": "Food processing and electrical safety",

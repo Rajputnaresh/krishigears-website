@@ -24,8 +24,8 @@ export async function generateMetadata({
   const enquiry = equipmentEnquiries.find((entry) => entry.slug === slug);
   if (enquiry) {
     return {
-      title: enquiry.title,
-      description: enquiry.description,
+      title: clampTitle(enquiry.title, 45),
+      description: clampDescription(enquiry.description, 155),
       alternates: { canonical: `https://krishigears.com/products/category/${slug}` },
     };
   }
@@ -97,8 +97,40 @@ export default async function CategoryDetailPage({
   const { slug } = await params;
   const enquiry = equipmentEnquiries.find((entry) => entry.slug === slug);
   if (enquiry) {
+    const enquiryBreadcrumbJsonLd = {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://krishigears.com" },
+        { "@type": "ListItem", "position": 2, "name": "Products", "item": "https://krishigears.com/products" },
+        { "@type": "ListItem", "position": 3, "name": enquiry.name, "item": `https://krishigears.com/products/category/${slug}` },
+      ],
+    };
+    const enquiryFaqJsonLd = enquiry.faqs?.length
+      ? {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": enquiry.faqs.map(({ question, answer }) => ({
+            "@type": "Question",
+            "name": question,
+            "acceptedAnswer": { "@type": "Answer", "text": answer },
+          })),
+        }
+      : null;
+
     return (
-      <main className="mx-auto max-w-4xl space-y-10 px-5 py-16">
+      <>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(enquiryBreadcrumbJsonLd).replace(/</g, "\\u003c") }}
+        />
+        {enquiryFaqJsonLd && (
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{ __html: JSON.stringify(enquiryFaqJsonLd).replace(/</g, "\\u003c") }}
+          />
+        )}
+        <main className="mx-auto max-w-4xl space-y-10 px-5 py-16">
         <header className="space-y-4">
           <Link href="/products" className="underline">Equipment catalogue</Link>
           <h1 className="text-4xl font-bold">{enquiry.name}</h1>
@@ -148,6 +180,7 @@ export default async function CategoryDetailPage({
           <p>{enquiry.relatedNote}</p>
         </section>
       </main>
+      </>
     );
   }
   const isSpareParts = slug === "power-weeder-spare-parts";
@@ -180,7 +213,7 @@ export default async function CategoryDetailPage({
   } : null;
 
   const categoryFaqList = slug === "power-weeders" ? POWER_WEEDER_FAQS : (CATEGORY_FAQS as Record<string, Array<{ question: string; answer: string }>>)[slug] || [];
-  const faqJsonLd = {
+  const faqJsonLd = categoryFaqList.length > 0 ? {
     "@context": "https://schema.org",
     "@type": "FAQPage",
     "mainEntity": categoryFaqList.map(({ question, answer }) => ({
@@ -188,20 +221,36 @@ export default async function CategoryDetailPage({
       "name": question,
       "acceptedAnswer": { "@type": "Answer", "text": answer },
     })),
+  } : null;
+
+  const categoryBreadcrumbJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://krishigears.com" },
+      { "@type": "ListItem", "position": 2, "name": "Products", "item": "https://krishigears.com/products" },
+      { "@type": "ListItem", "position": 3, "name": category.name, "item": `https://krishigears.com/products/category/${slug}` },
+    ],
   };
 
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(categoryBreadcrumbJsonLd).replace(/</g, "\\u003c") }}
+      />
       {categoryJsonLd && (
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(categoryJsonLd).replace(/</g, "\\u003c") }}
         />
       )}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd).replace(/</g, "\\u003c") }}
-      />
+      {faqJsonLd && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd).replace(/</g, "\\u003c") }}
+        />
+      )}
       <Page />
     </>
   );

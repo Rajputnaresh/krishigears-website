@@ -3292,6 +3292,229 @@ A mechanized earth auger drills a uniform, deep post hole in under 45 seconds. K
 ### Q: What is the benefit of the KG-CC06 2 HP electric chaff cutter for dairy farms?
 **Expert Resolution:** Chopping green and dry fodder uniformly reduces dairy feed wastage and speeds up daily herd preparation compared to manual gandasa cutting.`
   },
+  "grass-cutter-machine-brush-cutter-price-india-2026-guide": {
+    slug: "grass-cutter-machine-brush-cutter-price-india-2026-guide",
+    title: "Grass Cutter Machine & Brush Cutter Price in India (2026 Guide)",
+    excerpt: "Compare grass cutter machine (ghas katne ki machine) and brush cutter prices in India: KrishiGears KG-GX35 4-stroke vs KG-BC520 2-stroke, 2T/3T/80T blades & 28mm 9-spline fitment.",
+    cover_image: "/images/products/brush-cutter.webp",
+    created_at: "2026-12-02T01:00:00Z",
+    tags: ["Grass Cutter Machine", "Brush Cutter", "Ghas Katne Ki Machine", "KG-GX35", "KG-BC520"],
+    meta_title: "Grass Cutter & Brush Cutter Price 2026",
+    meta_description: "Compare grass cutter machine (ghas katne ki machine) & brush cutter prices in India: KrishiGears KG-GX35 4-stroke ₹10,990 vs KG-BC520 2-stroke ₹9,490 & 80T blades.",
+    content: `For orchard weeding, bund clearing, and fodder harvesting in India, a 35.8cc 4-stroke grass cutter machine (like the KrishiGears KG-GX35 at ₹10,990) eliminates 2T oil mixing and handles 80T TCT wheat/paddy blades, while 52cc 2-stroke cutters (KG-BC520 at ₹9,490) deliver higher burst RPM for thick scrub.
+
+## 1. Grass Cutter & Brush Cutter Specification Matrix (2026)
+
+| Model / Type | Engine & Displacement | Shaft & Fitment | Best Farm Use | Retail Benchmark (Incl. GST) |
+| :--- | :--- | :--- | :--- | :--- |
+| **KrishiGears KG-GX35** | 35.8cc 4-Stroke Pure Petrol | 28mm / 9-Spline Straight Shaft | Wheat/paddy harvesting (80T blade + collector), orchard grass | ₹10,990 |
+| **KrishiGears KG-BC520** | 52cc 2-Stroke Air-Cooled | 28mm / 9-Spline Heavy Tube | Thick Napier grass, thorny bund weeds, hill slopes | ₹9,490 |
+| **Walk-Behind Lawn Mower** | 196cc–212cc 4-Stroke Rotary | Steel Deck Rotary Blade | Lawns, parks, turf & uniform ground cover | Browse [Lawn Mowers](/products/category/lawn-mowers) |
+
+Explore live B2C pricing on [FarmingTools.in Brush Cutters](https://farmingtools.in/collections/brush-cutters), compare models on our [KrishiGears Comparison Hub](/compare), or check our [Glossary](/glossary) and [Wholesale Bulk Orders](/bulk-order).
+
+## 2. Blade Selection & Pre-Start Checklist
+
+1. **Match Blade to Crop Density**: Use a nylon trimmer head for soft lawn edges, a 2T/3T steel blade for Napier/fodder grass, and an 80T tungsten-carbide blade with a crop collector guard for wheat or paddy stalks.
+2. **Verify Fuel & Lubrication**: Fill pure petrol with separate 10W-30/20W-40 crankcase oil (80–100 ml) on 4-stroke GX35 engines; mix 40 ml 2T oil per 1 litre petrol on 2-stroke 52cc cutters.
+3. **Grease the Bevel Gear Head**: Pump high-temp lithium grease into the lower gearbox grease nipple every 15 operating hours and check [168F / 170F / GX35 Fitment](/spare-parts/168f-170f-gx35-fitment-guide) before ordering spares.
+
+## Frequently Asked Questions (Ghas Katne Ki Machine FAQ)
+
+### Q: घास और गेहूं काटने के लिए 2-स्ट्रोक 52cc ब्रश कटर लें या 4-स्ट्रोक GX35?
+**Expert Resolution:** कम धुएं, बिना 2T ऑयल मिलाए काम और गेहूं/धान कटाई (80T ब्लेड) के लिए **KrishiGears KG-GX35 (35.8cc 4-स्ट्रोक)** सबसे बेहतर है। सख्त झाड़ियों व तेज़ RPM कटिंग के लिए 52cc 2-स्ट्रोक मॉडल चुनें।
+
+### Q: What is the standard shaft size for Indian brush cutter attachments?
+**Expert Resolution:** Most commercial side-pack and backpack brush cutters in India use a 26mm or 28mm outer aluminum pipe with a 7-spline or 9-spline inner drive shaft. Always measure shaft diameter and spline teeth before ordering blades or gear heads.
+
+### Q: How can dealers order brush cutters in bulk with GST billing?
+**Expert Resolution:** Dealers, FPOs, and agri-stores can start with a 2-unit MOQ via our [Dealer Onboarding](/become-a-dealer) or [Bulk Order RFQ](/bulk-order) desk with 18% GST HSN 8467 tax invoices.`
+  },
+  "high-pressure-washer-machine-commercial-car-tractor-wash-guide-india": {
+    slug: "high-pressure-washer-machine-commercial-car-tractor-wash-guide-india",
+    title: "High Pressure Washer Machine Guide for Tractor, Dairy & Car Wash (2026)",
+    excerpt: "Compare 1550W to 2800W induction vs universal motor high pressure washer machines in India for tractor mud removal, dairy shed sanitation, and commercial car washing.",
+    cover_image: "/images/products/water-pump.webp",
+    created_at: "2026-12-02T01:05:00Z",
+    tags: ["Pressure Washer", "Tractor Washer Pump", "Commercial Car Washer", "Dairy Shed Cleaning"],
+    meta_title: "High Pressure Washer Guide India (2026)",
+    meta_description: "Compare 1550W–2800W induction high pressure washers in India for tractors, dairy sheds & car wash stations. Bar pressure, LPM flow & GST fleet pricing.",
+    content: `For mud-caked tractor implements, dairy-shed floor sanitization, and commercial car washing in India, choose a heavy-duty copper-wound induction motor pressure washer (1800W–2800W, brass pump head) over light universal-motor hobby units for continuous duty, lower noise, and auto-stop thermal protection.
+
+## 1. Induction vs Universal Motor Pressure Washer Comparison
+
+| Duty Class | Motor & Power | Typical Pressure & Flow | Ideal Application | Storefront Catalog |
+| :--- | :--- | :--- | :--- | :--- |
+| **Compact Farm & Home** | 1550W–1600W Electric | 100–130 Bar, 6–7 LPM | Bike, car, garden tools & sprayer tank rinsing | [FarmingTools Pressure Washers](https://farmingtools.in/collections/pressure-washers) |
+| **Commercial Induction** | 1800W–2800W Copper Induction | 135–180+ Bar, 8–10 LPM | Tractor chassis, rotavator mud, poultry & dairy sheds | [KrishiGears B2B Bulk RFQ](/bulk-order) |
+
+Review motor terminology in our [Machinery Glossary](/glossary) or compare farm machinery lines on [KrishiGears Compare](/compare).
+
+## 2. Safe Commissioning & Pump Maintenance Steps
+
+1. **Purge Air Before Power-On**: Connect the inlet suction/tap hose and hold the spray gun trigger until a steady stream flows before switching on the motor, preventing dry-run seal scoring.
+2. **Use an Inline Inlet Filter**: Always install the mesh sediment strainer at the water inlet so sand or borewell grit does not jam brass check valves.
+3. **Relieve Line Pressure After Shutdown**: Switch off the mains, turn off the water tap, and squeeze the trigger for 3 seconds to depressurize the braided hose and gun O-rings.
+
+## Frequently Asked Questions (Pressure Washer FAQ)
+
+### Q: ट्रैक्टर और डेयरी शेड धोने के लिए कितने वाट का प्रेशर वॉशर सही रहता है?
+**Expert Resolution:** ट्रैक्टर की सख्त मिट्टी और डेयरी/पोल्ट्री शेड की लगातार धुलाई के लिए **1800W से 2800W इंडक्शन मोटर** वाला प्रेशर वॉशर सबसे टिकाऊ होता है, क्योंकि यह कम गर्म होता है और लंबा चलता है।
+
+### Q: Can a high pressure washer draw water from a farm bucket or drum?
+**Expert Resolution:** Self-priming induction pressure washers can draw water from a raised bucket or drum once the suction hose is primed air-free with a foot strainer; pressurized tap feed remains preferable for maximum flow.
+
+### Q: Are GST invoices available for commercial car-wash & FPO orders?
+**Expert Resolution:** Yes, KrishiGears issues compliant B2B GST tax invoices on all commercial washer orders via [Bulk Order](/bulk-order) and [FarmingTools.in](https://farmingtools.in/collections/pressure-washers).`
+  },
+  "petrol-chainsaw-lakdi-katne-ki-machine-india-buyers-guide-2026": {
+    slug: "petrol-chainsaw-lakdi-katne-ki-machine-india-buyers-guide-2026",
+    title: "Petrol Chainsaw (Lakdi Katne Ki Machine) Buyers Guide India 2026",
+    excerpt: "Compare 54.5cc, 58cc, 62cc & 72cc petrol chainsaws (lakdi katne ki machine) in India: 18-inch to 24-inch guide bars, 2T oil mix, chain pitch & orchard pruning safety.",
+    cover_image: "/images/products/chainsaw.webp",
+    created_at: "2026-12-02T01:10:00Z",
+    tags: ["Chainsaw", "Lakdi Katne Ki Machine", "Petrol Chainsaw", "Wood Cutter India"],
+    meta_title: "Petrol Chainsaw Buyers Guide India 2026",
+    meta_description: "Compare 54.5cc–72cc petrol chainsaws (lakdi katne ki machine) in India: 18\"–24\" guide bars, 2T oil mixing, chain tensioning & KrishiGears retail/B2B supply.",
+    content: `Choosing a petrol chainsaw (lakdi katne ki machine) in India depends on log diameter and duty hours: 54.5cc–58cc saws with 18"–20" bars suit mango/apple orchard pruning and firewood, whereas 62cc–72cc saws with 22"–24" bars deliver the torque needed for thick timber felling.
+
+## 1. Petrol Chainsaw Sizing Matrix (2026)
+
+| Engine Class | Guide Bar Length | Typical Timber Diameter | Key Applications | Live Catalog |
+| :--- | :--- | :--- | :--- | :--- |
+| **54.5cc – 58cc 2-Stroke** | 18" – 20" | Up to 16 inches | Orchard pruning, storm-fallen branches, farm firewood | [FarmingTools Chainsaws](https://farmingtools.in/collections/chainsaws) |
+| **62cc – 72cc Heavy Duty** | 22" – 24" | 18 – 26 inches | Timber contractors, sawmill bucking, hardwood logs | [B2B Fleet Enquiry](/bulk-order) |
+
+Check regional spares and dealer support on our [Dealer Network](/dealer-network) and [Comparison Hub](/compare).
+
+## 2. Chainsaw Fuel, Chain Oil & Tensioning Steps
+
+1. **Mix 2T Oil Accurately**: Blend 40 ml quality 2T engine oil per 1 litre petrol in a dedicated can; never run unmixed petrol in a 2-stroke chainsaw.
+2. **Fill Dedicated Bar & Chain Oil**: Top up the separate chain oil reservoir at every fuel refill so the sprocket nose and guide bar groove stay lubricated.
+3. **Verify Chain Brake & Tension**: Set chain slack so drive links lift 2–3 mm from the guide bar rail without binding, and test the inertia chain brake before starting.
+
+## Frequently Asked Questions (Lakdi Katne Ki Machine FAQ)
+
+### Q: बगीचे और मोटी लकड़ी काटने के लिए कौन-सी चेनसॉ मशीन (lakdi katne ki machine) सही है?
+**Expert Resolution:** बगीचे की छंटाई और सामान्य जलावन लकड़ी के लिए **58cc (20-इंच बार)** हल्की और संतुलित रहती है, जबकि मोटे तने काटने के लिए **62cc या 72cc (22–24 इंच बार)** पेट्रोल चेनसॉ चुनें।
+
+### Q: Why does a chainsaw chain go dull quickly in farm use?
+**Expert Resolution:** Touching soil, sand-coated bark, or embedded fencing wire rounds off cutter teeth immediately. Keep logs elevated on a sawhorse and sharpen teeth with the matched round file size.
+
+### Q: Can contractors order chainsaws and replacement chains wholesale?
+**Expert Resolution:** Yes, submit model quantities and bar-length requirements at [KrishiGears Bulk Order](/bulk-order) for GST-billed wholesale quotes.`
+  },
+  "thermal-fogging-machine-mosquito-poultry-agriculture-guide-india": {
+    slug: "thermal-fogging-machine-mosquito-poultry-agriculture-guide-india",
+    title: "Thermal Fogging Machine Guide for Mosquito, Poultry & Orchard Control (2026)",
+    excerpt: "Compare pulse-jet thermal fogging machines (KrishiGears KG-FG180 ₹16,500) vs cold ULV foggers for municipal dengue control, poultry biosecurity & greenhouse pest management.",
+    cover_image: "/images/products/sprayer.webp",
+    created_at: "2026-12-02T01:15:00Z",
+    tags: ["Fogging Machine", "Thermal Fogger India", "KG-FG180", "Mosquito Control Machine"],
+    meta_title: "Thermal Fogging Machine Guide 2026",
+    meta_description: "Compare pulse-jet thermal fogging machines (KrishiGears KG-FG180 ₹16,500) vs cold ULV foggers for mosquito control, poultry sheds & orchards in India.",
+    content: `A pulse-jet thermal fogging machine (such as the KrishiGears KG-FG180 benchmarked at ₹16,500) vaporizes oil- or diesel-carrier formulations into dense 5–30 micron fog that penetrates thick outdoor foliage, drains, and municipal lanes, while electric cold ULV foggers suit enclosed indoor poultry sheds and greenhouses.
+
+## 1. Thermal Pulse-Jet vs Cold ULV Fogger Comparison
+
+| Fogger Type | Power & Carrier | Droplet Behavior | Best Indian Use Case | Catalog Link |
+| :--- | :--- | :--- | :--- | :--- |
+| **Thermal Pulse-Jet (KG-FG180 class)** | Petrol pulse-jet; diesel/mineral oil carrier | Visible dense thermal cloud, long outdoor drift | Municipal dengue/malaria drives, rubber/orchard canopy, farmyards | [FarmingTools Fogging Machines](https://farmingtools.in/collections/fogging-machines) |
+| **Electric Cold ULV** | 220V electric blower; water-based disinfectant | Invisible fine mist, zero exhaust soot | Enclosed poultry houses, dairy parlors, polyhouses | [Request B2B Quote](/bulk-order) |
+
+Read full technical terms in our [Machinery Glossary](/glossary) or compare lines on [KrishiGears Compare](/compare).
+
+## 2. Safe Pulse-Jet Fogger Operation Steps
+
+1. **Inspect Fuel & Chemical Tanks Separately**: Fill clean petrol into the carburetor fuel tank and your approved carrier/formulation mix into the stainless chemical tank; never mix petrol into the chemical tank.
+2. **Prime & Start Away from Combustibles**: Ignite the pulse-jet resonator outdoors on level ground, let the exhaust barrel warm for 20 seconds, then open the chemical valve gradually.
+3. **Flush & Depressurize After Use**: Close the chemical valve before shutting off the engine so residual liquid burns clear of the nozzle, preventing carbon coking.
+
+## Frequently Asked Questions (Fogging Machine FAQ)
+
+### Q: मच्छर और धुआं करने वाली थर्मल फॉगिंग मशीन (fogging machine) में क्या डलता है?
+**Expert Resolution:** पल्स-जेट थर्मल फॉगिंग मशीन के इंजन टैंक में शुद्ध पेट्रोल और अलग केमिकल टैंक में अनुमोदित फॉगिंग दवा व डीज़ल/मिनरल ऑयल कैरियर का मिश्रण डाला जाता है।
+
+### Q: Should poultry farmers use a thermal fogger or cold ULV fogger inside closed sheds?
+**Expert Resolution:** Inside enclosed sheds with live birds, use water-based biosecurity disinfectants through a cold ULV fogger; reserve petrol thermal foggers for outdoor perimeters and empty-shed sanitization with full ventilation.
+
+### Q: Are thermal foggers available for panchayats and contractors with GST invoices?
+**Expert Resolution:** Yes, gram panchayats, municipal contractors, and agro-dealers can request GST-compliant quotations at [KrishiGears Bulk Order](/bulk-order).`
+  },
+  "chaff-cutter-kadba-kutti-machine-dairy-farm-price-guide-india": {
+    slug: "chaff-cutter-kadba-kutti-machine-dairy-farm-price-guide-india",
+    title: "Chaff Cutter (Kadba Kutti Machine) Price & Dairy Farm Guide India (2026)",
+    excerpt: "Compare 2HP vs 3HP chaff cutter (kadba kutti / chara kutti) machines in India: dry & green fodder output, reversible gearboxes, blade types & dairy herd sizing.",
+    cover_image: "/images/products/chaff-cutter.webp",
+    created_at: "2026-12-02T01:20:00Z",
+    tags: ["Chaff Cutter Machine Price", "Kadba Kutti Machine", "Chara Kutti Machine", "KG-CC06"],
+    meta_title: "Chaff Cutter & Kadba Kutti Guide 2026",
+    meta_description: "Compare 2HP–3HP chaff cutter (kadba kutti / चारा कुट्टी मशीन) prices in India: KrishiGears KG-CC06 ₹18,900, output kg/hr, reversible gearbox & dairy sizing.",
+    content: `For Indian dairy farms with 5 to 25+ cattle, a 2 HP to 3 HP single-phase motorized chaff cutter (kadba kutti / chara kutti machine, such as the KrishiGears KG-CC06 at ₹18,900) cuts green napier and dry jowar/maize stalks into uniform 15–25 mm pieces, cutting fodder wastage by up to 25–30%.
+
+## 1. Dairy Herd Sizing & Chaff Cutter Comparison
+
+| Herd Size | Recommended Motor / Drive | Hourly Output Range | Key Feature to Verify | Catalog & Pricing |
+| :--- | :--- | :--- | :--- | :--- |
+| **5 – 15 Cattle** | 2 HP Single-Phase Copper Motor (KG-CC06) | ~400 – 700 kg/hr | Covered flywheel guard & high-carbon steel blades | [FarmingTools Chaff Cutters](https://farmingtools.in/collections/chaff-cutters) |
+| **15 – 40+ Cattle / Gaushala** | 3 HP Heavy Gearbox / Reversible | ~800 – 1,500+ kg/hr | Forward-Neutral-Reverse gearbox to clear jams safely | [FPO & Dairy Bulk RFQ](/bulk-order) |
+
+Compare agro-processing equipment in our [Rice Mill & Chaff Guide](/blog/mini-rice-mill-6n40-6n100-commercial-agro-processing-guide) and [Machinery Glossary](/glossary).
+
+## 2. Chaff Cutter Safety & Blade Longevity Steps
+
+1. **Bolt Down on Level Concrete**: Anchor the machine frame firmly so flywheel inertia does not walk or vibrate under heavy dry-kadba feeding.
+2. **Check Blade-to-Shear-Bar Clearance**: Maintain a tight ~1 mm gap between rotating cutter blades and the stationary ledger plate for crisp slicing instead of crushing.
+3. **Never Reach Into the Feed Chute**: Always use a wooden push-stick or engage the reverse lever after switching off power when clearing tangled stalks.
+
+## Frequently Asked Questions (Kadba Kutti / Chara Kutti FAQ)
+
+### Q: 10 से 20 गाय-भैंस के डेयरी फार्म के लिए कौन-सी चारा कुट्टी (कडबा कुट्टी) मशीन सही है?
+**Expert Resolution:** 10 से 20 पशुओं के लिए सिंगल-फेज **2 HP या 3 HP कॉपर-वाइंडिंग मोटर वाली रिवर्सिबल गियरबॉक्स कडबा कुट्टी मशीन** (जैसे KrishiGears KG-CC06) सबसे उपयुक्त रहती है, जो सूखा कडबा और हरा नेपियर दोनों आसानी से काटती है।
+
+### Q: Can a 2 HP chaff cutter run on rural single-phase 220V power?
+**Expert Resolution:** Yes, 2 HP and most 3 HP dairy chaff cutters run on standard 220V–240V single-phase domestic/farm supply when paired with proper wire gauge and an MCB starter.
+
+### Q: Where can Maharashtra and UP dairy farms check verified prices and GST bills?
+**Expert Resolution:** Check live prices on [FarmingTools.in Chaff Cutters](https://farmingtools.in/collections/chaff-cutters) or request multi-unit dairy/FPO quotes via [KrishiGears Bulk Order](/bulk-order).`
+  },
+  "power-weeder-subsidy-west-bengal-matir-katha-wbfms-2026": {
+    slug: "power-weeder-subsidy-west-bengal-matir-katha-wbfms-2026",
+    title: "West Bengal Power Weeder Subsidy (Matir Katha / WBFMS & SMAM 2026)",
+    excerpt: "Step-by-step guide for West Bengal farmers, FPOs & CHCs applying for power weeder and mini tiller subsidies on Matir Katha / WBFMS under SMAM 2026 norms.",
+    cover_image: "/images/products/weeder.webp",
+    created_at: "2026-12-02T01:25:00Z",
+    tags: ["West Bengal Subsidy", "Matir Katha", "WBFMS", "SMAM 2026", "Power Weeder Subsidy"],
+    meta_title: "WB Power Weeder Subsidy Matir Katha 2026",
+    meta_description: "Apply for West Bengal power weeder & mini tiller subsidy via Matir Katha / WBFMS & SMAM 2026. Check 40%-50% individual & 80% CHC norms + GST invoice rules.",
+    content: `Farmers and Custom Hiring Centres (CHCs) in West Bengal apply for power weeder, mini tiller, and reaper subsidies through the state Matir Katha / WBFMS portal aligned with central SMAM 2026 norms—offering up to 40%–50% support for individual farmers and up to 80% for eligible CHCs/FPOs on portal-listed models.
+
+## 1. West Bengal Matir Katha / WBFMS & SMAM 2026 Snapshot
+
+| Applicant Category | Indicative SMAM / WB Support | Required Documents | Key Compliance Check |
+| :--- | :--- | :--- | :--- |
+| **Individual / SC-ST / Small Farmer** | Up to 40%–50% (subject to state ceiling) | Aadhaar, Krishak Bandhu / Land Record (Porcha), Bank Passbook | Model must match WBFMS approved list & GST invoice |
+| **FPO / SHG / CHC** | Up to 80% project support (when notified) | Registration cert, project DPR, GST proforma invoice | Confirm model-specific test report before portal lock |
+
+Browse eligible machine categories on [West Bengal Dealer Network](/dealer/west-bengal), [Power Weeders Catalog](/products/category/power-weeders), and our [SMAM & FMTTI Glossary](/glossary).
+
+## 2. Step-by-Step WBFMS Application Checklist
+
+1. **Wait for Official Window Notification**: Monitor matirkatha.net and your local Block Agriculture Office (ADA) for active Financial Assistance for Small Farm Machinery (FASM) / SMAM intake dates.
+2. **Verify Model Eligibility Before Buying**: Never purchase a machine assuming automatic subsidy—confirm the exact model name, engine HP, and test report acceptance inside the active portal list first.
+3. **Collect Compliant 5% GST Invoice & Serial Details**: Request a model-specific GST proforma and final tax invoice (HSN 8432 for soil-working tillers/weeders) with engine/chassis serial numbers matching the portal sanction.
+
+## Frequently Asked Questions (West Bengal Matir Katha / WBFMS FAQ)
+
+### Q: पश्चिम बंगाल में पावर वीडर सब्सिडी (Matir Katha / WBFMS) के लिए कैसे आवेदन करें?
+**Expert Resolution:** पश्चिम बंगाल के किसान सरकारी आवेदन विंडो खुलने पर matirkatha.net (WBFMS) पोर्टल या स्थानीय ब्लॉक कृषि कार्यालय (ADA) के माध्यम से कृषक बंधु/जमीन पर्चा, आधार और मान्य मॉडल के GST कोटेशन के साथ आवेदन कर सकते हैं।
+
+### Q: Are all KrishiGears power weeders automatically eligible for WB subsidy?
+**Expert Resolution:** No machinery brand can claim blanket automatic subsidy across every state window. Eligibility depends strictly on the specific model's active listing and test report acceptance in that financial year's WBFMS / SMAM notification.
+
+### Q: How do West Bengal dealers and farmers request GST proforma invoices?
+**Expert Resolution:** Contact the KrishiGears desk via [West Bengal Dealer Support](/dealer/west-bengal) or [Bulk Order](/bulk-order) with your block/district and required machine model.`
+  },
 };
 
 export const BLOG_POSTS_ARRAY: BlogPostData[] = Object.values(BLOG_POSTS);

@@ -209,6 +209,12 @@ export default function ComparePage() {
             { href: "/blog/back-rotary-vs-front-rotary-power-weeder-india-sugarcane-guide", title: "Back-Rotary vs Front-Rotary Weeder", desc: "KG-186 10 HP diesel vs KG-7500 7 HP petrol comparison" },
             { href: "/blog/gehu-dhan-katne-ki-machine-power-reaper-guide-india", title: "Gehu & Dhan Katne Ki Machine", desc: "KG-CR120 / KG-4G120 4-ft reapers vs 80T brush cutters" },
             { href: "/blog/mini-rice-mill-6n40-6n100-commercial-agro-processing-guide", title: "Mini Rice Mill & Chaff Cutter Guide", desc: "KG-RM40, 6N40-E, 6N80, 6N100 & KG-CC06 FPO pricing" },
+            { href: "/blog/grass-cutter-machine-brush-cutter-price-india-2026-guide", title: "Grass & Brush Cutter Price Guide", desc: "KG-GX35 4-stroke vs KG-BC520 2-stroke & 80T blade fitment" },
+            { href: "/blog/high-pressure-washer-machine-commercial-car-tractor-wash-guide-india", title: "High Pressure Washer Guide", desc: "1550W–2800W induction washers for tractors, dairy & car wash" },
+            { href: "/blog/petrol-chainsaw-lakdi-katne-ki-machine-india-buyers-guide-2026", title: "Petrol Chainsaw Buyers Guide", desc: "54.5cc–72cc lakdi katne ki machine & 18\"–24\" bar sizing" },
+            { href: "/blog/thermal-fogging-machine-mosquito-poultry-agriculture-guide-india", title: "Thermal Fogging Machine Guide", desc: "Pulse-jet KG-FG180 vs cold ULV for mosquito & poultry control" },
+            { href: "/blog/chaff-cutter-kadba-kutti-machine-dairy-farm-price-guide-india", title: "Chaff Cutter & Kadba Kutti Guide", desc: "2HP–3HP chara kutti machines, reversible gearboxes & dairy ROI" },
+            { href: "/blog/power-weeder-subsidy-west-bengal-matir-katha-wbfms-2026", title: "West Bengal Matir Katha Subsidy", desc: "WBFMS / SMAM 2026 power weeder subsidy & GST invoice norms" },
           ].map((g) => (
             <Link key={g.href} href={g.href} className="border border-zinc-800 rounded-xl p-4 bg-zinc-900/30 hover:border-lime-500/60 transition block space-y-1">
               <div className="font-bold text-white text-sm">{g.title} →</div>

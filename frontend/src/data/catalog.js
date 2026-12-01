@@ -945,6 +945,7 @@ export const PRODUCTS = [
     ],
     "price": 143990,
     "comparePrice": 165000,
+    "video": "https://www.youtube.com/watch?v=akN5uO7K8sI",
     "images": [
       "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/x1_186_clean_1200.jpg?v=1795274824"
     ],
@@ -1796,6 +1797,7 @@ export const PRODUCTS = [
     ],
     "price": 350000,
     "comparePrice": null,
+    "video": "https://www.youtube.com/watch?v=kCG3sNrBfBY",
     "images": [
       "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/krishigears-kg-tr15d-commercial-chain-trencher_4040a923-087f-4085-9c46-e2600abc0ff6.jpg?v=1795271962"
     ],
@@ -1844,6 +1846,7 @@ export const PRODUCTS = [
     ],
     "price": 400000,
     "comparePrice": null,
+    "video": "https://www.youtube.com/watch?v=eWg9WIRj5v0",
     "images": [
       "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/krishigears-kg-tt200-tractor-chain-trencher_801ae1ef-f140-4815-b271-3b36374a83de.jpg?v=1795271972"
     ],
@@ -1894,6 +1897,7 @@ export const PRODUCTS = [
     ],
     "price": 48500,
     "comparePrice": null,
+    "video": "https://www.youtube.com/watch?v=d0eWHAKAy3w",
     "images": [
       "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/krishigears-kg-eea700-deep-earthing-auger_bd4e258d-7a81-4fd7-9aa4-42a959d60850.jpg?v=1795271982"
     ],
@@ -1943,6 +1947,7 @@ export const PRODUCTS = [
     ],
     "price": 34900,
     "comparePrice": null,
+    "video": "https://www.youtube.com/watch?v=Hxs-Y4RIcGQ",
     "images": [
       "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/krishigears-kg-fd16-commercial-tray-dehydrator_34943ccf-a967-4ec8-9cf3-960be9b3e704.jpg?v=1795271992"
     ],
@@ -2036,6 +2041,7 @@ export const PRODUCTS = [
     ],
     "price": 74900,
     "comparePrice": 89900,
+    "video": "https://www.youtube.com/watch?v=akN5uO7K8sI",
     "images": [
       "/images/catalog/kg-186-backrotary.webp"
     ],
