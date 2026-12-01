@@ -62,7 +62,7 @@ const jsonLd = {
         "url": "https://krishigears.com",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://krishigears.com/images/krishigears-logo.webp"
+          "url": "https://krishigears.com/logo512.png"
         }
       }
     },

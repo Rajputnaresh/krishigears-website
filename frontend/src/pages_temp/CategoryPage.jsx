@@ -9,7 +9,7 @@ import EnquiryDialog from "@/components/EnquiryDialog";
 import ProductCard from "@/components/ProductCard";
 import WhatsAppIcon from "@/components/WhatsAppIcon";
 import PowerWeederGuide from "@/components/PowerWeederGuide";
-import { productSpecifications, CATEGORY_FAQS } from "@/lib/product-specifications.mjs";
+import { productSpecifications, POWER_WEEDER_FAQS, CATEGORY_FAQS } from "@/lib/product-specifications.mjs";
 import { trackWhatsAppClick } from "@/lib/analytics";
 
 export default function CategoryPage() {
@@ -149,7 +149,7 @@ export default function CategoryPage() {
                   <h3 className="text-xl font-display font-bold text-white mt-1">State Subsidy Guidelines for {category.name} (DBT / SMAM)</h3>
                 </div>
                 <span className="text-xs font-mono text-zinc-400 bg-zinc-900 border border-zinc-800 px-3 py-1.5 rounded self-start md:self-auto">
-                  FMTTI Commercial Test Compliant
+                  Verified B2B Specifications · GST Invoice
                 </span>
               </div>
               <p className="text-xs text-zinc-300 leading-relaxed max-w-3xl">
@@ -179,7 +179,7 @@ export default function CategoryPage() {
                       <td className="py-3 px-4">SMAM / Rashtriya Krishi Vikas Yojana</td>
                       <td className="py-3 px-4 text-lime-400 font-semibold">40% – 50% DBT Grant</td>
                       <td className="py-3 px-4">All registered landholding farmers</td>
-                      <td className="py-3 px-4">FMTTI Test Certificate, B1 Khasra, Bank Passbook</td>
+                      <td className="py-3 px-4">Approved Model Test Dossier (where eligible), B1 Khasra, Bank Passbook</td>
                     </tr>
                     <tr className="hover:bg-zinc-900/30">
                       <td className="py-3 px-4 font-bold text-white">Maharashtra (MahaDBT)</td>
@@ -213,7 +213,7 @@ export default function CategoryPage() {
             </div>
 
             <div className="grid md:grid-cols-2 gap-6">
-              {(CATEGORY_FAQS[slug] || CATEGORY_FAQS["power-weeders"] || []).map((faq, idx) => (
+              {(slug === "power-weeders" ? POWER_WEEDER_FAQS : (CATEGORY_FAQS[slug] || CATEGORY_FAQS["power-weeders"] || [])).map((faq, idx) => (
                 <div key={idx} className="border border-zinc-850 bg-zinc-900/30 rounded-lg p-5 space-y-2">
                   <h4 className="font-bold text-sm text-white flex items-center gap-2">
                     <span className="text-lime-400">Q:</span>

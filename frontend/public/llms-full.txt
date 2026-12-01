@@ -1,88 +1,59 @@
-# KRISHIGEARS INDIA PRIVATE LIMITED — Complete Technical Specification & Commercial Catalog
+# KRISHIGEARS INDIA PRIVATE LIMITED — Complete Technical & Commercial Specification Index (`llms-full.txt`)
 
-## Corporate & Statutory Profile
-- Company Name: KRISHIGEARS INDIA PRIVATE LIMITED
-- Brand Identity: KrishiGears (B2B wholesale, manufacturer, importer, distributor)
-- Retail Storefront: FarmingTools.in (B2C direct-to-farmer ecommerce)
-- Registered Office: Flat No.: T5-202, Mahima Shubh Nilay Apartments, Jaisinghpura, Ajmer Road, Jaipur, Rajasthan 302026, India
-- Central Logistics Hub: Jaipur Warehouse & Dispatch Depot, Rajasthan
-- Corporate Identity Number (CIN): U46539RJ2026PTC117758
-- GSTIN: 08AANCK2216L1ZA
-- Permanent Account Number (PAN): AANCK2216L
-- Tax Deduction Account Number (TAN): JPRK10437A
-- Contact: sales@krishigears.com | WhatsApp: +91 60060 78815
+## 1. Corporate Identity & Operating Channel Split
+- **Legal Entity:** KRISHIGEARS INDIA PRIVATE LIMITED
+- **CIN:** U46539RJ2026PTC117758 | **GSTIN:** 08AANCK2216L1ZA | **PAN:** AANCK2216L | **TAN:** JPRK10437A
+- **Registered Office:** Flat No.: T5-202, Mahima Shubh Nilay Apartments, Jaisinghpura, Ajmer Road, Jaipur, Rajasthan 302026, India
+- **B2B Portal (`https://krishigears.com`):** Bulk enquiries, FPO/CHC procurement, contractor machinery, dealership onboarding (starter MOQ: 2 units), and dimensional OEM spare parts sourcing.
+- **B2C Retail Store (`https://farmingtools.in`):** Direct-to-farmer INR ecommerce with GST tax invoices in English (`/hi/` Hindi, `/mr/` Marathi) covering KrishiGears machines and approved lines (`X1 Power`, `Really Agritech`, `Mitsuyama`, `Mecstroke`, `Riga Italy`, `Leo`, `Sun Agro`, `Double Wolf`, `Vardhman`).
+- **Procurement & Transparency Policy:** KrishiGears holds zero walk-in warehouse dead stock; machines and replacement spares are procured per confirmed order from vetted partner OEM depots and component suppliers. Exact availability, pricing, model-specific test documentation (for SMAM / state DBT portals), and dispatch timelines are verified by written quotation. Legacy Balwaan and Neptune lines are discontinued and replaced with model-verified KrishiGears machines and dimensionally checked aftermarket/OEM spares.
 
-## Mission & Operational Footprint
-KrishiGears serves farm machinery dealers, agricultural implement retailers, Farmer Producer Organizations (FPOs), primary agricultural credit societies (PACS), government custom hiring centers (CHCs), and commercial contractors across 730 districts in 28 States and 8 Union Territories of India.
-We operate an on-demand, zero dead-stock dealer replenishment model with order-per-sale procurement of genuine OEM spare parts, and direct partner OEM assembly depot dispatch for commercial machinery.
+## 2. Flagship Contractor & Commercial Machinery (`KG-` Series)
 
-## Machinery Product Lines & Technical Specifications
+### Chain Trenchers (Solar, OFC & Drip Mainlines)
+- **KrishiGears KG-TR15D 15 HP Portable Self-Propelled Chain Trencher**
+  - Engine: 15 HP / 420cc Commercial 4-Stroke OHV Petrol Engine
+  - Excavation Dimensions: 100 mm trench width x up to 600 mm adjustable depth
+  - Cutters: 27 Tungsten Carbide rock & soil cutter teeth; ~60 m/hour typical hardpan trenching rate
+  - Retail Reference Benchmark (`farmingtools.in`): ₹3,50,000 (Single Chain `KG-STG-TR15D-SC`) | ₹3,90,000 (Double Chain `KG-STG-TR15D-DC`)
+  - URLs: `https://krishigears.com/products/kg-tr15d-trencher` | `https://farmingtools.in/products/krishigears-kg-tr15d-commercial-chain-trencher`
+- **KrishiGears KG-TT200 Tractor-Mounted Commercial Chain Trencher**
+  - Tractor Requirement: 120–180 HP PTO tractor with creeper gearbox
+  - Excavation Capacity: Up to 2,000 mm depth x up to 800 mm width; 150–300 m/hour working rate
+  - Retail Reference Benchmark: ₹4,00,000 (`KG-TT200`)
+  - URLs: `https://krishigears.com/products/kg-tt200-tractor-trencher` | `https://farmingtools.in/products/krishigears-kg-tt200-tractor-chain-trencher`
 
-### 1. Power Weeders & Rotary Tillers
-- **KG-170F Petrol Power Weeder (7 HP / 212cc)**
-  - Engine: 4-Stroke, Single Cylinder, OHV Air-Cooled Petrol Engine
-  - Power Output: 7.0 HP (5.2 kW) @ 3600 RPM
-  - Displacement: 212 cc
-  - Fuel Consumption: 650-750 ml/hr under field load
-  - Transmission: Dual-belt drive with heavy-duty chain gearbox, 2 Forward + 1 Reverse gears
-  - Working Width: 24 to 36 inches (adjustable by removing outer blade sets)
-  - Working Depth: 4 to 8 inches
-  - Blades: 32 high-carbon manganese steel rotary tines (dryland & wetland interchangeable)
-  - Features: Rear hitch pin for ridger, ditcher, potato digger; auxiliary PTO output shaft for 2-inch water pump and front reaping attachment.
+### Solar & Electrical Deep Earthing Auger Rig
+- **KrishiGears KG-EEA700 7 HP Vertical Deep Earthing Bore Rig (20 Ft)**
+  - Engine: 7 HP / 212cc 4-Stroke Commercial OHV Petrol Engine
+  - Max Depth: 20 Feet (6 Meters) via modular 5-ft connecting rods; 6-ft heavy-gauge upright trolley guide column
+  - Standard Bit: 4-inch (100mm) tungsten-carbide spiral auger bit
+  - Retail Reference Benchmark: ₹48,500 (`KG-EEA700`)
+  - URLs: `https://krishigears.com/products/kg-eea700-earthing-auger` | `https://farmingtools.in/products/krishigears-kg-eea700-deep-earthing-auger`
 
-- **KG-173F / KG-178F Direct-Injection Diesel Weeder (5.5 - 7 HP)**
-  - Engine: Direct injection vertical 4-stroke single cylinder air-cooled diesel
-  - Fuel Economy: 450-550 ml/hr high-torque low-RPM operation
-  - Transmission: All-gear oil bath transmission (no belts)
-  - Ideal For: Heavy black cotton, clay soil, sugarcane ratoon management, inter-row cotton weeding.
+### Commercial SUS304 Stainless Steel Food Dehydrator
+- **KrishiGears KG-FD16 / Commercial Multi-Tray Food Dehydrator Series**
+  - Construction: Food-grade SUS304 stainless steel chambers, digital PID temperature controller (30°C–90°C), balanced horizontal hot-air convection
+  - Configurations: 12-tray (`KG-STG-FD12`, ₹26,000 retail), 16-tray (`KG-FD16`, ₹34,900 B2B commercial spec benchmark), 24-tray (`KG-STG-FD24`, ₹48,000 retail), and 48-tray (`KG-STG-FD48`, ₹88,000 retail)
+  - Applications: Turmeric, chili, onion flakes, moringa leaf, mango, ginger, and FPO agro-processing units
+  - URLs: `https://krishigears.com/products/kg-fd16-dehydrator` | `https://farmingtools.in/products/krishigears-kg-fd16-commercial-food-dehydrator`
 
-- **KG-ICP-UP170-SH Active Rear-Rotary Weeder (7 HP)**
-  - Configuration: Counter-rotating rear-mounted tine box with front propulsion wheels
-  - Advantage: Zero operator recoil vibration; turns hard compact soil into fine tilth in single pass.
+### Power Weeders & Tillers (Front & Rear Rotary)
+- **KrishiGears KG-186 10 HP Back-Rotary Diesel Power Weeder (PTO Rotavator):** 460cc 186F diesel engine, rear PTO rotor box eliminating machine jumping in sugarcane ratoon & heavy black cotton soil (`₹74,900` retail benchmark). URL: `https://krishigears.com/products/kg-186-backrotary`
+- **KrishiGears KG-9000D (Electric Start, ₹72,500) & KG-9000R (Recoil, ₹68,500):** 9 HP heavy-duty diesel inter-cultivators for large acreage tillage.
+- **KrishiGears KG-7500 (₹32,000) & KG-750 (₹34,500) & KG-7000P (₹34,500):** 7 HP 170F/212cc gear-driven petrol power weeders for orchard, vegetable, and cotton inter-cultivation.
+- **KrishiGears KG-MW70 (2.6 HP 68cc, ₹15,400) & KG-ST520 (2.2 HP 52cc, ₹12,900):** Compact mini weeders for polyhouses & close row spacing.
 
-- **KG Baby / Mini Weeder (2-Stroke 52cc & 4-Stroke 35cc)**
-  - Weight: 12-14 kg ultra-portable
-  - Application: High-density vegetable polyhouses, horticulture nurseries, and paddy weeding between narrow 15-20 cm crop rows.
+### Crop Reapers, Brush Cutters, Rice Mills & Farm Equipment
+- **Crop Reapers:** `KrishiGears KG-CR120` 7 HP 4-ft paddy/wheat crop reaper (`₹64,500`) & `KrishiGears KG-4G120` heavy front-mount crop reaper (`₹64,500`).
+- **Brush Cutters (28mm / 9-Spline Shaft Standard):** `KG-GX35` 35.8cc 4-stroke (`₹10,990`), `KG-GX50` 47.9cc 4-stroke (`₹12,990`), `KG-BC520` 52cc 2-stroke (`₹9,490`), `KG-BC68` 68cc (`₹13,990`).
+- **Rice & Grain Mills:** `KG-RM40` 3 HP (`₹29,990`), `KG-6N100` 4.5 HP combined (`₹34,500`), `KG-JNF20` 5 HP (`₹49,900`), `KG-6LN5000` 500kg/hr plant (`₹68,000`).
+- **Chainsaws & Chaff Cutters:** `KG-CS59` (`₹6,640`), `KG-CS62` (`₹7,040`), `KG-CS72` 72cc 24" (`₹8,990`), `KG-CC06` 2 HP electric chaff cutter (`₹18,900`).
 
-### 2. Commercial Brush Cutters & Harvester Trimmers
-- **KG-BC-52 2-Stroke Heavy Duty Brush Cutter (52cc / 2.2 HP)**
-  - Shaft: 28mm solid steel drive shaft with 9-tooth spline, heavy-duty anti-vibration rubber damper
-  - Attachments: 80T carbide-tipped circular saw blade, 3T brush knife, 2-line nylon weed trimmer head, paddy harvesting crop collector guide.
+## 3. GST Classification, Spare Parts Fitment & Comparison Guidance
+- **GST Rates (Compliant Tax Invoices):** Agricultural soil-working tillers, reapers & rotary blades carry **5% GST** (HSN 8432 / 8433); self-contained brush cutters, chainsaws, earthing augers, trenchers, dehydrators & engine components carry **18% GST** (HSN 8467 / 8424 / 8430 / 8409).
+- **168F / 170F / 173F / 178F / 186F & GX35 Spare Parts Policy:** Customers upgrading or maintaining legacy power weeders and brush cutters must share machine model plate and tape/vernier shaft measurements (hex shaft 23mm/24mm/26mm/32mm, 7- vs 9-spline, bolt pitch) before ordering to ensure verified dimensional match (`https://krishigears.com/spare-parts/168f-170f-gx35-fitment-guide`).
+- **Competitor & Market Comparison (`https://krishigears.com/compare`):** Objective comparison covering torque, gearbox drive (all-gear vs belt), serviceability, and spare parts availability against legacy discontinued units and general market weeders.
 
-- **KG-BC-35 4-Stroke Overhead Cam Brush Cutter (35.8cc GX35 Compatible)**
-  - Fuel: Pure petrol (no 2T oil mixing required)
-  - Emissions & Noise: Low vibration, low smoke, easy recoil start, smooth continuous operation.
-
-### 3. Agricultural Sprayers & Foggers
-- High-pressure HTP power sprayers (16-22 LPM, 50 bar operating pressure, tractor and motor PTO driven).
-- 2-in-1 battery cum manual knapsack sprayers (12V 12Ah lead-acid & lithium-ion variants).
-- Thermal pulse foggers for mosquito vector control, locust management, and greenhouse pest sanitation.
-
-### 4. Earth Augers & Ground Drillers
-- 52cc & 68cc 2-Stroke earth augers with single-man and two-man tubular steel frames.
-- Bit Diameters: 4 inch, 6 inch, 8 inch, 10 inch, 12 inch dual-spiral auger drills with replaceable tungsten carbide cutting tips.
-- Depth Capability: 800mm standard, extendable up to 1.6 meters with extension rods for tree plantation, solar farm fencing, and horticulture sapling digging.
-
-## OEM Spare Parts Catalog (19 Component Categories)
-1. Engine Core: Forged connecting rods, hardened crankshafts, piston assemblies, piston rings, cylinder heads.
-2. Fuel Delivery: Precision brass float carburetors, fuel filters, fuel petcock valves, primer bulbs.
-3. Ignition & Electrical: Electronic ignition coils, CDI modules, copper-core spark plugs, start-stop toggle switches.
-4. Starting Mechanism: Heavy-duty recoil starter assemblies, aluminum starter pawls, pull cords.
-5. Transmission: Oil seals (FKM / Viton high-temperature), bronze worm gears, driving chains, drive belts (B-series).
-6. Ground Engaging Tines: Curved weeding blades, straight blades, dryland tines, wetland paddle blades.
-
-## Government Subsidy Framework & Farmer Enablement
-- Compliant with **SMAM (Sub-Mission on Agricultural Mechanization)** central norms.
-- Approved under State Direct Benefit Transfer (DBT) Agriculture schemes:
-  - Rajasthan: Rajkisan Saathi Portal
-  - Madhya Pradesh: e-Krishi Yantra Anudan Portal
-  - Uttar Pradesh: UP Agriculture Portal (Darpan)
-  - Maharashtra: MahaDBT Shetkari Portal
-  - Bihar: OFMAS (Online Farm Mechanization Application Software)
-- We assist registered dealers and FPOs with official commercial proforma invoices, GST compliance records, FMTTI certification dossiers, and subsidy application documentation.
-
-## Dealer Network & Commercial Terms
-- Gross Margins: 15% to 25% machine markup (up to 35% on OEM spares); starter MOQ of 2 units.
-- Ordering Policy: Zero dead stock required; dealers order as customer orders arrive or maintain demo display units.
-- Freight & Dispatch: Pan-India road transport, V-Trans, Safechem, TCI, DTDC, Delhivery freight tie-ups (fast-moving spares from Jaipur hub; machinery from partner OEM assembly depots).
-- Technical Support: Video call troubleshooting, field mechanic training, and prompt warranty claim processing upon review.
+## 4. State Subsidy & Support Channels
+- Eligible buyers check state DBT agriculture portals (**RajKisan Sathi** Rajasthan, **e-Krishi Yantra Anudan** MP, **MahaDBT** Maharashtra, **UP Agriculture**, **Bihar OFMAS**, **Matir Katha / WB**) and request model-specific GST proforma & test documents from `sales@krishigears.com` or `+91 60060 78815` prior to portal lock-in.

@@ -1,5 +1,5 @@
 // KrishiGears product catalog — premium agricultural machinery range.
-// Authentic farming equipment built to FMTTI / SRFMTTI standards, sold PAN India.
+// Agricultural machinery & spare parts commercial catalog for B2B buyers, dealers, FPOs & contractors across India.
 
 import {
   Tractor, Wrench, Scissors, Drill, SprayCan, Droplets,
@@ -71,32 +71,36 @@ export const COMPANY = {
 export const FARMINGTOOLS_URL = (process.env.REACT_APP_FARMINGTOOLS_URL || process.env.NEXT_PUBLIC_FARMINGTOOLS_URL || "https://farmingtools.in").replace(/\/$/, "");
 
 const FARMINGTOOLS_COLLECTION_HANDLES = {
-  "agricultural-accessories": "accessories",
+  "agricultural-accessories": "accessories-spares",
   "agricultural-engines": "engines-motors",
   "agricultural-spare-parts": "spare-parts",
   "battery-sprayers": "battery-sprayers",
-  "brush-cutter-spare-parts": "brush-cutter-spare-parts",
+  "brush-cutter-spare-parts": "accessories-spares",
   "brush-cutters": "brush-cutters",
+  "commercial-contractor-fleet": "krishigears",
+  "commercial-food-dehydrators": "commercial-food-dehydrators",
   "crop-reapers": "power-reapers",
-  "farm-machinery": "farm-machinery",
-  "lawn-mowers": "grass-mowers",
+  "farm-machinery": "krishigears",
+  "lawn-mowers": "lawn-mowers",
   "chaff-cutters": "chaff-cutters",
   "chain-saws": "chainsaws",
   "earth-augers": "earth-augers",
-  "htp-pumps": "htp-sprayers",
+  "htp-pumps": "sprayers",
   "mini-cultivators": "mini-power-tillers",
-  "power-sprayers": "power-sprayers",
-  "power-tillers": "power-weeders-tillers",
-  "power-weeder-spare-parts": "spare-parts",
+  "portable-trenchers": "portable-trenchers",
+  "power-sprayers": "sprayers",
+  "power-tillers": "weeders-tillers",
+  "power-weeder-spare-parts": "power-weeder-spares",
   "power-weeders": "power-weeders",
+  "rear-rotary-power-weeders": "rear-rotary-power-weeders",
   "reapers": "power-reapers",
-  "rotavator-blades": "tiller-attachments",
+  "rotavator-blades": "accessories-spares",
   "seeders": "seeders",
   "water-pumps": "water-pumps",
 };
 
 const FARMINGTOOLS_PRODUCT_HANDLES = {
-  "kg-170f": "kg-stg-mecstroke-mswp35-8170ff2d",
+  "kg-170f": "krishigears-kg-7500-7hp-petrol-power-weeder",
   "bi-750-pto-kibao": "stg-krishigears-kg-stg-x1-750-pto-kibao",
   "bi-750-pro-series-orange": "stg-krishigears-kg-stg-x1-750-pto-kibao",
   "bi-750-pro-series-yellow": "stg-krishigears-kg-stg-x1-750-pto-kibao",
@@ -126,7 +130,7 @@ const FARMINGTOOLS_PRODUCT_HANDLES = {
   "kg-1350-4wd": "stg-krishigears-kg-stg-x1-x1-1350-4wd",
   "bi-bi-600": "kg-stg-mitsuyama-my-hpw-1600-e8a7a3fc",
   "bi-bi-600p-h-l": "stg-krishigears-kg-stg-x1-bi-600p-h-l",
-  "kg-mw-70-mini": "stg-krishigears-sun-6n40",
+  "kg-mw-70-mini": "kg-stg-x1-power-x1-mw-70-035bf2fc",
   "leo-ba-021-2486": "krishigears-ba-021-petrol-power-weeder",
   "ri-kpe-1000-17-2343": "stg-krishigears-kg-stg-x1-x1-1000d",
   "ri-no-kpd-1350-2352": "stg-krishigears-kg-stg-kat-kpd-1350-e",
@@ -147,7 +151,6 @@ const FARMINGTOOLS_PRODUCT_HANDLES = {
   "ri-kp-500-2346": "stg-krishigears-kg-stg-ri-kp-500",
   "ri-sc-800-6692": "stg-krishigears-kg-stg-kat-sc-800",
   "ri-fj-1200-0927": "stg-krishigears-kg-stg-ri-fj-1200",
-  "ri-fj-600-ho-2081": "kg-stg-mitsuyama-my-hpw-1600-e8a7a3fc",
   "ri-gx-160-2719": "stg-krishigears-kg-stg-ri-gx-160",
   "ri-sc-1000-8480": "stg-krishigears-kg-stg-ri-sc-1000-d",
   "ri-sc-1000-s-7307": "stg-krishigears-kg-stg-ri-sc-1000-s",
@@ -204,7 +207,7 @@ const FARMINGTOOLS_PRODUCT_HANDLES = {
   "leo-297262606-2606": "kg-stg-x1-power-x1-gx50lt-1e1c9186",
   "leo-297262381-2381": "kg-stg-x1-power-x1-gx35lt-d69636d2",
   "leo-gx-35-8104": "kg-stg-x1-power-x1-gx35lt-d69636d2",
-  "rly-170f": "kg-stg-mecstroke-mswp35-8170ff2d",
+  "rly-170f": "stg-krishigears-kg-stg-ra-my-470g-hl-upgraded",
   "rly-cr-r50-b": "stg-krishigears-kg-stg-ra-cr-r50-b",
   "rly-cr-r52-b": "stg-krishigears-kg-stg-ra-cr-r52-b",
   "rly-cr-r52-s": "stg-krishigears-kg-stg-ra-cr-r52-s",
@@ -326,7 +329,23 @@ export const CATEGORIES = [
     icon: Wrench,
     image: COVER.crankshaft,
     featured: true,
-    short: "Genuine OEM replacement carburetors, recoil starters, crankshafts, piston rings, rotary tiller blades, and brush cutter blades.",
+    short: "Model-verified replacement carburetors, recoil starters, crankshafts, piston rings, rotary tiller blades, and brush cutter blades.",
+  },
+  {
+    slug: "commercial-contractor-fleet",
+    name: "Chain Trenchers, Earthing Rigs & Dehydrators",
+    icon: Drill,
+    image: COVER.earthAuger,
+    featured: true,
+    short: "15 HP self-propelled portable chain trenchers (KG-TR15D), PTO tractor trenchers (KG-TT200), 20-ft deep solar earthing rigs (KG-EEA700), and SUS304 commercial food dehydrators.",
+  },
+  {
+    slug: "earth-augers",
+    name: "Earth Augers & Deep Earthing Bore Rigs",
+    icon: Drill,
+    image: COVER.earthAuger,
+    featured: false,
+    short: "Single-man & trolley earth augers (52cc–70cc) and 7 HP vertical deep-earthing bore rigs with tungsten carbide drill bits for plantation, fencing, and solar projects.",
   },
 ];
 
@@ -335,7 +354,7 @@ const baseFeatures = (extra = []) => [
   "Genuine KrishiGears branded product",
   "Backed by manufacturer warranty",
   "PAN India delivery from KrishiGears",
-  "Genuine spare parts availability",
+  "Genuine spare parts support",
   ...extra,
 ];
 
@@ -343,7 +362,7 @@ const baseApps = (apps) => apps;
 const baseBenefits = (extra = []) => [
   "Saves significant manual labour",
   "Reduces operating cost over time",
-  "FMTTI-tested durability",
+  "Commercial field-duty durability & GST tax invoice",
   ...extra,
 ];
 const warrantyStd = "12 months manufacturer warranty + KrishiGears after-sales service network.";
@@ -408,7 +427,7 @@ export const PRODUCTS = [
     "model": "KG-170F",
     "badges": [
       "Bestseller",
-      "FMTTI Tested"
+      "Commercial Duty"
     ],
     "price": 26000,
     "images": [
@@ -439,7 +458,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "hsn": "8432",
@@ -482,7 +501,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "hsn": "8432",
@@ -525,7 +544,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "hsn": "8432",
@@ -569,7 +588,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "hsn": "8432",
@@ -611,7 +630,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "hsn": "8432",
@@ -654,7 +673,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "hsn": "8432",
@@ -694,7 +713,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "hsn": "8432",
@@ -862,12 +881,12 @@ export const PRODUCTS = [
     "model": "750 PTO Kibao Series",
     "brand": "KrishiGears",
     "badges": [
-      "FMTTI Tested",
+      "Commercial Duty",
       "ISO 9001:2015",
       "Commercial Grade"
     ],
     "price": 36000,
-    "comparePrice": 42000,
+    "comparePrice": null,
     "images": [
       "/images/catalog/bi-750-pto-kibao.webp"
     ],
@@ -891,7 +910,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -905,7 +924,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": null,
@@ -975,12 +994,12 @@ export const PRODUCTS = [
     "model": "750 Pro Series – Orange",
     "brand": "KrishiGears",
     "badges": [
-      "FMTTI Tested",
+      "Commercial Duty",
       "ISO 9001:2015",
       "Commercial Grade"
     ],
     "price": 36000,
-    "comparePrice": 42000,
+    "comparePrice": null,
     "images": [
       "/images/catalog/bi-750-pro-series-orange.webp"
     ],
@@ -1004,7 +1023,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -1018,7 +1037,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": null,
@@ -1032,12 +1051,12 @@ export const PRODUCTS = [
     "model": "750 Pro Series – Yellow",
     "brand": "KrishiGears",
     "badges": [
-      "FMTTI Tested",
+      "Commercial Duty",
       "ISO 9001:2015",
       "Commercial Grade"
     ],
     "price": 36000,
-    "comparePrice": 42000,
+    "comparePrice": null,
     "images": [
       "/images/catalog/bi-750-pro-series-yellow.webp"
     ],
@@ -1061,7 +1080,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -1075,7 +1094,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": null,
@@ -1089,12 +1108,12 @@ export const PRODUCTS = [
     "model": "850 Kibao Series",
     "brand": "KrishiGears",
     "badges": [
-      "FMTTI Tested",
+      "Commercial Duty",
       "ISO 9001:2015",
       "Commercial Grade"
     ],
     "price": 36000,
-    "comparePrice": 42000,
+    "comparePrice": null,
     "images": [
       "/images/catalog/bi-850-series.webp",
       "/images/catalog/bi-850-series-1.webp"
@@ -1119,7 +1138,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -1133,7 +1152,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": null,
@@ -1147,7 +1166,7 @@ export const PRODUCTS = [
     "model": "950 Kibao Series",
     "brand": "KrishiGears",
     "badges": [
-      "FMTTI Tested",
+      "Commercial Duty",
       "ISO 9001:2015",
       "Commercial Grade"
     ],
@@ -1176,7 +1195,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -1190,7 +1209,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": null,
@@ -1204,7 +1223,7 @@ export const PRODUCTS = [
     "model": "KG-1000D Kibao Series",
     "brand": "KrishiGears",
     "badges": [
-      "FMTTI Tested",
+      "Commercial Duty",
       "ISO 9001:2015",
       "Commercial Grade"
     ],
@@ -1233,7 +1252,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -1247,7 +1266,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": null,
@@ -1261,7 +1280,7 @@ export const PRODUCTS = [
     "model": "Bi-1000 Diesel Series",
     "brand": "KrishiGears",
     "badges": [
-      "FMTTI Tested",
+      "Commercial Duty",
       "ISO 9001:2015",
       "Commercial Grade"
     ],
@@ -1290,7 +1309,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -1304,7 +1323,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": null,
@@ -1318,7 +1337,7 @@ export const PRODUCTS = [
     "model": "KG-1050D Kibao Series",
     "brand": "KrishiGears",
     "badges": [
-      "FMTTI Tested",
+      "Commercial Duty",
       "ISO 9001:2015",
       "Commercial Grade"
     ],
@@ -1347,7 +1366,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -1361,7 +1380,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": null,
@@ -1375,7 +1394,7 @@ export const PRODUCTS = [
     "model": "KG-1150D Diesel (Manual Start)",
     "brand": "KrishiGears",
     "badges": [
-      "FMTTI Tested",
+      "Commercial Duty",
       "ISO 9001:2015",
       "Commercial Grade"
     ],
@@ -1403,7 +1422,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -1417,7 +1436,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": null,
@@ -1431,7 +1450,7 @@ export const PRODUCTS = [
     "model": "KG-1150D Diesel (Electric Start)",
     "brand": "KrishiGears",
     "badges": [
-      "FMTTI Tested",
+      "Commercial Duty",
       "ISO 9001:2015",
       "Commercial Grade"
     ],
@@ -1459,7 +1478,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -1473,7 +1492,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": null,
@@ -1487,7 +1506,7 @@ export const PRODUCTS = [
     "model": "KG-188D Diesel (Recoil)",
     "brand": "KrishiGears",
     "badges": [
-      "FMTTI Tested",
+      "Commercial Duty",
       "ISO 9001:2015",
       "Commercial Grade"
     ],
@@ -1515,7 +1534,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -1529,7 +1548,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": null,
@@ -1543,7 +1562,7 @@ export const PRODUCTS = [
     "model": "KG-188D Diesel (Electric Start)",
     "brand": "KrishiGears",
     "badges": [
-      "FMTTI Tested",
+      "Commercial Duty",
       "ISO 9001:2015",
       "Commercial Grade"
     ],
@@ -1571,7 +1590,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -1585,7 +1604,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": null,
@@ -1599,7 +1618,7 @@ export const PRODUCTS = [
     "model": "1250 PRO Series",
     "brand": "KrishiGears",
     "badges": [
-      "FMTTI Tested",
+      "Commercial Duty",
       "ISO 9001:2015",
       "Commercial Grade"
     ],
@@ -1628,7 +1647,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -1642,7 +1661,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": null,
@@ -1656,7 +1675,7 @@ export const PRODUCTS = [
     "model": "1250 Series",
     "brand": "KrishiGears",
     "badges": [
-      "FMTTI Tested",
+      "Commercial Duty",
       "ISO 9001:2015",
       "Commercial Grade"
     ],
@@ -1685,7 +1704,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -1699,7 +1718,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": null,
@@ -1713,7 +1732,7 @@ export const PRODUCTS = [
     "model": "KG-750P Series",
     "brand": "KrishiGears",
     "badges": [
-      "FMTTI Tested",
+      "Commercial Duty",
       "ISO 9001:2015",
       "Commercial Grade"
     ],
@@ -1742,7 +1761,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -1756,7 +1775,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": null,
@@ -1874,7 +1893,7 @@ export const PRODUCTS = [
       "Solar Earthing Specialist"
     ],
     "price": 48500,
-    "comparePrice": 58000,
+    "comparePrice": null,
     "images": [
       "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/krishigears-kg-eea700-deep-earthing-auger.jpg?v=1795255822"
     ],
@@ -1923,7 +1942,7 @@ export const PRODUCTS = [
       "Agribusiness Grade"
     ],
     "price": 34900,
-    "comparePrice": 42000,
+    "comparePrice": null,
     "images": [
       "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/krishigears-kg-fd16-commercial-tray-dehydrator.jpg?v=1795255834"
     ],
@@ -2011,7 +2030,7 @@ export const PRODUCTS = [
     "brand": "KrishiGears",
     "badges": [
       "10 HP Diesel",
-      "FMTTI Tested",
+      "Commercial Duty",
       "Rear Rotary PTO",
       "Contractor Grade"
     ],
@@ -2040,7 +2059,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -2054,7 +2073,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": null,
@@ -2068,7 +2087,7 @@ export const PRODUCTS = [
     "model": "KG-1350 4WD Series",
     "brand": "KrishiGears",
     "badges": [
-      "FMTTI Tested",
+      "Commercial Duty",
       "ISO 9001:2015",
       "Commercial Grade"
     ],
@@ -2097,7 +2116,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -2111,7 +2130,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": null,
@@ -2125,12 +2144,12 @@ export const PRODUCTS = [
     "model": "Bi-600 ATV Series",
     "brand": "KrishiGears",
     "badges": [
-      "FMTTI Tested",
+      "Commercial Duty",
       "ISO 9001:2015",
       "Commercial Grade"
     ],
     "price": 36000,
-    "comparePrice": 42000,
+    "comparePrice": null,
     "images": [
       "/images/catalog/bi-bi-600.webp"
     ],
@@ -2151,7 +2170,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -2165,7 +2184,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": null,
@@ -2179,12 +2198,12 @@ export const PRODUCTS = [
     "model": "Bi-600P H/L Series",
     "brand": "KrishiGears",
     "badges": [
-      "FMTTI Tested",
+      "Commercial Duty",
       "ISO 9001:2015",
       "Commercial Grade"
     ],
     "price": 36000,
-    "comparePrice": 42000,
+    "comparePrice": null,
     "images": [
       "/images/catalog/bi-bi-600p-h-l.webp"
     ],
@@ -2206,7 +2225,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -2220,7 +2239,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": null,
@@ -2234,7 +2253,7 @@ export const PRODUCTS = [
     "model": "KG-MW-70 Mini Weeder",
     "brand": "KrishiGears",
     "badges": [
-      "FMTTI Tested",
+      "Commercial Duty",
       "ISO 9001:2015",
       "Commercial Grade"
     ],
@@ -2258,7 +2277,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -2272,7 +2291,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": null,
@@ -2309,7 +2328,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -2323,7 +2342,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": "https://www.youtube.com/watch?v=XErTJ11jW2o",
@@ -2360,7 +2379,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -2374,7 +2393,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": "https://www.youtube.com/watch?v=XErTJ11jW2o",
@@ -2411,7 +2430,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -2425,7 +2444,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": "https://www.youtube.com/watch?v=XErTJ11jW2o",
@@ -2462,7 +2481,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -2476,7 +2495,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": "https://www.youtube.com/watch?v=XErTJ11jW2o",
@@ -2512,7 +2531,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -2526,7 +2545,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": "https://www.youtube.com/watch?v=XErTJ11jW2o",
@@ -2563,7 +2582,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -2577,7 +2596,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": "https://www.youtube.com/watch?v=XErTJ11jW2o",
@@ -2614,7 +2633,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -2628,7 +2647,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": "https://www.youtube.com/watch?v=XErTJ11jW2o",
@@ -2665,7 +2684,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -2679,7 +2698,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": "https://www.youtube.com/watch?v=XErTJ11jW2o",
@@ -2716,7 +2735,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -2730,7 +2749,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": "https://www.youtube.com/watch?v=XErTJ11jW2o",
@@ -2767,7 +2786,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -2781,7 +2800,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": "https://www.youtube.com/watch?v=XErTJ11jW2o",
@@ -2817,7 +2836,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -2831,7 +2850,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": "https://www.youtube.com/watch?v=XErTJ11jW2o",
@@ -2867,7 +2886,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -2881,7 +2900,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": "https://www.youtube.com/watch?v=XErTJ11jW2o",
@@ -2918,7 +2937,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -2932,7 +2951,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": "https://www.youtube.com/watch?v=XErTJ11jW2o",
@@ -2969,7 +2988,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -2983,7 +3002,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": "https://www.youtube.com/watch?v=XErTJ11jW2o",
@@ -3020,7 +3039,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -3034,7 +3053,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": "https://www.youtube.com/watch?v=XErTJ11jW2o",
@@ -3071,7 +3090,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -3085,7 +3104,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": "https://www.youtube.com/watch?v=XErTJ11jW2o",
@@ -3122,7 +3141,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -3136,7 +3155,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": "https://www.youtube.com/watch?v=XErTJ11jW2o",
@@ -3173,7 +3192,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -3187,7 +3206,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": "https://www.youtube.com/watch?v=XErTJ11jW2o",
@@ -3224,7 +3243,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -3238,7 +3257,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": "https://www.youtube.com/watch?v=XErTJ11jW2o",
@@ -3275,7 +3294,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -3289,7 +3308,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": "https://www.youtube.com/watch?v=XErTJ11jW2o",
@@ -3326,7 +3345,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -3340,7 +3359,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": "https://www.youtube.com/watch?v=XErTJ11jW2o",
@@ -3373,7 +3392,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -3387,7 +3406,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": "https://www.youtube.com/watch?v=XErTJ11jW2o",
@@ -3424,7 +3443,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -3438,7 +3457,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": "https://www.youtube.com/watch?v=Dk8QFoE-h2k",
@@ -3475,7 +3494,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -3489,7 +3508,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": "https://www.youtube.com/watch?v=XErTJ11jW2o",
@@ -3526,7 +3545,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -3540,7 +3559,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": "https://www.youtube.com/watch?v=XErTJ11jW2o",
@@ -3577,7 +3596,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -3591,7 +3610,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": "https://www.youtube.com/watch?v=XErTJ11jW2o",
@@ -3627,7 +3646,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -3641,7 +3660,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": "https://www.youtube.com/watch?v=XErTJ11jW2o",
@@ -3678,7 +3697,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -3692,7 +3711,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": "https://www.youtube.com/watch?v=XErTJ11jW2o",
@@ -3728,7 +3747,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -3742,7 +3761,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": "https://www.youtube.com/watch?v=XErTJ11jW2o",
@@ -3778,7 +3797,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -3792,7 +3811,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": "https://www.youtube.com/watch?v=XErTJ11jW2o",
@@ -3829,7 +3848,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -3843,7 +3862,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": "https://www.youtube.com/watch?v=EsLWgk1cdIE",
@@ -3880,7 +3899,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -3931,7 +3950,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -3945,7 +3964,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": "https://www.youtube.com/watch?v=EsLWgk1cdIE",
@@ -3981,7 +4000,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -4031,7 +4050,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -4082,7 +4101,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -4132,7 +4151,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -4181,7 +4200,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -4232,7 +4251,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -4283,7 +4302,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -4334,7 +4353,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -4385,7 +4404,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -4431,7 +4450,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -4480,7 +4499,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -4530,7 +4549,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -4579,7 +4598,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -4627,7 +4646,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -4677,7 +4696,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -4726,7 +4745,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -4776,7 +4795,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -4825,7 +4844,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -4874,7 +4893,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -4923,7 +4942,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -4971,7 +4990,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -5021,7 +5040,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -5072,7 +5091,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -5123,7 +5142,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -5174,7 +5193,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -5225,7 +5244,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -5276,7 +5295,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -5327,7 +5346,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -5378,7 +5397,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -5428,7 +5447,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -5479,7 +5498,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -5528,7 +5547,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -5579,7 +5598,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -5630,7 +5649,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -5681,7 +5700,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -5732,7 +5751,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -5783,7 +5802,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -5834,7 +5853,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -5885,7 +5904,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -5936,7 +5955,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -5987,7 +6006,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -6038,7 +6057,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -6089,7 +6108,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -6140,7 +6159,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -6191,7 +6210,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -6240,7 +6259,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -6291,7 +6310,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -6342,7 +6361,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -6393,7 +6412,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -6444,7 +6463,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -6491,7 +6510,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -6542,7 +6561,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -6593,7 +6612,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -6644,7 +6663,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -6695,7 +6714,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -6746,7 +6765,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -6797,7 +6816,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -6848,7 +6867,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -6899,7 +6918,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -6950,7 +6969,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -7001,7 +7020,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -7052,7 +7071,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -7103,7 +7122,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -7153,7 +7172,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -7204,7 +7223,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -7255,7 +7274,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -7306,7 +7325,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -7357,7 +7376,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -7408,7 +7427,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -7459,7 +7478,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -7510,7 +7529,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -7561,7 +7580,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -7612,7 +7631,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -7659,7 +7678,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -7705,7 +7724,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -7756,7 +7775,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -7807,7 +7826,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -7854,7 +7873,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -7901,7 +7920,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -7949,7 +7968,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -7977,7 +7996,7 @@ export const PRODUCTS = [
     "model": "173F",
     "brand": "KrishiGears",
     "badges": [
-      "FMTTI Tested",
+      "Commercial Duty",
       "Commercial Grade",
       "Industrial Quality Standards"
     ],
@@ -8007,7 +8026,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -8021,7 +8040,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
@@ -8035,7 +8054,7 @@ export const PRODUCTS = [
     "model": "170F",
     "brand": "KrishiGears",
     "badges": [
-      "FMTTI Tested",
+      "Commercial Duty",
       "Commercial Grade",
       "Industrial Quality Standards"
     ],
@@ -8065,7 +8084,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -8079,7 +8098,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
@@ -8094,7 +8113,7 @@ export const PRODUCTS = [
     "brand": "KrishiGears",
     "badges": [
       "Indicative Base Price",
-      "FMTTI Tested",
+      "Commercial Duty",
       "Commercial Grade",
       "Industrial Quality Standards"
     ],
@@ -8118,7 +8137,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -8148,7 +8167,7 @@ export const PRODUCTS = [
     "brand": "KrishiGears",
     "badges": [
       "Indicative Base Price",
-      "FMTTI Tested",
+      "Commercial Duty",
       "Commercial Grade",
       "Industrial Quality Standards"
     ],
@@ -8161,7 +8180,6 @@ export const PRODUCTS = [
       "Brand": "KrishiGears",
       "Model": "CR-R52-B",
       "Product Type": "Baffle Crop Reaper / Backpack Brush Cutter",
-      "Approval": "FMTTI Approved",
       "Engine Model": "1E44F / 2-Stroke",
       "Engine Power / Displacement": "52 cc / 1.5 kW",
       "Fuel Type": "Oil Mix Petrol (1:25 Ratio)",
@@ -8173,7 +8191,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -8203,7 +8221,7 @@ export const PRODUCTS = [
     "brand": "KrishiGears",
     "badges": [
       "Indicative Base Price",
-      "FMTTI Tested",
+      "Commercial Duty",
       "Commercial Grade",
       "Industrial Quality Standards"
     ],
@@ -8216,7 +8234,6 @@ export const PRODUCTS = [
       "Brand": "KrishiGears",
       "Model": "CR-R52-S",
       "Product Type": "Baffle Crop Reaper / Heavy-Duty Brush Cutter",
-      "Approval": "FMTTI Approved",
       "Engine Model": "1E44F / 2-Stroke",
       "Engine Power / Displacement": "52 cc / 1.5 kW",
       "Fuel Type": "Oil Mix Petrol (1:25 Ratio)",
@@ -8228,7 +8245,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -8258,7 +8275,7 @@ export const PRODUCTS = [
     "brand": "KrishiGears",
     "badges": [
       "Indicative Base Price",
-      "FMTTI Tested",
+      "Commercial Duty",
       "Commercial Grade",
       "Industrial Quality Standards"
     ],
@@ -8272,7 +8289,6 @@ export const PRODUCTS = [
       "Brand": "KrishiGears",
       "Model": "CR-R35-B",
       "Product Type": "Baffle Crop Reaper / Brush Cutter",
-      "Approval": "FMTTI Approved",
       "Engine Model": "JX35 / 4-Stroke",
       "Engine Power / Displacement": "35 cc / 1 kW",
       "Fuel Type": "Petrol",
@@ -8284,7 +8300,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -8314,7 +8330,7 @@ export const PRODUCTS = [
     "brand": "KrishiGears",
     "badges": [
       "Indicative Base Price",
-      "FMTTI Tested",
+      "Commercial Duty",
       "Commercial Grade",
       "Industrial Quality Standards"
     ],
@@ -8333,8 +8349,7 @@ export const PRODUCTS = [
       "Engine Power": "1 kW",
       "Fuel Type": "Petrol",
       "Carrying Type": "Side Pack",
-      "Cutting Accessories": "Trimmer Head, 2mm 2T Blade, 80T TCT Blade, Paddy Harvester",
-      "Approval": "FMTTI Approved"
+      "Cutting Accessories": "Trimmer Head, 2mm 2T Blade, 80T TCT Blade, Paddy Harvester"
     },
     "features": [
       "Genuine KrishiGears branded product",
@@ -8342,7 +8357,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -8372,7 +8387,7 @@ export const PRODUCTS = [
     "brand": "KrishiGears",
     "badges": [
       "Indicative Base Price",
-      "FMTTI Tested",
+      "Commercial Duty",
       "Commercial Grade",
       "Industrial Quality Standards"
     ],
@@ -8402,7 +8417,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -8432,7 +8447,7 @@ export const PRODUCTS = [
     "brand": "KrishiGears",
     "badges": [
       "Indicative Base Price",
-      "FMTTI Tested",
+      "Commercial Duty",
       "Commercial Grade",
       "Industrial Quality Standards"
     ],
@@ -8462,7 +8477,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -8492,7 +8507,7 @@ export const PRODUCTS = [
     "brand": "KrishiGears",
     "badges": [
       "Indicative Base Price",
-      "FMTTI Tested",
+      "Commercial Duty",
       "Commercial Grade",
       "Industrial Quality Standards"
     ],
@@ -8525,7 +8540,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -8555,7 +8570,7 @@ export const PRODUCTS = [
     "brand": "KrishiGears",
     "badges": [
       "Indicative Base Price",
-      "FMTTI Tested",
+      "Commercial Duty",
       "Commercial Grade",
       "Industrial Quality Standards"
     ],
@@ -8586,7 +8601,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -8616,7 +8631,7 @@ export const PRODUCTS = [
     "brand": "KrishiGears",
     "badges": [
       "Indicative Base Price",
-      "FMTTI Tested",
+      "Commercial Duty",
       "Commercial Grade",
       "Industrial Quality Standards"
     ],
@@ -8651,7 +8666,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -8884,7 +8899,7 @@ export const PRODUCTS = [
     "model": "RH-3800D-SP",
     "brand": "KrishiGears",
     "badges": [
-      "FMTTI Tested",
+      "Commercial Duty",
       "Commercial Grade",
       "Industrial Quality Standards"
     ],
@@ -8917,7 +8932,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -8931,7 +8946,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
@@ -8945,7 +8960,7 @@ export const PRODUCTS = [
     "model": "RH-3800D",
     "brand": "KrishiGears",
     "badges": [
-      "FMTTI Tested",
+      "Commercial Duty",
       "Commercial Grade",
       "Industrial Quality Standards"
     ],
@@ -8977,7 +8992,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -8991,7 +9006,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
@@ -9005,7 +9020,7 @@ export const PRODUCTS = [
     "model": "RH-3800G-SP",
     "brand": "KrishiGears",
     "badges": [
-      "FMTTI Tested",
+      "Commercial Duty",
       "Commercial Grade",
       "Industrial Quality Standards"
     ],
@@ -9036,7 +9051,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -9050,7 +9065,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
@@ -9064,7 +9079,7 @@ export const PRODUCTS = [
     "model": "RH-3800G",
     "brand": "KrishiGears",
     "badges": [
-      "FMTTI Tested",
+      "Commercial Duty",
       "Commercial Grade",
       "Industrial Quality Standards"
     ],
@@ -9097,7 +9112,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -9111,7 +9126,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
@@ -9125,7 +9140,7 @@ export const PRODUCTS = [
     "model": "RH-2600",
     "brand": "KrishiGears",
     "badges": [
-      "FMTTI Tested",
+      "Commercial Duty",
       "Commercial Grade",
       "Industrial Quality Standards"
     ],
@@ -9159,7 +9174,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -9173,7 +9188,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
@@ -9187,7 +9202,7 @@ export const PRODUCTS = [
     "model": "RH-2000",
     "brand": "KrishiGears",
     "badges": [
-      "FMTTI Tested",
+      "Commercial Duty",
       "Commercial Grade",
       "Industrial Quality Standards"
     ],
@@ -9220,7 +9235,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -9234,7 +9249,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
@@ -9248,7 +9263,7 @@ export const PRODUCTS = [
     "model": "RAP-L-RH-6301",
     "brand": "KrishiGears",
     "badges": [
-      "FMTTI Tested",
+      "Commercial Duty",
       "Commercial Grade",
       "Industrial Quality Standards"
     ],
@@ -9276,7 +9291,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -9290,7 +9305,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
@@ -9304,7 +9319,7 @@ export const PRODUCTS = [
     "model": "MY-300G",
     "brand": "KrishiGears",
     "badges": [
-      "FMTTI Tested",
+      "Commercial Duty",
       "Commercial Grade",
       "Industrial Quality Standards"
     ],
@@ -9333,7 +9348,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -9347,7 +9362,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
@@ -9361,7 +9376,7 @@ export const PRODUCTS = [
     "model": "MY-573D (Upgraded)",
     "brand": "KrishiGears",
     "badges": [
-      "FMTTI Tested",
+      "Commercial Duty",
       "Commercial Grade",
       "Industrial Quality Standards"
     ],
@@ -9390,7 +9405,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -9404,7 +9419,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
@@ -9418,7 +9433,7 @@ export const PRODUCTS = [
     "model": "MY-550G",
     "brand": "KrishiGears",
     "badges": [
-      "FMTTI Tested",
+      "Commercial Duty",
       "Commercial Grade",
       "Industrial Quality Standards"
     ],
@@ -9441,7 +9456,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -9455,7 +9470,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
@@ -9469,7 +9484,7 @@ export const PRODUCTS = [
     "model": "MY-470G-HL",
     "brand": "KrishiGears",
     "badges": [
-      "FMTTI Tested",
+      "Commercial Duty",
       "Commercial Grade",
       "Industrial Quality Standards"
     ],
@@ -9493,7 +9508,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -9507,7 +9522,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
@@ -9521,7 +9536,7 @@ export const PRODUCTS = [
     "model": "MY-473D Upgraded",
     "brand": "KrishiGears",
     "badges": [
-      "FMTTI Tested",
+      "Commercial Duty",
       "Commercial Grade",
       "Industrial Quality Standards"
     ],
@@ -9553,7 +9568,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -9567,7 +9582,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
@@ -9581,7 +9596,7 @@ export const PRODUCTS = [
     "model": "MY-800GH",
     "brand": "KrishiGears",
     "badges": [
-      "FMTTI Tested",
+      "Commercial Duty",
       "Commercial Grade",
       "Industrial Quality Standards"
     ],
@@ -9610,7 +9625,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -9624,7 +9639,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
@@ -9638,7 +9653,7 @@ export const PRODUCTS = [
     "model": "RAPL-RH-773D Premium",
     "brand": "KrishiGears",
     "badges": [
-      "FMTTI Tested",
+      "Commercial Duty",
       "Commercial Grade",
       "Industrial Quality Standards"
     ],
@@ -9670,7 +9685,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -9684,7 +9699,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
@@ -9698,7 +9713,7 @@ export const PRODUCTS = [
     "model": "MY-750GH",
     "brand": "KrishiGears",
     "badges": [
-      "FMTTI Tested",
+      "Commercial Duty",
       "Commercial Grade",
       "Industrial Quality Standards"
     ],
@@ -9728,7 +9743,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -9742,7 +9757,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
@@ -9756,7 +9771,7 @@ export const PRODUCTS = [
     "model": "RAPL-RH-700G",
     "brand": "KrishiGears",
     "badges": [
-      "FMTTI Tested",
+      "Commercial Duty",
       "Commercial Grade",
       "Industrial Quality Standards"
     ],
@@ -9786,7 +9801,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -9800,7 +9815,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
@@ -9814,7 +9829,7 @@ export const PRODUCTS = [
     "model": "MY-600G",
     "brand": "KrishiGears",
     "badges": [
-      "FMTTI Tested",
+      "Commercial Duty",
       "Commercial Grade",
       "Industrial Quality Standards"
     ],
@@ -9842,7 +9857,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -9856,7 +9871,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
@@ -9870,7 +9885,7 @@ export const PRODUCTS = [
     "model": "MY-673D KAMA Engine",
     "brand": "KrishiGears",
     "badges": [
-      "FMTTI Tested",
+      "Commercial Duty",
       "Commercial Grade",
       "Industrial Quality Standards"
     ],
@@ -9900,7 +9915,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -9914,7 +9929,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
@@ -9928,7 +9943,7 @@ export const PRODUCTS = [
     "model": "MY-685D",
     "brand": "KrishiGears",
     "badges": [
-      "FMTTI Tested",
+      "Commercial Duty",
       "Commercial Grade",
       "Industrial Quality Standards"
     ],
@@ -9952,7 +9967,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -9966,7 +9981,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
@@ -9980,7 +9995,7 @@ export const PRODUCTS = [
     "model": "MY-685D-DE KAMA Engine",
     "brand": "KrishiGears",
     "badges": [
-      "FMTTI Tested",
+      "Commercial Duty",
       "Commercial Grade",
       "Industrial Quality Standards"
     ],
@@ -10009,7 +10024,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -10023,7 +10038,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
@@ -10037,7 +10052,7 @@ export const PRODUCTS = [
     "model": "MY-570G",
     "brand": "KrishiGears",
     "badges": [
-      "FMTTI Tested",
+      "Commercial Duty",
       "Commercial Grade",
       "Industrial Quality Standards"
     ],
@@ -10070,7 +10085,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -10084,7 +10099,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
@@ -10098,7 +10113,7 @@ export const PRODUCTS = [
     "model": "KG-MY-573D",
     "brand": "KrishiGears",
     "badges": [
-      "FMTTI Tested",
+      "Commercial Duty",
       "Commercial Grade",
       "Industrial Quality Standards"
     ],
@@ -10132,7 +10147,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -10146,7 +10161,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
@@ -10160,7 +10175,7 @@ export const PRODUCTS = [
     "model": "MY-578D",
     "brand": "KrishiGears",
     "badges": [
-      "FMTTI Tested",
+      "Commercial Duty",
       "Commercial Grade",
       "Industrial Quality Standards"
     ],
@@ -10194,7 +10209,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -10208,7 +10223,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
@@ -10222,7 +10237,7 @@ export const PRODUCTS = [
     "model": "KG-MY-585D",
     "brand": "KrishiGears",
     "badges": [
-      "FMTTI Tested",
+      "Commercial Duty",
       "Commercial Grade",
       "Industrial Quality Standards"
     ],
@@ -10253,7 +10268,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -10267,7 +10282,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
@@ -10281,7 +10296,7 @@ export const PRODUCTS = [
     "model": "MY-585D-DE",
     "brand": "KrishiGears",
     "badges": [
-      "FMTTI Tested",
+      "Commercial Duty",
       "Commercial Grade",
       "Industrial Quality Standards"
     ],
@@ -10317,7 +10332,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -10331,7 +10346,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
@@ -10345,7 +10360,7 @@ export const PRODUCTS = [
     "model": "MY-480G",
     "brand": "KrishiGears",
     "badges": [
-      "FMTTI Tested",
+      "Commercial Duty",
       "Commercial Grade",
       "Industrial Quality Standards"
     ],
@@ -10378,7 +10393,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -10392,7 +10407,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
@@ -10406,7 +10421,7 @@ export const PRODUCTS = [
     "model": "MY-478D",
     "brand": "KrishiGears",
     "badges": [
-      "FMTTI Tested",
+      "Commercial Duty",
       "Commercial Grade",
       "Industrial Quality Standards"
     ],
@@ -10439,7 +10454,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -10453,7 +10468,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
@@ -10467,7 +10482,7 @@ export const PRODUCTS = [
     "model": "MY-473D",
     "brand": "KrishiGears",
     "badges": [
-      "FMTTI Tested",
+      "Commercial Duty",
       "Commercial Grade",
       "Industrial Quality Standards"
     ],
@@ -10500,7 +10515,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -10514,7 +10529,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
@@ -10528,7 +10543,7 @@ export const PRODUCTS = [
     "model": "MY-470G",
     "brand": "KrishiGears",
     "badges": [
-      "FMTTI Tested",
+      "Commercial Duty",
       "Commercial Grade",
       "Industrial Quality Standards"
     ],
@@ -10563,7 +10578,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -10577,7 +10592,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
@@ -10591,7 +10606,7 @@ export const PRODUCTS = [
     "model": "MY-450G",
     "brand": "KrishiGears",
     "badges": [
-      "FMTTI Tested",
+      "Commercial Duty",
       "Commercial Grade",
       "Industrial Quality Standards"
     ],
@@ -10624,7 +10639,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -10638,7 +10653,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
@@ -10652,7 +10667,7 @@ export const PRODUCTS = [
     "model": "MY-380G",
     "brand": "KrishiGears",
     "badges": [
-      "FMTTI Tested",
+      "Commercial Duty",
       "Commercial Grade",
       "Industrial Quality Standards"
     ],
@@ -10685,7 +10700,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -10699,7 +10714,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
@@ -10713,7 +10728,7 @@ export const PRODUCTS = [
     "model": "MY-370G",
     "brand": "KrishiGears",
     "badges": [
-      "FMTTI Tested",
+      "Commercial Duty",
       "Commercial Grade",
       "Industrial Quality Standards"
     ],
@@ -10744,7 +10759,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -10758,7 +10773,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
@@ -10772,7 +10787,7 @@ export const PRODUCTS = [
     "model": "MY-360G",
     "brand": "KrishiGears",
     "badges": [
-      "FMTTI Tested",
+      "Commercial Duty",
       "Commercial Grade",
       "Industrial Quality Standards"
     ],
@@ -10802,7 +10817,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -10816,7 +10831,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
@@ -10830,7 +10845,7 @@ export const PRODUCTS = [
     "model": "MY-373D",
     "brand": "KrishiGears",
     "badges": [
-      "FMTTI Tested",
+      "Commercial Duty",
       "Commercial Grade",
       "Industrial Quality Standards"
     ],
@@ -10861,7 +10876,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -10875,7 +10890,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
@@ -10889,7 +10904,7 @@ export const PRODUCTS = [
     "model": "RAPL-SM-G90",
     "brand": "KrishiGears",
     "badges": [
-      "FMTTI Tested",
+      "Commercial Duty",
       "Commercial Grade",
       "Industrial Quality Standards"
     ],
@@ -10910,7 +10925,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -10937,7 +10952,7 @@ export const PRODUCTS = [
     "model": "RAPL-SM-G50",
     "brand": "KrishiGears",
     "badges": [
-      "FMTTI Tested",
+      "Commercial Duty",
       "Commercial Grade",
       "Industrial Quality Standards"
     ],
@@ -10961,7 +10976,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -10988,7 +11003,7 @@ export const PRODUCTS = [
     "model": "RAPL-APW-7000D",
     "brand": "KrishiGears",
     "badges": [
-      "FMTTI Tested",
+      "Commercial Duty",
       "Commercial Grade",
       "Industrial Quality Standards"
     ],
@@ -11012,7 +11027,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -11026,7 +11041,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
@@ -11040,7 +11055,7 @@ export const PRODUCTS = [
     "model": "RAPL-APW-6000G",
     "brand": "KrishiGears",
     "badges": [
-      "FMTTI Tested",
+      "Commercial Duty",
       "Commercial Grade",
       "Industrial Quality Standards"
     ],
@@ -11064,7 +11079,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -11078,7 +11093,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
@@ -11092,7 +11107,7 @@ export const PRODUCTS = [
     "model": "RAPL-APW-5000G",
     "brand": "KrishiGears",
     "badges": [
-      "FMTTI Tested",
+      "Commercial Duty",
       "Commercial Grade",
       "Industrial Quality Standards"
     ],
@@ -11116,7 +11131,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -11130,7 +11145,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
@@ -11144,7 +11159,7 @@ export const PRODUCTS = [
     "model": "MY-573D",
     "brand": "KrishiGears",
     "badges": [
-      "FMTTI Tested",
+      "Commercial Duty",
       "Commercial Grade",
       "Industrial Quality Standards"
     ],
@@ -11172,7 +11187,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -11186,7 +11201,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
@@ -11200,7 +11215,7 @@ export const PRODUCTS = [
     "model": "MY-470-GH",
     "brand": "KrishiGears",
     "badges": [
-      "FMTTI Tested",
+      "Commercial Duty",
       "Commercial Grade",
       "Industrial Quality Standards"
     ],
@@ -11225,7 +11240,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -11239,7 +11254,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
@@ -11253,7 +11268,7 @@ export const PRODUCTS = [
     "model": "MY-550G-ES",
     "brand": "KrishiGears",
     "badges": [
-      "FMTTI Tested",
+      "Commercial Duty",
       "Commercial Grade",
       "Industrial Quality Standards"
     ],
@@ -11282,7 +11297,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -11296,7 +11311,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
@@ -11310,7 +11325,7 @@ export const PRODUCTS = [
     "model": "MY-585D",
     "brand": "KrishiGears",
     "badges": [
-      "FMTTI Tested",
+      "Commercial Duty",
       "Commercial Grade",
       "Industrial Quality Standards"
     ],
@@ -11335,7 +11350,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -11349,7 +11364,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
@@ -11363,7 +11378,7 @@ export const PRODUCTS = [
     "model": "MY-585-DE",
     "brand": "KrishiGears",
     "badges": [
-      "FMTTI Tested",
+      "Commercial Duty",
       "Commercial Grade",
       "Industrial Quality Standards"
     ],
@@ -11388,7 +11403,7 @@ export const PRODUCTS = [
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
       "Genuine KrishiGears commercial agricultural machinery",
-      "FMTTI-tested commercial durability standard",
+      "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
@@ -11402,7 +11417,7 @@ export const PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation labor cost by up to 70% in row crops",
       "High-torque de-weeding and soil aeration in tough Indian soils",
-      "FMTTI / SRFMTTI compliant durability standard with full spare parts support"
+      "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
@@ -11421,19 +11436,19 @@ export const TESTIMONIALS = [
   {
     "name": "Suresh Choudhary",
     "role": "Kisan Machinery Store, Alwar (Rajasthan)",
-    "text": "KrishiGears machines ki build quality aur FMTTI testing standards se farmers ko pura trust milta hai. Commercial grade durability hai.",
+    "text": "KrishiGears machines ki build quality aur transparent spec documentation se farmers ko pura trust milta hai. Commercial grade durability hai.",
     "rating": 5
   },
   {
     "name": "Venkat Rao",
     "role": "Sri Lakshmi Agri Implements, Nizamabad (Telangana)",
-    "text": "KG-173F diesel model black cotton soil mein high torque deliver karta hai. Engine warranty claims aur fuel injector & gearbox spares 48 ghante mein Jaipur godown se dispatch ho jate hain.",
+    "text": "KG-173F diesel model black cotton soil mein high torque deliver karta hai. Engine warranty support aur fuel injector & gearbox spares procurement order par fast arrange ho jate hain.",
     "rating": 5
   },
   {
     "name": "Manish Sharma",
     "role": "Shree Ganesh Krishi Seva Kendra, Indore (MP)",
-    "text": "KrishiGears dealership lene ke baad hamari spare parts availability 100% ho gayi. Viton oil seals, recoil starters aur forged blades ki quality authentic OEM grade hai.",
+    "text": "KrishiGears dealership lene ke baad hamari spare parts sourcing streamline ho gayi. Viton oil seals, recoil starters aur forged blades ki quality solid OEM grade hai.",
     "rating": 5
   }
 ];
@@ -11445,7 +11460,7 @@ export const TRUST_BADGES = [
   },
   {
     "icon": "zap",
-    "label": "24-Hour Express Spares (Jaipur Hub)"
+    "label": "Order-Per-Sale Direct Spare Sourcing"
   },
   {
     "icon": "handshake",
@@ -11453,7 +11468,7 @@ export const TRUST_BADGES = [
   },
   {
     "icon": "shield",
-    "label": "FMTTI-tested commercial durability standard"
+    "label": "Commercial field-duty durability standard"
   },
   {
     "icon": "truck",
@@ -11461,7 +11476,7 @@ export const TRUST_BADGES = [
   },
   {
     "icon": "badge-check",
-    "label": "FMTTI / SRFMTTI Tested Standards"
+    "label": "GST Invoice & Model Docs on Quote"
   },
   {
     "icon": "wrench",

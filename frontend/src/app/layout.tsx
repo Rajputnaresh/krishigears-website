@@ -27,10 +27,10 @@ const mukta = Mukta({
 export const metadata: Metadata = {
   metadataBase: new URL("https://krishigears.com"),
   title: {
-    default: "KrishiGears — B2B Farm Machinery & Spares",
+    default: "KrishiGears — Farm Machinery, Power Weeders, Chain Trenchers & Spares (B2B India)",
     template: "%s | KrishiGears",
   },
-  description: clampDescription("B2B agricultural machinery and spare parts enquiries for dealers, FPOs and contractors across India. Procured per sale; availability and dispatch timing require confirmation."),
+  description: clampDescription("KrishiGears B2B catalog for Indian dealers, FPOs & agri-contractors: rear-rotary power weeders, 15 HP chain trenchers, 20-ft earthing rigs, crop reapers & genuine OEM spares."),
   alternates: {
     canonical: "https://krishigears.com",
     languages: {

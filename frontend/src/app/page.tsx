@@ -741,8 +741,8 @@ export default function Home() {
               </div>
               <div className="pt-4 border-t border-zinc-800 flex flex-col gap-3">
                 <div className="flex items-baseline justify-between">
-                  <span className="text-[11px] text-zinc-400 font-medium">Direct Retail / B2B Price</span>
-                  <span className="text-base font-black text-lime-400 font-mono tabular-nums">₹34,900 <span className="text-[10px] text-zinc-400 font-normal">incl. GST</span></span>
+                  <span className="text-[11px] text-zinc-400 font-medium">12 / 24 / 48-Tray Range</span>
+                  <span className="text-base font-black text-lime-400 font-mono tabular-nums">From ₹26,000 <span className="text-[10px] text-zinc-400 font-normal">incl. GST</span></span>
                 </div>
                 <div className="grid grid-cols-2 gap-2">
                   <a

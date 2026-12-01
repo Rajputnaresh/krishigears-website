@@ -72,15 +72,15 @@ export const CATEGORY_FAQS = {
     },
     {
       question: "Are KrishiGears power weeders eligible for DBT agriculture subsidy?",
-      answer: "Yes. KrishiGears equipment meets FMTTI / SRFMTTI test compliance standards. Authorized dealers receive complete documentation — including commercial test report numbers, stamped engine certificates, and HSN-coded GST tax invoices — allowing registered farmers to claim 40% to 50% DBT / SMAM state subsidies."
+      answer: "Subsidy eligibility depends on the exact model, valid test reports where required, and current state SMAM / DBT agriculture norms (such as e-Krishi Yantra Anudan, MahaDBT, RajKisan Sathi, or UP Darpan). Request a quotation so we can share model-specific documentation, HSN codes, and GST tax invoice terms."
     },
     {
       question: "What is the minimum order quantity (MOQ) for machinery dealers?",
-      answer: "Our starter dealer MOQ is just 2 units per order. This allows local machinery retailers and agri-input shops to test regional farmer demand without locking up heavy working capital."
+      answer: "Dealer trial and onboarding orders typically start from 2 units per order, with bulk pricing tiers confirmed per model and delivery PIN code upon quotation review."
     },
     {
       question: "How fast can spare parts be delivered to remote districts?",
-      answer: "All fast-moving wear-and-tear spares (carburetors, recoil starters, Viton oil seals, clutch pads, and rotary tines) dispatch within 24 to 48 hours from our central Jaipur facility via express surface cargo across PAN India."
+      answer: "KrishiGears holds no warehouse stock; replacement spare parts are procured per confirmed order from vetted component suppliers. Dispatch timing, carrier options, and transit estimates are confirmed in your quotation."
     }
   ],
   "lawn-mowers": [
@@ -93,8 +93,8 @@ export const CATEGORY_FAQS = {
       answer: "We supply 140cc–225cc OHV 4-stroke petrol self-propelled walk-behind mowers, heavy-duty 5HP to 15HP diesel roller mowers, and zero-emission corded electric mowers for institutional campuses."
     },
     {
-      question: "Are replacement blades and cutting cylinders readily available?",
-      answer: "Yes. Hardened high-carbon rotary blades, bottom bedknife blades, cylinder reels, throttle cables, and drive belts are stocked and dispatched within 24–48 hours from Jaipur."
+      question: "Are replacement blades and cutting cylinders available?",
+      answer: "Yes. High-carbon rotary blades, bedknife blades, cylinder reels, throttle cables, and drive belts are procured per verified order after confirming model and shaft measurements."
     },
     {
       question: "What are the dealer margins and warranty for commercial mowers?",
@@ -116,25 +116,53 @@ export const CATEGORY_FAQS = {
     },
     {
       question: "What is the wholesale MOQ and spare parts policy for brush cutters?",
-      answer: "Wholesale starter orders begin at 3 units. Fast-moving spare parts including carburetors, spark plug caps, ignition coils, clutch shoes, and recoil assemblies dispatch within 24 to 48 hours."
+      answer: "Wholesale starter orders typically start from 3 units. Fast-moving spare parts including carburetors, spark plug caps, ignition coils, clutch shoes, and recoil assemblies are procured per verified order with dispatch timing confirmed on your quotation."
     }
   ],
   "crop-reapers": [
     {
       question: "How do baffle crop reapers prevent grain shattering during harvesting?",
-      answer: "KrishiGears crop reapers use a synchronized star-wheel and conveyor baffle mechanism that cuts crop stems cleanly at 2–3 inches above ground and lays them neatly in a continuous row (windrow) to the right side, preventing grain loss and simplifying bundling."
+      answer: "KrishiGears crop reapers (KG-CR120 and KG-4G120) use a synchronized star-wheel and conveyor baffle mechanism that cuts crop stems cleanly close to the ground and lays them neatly in a continuous windrow to one side, reducing grain loss and easing bundling."
     },
     {
       question: "What is the harvesting speed and coverage of a walking crop reaper?",
-      answer: "A standard 4-stroke petrol or diesel crop reaper with a 120cm cutter bar harvests approximately 1 acre of standing wheat or paddy in 1.5 to 2 hours, saving over 80% in manual labor costs during peak harvesting windows."
+      answer: "A self-propelled petrol crop reaper with a 120cm (4-ft) cutter bar harvests standing wheat or paddy efficiently, saving substantial manual harvest labor during tight harvest windows. Output varies with crop density and field layout."
     },
     {
       question: "Can crop reaper attachments be mounted on standard power weeders?",
-      answer: "Yes, front-mounted PTO crop reaper attachments are available for compatible 7HP petrol and 9HP diesel power weeders, giving multi-season versatility to farmers and custom hiring centers."
+      answer: "Front-mounted PTO crop reaper attachments can fit compatible 7HP petrol and 9HP diesel power weeders after verifying the PTO spline and mounting plate match your exact machine."
     },
     {
       question: "What maintenance and spares are required for commercial reapers?",
-      answer: "Regular greasing of the cutter bar knife-head and conveyor chains is essential. Replacement serrated knife sections, ledger plates, star wheels, and conveyor belts are stocked in our Jaipur hub for express dispatch."
+      answer: "Regular lubrication of the cutter bar knife-head and conveyor chains is essential. Replacement serrated knife sections, ledger plates, star wheels, and conveyor belts are procured per verified model order."
+    }
+  ],
+  "commercial-contractor-fleet": [
+    {
+      question: "What is the best portable chain trencher in India for solar cables and drip irrigation?",
+      answer: "The KrishiGears KG-TR15D 15 HP (420cc petrol) Self-Propelled Portable Chain Trencher is built for solar farm DC/AC cable trenching, optical fiber cable (OFC) laying, and HDPE drip irrigation mainlines up to 600mm depth and 100mm width (single-chain ₹3,50,000; double-chain ₹3,90,000 retail benchmark)."
+    },
+    {
+      question: "When should contractors choose the KG-TT200 Tractor Trencher over KG-TR15D?",
+      answer: "Choose KG-TR15D for tight orchard rows, solar arrays, and plot utilities without a tractor. Choose KG-TT200 (120-180 HP PTO with creeper gearbox, ₹4,00,000 benchmark) for deep highway OFC conduits and canal infrastructure up to 2,000 mm depth."
+    },
+    {
+      question: "How deep does the KrishiGears KG-EEA700 Solar Earthing Auger drill?",
+      answer: "The KrishiGears KG-EEA700 7 HP Deep Earthing Vertical Bore Rig drills clean vertical 4-inch bores up to 20 feet deep using modular 5-ft connecting rods and an upright welded guide tower (₹48,500 retail benchmark), tailored for solar plant and substation earthing."
+    },
+    {
+      question: "What capacities are available in KrishiGears commercial stainless steel food dehydrators?",
+      answer: "The KrishiGears KG-FD16 / commercial stainless-steel SUS304 tray dehydrator series offers horizontal convection airflow and digital PID temperature control (30°C–90°C) across multi-tray configurations (12, 16, 24, and 48 trays; pricing confirmed per configuration on quotation)."
+    }
+  ],
+  "earth-augers": [
+    {
+      question: "What is the difference between standard fence earth augers and the KG-EEA700 deep earthing rig?",
+      answer: "Handheld/trolley 52cc–70cc earth augers (KG-EA63, KG-EA70) drill 2.5 to 5 ft pits for saplings and fencing, whereas the KrishiGears KG-EEA700 7 HP vertical guided rig bores up to 20 ft deep for solar, telecom, and electrical earthing."
+    },
+    {
+      question: "Which earth auger drill bit diameters can be ordered with KrishiGears augers?",
+      answer: "We supply double-spiral tungsten carbide earth auger bits in 4-inch (100mm), 6-inch (150mm), 8-inch (200mm), 10-inch, and 12-inch diameters after verifying shaft pin size."
     }
   ],
   "farm-machinery": [
@@ -190,7 +218,7 @@ export const WARRANTY_FAQS = [
   },
   {
     question: "Are KrishiGears products eligible for state DBT agriculture subsidies?",
-    answer: "Yes. Key machines are FMTTI / SRFMTTI approved and eligible for 40% to 50% DBT subsidies under SMAM and state agriculture department portals across Rajasthan, Maharashtra, MP, UP, Bihar, and Karnataka."
+    answer: "Subsidy eligibility depends on the exact machine model, state portal criteria, and required test documentation where applicable under SMAM and state schemes (Rajasthan, Maharashtra, MP, UP, Bihar, Karnataka). Contact us with your target model before applying."
   },
   {
     question: "Do you sell to FPOs, contractors and institutions?",
@@ -213,7 +241,7 @@ export const DEALER_FAQS = [
   },
   {
     question: "क्या KrishiGears की मशीनें सरकारी सब्सिडी (SMAM / DBT Agriculture) में मान्य हैं?",
-    answer: "हाँ, KrishiGears के मॉडल्स FMTTI / SRFMTTI परीक्षण मानकों के अनुसार तैयार किए जाते हैं। हम डीलर को उचित GST इनवॉइस, चेसिस व इंजन नंबर सर्टिफिकेट, और टेस्ट रिपोर्ट दस्तावेज़ उपलब्ध कराते हैं जिससे किसान आसानी से राज्य सब्सिडी पोर्टल पर 40% से 50% अनुदान प्राप्त कर सकें।"
+    answer: "सरकारी सब्सिडी की पात्रता विशिष्ट मशीन मॉडल, राज्य कृषि विभाग के नियमों और लागू होने पर आवश्यक परीक्षण दस्तावेज़ों पर निर्भर करती है। कोटेशन के समय मॉडल-विशिष्ट HSN कोड, GST इनवॉइस और उपलब्ध दस्तावेज़ों की जानकारी दी जाती है।"
   },
   {
     question: "स्पेयर पार्ट्स और आफ्टर-सेल्स सपोर्ट कैसे मिलता है?",

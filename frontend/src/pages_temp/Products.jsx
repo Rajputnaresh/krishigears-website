@@ -136,6 +136,8 @@ export default function Products() {
           <div className="flex flex-wrap gap-3">
             <Link href="/bulk-order" data-testid="products-bulk-link" className="bg-lime-500 hover:bg-lime-400 text-black font-bold px-6 py-3.5 rounded-md shadow-lg shadow-lime-500/20">Bulk Order Inquiry</Link>
             <Link href="/become-a-dealer" data-testid="products-dealer-link" className="border border-zinc-700 hover:border-lime-500 hover:text-lime-400 text-zinc-200 px-6 py-3.5 font-bold rounded-md">Become Dealer</Link>
+            <Link href="/compare" className="border border-zinc-700 hover:border-lime-500 hover:text-lime-400 text-zinc-200 px-6 py-3.5 font-bold rounded-md">Compare KrishiGears vs Alternatives</Link>
+            <Link href="/spare-parts/168f-170f-gx35-fitment-guide" className="border border-zinc-700 hover:border-lime-500 hover:text-lime-400 text-zinc-200 px-6 py-3.5 font-bold rounded-md">168F / 170F / GX35 Fitment Guide</Link>
             <a href={FARMINGTOOLS_URL} target="_blank" rel="noreferrer" data-testid="products-buy-online" className="border border-zinc-700 hover:border-lime-500 hover:text-lime-400 text-zinc-200 px-6 py-3.5 font-bold rounded-md">Browse Retail Listings</a>
           </div>
         </div>

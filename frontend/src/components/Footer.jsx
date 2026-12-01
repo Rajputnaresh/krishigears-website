@@ -77,7 +77,7 @@ export default function Footer() {
             {t('footer.categories', 'Categories')}
           </div>
           <ul className="space-y-2 text-sm text-zinc-400">
-            {CATEGORIES.slice(0, 7).map((c) => (
+            {CATEGORIES.slice(0, 9).map((c) => (
               <li key={c.slug}>
                 <Link href={`/products/category/${c.slug}`} className="hover:text-lime-400 transition">{c.name}</Link>
               </li>
@@ -196,8 +196,11 @@ export default function Footer() {
               {t('footer.b2bSupply', 'B2B Supply Programs')}
             </div>
             <div className="flex flex-wrap gap-x-4 gap-y-2 text-sm text-zinc-400">
-              <Link href="/seo/power-weeder-supplier-india" className="hover:text-lime-400">Power Weeder Dealer Network</Link>
-              <Link href="/seo/power-weeder-spare-parts-supplier-india" className="hover:text-lime-400">Power Weeder Spare Parts OEM Supply</Link>
+              <Link href="/power-weeders-in-india" className="hover:text-lime-400">Power Weeder Dealer Network</Link>
+              <Link href="/power-weeder-spare-parts-in-india" className="hover:text-lime-400">Power Weeder Spare Parts Supply</Link>
+              <Link href="/spare-parts/168f-170f-gx35-fitment-guide" className="hover:text-lime-400">168F / 170F / GX35 Fitment Guide</Link>
+              <Link href="/compare" className="hover:text-lime-400">KrishiGears Brand &amp; Model Comparison</Link>
+              <Link href="/products/category/commercial-contractor-fleet" className="hover:text-lime-400">Chain Trenchers, Earthing Rigs &amp; Dehydrators</Link>
             </div>
           </div>
           <div>

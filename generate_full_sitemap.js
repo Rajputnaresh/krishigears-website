@@ -22,7 +22,7 @@ const staticRoutes = [
   { path: '/service/power-weeder-repair-service-in-jaipur', prio: '0.8', freq: 'weekly' },
   { path: '/spare-parts', prio: '0.95', freq: 'daily' },
   { path: '/spare-parts/168f-170f-gx35-fitment-guide', prio: '0.9', freq: 'weekly' },
-  { path: '/seo/power-weeder-supplier-india', prio: '0.9', freq: 'weekly' },
+  { path: '/compare', prio: '0.9', freq: 'weekly' },
   { path: '/power-weeder-spare-parts-in-india', prio: '0.9', freq: 'weekly' },
   { path: '/power-weeders-in-india', prio: '0.9', freq: 'weekly' }
 ];
@@ -33,6 +33,12 @@ const products = Array.from(new Set(PRODUCTS.map(p => p.slug)));
 const categories = [
   'power-weeders',
   'power-weeder-spare-parts',
+  'commercial-contractor-fleet',
+  'earth-augers',
+  'crop-reapers',
+  'brush-cutters',
+  'lawn-mowers',
+  'farm-machinery',
   ...equipmentEnquiries.map(({ slug }) => slug)
 ];
 

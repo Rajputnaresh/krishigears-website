@@ -60,13 +60,21 @@ export default function SpareParts() {
 
   const localSchema = {
     "@context": "https://schema.org",
-    "@type": "LocalBusiness",
-    "name": `KrishiGears Spare Parts Supplier in ${location}`,
-    "description": `Genuine power weeder spare parts, blade sets, engine parts, transmission components and accessories for ${location}. Direct supply to dealers, distributors and farmers.`,
+    "@type": "Service",
+    "name": `KrishiGears B2B Spare Parts Procurement for ${location}`,
+    "serviceType": "Agricultural Machinery Spare Parts Supply",
+    "description": `Model-verified power weeder spare parts, blade sets, engine components, and transmission kits procured per order for dealers, FPOs, and workshops serving ${location}.`,
     "url": `https://krishigears.com/spare-parts/${rawSlug || citySlug}`,
-    "telephone": "+91-60060-78815",
-    "priceRange": "₹₹",
-    "address": { "@type": "PostalAddress", "addressLocality": location, "addressCountry": "IN" },
+    "areaServed": {
+      "@type": "AdministrativeArea",
+      "name": state ? `${location}, ${state}, India` : `${location}, India`,
+    },
+    "provider": {
+      "@type": "Organization",
+      "name": COMPANY.legalName,
+      "url": "https://krishigears.com",
+      "telephone": "+91-60060-78815",
+    },
   };
 
   const isMarathi = state === "Maharashtra";
@@ -181,6 +189,12 @@ export default function SpareParts() {
             </Link>
             <Link href={`/service/power-weeder-repair-service-in-${citySlug}`} className="px-6 py-3 border border-zinc-800 rounded-md hover:border-lime-500 hover:text-lime-500 transition text-sm">
               Power Weeder Repair Service in {location}
+            </Link>
+            <Link href="/spare-parts/168f-170f-gx35-fitment-guide" className="px-6 py-3 border border-zinc-800 rounded-md hover:border-lime-500 hover:text-lime-500 transition text-sm">
+              168F / 170F / GX35 Fitment Guide
+            </Link>
+            <Link href="/compare" className="px-6 py-3 border border-zinc-800 rounded-md hover:border-lime-500 hover:text-lime-500 transition text-sm">
+              Compare KrishiGears vs Market Models
             </Link>
           </div>
         </div>
