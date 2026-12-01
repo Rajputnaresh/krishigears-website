@@ -369,11 +369,15 @@ export const PRODUCTS = [
       "/images/catalog/kg-7500-nameplate.webp"
     ],
     "specs": {
-      "Engine Model": "170F (4-Stroke OHV Petrol)",
+      "Engine Model": "170F (212cc 4-Stroke OHV Petrol)",
       "Prime Mover": "6.97 HP (7 HP) @ 3600 RPM",
       "Type": "Self-Propelled Walk-Behind",
+      "Transmission": "Direct Gear (2F + 1R + N)",
+      "Tilling Width": "24-42 in (600-1050 mm)",
+      "Tilling Depth": "4-8 in (100-200 mm)",
+      "Fuel Tank": "3.6 L Petrol (~650-800 ml/hr)",
       "Dimensions (MM)": "840 × 450 × 660",
-      "Blades": "4-Row Rotary Tiller + Side Discs",
+      "Blades": "4-Row Rotary (32 Tines) + Side Discs",
       "Mfg Date": "November 2026"
     },
     "features": [
