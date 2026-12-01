@@ -1,7 +1,7 @@
 import { productSpecifications, getProductGSTRate } from "@/lib/product-specifications.mjs";
 import { Metadata } from 'next';
 import { notFound } from 'next/navigation';
-import { PRODUCTS } from '@/data/catalog';
+import { PRODUCTS, CATEGORIES } from '@/data/catalog';
 import Page from "@/pages_temp/ProductDetail.jsx";
 import { clampTitle, clampDescription } from "@/lib/seo-metadata";
 
@@ -113,7 +113,7 @@ export default async function ProductDetailPage({
     "url": `https://krishigears.com/products/${product.slug}`,
     "additionalProperty": productSpecifications(product),
     "image": product.images?.[0] ? (product.images[0].startsWith("http") ? product.images[0] : `https://krishigears.com${product.images[0]}`) : "https://krishigears.com/images/products/weeder.webp",
-    "description": `${product.name} catalogue specifications. Model: ${product.model || product.slug}. Commercial farm machinery and genuine spare parts direct dispatch PAN India.`,
+    "description": `${product.name} catalogue specifications. Model: ${product.model || product.slug}. Commercial farm machinery and genuine spare parts procured per verified order with GST invoice across India.`,
     "sku": product.model || product.slug,
     "mpn": product.model || product.slug,
     "brand": {
@@ -153,14 +153,14 @@ export default async function ProductDetailPage({
           "@type": "ShippingDeliveryTime",
           "handlingTime": {
             "@type": "QuantitativeValue",
-            "minValue": 0,
-            "maxValue": 2,
+            "minValue": 1,
+            "maxValue": 3,
             "unitCode": "DAY"
           },
           "transitTime": {
             "@type": "QuantitativeValue",
-            "minValue": 2,
-            "maxValue": 5,
+            "minValue": 3,
+            "maxValue": 7,
             "unitCode": "DAY"
           }
         }
@@ -176,11 +176,27 @@ export default async function ProductDetailPage({
     };
   }
 
+  const matchedCat = CATEGORIES.find((c) => c.slug === product.category);
+  const breadcrumbJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://krishigears.com" },
+      { "@type": "ListItem", "position": 2, "name": "Products", "item": "https://krishigears.com/products" },
+      ...(matchedCat ? [{ "@type": "ListItem", "position": 3, "name": matchedCat.name, "item": `https://krishigears.com/products/category/${matchedCat.slug}` }] : []),
+      { "@type": "ListItem", "position": matchedCat ? 4 : 3, "name": product.name, "item": `https://krishigears.com/products/${product.slug}` },
+    ],
+  };
+
   return (
     <>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(productJsonLd).replace(/</g, "\\u003c") }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd).replace(/</g, "\\u003c") }}
       />
       <Page key={slug} />
     </>

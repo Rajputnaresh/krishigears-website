@@ -33,13 +33,13 @@ const glossaryTerms = [
     term: "FMTTI / SRFMTTI Test Certification",
     category: "Quality Standards & Subsidy",
     definition: "Standardized performance and safety testing conducted by the Government of India's Farm Machinery Training and Testing Institutes (Budni, Anantapur, Hisar, Biswanath Chariali). Certification confirms engine fuel consumption, noise levels, operator vibration, safety guards, and structural durability under Indian agronomic field conditions.",
-    impact: "Mandatory qualification requirement for farmers to claim 40% to 50% DBT subsidy under the Central SMAM scheme."
+    impact: "Where required by state portal rules, test certification supports 40% to 50% DBT subsidy applications under Central SMAM and state schemes."
   },
   {
     term: "SMAM (Sub-Mission on Agricultural Mechanization)",
     category: "Government Schemes",
-    definition: "A flagship central sector DBT subsidy program operated by the Ministry of Agriculture and Farmers Welfare to promote farm mechanization among small, marginal, and women farmers. Subsidies range from 40% to 50% on power weeders, brush cutters, reapers, and sprayers via state agriculture portals (Rajkisan, Mahadbt, UP Agriculture, DBT Bihar).",
-    impact: "Requires purchase from certified commercial manufacturers with commercial GST invoices and serial number verification."
+    definition: "A flagship central sector DBT subsidy program operated by the Ministry of Agriculture and Farmers Welfare to promote farm mechanization among small, marginal, and women farmers. Subsidies range from 40% to 50% on power weeders, brush cutters, reapers, and sprayers via state agriculture portals (RajKisan Sathi, MahaDBT, UP Agriculture, Bihar OFMAS, West Bengal Matir Katha / WBFMS).",
+    impact: "Requires verified machine eligibility, compliant GST tax invoices, and serial number verification under current state portal norms."
   },
   {
     term: "Diaphragm Pump vs Horizontal Triplex Plunger (HTP)",
@@ -64,6 +64,42 @@ const glossaryTerms = [
     category: "Crop Protection",
     definition: "A hybrid knapsack sprayer combining an electric 12V 8Ah battery-driven diaphragm pump with a secondary manual hand-lever plunger pump within the same chemical tank chassis. If battery charge depletes in distant fields, the operator shifts to manual hand-pumping without losing field spraying time.",
     impact: "Critical risk-mitigation feature for farmers operating on remote acreage away from reliable electricity."
+  },
+  {
+    term: "Self-Propelled Portable Chain Trencher (KG-TR15D Class)",
+    category: "Commercial Trenching",
+    definition: "A walk-behind 15 HP (455cc OHV Diesel, Electric Start) chain trencher equipped with tungsten-carbide cutting teeth to excavate 100–250mm narrow trenches up to 1200mm deep without needing an excavator or tractor.",
+    impact: "Built for solar EPC DC/AC cable alleys, OFC fiber conduits, and HDPE drip irrigation mainlines where backhoes cannot fit."
+  },
+  {
+    term: "Rear-Rotary (Back-Rotary) PTO Power Weeder (186F Diesel)",
+    category: "Soil Tillage",
+    definition: "A self-propelled agricultural tiller (such as KrishiGears KG-186-BR, 10 HP 460cc diesel) where pneumatic drive wheels pull the chassis forward while an independent rear PTO gearbox drives the rotary blade rotor.",
+    impact: "Eliminates forward machine bucking in hard black cotton soil, clay clods, and sugarcane ratoon rows."
+  },
+  {
+    term: "Vertical Guided Deep Solar Earthing Bore Rig (20-Ft Class)",
+    category: "Solar & Electrical Piling",
+    definition: "A 7 HP (212cc) vertical boring frame (KrishiGears KG-EEA700) combining a 6-foot upright guide column with 5-foot modular locking extension rods and a 4-inch tungsten-carbide pilot bit.",
+    impact: "Drills plumb 10-ft to 20-ft deep chemical earthing pits for solar plants and substations safely without handheld torque kickback."
+  },
+  {
+    term: "SUS304 Stainless Steel Commercial Food Dehydrator (PID Convection)",
+    category: "Agro-Processing",
+    definition: "A hygienic horizontal convection cabinet dryer (KrishiGears KG-FD16 series in 12, 24, and 48 tray sizes) built with food-grade SUS304 stainless steel mesh trays and digital PID temperature control (30°C–90°C).",
+    impact: "Enables FPOs and MSMEs to dry sliced onion, ginger, turmeric, moringa, and fruits year-round with consistent moisture and FSSAI compliance."
+  },
+  {
+    term: "4-Foot Self-Propelled Crop Reaper (KG-CR120 / 4G120)",
+    category: "Crop Harvesting",
+    definition: "A 7 HP walk-behind mechanical harvester with a 1200mm front reciprocating sickle bar, star wheels, and side-discharge conveyor belt that cuts wheat, paddy, soybean, and fodder cleanly at ground level.",
+    impact: "Harvests roughly 0.8 to 1 acre per hour and lays neat windrow bundles for easy bundling with minimal grain shatter."
+  },
+  {
+    term: "6N40 / 6N100 Combined Mini Rice Mill & Pulverizer",
+    category: "Grain & Fodder Processing",
+    definition: "Compact single-phase or three-phase village rice hulling and polishing mills (KG-RM40, 6N40-E, 6N100) that optionally integrate a hammer pulverizer chamber for wheat flour, besan, and dry spices.",
+    impact: "Creates multi-season village entrepreneur and FPO revenue across paddy milling and spice/grain grinding."
   }
 ];
 
