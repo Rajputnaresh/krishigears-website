@@ -382,6 +382,17 @@ export default function ProductDetail() {
                   allowFullScreen
                 />
               </div>
+            ) : /\.mp4(\?|$)/i.test(String(product.video || "")) ? (
+              <div className="w-full rounded-lg overflow-hidden border border-zinc-800 bg-black mt-4 flex justify-center">
+                <video
+                  controls
+                  playsInline
+                  preload="metadata"
+                  poster={product.images?.[0]}
+                  src={product.video}
+                  className="w-full max-h-[620px] object-contain bg-black"
+                />
+              </div>
             ) : (
               <div className="mt-4 p-6 rounded-lg bg-zinc-900/60 border border-zinc-800 flex flex-col sm:flex-row items-center justify-between gap-4">
                 <div className="flex items-center gap-4">

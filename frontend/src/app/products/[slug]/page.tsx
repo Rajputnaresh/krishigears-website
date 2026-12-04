@@ -189,6 +189,7 @@ export default async function ProductDetailPage({
   };
 
   const rawVideo = String((product as any).video || "");
+  const isMp4 = /\.mp4(\?|$)/i.test(rawVideo);
   const ytMatch = rawVideo.match(/(?:youtu\.be\/|youtube\.com\/(?:embed\/|v\/|watch\?v=|watch\?.+&v=))([\w-]{11})/);
   const ytId = ytMatch ? ytMatch[1] : null;
   const videoJsonLd = ytId
@@ -201,6 +202,17 @@ export default async function ProductDetailPage({
         "uploadDate": "2026-11-22T00:00:00+05:30",
         "contentUrl": `https://www.youtube.com/watch?v=${ytId}`,
         "embedUrl": `https://www.youtube.com/embed/${ytId}`,
+        "publisher": { "@id": "https://krishigears.com/#organization" },
+      }
+    : isMp4
+    ? {
+        "@context": "https://schema.org",
+        "@type": "VideoObject",
+        "name": `${product.name} — 360° Specification Walkaround`,
+        "description": `${product.name} (${product.model || product.slug}) 360-degree studio specification walkaround in Hindi by KrishiGears.`,
+        "thumbnailUrl": [product.images?.[0]?.startsWith("http") ? product.images[0] : `https://krishigears.com${product.images?.[0] || "/images/logo.png"}`],
+        "uploadDate": "2026-12-04T00:00:00+05:30",
+        "contentUrl": rawVideo,
         "publisher": { "@id": "https://krishigears.com/#organization" },
       }
     : null;

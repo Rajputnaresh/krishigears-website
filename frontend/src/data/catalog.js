@@ -927,7 +927,7 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": null,
+    "video": "https://cdn.shopify.com/videos/c/vp/fbfbf8a0589747dfaad53c0e3c7f1cc0/fbfbf8a0589747dfaad53c0e3c7f1cc0.SD-480p-0.9Mbps-103908885.mp4",
     "hsn": "8432",
     "gst": 5
   },
@@ -983,7 +983,7 @@ export const PRODUCTS = [
       "Sub-Mission on Agricultural Mechanization (SMAM) DBT subsidy compliant"
     ],
     "warranty": "12 months manufacturer warranty with genuine spare parts support.",
-    "video": "https://www.youtube.com/watch?v=akN5uO7K8sI",
+    "video": "https://cdn.shopify.com/videos/c/vp/3346823850674f6dac9084a6f0e93a2c/3346823850674f6dac9084a6f0e93a2c.SD-480p-0.9Mbps-103907721.mp4",
     "hsn": "8432",
     "gst": 5
   },
@@ -1778,7 +1778,7 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": null,
+    "video": "https://cdn.shopify.com/videos/c/vp/4c36830bbeb54691894356836f61b287/4c36830bbeb54691894356836f61b287.SD-480p-0.9Mbps-103908393.mp4",
     "hsn": "8432",
     "gst": 5
   },
@@ -1876,7 +1876,7 @@ export const PRODUCTS = [
       "Direct PTO drive delivers maximum torque transfer with minimal fuel loss"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears PAN-India on-site technical support.",
-    "video": "https://www.youtube.com/watch?v=eWg9WIRj5v0",
+    "video": "https://cdn.shopify.com/videos/c/vp/68c06848a2804223b1081424d8079914/68c06848a2804223b1081424d8079914.SD-480p-0.9Mbps-103908238.mp4",
     "hsn": "8432",
     "gst": 18
   },
@@ -1925,7 +1925,7 @@ export const PRODUCTS = [
       "Fits inside standard utility vehicles and pick-ups for easy site transit"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears PAN-India spare parts support.",
-    "video": "https://www.youtube.com/watch?v=d0eWHAKAy3w",
+    "video": "https://cdn.shopify.com/videos/c/vp/9347ce733c16465ebe25003450ad1ec3/9347ce733c16465ebe25003450ad1ec3.SD-480p-0.9Mbps-103907761.mp4",
     "hsn": "8430",
     "gst": 18
   },
@@ -1974,7 +1974,7 @@ export const PRODUCTS = [
       "Low operating cost: draws approx. 1.2 units of electricity per operating hour"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears heating element and thermostat support.",
-    "video": "https://www.youtube.com/watch?v=Hxs-Y4RIcGQ",
+    "video": "https://cdn.shopify.com/videos/c/vp/9e7fa4ef1bba4fa588db3863a8d8bfa5/9e7fa4ef1bba4fa588db3863a8d8bfa5.SD-480p-0.9Mbps-103907844.mp4",
     "hsn": "8419",
     "gst": 18
   },
@@ -2076,7 +2076,7 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=akN5uO7K8sI",
+    "video": "https://cdn.shopify.com/videos/c/vp/3346823850674f6dac9084a6f0e93a2c/3346823850674f6dac9084a6f0e93a2c.SD-480p-0.9Mbps-103907721.mp4",
     "hsn": "8432",
     "gst": 5
   },

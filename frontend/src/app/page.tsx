@@ -2,6 +2,7 @@
 
 import CompetitorComparison from "@/components/CompetitorComparison";
 import FarmerUtilityEngine from "@/components/FarmerUtilityEngine";
+import KGReelsSection from "@/components/KGReelsSection";
 
 
 import Link from "next/link";
@@ -831,6 +832,9 @@ export default function Home() {
 
       {/* ========== DISTRICT DEALER & SERVICE LOCATOR ========== */}
       <DistrictLocator />
+
+      {/* ========== KG REELS 360 PRODUCT WALKAROUNDS ========== */}
+      <KGReelsSection />
 
       {/* ========== VIDEO GALLERY ========== */}
       <VideoGallery videos={videos} />
