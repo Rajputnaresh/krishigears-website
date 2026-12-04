@@ -417,7 +417,8 @@ export const PRODUCTS = [
       "Compact 840 × 450 × 660 mm chassis for tight crop rows",
       "Standardized 170F engine spares stocked in-house for 24-48 hr dispatch"
     ],
-    "warranty": warrantyStd
+    "warranty": warrantyStd,
+    "video": "https://cdn.shopify.com/videos/c/vp/f03a9d7f51c947ad8ad40aea14bc1668/f03a9d7f51c947ad8ad40aea14bc1668.SD-480p-0.9Mbps-103909097.mp4"
   },
   {
     "brand": "KrishiGears",
