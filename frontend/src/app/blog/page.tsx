@@ -4,7 +4,7 @@ import { BLOG_POSTS_ARRAY } from "@/data/blogPosts";
 
 export const metadata: Metadata = {
   title: "Troubleshooting & Field Service Hub",
-  description: "74 verified technical guides for power weeders, chain trenchers, solar earthing rigs, dehydrators, brush cutters, chainsaws, pressure washers, foggers & SMAM subsidies.",
+  description: "74 verified technical guides for power weeders, chain trenchers, earth augers, dehydrators, brush cutters, chainsaws, sprayers & SMAM subsidies.",
   alternates: {
     canonical: "https://krishigears.com/blog",
   },
