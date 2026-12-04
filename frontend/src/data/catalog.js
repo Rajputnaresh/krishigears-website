@@ -11424,6 +11424,1990 @@ export const PRODUCTS = [
     "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
     "hsn": "8432",
     "gst": 5
+  },
+  {
+    "brand": "KrishiGears",
+    "slug": "kg-cr120-crop-reaper",
+    "category": "crop-reapers",
+    "name": "KrishiGears KG-CR120 7 HP 4-Foot Paddy & Wheat Crop Reaper",
+    "model": "KG-CR120",
+    "badges": [
+      "Commercial Duty",
+      "GST Billed"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-reaper-2fp_65533e86-5278-4d77-b94b-38a7649febc1.jpg?v=1795340006"
+    ],
+    "specs": {
+      "Engine": "7 HP 212cc 4-Stroke OHV Petrol",
+      "Cutting Width": "120 cm (4 Feet) Front Sickle Bar",
+      "Speed": "1.0-1.5 Acres/Hr | Cut Height: 30-50 mm",
+      "Spec 4": "Low Shatter Loss (<1%) | Independent Clutches"
+    },
+    "features": [
+      "Verified KRISHIGEARS KG-CR120 specification build with GST Tax Invoice (HSN 8432)",
+      "Engine: 7 HP 212cc 4-Stroke OHV Petrol",
+      "Cutting Width: 120 cm (4 Feet) Front Sickle Bar",
+      "Speed: 1.0-1.5 Acres/Hr | Cut Height: 30-50 mm",
+      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+    ],
+    "warranty": "12 months manufacturer warranty + KrishiGears PAN-India spare parts support.",
+    "video": "https://cdn.shopify.com/videos/c/vp/aca2eab71a6541eb8b450af96a888df3/aca2eab71a6541eb8b450af96a888df3.SD-480p-0.9Mbps-103907804.mp4",
+    "hsn": "8432",
+    "gst": 5,
+    "farmingtoolsHandle": "kg-stg-reaper-2fp"
+  },
+  {
+    "brand": "KrishiGears",
+    "slug": "kg-6n100-rice-flour-mill",
+    "category": "farm-machinery",
+    "name": "KrishiGears KG-6N100 4.5 HP Combined Rice & Flour Mill",
+    "model": "KG-6N100",
+    "badges": [
+      "Commercial Duty",
+      "GST Billed"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-sun-6n100-sasfm3-66756afd_791b7726-b1c3-45e7-9f9c-0f2dcc8b9d51.jpg?v=1795339993"
+    ],
+    "specs": {
+      "Motor": "4.5 HP Copper Industrial Motor (3-Phase)",
+      "Throughput": "180-500 kg/hr Paddy Rice & Flour",
+      "Dual Function": "Rice Dehusking + Spice/Grain Grinding",
+      "Spec 4": "1-Year Service Support + Pan-India Spare Parts"
+    },
+    "features": [
+      "Verified KRISHIGEARS KG-6N100 specification build with GST Tax Invoice (HSN 8437)",
+      "Motor: 4.5 HP Copper Industrial Motor (3-Phase)",
+      "Throughput: 180-500 kg/hr Paddy Rice & Flour",
+      "Dual Function: Rice Dehusking + Spice/Grain Grinding",
+      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+    ],
+    "warranty": "12 months manufacturer warranty + KrishiGears PAN-India spare parts support.",
+    "video": "https://cdn.shopify.com/videos/c/vp/a41b7fb0e5d54431b3b69bcf8fd8339a/a41b7fb0e5d54431b3b69bcf8fd8339a.SD-480p-0.9Mbps-103907876.mp4",
+    "hsn": "8437",
+    "gst": 18,
+    "farmingtoolsHandle": "kg-stg-sun-6n100-sasfm3-66756afd"
+  },
+  {
+    "brand": "KrishiGears",
+    "slug": "kg-sa03-pulverizer",
+    "category": "farm-machinery",
+    "name": "KrishiGears KG-SA03 5 HP Heavy-Duty Commercial Pulverizer & Grinder",
+    "model": "KG-SA03",
+    "badges": [
+      "Commercial Duty",
+      "GST Billed"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-sun-sa-03-5bedc6d5_b57235bc-9766-4e57-9e76-aa222f602bb0.jpg?v=1795340005"
+    ],
+    "specs": {
+      "Motor": "5 HP Heavy-Duty Commercial Grinder",
+      "Applications": "Turmeric, Chilli, Coriander, Besan",
+      "Spec 3": "Fine-Mesh Pulverizing Chamber | Commercial Build",
+      "Spec 4": "GST Tax Invoice + Pan-India Delivery"
+    },
+    "features": [
+      "Verified KRISHIGEARS KG-SA03 specification build with GST Tax Invoice (HSN 8437)",
+      "Motor: 5 HP Heavy-Duty Commercial Grinder",
+      "Applications: Turmeric, Chilli, Coriander, Besan",
+      "Fine-Mesh Pulverizing Chamber | Commercial Build",
+      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+    ],
+    "warranty": "12 months manufacturer warranty + KrishiGears PAN-India spare parts support.",
+    "video": "https://cdn.shopify.com/videos/c/vp/419bcb223e4a4165b0156029367591ba/419bcb223e4a4165b0156029367591ba.SD-480p-0.9Mbps-103907923.mp4",
+    "hsn": "8437",
+    "gst": 18,
+    "farmingtoolsHandle": "kg-stg-sun-sa-03-5bedc6d5"
+  },
+  {
+    "brand": "KrishiGears",
+    "slug": "kg-bs100-trolley-sprayer",
+    "category": "farm-machinery",
+    "name": "KrishiGears KG-BS100 100-Litre Trolley Agricultural Power Sprayer",
+    "model": "KG-BS100",
+    "badges": [
+      "Commercial Duty",
+      "GST Billed"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-really-rapl-bs-100-2546f2dc_eadd7161-29f4-45e3-8ce2-6f8e19af4a06.jpg?v=1795339937"
+    ],
+    "specs": {
+      "Tank Capacity": "100 Litre Heavy-Duty Chemical Tank",
+      "Mobility": "Heavy Trolley Frame with Field Wheels",
+      "Spray Reach": "High-Pressure Brass HTP Pump + Hose",
+      "Spec 4": "Ideal for Orchards, Row Crops & Plantations"
+    },
+    "features": [
+      "Verified KRISHIGEARS KG-BS100 specification build with GST Tax Invoice (HSN 8424)",
+      "Tank Capacity: 100 Litre Heavy-Duty Chemical Tank",
+      "Mobility: Heavy Trolley Frame with Field Wheels",
+      "Spray Reach: High-Pressure Brass HTP Pump + Hose",
+      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+    ],
+    "warranty": "12 months manufacturer warranty + KrishiGears PAN-India spare parts support.",
+    "video": "https://cdn.shopify.com/videos/c/vp/b9e13cf967c74a1c8ca1c9563373d5de/b9e13cf967c74a1c8ca1c9563373d5de.SD-480p-0.9Mbps-103907951.mp4",
+    "hsn": "8424",
+    "gst": 18,
+    "farmingtoolsHandle": "kg-stg-really-rapl-bs-100-2546f2dc"
+  },
+  {
+    "brand": "KrishiGears",
+    "slug": "kg-fg180-thermal-fogger",
+    "category": "farm-machinery",
+    "name": "KrishiGears KG-FG180 Thermal Aerosol Disinfection Fogging Machine",
+    "model": "KG-FG180",
+    "badges": [
+      "Commercial Duty",
+      "GST Billed"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-really-r180-35d88dc2_5aef5aca-6480-4d22-bce3-dd2e7248faa6.jpg?v=1795339932"
+    ],
+    "specs": {
+      "Chemical Tank": "6.0 Litres Twin-Tube Discharge",
+      "Fogging Output": "20-40 Litres/Hour Coverage",
+      "Fuel": "Regular Petrol | Electronic Ignition",
+      "Spec 4": "For Poultry Biosecurity, Dairy & Municipal Use"
+    },
+    "features": [
+      "Verified KRISHIGEARS KG-FG180 specification build with GST Tax Invoice (HSN 8432)",
+      "Chemical Tank: 6.0 Litres Twin-Tube Discharge",
+      "Fogging Output: 20-40 Litres/Hour Coverage",
+      "Fuel: Regular Petrol | Electronic Ignition",
+      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+    ],
+    "warranty": "12 months manufacturer warranty + KrishiGears PAN-India spare parts support.",
+    "video": "https://cdn.shopify.com/videos/c/vp/a9f42371e6d146ccb601f823507d4803/a9f42371e6d146ccb601f823507d4803.SD-480p-0.9Mbps-103907981.mp4",
+    "hsn": "8432",
+    "gst": 18,
+    "farmingtoolsHandle": "kg-stg-really-r180-35d88dc2"
+  },
+  {
+    "brand": "KrishiGears",
+    "slug": "kg-ea63-earth-auger",
+    "category": "earth-augers",
+    "name": "KrishiGears KG-EA63 3.0 HP (63cc) Heavy-Duty Earth Auger with 8\" Bit",
+    "model": "KG-EA63",
+    "badges": [
+      "Commercial Duty",
+      "GST Billed"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-ea63-e61aa99e_39b9b1c0-0928-4f6c-a7d5-a1e25eff9b20.jpg?v=1795339982"
+    ],
+    "specs": {
+      "Engine": "63cc 2-Stroke Air-Cooled Petrol (3.0 HP)",
+      "Shaft": "20mm Universal Pin-Lock Output Shaft",
+      "Compatible Bits": "4\", 6\", 8\", 10\" & 12\" Spiral Bits",
+      "Safety": "Centrifugal Clutch Disengages at Idle"
+    },
+    "features": [
+      "Verified KRISHIGEARS KG-EA63 specification build with GST Tax Invoice (HSN 8432)",
+      "Engine: 63cc 2-Stroke Air-Cooled Petrol (3.0 HP)",
+      "Shaft: 20mm Universal Pin-Lock Output Shaft",
+      "Compatible Bits: 4\", 6\", 8\", 10\" & 12\" Spiral Bits",
+      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+    ],
+    "warranty": "12 months manufacturer warranty + KrishiGears PAN-India spare parts support.",
+    "video": "https://cdn.shopify.com/videos/c/vp/69654dd470f74fd884784f1538366308/69654dd470f74fd884784f1538366308.SD-480p-0.9Mbps-103908024.mp4",
+    "hsn": "8432",
+    "gst": 5,
+    "farmingtoolsHandle": "kg-stg-x1-power-x1-ea63-e61aa99e"
+  },
+  {
+    "brand": "KrishiGears",
+    "slug": "kg-cs72-chainsaw",
+    "category": "farm-machinery",
+    "name": "KrishiGears KG-CS72 72cc 24\" Commercial Grade Chainsaw",
+    "model": "KG-CS72",
+    "badges": [
+      "Commercial Duty",
+      "GST Billed"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-7200-208d7675_675f1f5c-989d-47b4-9e82-903c8dbe25af.jpg?v=1795339973"
+    ],
+    "specs": {
+      "Engine": "72cc 2-Stroke Air-Cooled Petrol (4.5 HP)",
+      "Guide Bar": "24-Inch Hardened Sprocket-Nose Bar",
+      "Oiling": "Automatic Adjustable Worm-Gear Bar Oiler",
+      "Safety": "Dual-Action Quick-Stop Chain Brake"
+    },
+    "features": [
+      "Verified KRISHIGEARS KG-CS72 specification build with GST Tax Invoice (HSN 8432)",
+      "Engine: 72cc 2-Stroke Air-Cooled Petrol (4.5 HP)",
+      "Guide Bar: 24-Inch Hardened Sprocket-Nose Bar",
+      "Oiling: Automatic Adjustable Worm-Gear Bar Oiler",
+      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+    ],
+    "warranty": "12 months manufacturer warranty + KrishiGears PAN-India spare parts support.",
+    "video": "https://cdn.shopify.com/videos/c/vp/cda2dd7b297840bfa79eeb375773de84/cda2dd7b297840bfa79eeb375773de84.SD-480p-0.9Mbps-103908048.mp4",
+    "hsn": "8432",
+    "gst": 18,
+    "farmingtoolsHandle": "kg-stg-x1-power-x1-7200-208d7675"
+  },
+  {
+    "brand": "KrishiGears",
+    "slug": "kg-wp30-water-pump",
+    "category": "farm-machinery",
+    "name": "KrishiGears KG-WP30 7 HP 3-Inch Agricultural Water Pump",
+    "model": "KG-WP30",
+    "badges": [
+      "Commercial Duty",
+      "GST Billed"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-wp30-a016bdbf_f2d9685e-8411-43b3-b1cc-835f41a71221.jpg?v=1795339967"
+    ],
+    "specs": {
+      "Engine": "212cc 4-Stroke Petrol (7 HP) | Aluminum Volute",
+      "Port Size": "3-Inch Suction & Outlet with Couplers",
+      "Head / Lift": "7m Suction Lift | 22-28m Delivery Head",
+      "Discharge": "30,000-60,000 LPH High-Flow Output"
+    },
+    "features": [
+      "Verified KRISHIGEARS KG-WP30 specification build with GST Tax Invoice (HSN 8413)",
+      "Engine: 212cc 4-Stroke Petrol (7 HP) | Aluminum Volute",
+      "Port Size: 3-Inch Suction & Outlet with Couplers",
+      "Head / Lift: 7m Suction Lift | 22-28m Delivery Head",
+      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+    ],
+    "warranty": "12 months manufacturer warranty + KrishiGears PAN-India spare parts support.",
+    "video": "https://cdn.shopify.com/videos/c/vp/20f27145f1b24b8bbe81e17c46db75f0/20f27145f1b24b8bbe81e17c46db75f0.SD-480p-0.9Mbps-103908093.mp4",
+    "hsn": "8413",
+    "gst": 18,
+    "farmingtoolsHandle": "kg-stg-x1-power-x1-wp30-a016bdbf"
+  },
+  {
+    "brand": "KrishiGears",
+    "slug": "kg-gx50-brush-cutter",
+    "category": "brush-cutters",
+    "name": "KrishiGears KG-GX50 2.0 HP 47.9cc 4-Stroke Brush Cutter",
+    "model": "KG-GX50",
+    "badges": [
+      "Commercial Duty",
+      "GST Billed"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-gx50lt-1e1c9186_b53203a9-048f-467e-ae08-cf293383172a.jpg?v=1795339956"
+    ],
+    "specs": {
+      "Engine": "47.9cc 4-Stroke Pure Petrol (No Oil Mixing)",
+      "Shaft": "28mm Heavy-Duty 9-Spline Straight Shaft",
+      "Includes": "80T Paddy Blade, 3T Blade, Nylon Head",
+      "Carry": "Ergonomic Padded Backpack Frame + Guard"
+    },
+    "features": [
+      "Verified KRISHIGEARS KG-GX50 specification build with GST Tax Invoice (HSN 8432)",
+      "Engine: 47.9cc 4-Stroke Pure Petrol (No Oil Mixing)",
+      "Shaft: 28mm Heavy-Duty 9-Spline Straight Shaft",
+      "Includes: 80T Paddy Blade, 3T Blade, Nylon Head",
+      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+    ],
+    "warranty": "12 months manufacturer warranty + KrishiGears PAN-India spare parts support.",
+    "video": "https://cdn.shopify.com/videos/c/vp/bb4a12cfb06d4c3e97c45373c8662bb2/bb4a12cfb06d4c3e97c45373c8662bb2.SD-480p-0.9Mbps-103908126.mp4",
+    "hsn": "8432",
+    "gst": 5,
+    "farmingtoolsHandle": "kg-stg-x1-power-x1-gx50lt-1e1c9186"
+  },
+  {
+    "brand": "KrishiGears",
+    "slug": "kg-ps35n-knapsack-sprayer",
+    "category": "farm-machinery",
+    "name": "KrishiGears KG-PS35N 4-Stroke Knapsack Power Sprayer with Brass Pump",
+    "model": "KG-PS35N",
+    "badges": [
+      "Commercial Duty",
+      "GST Billed"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-ps35n-254ca05b_894f0444-7593-4c50-b233-e34b6ce0a747.jpg?v=1795339943"
+    ],
+    "specs": {
+      "Engine": "35.8cc 4-Stroke Petrol (1.5 HP) | 10W-30 Sump",
+      "Tank": "25 Litres High-Density Chemical Tank",
+      "Pump": "Heavy Brass Pump (20-30 kg/cm² Pressure)",
+      "Includes": "Dual Lance + 3-Nozzle Mist Gun"
+    },
+    "features": [
+      "Verified KRISHIGEARS KG-PS35N specification build with GST Tax Invoice (HSN 8424)",
+      "Engine: 35.8cc 4-Stroke Petrol (1.5 HP) | 10W-30 Sump",
+      "Tank: 25 Litres High-Density Chemical Tank",
+      "Pump: Heavy Brass Pump (20-30 kg/cm² Pressure)",
+      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+    ],
+    "warranty": "12 months manufacturer warranty + KrishiGears PAN-India spare parts support.",
+    "video": "https://cdn.shopify.com/videos/c/vp/fcccd1cd73024c66be507518973fdd1f/fcccd1cd73024c66be507518973fdd1f.SD-480p-0.9Mbps-103908167.mp4",
+    "hsn": "8424",
+    "gst": 18,
+    "farmingtoolsHandle": "kg-stg-x1-power-x1-ps35n-254ca05b"
+  },
+  {
+    "brand": "KrishiGears",
+    "slug": "kg-cc06-chaff-cutter",
+    "category": "farm-machinery",
+    "name": "KrishiGears KG-CC06 2 HP Electric Agricultural Chaff Cutter",
+    "model": "KG-CC06",
+    "badges": [
+      "Commercial Duty",
+      "GST Billed"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-mitsuyama-my-cc-0-6-a62fc5b6_8b81b1ec-e422-4988-8b62-39c82601b923.jpg?v=1795339931"
+    ],
+    "specs": {
+      "Motor": "2 HP Copper-Winding Single-Phase Electric",
+      "Output": "600 to 1,000 kg/hr Green & Dry Fodder",
+      "Blades": "4 High-Carbon Tempered Alloy Steel Blades",
+      "Safety": "Hinged Steel Wheel Cover + Gearbox Control"
+    },
+    "features": [
+      "Verified KRISHIGEARS KG-CC06 specification build with GST Tax Invoice (HSN 8437)",
+      "Motor: 2 HP Copper-Winding Single-Phase Electric",
+      "Output: 600 to 1,000 kg/hr Green & Dry Fodder",
+      "Blades: 4 High-Carbon Tempered Alloy Steel Blades",
+      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+    ],
+    "warranty": "12 months manufacturer warranty + KrishiGears PAN-India spare parts support.",
+    "video": "https://cdn.shopify.com/videos/c/vp/18f1099bb43e4d3e97635590fc06f2e6/18f1099bb43e4d3e97635590fc06f2e6.SD-480p-0.9Mbps-103908216.mp4",
+    "hsn": "8437",
+    "gst": 18,
+    "farmingtoolsHandle": "kg-stg-mitsuyama-my-cc-0-6-a62fc5b6"
+  },
+  {
+    "brand": "KrishiGears",
+    "slug": "kg-888k-power-weeder",
+    "category": "power-weeders",
+    "name": "KrishiGears KG-888K 7.5 HP Multi-Crop Petrol Power Weeder",
+    "model": "KG-888K",
+    "badges": [
+      "Commercial Duty",
+      "GST Billed"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-dw-888k-power-weeder_48a26e62-c77b-4340-8115-d177a65e310e.jpg?v=1795339914"
+    ],
+    "specs": {
+      "Engine": "212cc 4-Stroke Air-Cooled OHV Petrol",
+      "Power": "7.5 HP @ 3600 RPM | Direct Gear Drive",
+      "Cultivation": "24-42 in Width | 4-8 in Depth",
+      "Spec 4": "Recoil Start | TCI Ignition | GST Tax Invoice"
+    },
+    "features": [
+      "Verified KRISHIGEARS KG-888K specification build with GST Tax Invoice (HSN 8432)",
+      "Engine: 212cc 4-Stroke Air-Cooled OHV Petrol",
+      "Power: 7.5 HP @ 3600 RPM | Direct Gear Drive",
+      "Cultivation: 24-42 in Width | 4-8 in Depth",
+      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+    ],
+    "warranty": "12 months manufacturer warranty + KrishiGears PAN-India spare parts support.",
+    "video": "https://cdn.shopify.com/videos/c/vp/7545c997db524fa7a25daf79abb78d16/7545c997db524fa7a25daf79abb78d16.SD-480p-0.9Mbps-103908262.mp4",
+    "hsn": "8432",
+    "gst": 5,
+    "farmingtoolsHandle": "kg-stg-dw-888k-power-weeder"
+  },
+  {
+    "brand": "KrishiGears",
+    "slug": "kg-dw52-sidepack-cutter",
+    "category": "brush-cutters",
+    "name": "KrishiGears KG-DW52 2.2 HP 52cc Sidepack Brush Cutter",
+    "model": "KG-DW52",
+    "badges": [
+      "Commercial Duty",
+      "GST Billed"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-dw-sp-brush-cutter_e8b67bc4-c550-468d-979d-f1ae6e54a24d.jpg?v=1795339954"
+    ],
+    "specs": {
+      "Engine": "52cc 2-Stroke Petrol (2.2 HP) | 25:1 Mix",
+      "Carry": "Balanced Sidepack + Double Shoulder Harness",
+      "Shaft": "28mm Heavy-Duty 9-Spline Straight Shaft",
+      "Includes": "80T Blade, 3T Blade, Nylon Head, Guard"
+    },
+    "features": [
+      "Verified KRISHIGEARS KG-DW52 specification build with GST Tax Invoice (HSN 8432)",
+      "Engine: 52cc 2-Stroke Petrol (2.2 HP) | 25:1 Mix",
+      "Carry: Balanced Sidepack + Double Shoulder Harness",
+      "Shaft: 28mm Heavy-Duty 9-Spline Straight Shaft",
+      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+    ],
+    "warranty": "12 months manufacturer warranty + KrishiGears PAN-India spare parts support.",
+    "video": "https://cdn.shopify.com/videos/c/vp/06a9a1a258904610addb4bc90a7e1ad1/06a9a1a258904610addb4bc90a7e1ad1.SD-480p-0.9Mbps-103923970.mp4",
+    "hsn": "8432",
+    "gst": 5,
+    "farmingtoolsHandle": "kg-stg-dw-sp-brush-cutter"
+  },
+  {
+    "brand": "KrishiGears",
+    "slug": "kg-4g120-crop-reaper",
+    "category": "crop-reapers",
+    "name": "KrishiGears KG-4G120 7 HP Heavy-Duty Front-Mount Crop Reaper",
+    "model": "KG-4G120",
+    "badges": [
+      "Commercial Duty",
+      "GST Billed"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-riga-4g120-power-reaper_5a86f629-cb3e-47aa-93cb-58e069fb3bf1.jpg?v=1795340010"
+    ],
+    "specs": {
+      "Engine": "7 HP 212cc 4-Stroke OHV Petrol",
+      "Cutting Width": "120 cm (4 Feet) Front Sickle Bar",
+      "Speed": "1.0-1.5 Acres/Hr | Cut Height: 30-50 mm",
+      "Spec 4": "Independent Cutter/Wheel Clutch | Lug Tyres"
+    },
+    "features": [
+      "Verified KRISHIGEARS KG-4G120 specification build with GST Tax Invoice (HSN 8432)",
+      "Engine: 7 HP 212cc 4-Stroke OHV Petrol",
+      "Cutting Width: 120 cm (4 Feet) Front Sickle Bar",
+      "Speed: 1.0-1.5 Acres/Hr | Cut Height: 30-50 mm",
+      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+    ],
+    "warranty": "12 months manufacturer warranty + KrishiGears PAN-India spare parts support.",
+    "video": "https://cdn.shopify.com/videos/c/vp/e4b2c4f2523345dbac93dfd4220b9eeb/e4b2c4f2523345dbac93dfd4220b9eeb.SD-480p-0.9Mbps-103908292.mp4",
+    "hsn": "8432",
+    "gst": 5,
+    "farmingtoolsHandle": "kg-stg-riga-4g120-power-reaper"
+  },
+  {
+    "brand": "KrishiGears",
+    "slug": "kg-bc68-brush-cutter",
+    "category": "brush-cutters",
+    "name": "KrishiGears KG-BC68 2.8 HP 68cc High-Torque Brush Cutter",
+    "model": "KG-BC68",
+    "badges": [
+      "Commercial Duty",
+      "GST Billed"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-mecstroke-sm-68hp-18fab2c0_636935f9-854e-4b90-a9b0-4a4b2c09eaf8.jpg?v=1795339959"
+    ],
+    "specs": {
+      "Engine": "68cc 2-Stroke Petrol (2.8 HP) | 25:1 Mix",
+      "Carry": "Ergonomic Padded Backpack Frame",
+      "Shaft": "28mm Heavy-Duty 9-Spline Straight Shaft",
+      "Includes": "80T Carbide Blade, 3T Blade, Nylon Head"
+    },
+    "features": [
+      "Verified KRISHIGEARS KG-BC68 specification build with GST Tax Invoice (HSN 8432)",
+      "Engine: 68cc 2-Stroke Petrol (2.8 HP) | 25:1 Mix",
+      "Carry: Ergonomic Padded Backpack Frame",
+      "Shaft: 28mm Heavy-Duty 9-Spline Straight Shaft",
+      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+    ],
+    "warranty": "12 months manufacturer warranty + KrishiGears PAN-India spare parts support.",
+    "video": "https://cdn.shopify.com/videos/c/vp/0ebbabce79d54ca7b8a9f2dae2671656/0ebbabce79d54ca7b8a9f2dae2671656.SD-480p-0.9Mbps-103908427.mp4",
+    "hsn": "8432",
+    "gst": 5,
+    "farmingtoolsHandle": "kg-stg-mecstroke-sm-68hp-18fab2c0"
+  },
+  {
+    "brand": "KrishiGears",
+    "slug": "kg-bit150-auger-bit",
+    "category": "earth-augers",
+    "name": "KrishiGears 150mm (6\") Heavy-Duty Double Spiral Earth Auger Drill Bit",
+    "model": "150MM BIT",
+    "badges": [
+      "Commercial Duty",
+      "GST Billed"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-mecstroke-sm-bit150-5fa1b608_843503aa-ee58-4ca7-8da0-91619ce0f84e.jpg?v=1795339983"
+    ],
+    "specs": {
+      "Diameter": "150 mm (6 Inches) | Length: ~800 mm",
+      "Flighting": "Dual Spiral High-Carbon Steel Blade",
+      "Tip": "Replaceable Carbide Pilot Point",
+      "Mount": "Universal 20mm Bore with Cross Locking Pin"
+    },
+    "features": [
+      "Verified KRISHIGEARS 150MM BIT specification build with GST Tax Invoice (HSN 8432)",
+      "Diameter: 150 mm (6 Inches) | Length: ~800 mm",
+      "Flighting: Dual Spiral High-Carbon Steel Blade",
+      "Tip: Replaceable Carbide Pilot Point",
+      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+    ],
+    "warranty": "12 months manufacturer warranty + KrishiGears PAN-India spare parts support.",
+    "video": "https://cdn.shopify.com/videos/c/vp/01edc9d7cb0b456485af867a4f8e96f2/01edc9d7cb0b456485af867a4f8e96f2.SD-480p-0.9Mbps-103908461.mp4",
+    "hsn": "8432",
+    "gst": 5,
+    "farmingtoolsHandle": "kg-stg-mecstroke-sm-bit150-5fa1b608"
+  },
+  {
+    "brand": "KrishiGears",
+    "slug": "kg-hose-100m-5layer",
+    "category": "farm-machinery",
+    "name": "KrishiGears 8.5mm 5-Layer High-Pressure Agricultural Spray Hose (100m)",
+    "model": "100M HOSE",
+    "badges": [
+      "Commercial Duty",
+      "GST Billed"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-mecstroke-sm125nr-c956bd6f.jpg?v=1795273050"
+    ],
+    "specs": {
+      "Length": "100 Meters | Inner Diameter: 8.5 mm",
+      "Build": "5-Layer PVC + Double Polyester Braiding",
+      "Pressure": "45 Bar Working | 120+ Bar Burst Rated",
+      "Fittings": "Factory-Crimped Heavy Brass Couplers"
+    },
+    "features": [
+      "Verified KRISHIGEARS 100M HOSE specification build with GST Tax Invoice (HSN 8424)",
+      "Length: 100 Meters | Inner Diameter: 8.5 mm",
+      "Build: 5-Layer PVC + Double Polyester Braiding",
+      "Pressure: 45 Bar Working | 120+ Bar Burst Rated",
+      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+    ],
+    "warranty": "12 months manufacturer warranty + KrishiGears PAN-India spare parts support.",
+    "video": "https://cdn.shopify.com/videos/c/vp/b2bb9100190d49b9b9ac355835f17fc7/b2bb9100190d49b9b9ac355835f17fc7.SD-480p-0.9Mbps-103908491.mp4",
+    "hsn": "8424",
+    "gst": 18,
+    "farmingtoolsHandle": "kg-stg-mecstroke-sm125nr-c956bd6f"
+  },
+  {
+    "brand": "KrishiGears",
+    "slug": "kg-hose-50m-5layer",
+    "category": "farm-machinery",
+    "name": "KrishiGears 8.5mm 5-Layer High-Pressure Agricultural Spray Hose (50m)",
+    "model": "50M HOSE",
+    "badges": [
+      "Commercial Duty",
+      "GST Billed"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-mecstroke-sm126nr-0d068899.jpg?v=1795273041"
+    ],
+    "specs": {
+      "Length": "50 Meters | Inner Diameter: 8.5 mm",
+      "Build": "5-Layer PVC + Double Polyester Braiding",
+      "Pressure": "45 Bar Working | 120+ Bar Burst Rated",
+      "Fittings": "Factory-Crimped Heavy Brass Couplers"
+    },
+    "features": [
+      "Verified KRISHIGEARS 50M HOSE specification build with GST Tax Invoice (HSN 8424)",
+      "Length: 50 Meters | Inner Diameter: 8.5 mm",
+      "Build: 5-Layer PVC + Double Polyester Braiding",
+      "Pressure: 45 Bar Working | 120+ Bar Burst Rated",
+      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+    ],
+    "warranty": "12 months manufacturer warranty + KrishiGears PAN-India spare parts support.",
+    "video": "https://cdn.shopify.com/videos/c/vp/2dd7525bf03c4e6696e60bc7bd8f4d2d/2dd7525bf03c4e6696e60bc7bd8f4d2d.SD-480p-0.9Mbps-103908510.mp4",
+    "hsn": "8424",
+    "gst": 18,
+    "farmingtoolsHandle": "kg-stg-mecstroke-sm126nr-0d068899"
+  },
+  {
+    "brand": "KrishiGears",
+    "slug": "kg-trimmer-line-50m",
+    "category": "brush-cutters",
+    "name": "KrishiGears Commercial Square Nylon Trimmer Line (3.0mm x 50m)",
+    "model": "TRIMMER LINE",
+    "badges": [
+      "Commercial Duty",
+      "GST Billed"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-mecstroke-ms-tl-square-4f26efe0_c14e189e-9928-4e79-aa04-4a38db9ee1c8.jpg?v=1795340017"
+    ],
+    "specs": {
+      "Gauge": "3.0 mm Square Sharp-Edge Co-Polymer",
+      "Length": "50 Meters Continuous Commercial Coil",
+      "Compatibility": "All Universal Tap-N-Go & 4-Line Heads",
+      "Spec 4": "Built for Tough Bund Grass & Orchard Borders"
+    },
+    "features": [
+      "Verified KRISHIGEARS TRIMMER LINE specification build with GST Tax Invoice (HSN 8432)",
+      "Gauge: 3.0 mm Square Sharp-Edge Co-Polymer",
+      "Length: 50 Meters Continuous Commercial Coil",
+      "Compatibility: All Universal Tap-N-Go & 4-Line Heads",
+      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+    ],
+    "warranty": "12 months manufacturer warranty + KrishiGears PAN-India spare parts support.",
+    "video": "https://cdn.shopify.com/videos/c/vp/94bd180079554b82aebebe378468875f/94bd180079554b82aebebe378468875f.SD-480p-0.9Mbps-103908542.mp4",
+    "hsn": "8432",
+    "gst": 5,
+    "farmingtoolsHandle": "kg-stg-mecstroke-ms-tl-square-4f26efe0"
+  },
+  {
+    "brand": "KrishiGears",
+    "slug": "kg-wp52-water-pump",
+    "category": "farm-machinery",
+    "name": "KrishiGears KG-WP52 2.2 HP 2-Stroke 2-Inch Water Pump",
+    "model": "KG-WP52",
+    "badges": [
+      "Commercial Duty",
+      "GST Billed"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-mecstroke-mswp52-27bff501_67cfd7fd-3d52-4bfb-b69b-321a690867cd.jpg?v=1795339967"
+    ],
+    "specs": {
+      "Engine": "52cc 2-Stroke Air-Cooled Petrol (2.2 HP)",
+      "Port": "2-Inch Threaded Flange + Couplers & Clamp",
+      "Lift / Head": "7m Suction | 22-28m Delivery Head",
+      "Output": "8,000-22,000 LPH | Aluminum Volute"
+    },
+    "features": [
+      "Verified KRISHIGEARS KG-WP52 specification build with GST Tax Invoice (HSN 8413)",
+      "Engine: 52cc 2-Stroke Air-Cooled Petrol (2.2 HP)",
+      "Port: 2-Inch Threaded Flange + Couplers & Clamp",
+      "Lift / Head: 7m Suction | 22-28m Delivery Head",
+      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+    ],
+    "warranty": "12 months manufacturer warranty + KrishiGears PAN-India spare parts support.",
+    "video": "https://cdn.shopify.com/videos/c/vp/c03436f587fc40dbae9c87c877f383a1/c03436f587fc40dbae9c87c877f383a1.SD-480p-0.9Mbps-103908573.mp4",
+    "hsn": "8413",
+    "gst": 18,
+    "farmingtoolsHandle": "kg-stg-mecstroke-mswp52-27bff501"
+  },
+  {
+    "brand": "KrishiGears",
+    "slug": "kg-wp35-water-pump",
+    "category": "farm-machinery",
+    "name": "KrishiGears KG-WP35 1.5 HP 4-Stroke 1.5-Inch Water Pump",
+    "model": "KG-WP35",
+    "badges": [
+      "Commercial Duty",
+      "GST Billed"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-mecstroke-mswp35-8170ff2d_0beeae9f-cf88-4368-845a-dfd257cc9085.jpg?v=1795339961"
+    ],
+    "specs": {
+      "Engine": "35.8cc 4-Stroke Air-Cooled Petrol (1.5 HP)",
+      "Port": "1.5-Inch Threaded Flange + Couplers & Clamp",
+      "Lift / Head": "7m Suction | 22-28m Delivery Head",
+      "Output": "8,000-22,000 LPH | Aluminum Volute"
+    },
+    "features": [
+      "Verified KRISHIGEARS KG-WP35 specification build with GST Tax Invoice (HSN 8413)",
+      "Engine: 35.8cc 4-Stroke Air-Cooled Petrol (1.5 HP)",
+      "Port: 1.5-Inch Threaded Flange + Couplers & Clamp",
+      "Lift / Head: 7m Suction | 22-28m Delivery Head",
+      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+    ],
+    "warranty": "12 months manufacturer warranty + KrishiGears PAN-India spare parts support.",
+    "video": "https://cdn.shopify.com/videos/c/vp/a94e1a27d55e4410a4d84fce8a745089/a94e1a27d55e4410a4d84fce8a745089.SD-480p-0.9Mbps-103908605.mp4",
+    "hsn": "8413",
+    "gst": 18,
+    "farmingtoolsHandle": "kg-stg-mecstroke-mswp35-8170ff2d"
+  },
+  {
+    "brand": "KrishiGears",
+    "slug": "kg-eb260-leaf-blower",
+    "category": "farm-machinery",
+    "name": "KrishiGears KG-EB260 25.4cc Handheld Leaf Blower",
+    "model": "KG-EB260",
+    "badges": [
+      "Commercial Duty",
+      "GST Billed"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-mecstroke-eb-260-ebdbc680_da5477fe-3edd-493f-9660-ae946f97ed15.jpg?v=1795340017"
+    ],
+    "specs": {
+      "Engine": "25.4cc 2-Stroke Petrol (1.0 HP) | 25:1 Mix",
+      "Airflow": "Up to 650 m3/hr High-Speed Jet Nozzle",
+      "Design": "Balanced One-Hand Compact Blower",
+      "Weight": "4.6 kg Ultra-Light Handheld Build"
+    },
+    "features": [
+      "Verified KRISHIGEARS KG-EB260 specification build with GST Tax Invoice (HSN 8432)",
+      "Engine: 25.4cc 2-Stroke Petrol (1.0 HP) | 25:1 Mix",
+      "Airflow: Up to 650 m3/hr High-Speed Jet Nozzle",
+      "Design: Balanced One-Hand Compact Blower",
+      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+    ],
+    "warranty": "12 months manufacturer warranty + KrishiGears PAN-India spare parts support.",
+    "video": "https://cdn.shopify.com/videos/c/vp/e1404300c6bf4d41aece4636715d33d2/e1404300c6bf4d41aece4636715d33d2.SD-480p-0.9Mbps-103908648.mp4",
+    "hsn": "8432",
+    "gst": 18,
+    "farmingtoolsHandle": "kg-stg-mecstroke-eb-260-ebdbc680"
+  },
+  {
+    "brand": "KrishiGears",
+    "slug": "kg-eb9900-backpack-blower",
+    "category": "farm-machinery",
+    "name": "KrishiGears KG-EB9900 75.6cc 4.2 HP Backpack Leaf Blower",
+    "model": "KG-EB9900",
+    "badges": [
+      "Commercial Duty",
+      "GST Billed"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-mecstroke-eb-9900-b2365bca_675b56ef-d2a1-4d65-acab-18c94b19878c.jpg?v=1795340015"
+    ],
+    "specs": {
+      "Engine": "75.6cc 2-Stroke Petrol (4.2 HP) | 25:1 Mix",
+      "Airflow": "Up to 1800 m3/hr High-Velocity Nozzle",
+      "Harness": "Cushioned Commercial Backpack Frame",
+      "Weight": "10.8 kg | Orchard & Road Clearing"
+    },
+    "features": [
+      "Verified KRISHIGEARS KG-EB9900 specification build with GST Tax Invoice (HSN 8432)",
+      "Engine: 75.6cc 2-Stroke Petrol (4.2 HP) | 25:1 Mix",
+      "Airflow: Up to 1800 m3/hr High-Velocity Nozzle",
+      "Harness: Cushioned Commercial Backpack Frame",
+      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+    ],
+    "warranty": "12 months manufacturer warranty + KrishiGears PAN-India spare parts support.",
+    "video": "https://cdn.shopify.com/videos/c/vp/be92a50154da4c51a2bbf8bc2b9aacaa/be92a50154da4c51a2bbf8bc2b9aacaa.SD-480p-0.9Mbps-103908674.mp4",
+    "hsn": "8432",
+    "gst": 18,
+    "farmingtoolsHandle": "kg-stg-mecstroke-eb-9900-b2365bca"
+  },
+  {
+    "brand": "KrishiGears",
+    "slug": "kg-lm196-lawn-mower",
+    "category": "lawn-mowers",
+    "name": "KrishiGears KG-LM196 196cc 20\" Rotary Lawn Mower",
+    "model": "KG-LM196",
+    "badges": [
+      "Commercial Duty",
+      "GST Billed"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-mecstroke-sm196lm-4581c71d_473c31a2-190e-4ce6-b1d5-7f5e74c0b839.jpg?v=1795339989"
+    ],
+    "specs": {
+      "Engine": "196cc 4-Stroke OHV Petrol (5.5 HP)",
+      "Deck": "20-21 in Steel | Height: 25-75 mm Lever",
+      "Modes": "4-in-1 (60L Bag, Side, Mulch, Rear Eject)",
+      "Safety": "Dead-Man Operator Presence Bail"
+    },
+    "features": [
+      "Verified KRISHIGEARS KG-LM196 specification build with GST Tax Invoice (HSN 8432)",
+      "Engine: 196cc 4-Stroke OHV Petrol (5.5 HP)",
+      "Deck: 20-21 in Steel | Height: 25-75 mm Lever",
+      "Modes: 4-in-1 (60L Bag, Side, Mulch, Rear Eject)",
+      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+    ],
+    "warranty": "12 months manufacturer warranty + KrishiGears PAN-India spare parts support.",
+    "video": "https://cdn.shopify.com/videos/c/vp/1f29c95e64984930b09ecc5e9d5892c4/1f29c95e64984930b09ecc5e9d5892c4.SD-480p-0.9Mbps-103908746.mp4",
+    "hsn": "8432",
+    "gst": 18,
+    "farmingtoolsHandle": "kg-stg-mecstroke-sm196lm-4581c71d"
+  },
+  {
+    "brand": "KrishiGears",
+    "slug": "kg-7000p-power-weeder",
+    "category": "power-weeders",
+    "name": "KrishiGears KG-7000P 7 HP Petrol Multi-Speed Power Weeder",
+    "model": "KG-7000P",
+    "badges": [
+      "Commercial Duty",
+      "GST Billed"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-mecstroke-ms-7000-b98de1e6_157bff0a-a293-4fb7-be89-9bb5730fe338.jpg?v=1795339914"
+    ],
+    "specs": {
+      "Engine": "212cc 4-Stroke OHV Petrol (7 HP @ 3600 RPM)",
+      "Transmission": "Direct Gear Drive (2F + 1R + N)",
+      "Cultivation": "24-42 in Width | 4-8 in Depth",
+      "Spec 4": "Zero Belts | Recoil Start | GST Tax Invoice"
+    },
+    "features": [
+      "Verified KRISHIGEARS KG-7000P specification build with GST Tax Invoice (HSN 8432)",
+      "Engine: 212cc 4-Stroke OHV Petrol (7 HP @ 3600 RPM)",
+      "Transmission: Direct Gear Drive (2F + 1R + N)",
+      "Cultivation: 24-42 in Width | 4-8 in Depth",
+      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+    ],
+    "warranty": "12 months manufacturer warranty + KrishiGears PAN-India spare parts support.",
+    "video": "https://cdn.shopify.com/videos/c/vp/97f04c88dca2409db79e0a06ae22efd4/97f04c88dca2409db79e0a06ae22efd4.SD-480p-0.9Mbps-103924024.mp4",
+    "hsn": "8432",
+    "gst": 5,
+    "farmingtoolsHandle": "kg-stg-mecstroke-ms-7000-b98de1e6"
+  },
+  {
+    "brand": "KrishiGears",
+    "slug": "kg-sp196-self-mower",
+    "category": "lawn-mowers",
+    "name": "KrishiGears KG-SP196 196cc 20\" Self-Propelled Lawn Mower",
+    "model": "KG-SP196",
+    "badges": [
+      "Commercial Duty",
+      "GST Billed"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-mecstroke-sm196sp-bc833399_7e2470ed-3939-4c76-9faa-3cbde94f31ef.jpg?v=1795339988"
+    ],
+    "specs": {
+      "Engine": "196cc 4-Stroke OHV Petrol (5.5 HP)",
+      "Drive": "Self-Propelled Rear-Wheel Drive",
+      "Deck": "20-21 in Steel | 60L Rear Grass Bag",
+      "Modes": "4-in-1 Mulch, Bag, Side & Rear Eject"
+    },
+    "features": [
+      "Verified KRISHIGEARS KG-SP196 specification build with GST Tax Invoice (HSN 8432)",
+      "Engine: 196cc 4-Stroke OHV Petrol (5.5 HP)",
+      "Drive: Self-Propelled Rear-Wheel Drive",
+      "Deck: 20-21 in Steel | 60L Rear Grass Bag",
+      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+    ],
+    "warranty": "12 months manufacturer warranty + KrishiGears PAN-India spare parts support.",
+    "video": "https://cdn.shopify.com/videos/c/vp/82753b38d3524a61a8d058bf09e3e5a2/82753b38d3524a61a8d058bf09e3e5a2.SD-480p-0.9Mbps-103908792.mp4",
+    "hsn": "8432",
+    "gst": 18,
+    "farmingtoolsHandle": "kg-stg-mecstroke-sm196sp-bc833399"
+  },
+  {
+    "brand": "KrishiGears",
+    "slug": "kg-ht23-hedge-trimmer",
+    "category": "lawn-mowers",
+    "name": "KrishiGears KG-HT23 23cc Double-Sided Hedge Trimmer",
+    "model": "KG-HT23",
+    "badges": [
+      "Commercial Duty",
+      "GST Billed"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-mecstroke-sm-ht23-d53be687_4f765fad-4a74-4f9e-afc0-1e3f93bc97c4.jpg?v=1795340012"
+    ],
+    "specs": {
+      "Engine": "22.5-23cc 2-Stroke Petrol (1.0 HP)",
+      "Blade": "600 mm (24\") Double-Sided Steel Cutter",
+      "Handle": "180-Degree Multi-Angle Swivel Grip",
+      "Fuel": "25:1 Petrol + 2T Oil Premix"
+    },
+    "features": [
+      "Verified KRISHIGEARS KG-HT23 specification build with GST Tax Invoice (HSN 8432)",
+      "Engine: 22.5-23cc 2-Stroke Petrol (1.0 HP)",
+      "Blade: 600 mm (24\") Double-Sided Steel Cutter",
+      "Handle: 180-Degree Multi-Angle Swivel Grip",
+      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+    ],
+    "warranty": "12 months manufacturer warranty + KrishiGears PAN-India spare parts support.",
+    "video": "https://cdn.shopify.com/videos/c/vp/916a6a02af1d41efb6abb8ebda308352/916a6a02af1d41efb6abb8ebda308352.SD-480p-0.9Mbps-103908858.mp4",
+    "hsn": "8432",
+    "gst": 18,
+    "farmingtoolsHandle": "kg-stg-mecstroke-sm-ht23-d53be687"
+  },
+  {
+    "brand": "KrishiGears",
+    "slug": "kg-9000r-recoil-diesel",
+    "category": "power-weeders",
+    "name": "KrishiGears KG-9000R 9 HP Diesel Power Weeder (Recoil Start)",
+    "model": "KG-9000R",
+    "badges": [
+      "Commercial Duty",
+      "GST Billed"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-mecstroke-ms-9000-c8496988_838c35af-3711-46e5-831e-4d555595d07f.jpg?v=1795339909"
+    ],
+    "specs": {
+      "Engine": "406cc 4-Stroke Direct-Injection Diesel",
+      "Power": "9 HP | Heavy-Duty Recoil + Decompressor",
+      "Gearbox": "Cast-Iron All-Gear (2F + 1R + PTO)",
+      "Tilling": "600-1050 mm Width | 32 Blade Set"
+    },
+    "features": [
+      "Verified KRISHIGEARS KG-9000R specification build with GST Tax Invoice (HSN 8432)",
+      "Engine: 406cc 4-Stroke Direct-Injection Diesel",
+      "Power: 9 HP | Heavy-Duty Recoil + Decompressor",
+      "Gearbox: Cast-Iron All-Gear (2F + 1R + PTO)",
+      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+    ],
+    "warranty": "12 months manufacturer warranty + KrishiGears PAN-India spare parts support.",
+    "video": "https://cdn.shopify.com/videos/c/vp/8c9c34e3495943718a7223286f233f8f/8c9c34e3495943718a7223286f233f8f.SD-480p-0.9Mbps-103908949.mp4",
+    "hsn": "8432",
+    "gst": 5,
+    "farmingtoolsHandle": "kg-stg-mecstroke-ms-9000-c8496988"
+  },
+  {
+    "brand": "KrishiGears",
+    "slug": "kg-sa02-spice-grinder",
+    "category": "farm-machinery",
+    "name": "KrishiGears KG-SA02 3 HP Stainless Steel Spice & Grain Grinder",
+    "model": "KG-SA02",
+    "badges": [
+      "Commercial Duty",
+      "GST Billed"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-sun-sa-02a-61a40b99_33386325-8087-4764-b8f9-e41dfcbe0e01.jpg?v=1795340004"
+    ],
+    "specs": {
+      "Motor": "3.0 HP Copper Motor (220V Single-Phase)",
+      "Throughput": "30-80 kg/hr Fine Flour & Spices",
+      "Chamber": "Food-Grade SS-304 + Heavy Sieve Set",
+      "Spec 4": "Commercial GST Invoice | Pan-India Spares"
+    },
+    "features": [
+      "Verified KRISHIGEARS KG-SA02 specification build with GST Tax Invoice (HSN 8437)",
+      "Motor: 3.0 HP Copper Motor (220V Single-Phase)",
+      "Throughput: 30-80 kg/hr Fine Flour & Spices",
+      "Chamber: Food-Grade SS-304 + Heavy Sieve Set",
+      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+    ],
+    "warranty": "12 months manufacturer warranty + KrishiGears PAN-India spare parts support.",
+    "video": "https://cdn.shopify.com/videos/c/vp/5e0e200595d1417687c1f05fd84fe58c/5e0e200595d1417687c1f05fd84fe58c.SD-480p-0.9Mbps-103909002.mp4",
+    "hsn": "8437",
+    "gst": 18,
+    "farmingtoolsHandle": "kg-stg-sun-sa-02a-61a40b99"
+  },
+  {
+    "brand": "KrishiGears",
+    "slug": "kg-msfm-flour-mill",
+    "category": "farm-machinery",
+    "name": "KrishiGears KG-MSFM 3 HP Commercial Flour Mill & Grain Grinder",
+    "model": "KG-MSFM",
+    "badges": [
+      "Commercial Duty",
+      "GST Billed"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-sun-sa-msfm-ba375ffb_8f4d1724-7546-47ae-af05-b049dec87380.jpg?v=1795340001"
+    ],
+    "specs": {
+      "Motor": "3.0 HP Copper Motor (220V Single-Phase)",
+      "Throughput": "30-80 kg/hr Fine Flour & Spices",
+      "Chamber": "Food-Grade SS-304 + Heavy Sieve Mesh",
+      "Spec 4": "Commercial GST Invoice | Pan-India Spares"
+    },
+    "features": [
+      "Verified KRISHIGEARS KG-MSFM specification build with GST Tax Invoice (HSN 8437)",
+      "Motor: 3.0 HP Copper Motor (220V Single-Phase)",
+      "Throughput: 30-80 kg/hr Fine Flour & Spices",
+      "Chamber: Food-Grade SS-304 + Heavy Sieve Mesh",
+      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+    ],
+    "warranty": "12 months manufacturer warranty + KrishiGears PAN-India spare parts support.",
+    "video": "https://cdn.shopify.com/videos/c/vp/3295b36470a1459c8dc8ab3549ed30c1/3295b36470a1459c8dc8ab3549ed30c1.SD-480p-0.9Mbps-103924109.mp4",
+    "hsn": "8437",
+    "gst": 18,
+    "farmingtoolsHandle": "kg-stg-sun-sa-msfm-ba375ffb"
+  },
+  {
+    "brand": "KrishiGears",
+    "slug": "kg-ctnm15-rice-mill",
+    "category": "farm-machinery",
+    "name": "KrishiGears KG-CTNM15 15-Ton/Day Complete Industrial Rice Mill",
+    "model": "KG-CTNM15",
+    "badges": [
+      "Commercial Duty",
+      "GST Billed"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-sun-ctnm-15d-57b10afe_e2adbf29-8933-46ec-99ca-047b96611de0.jpg?v=1795340000"
+    ],
+    "specs": {
+      "Motor": "25 HP Copper Industrial Motor (3-Phase)",
+      "Capacity": "1000-1200 kg/hr Paddy Processing",
+      "Build": "Hardened Emery/Steel Screen + Dual Blower",
+      "Spec 4": "Commercial GST Invoice | Pan-India Spares"
+    },
+    "features": [
+      "Verified KRISHIGEARS KG-CTNM15 specification build with GST Tax Invoice (HSN 8437)",
+      "Motor: 25 HP Copper Industrial Motor (3-Phase)",
+      "Capacity: 1000-1200 kg/hr Paddy Processing",
+      "Build: Hardened Emery/Steel Screen + Dual Blower",
+      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+    ],
+    "warranty": "12 months manufacturer warranty + KrishiGears PAN-India spare parts support.",
+    "video": "https://cdn.shopify.com/videos/c/vp/aff9791acc744478a741877f4d1014e2/aff9791acc744478a741877f4d1014e2.SD-480p-0.9Mbps-103924177.mp4",
+    "hsn": "8437",
+    "gst": 18,
+    "farmingtoolsHandle": "kg-stg-sun-ctnm-15d-57b10afe"
+  },
+  {
+    "brand": "KrishiGears",
+    "slug": "kg-6ln5000-rice-plant",
+    "category": "farm-machinery",
+    "name": "KrishiGears KG-6LN5000 500kg/hr Automatic Rice Processing Plant",
+    "model": "KG-6LN5000",
+    "badges": [
+      "Commercial Duty",
+      "GST Billed"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-sun-sa-6ln5000-42b61188_a4c9ece8-ef75-403a-abe3-b63137acd020.jpg?v=1795339999"
+    ],
+    "specs": {
+      "Motor": "7.5 HP Copper Industrial Motor (3-Phase)",
+      "Capacity": "180-500 kg/hr Paddy Rice Milling",
+      "Build": "Emery/Iron Hulling Screen + Dual Blower",
+      "Spec 4": "Commercial GST Invoice | Pan-India Spares"
+    },
+    "features": [
+      "Verified KRISHIGEARS KG-6LN5000 specification build with GST Tax Invoice (HSN 8432)",
+      "Motor: 7.5 HP Copper Industrial Motor (3-Phase)",
+      "Capacity: 180-500 kg/hr Paddy Rice Milling",
+      "Build: Emery/Iron Hulling Screen + Dual Blower",
+      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+    ],
+    "warranty": "12 months manufacturer warranty + KrishiGears PAN-India spare parts support.",
+    "video": "https://cdn.shopify.com/videos/c/vp/c146dd709bbb4731853a2ead31ec2554/c146dd709bbb4731853a2ead31ec2554.SD-480p-0.9Mbps-103924225.mp4",
+    "hsn": "8432",
+    "gst": 18,
+    "farmingtoolsHandle": "kg-stg-sun-sa-6ln5000-42b61188"
+  },
+  {
+    "brand": "KrishiGears",
+    "slug": "kg-jnf20-ss-polisher",
+    "category": "farm-machinery",
+    "name": "KrishiGears KG-JNF20-SS Stainless Steel Commercial Rice Polisher",
+    "model": "KG-JNF20-SS",
+    "badges": [
+      "Commercial Duty",
+      "GST Billed"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-sun-jnf-20-40-ss-d0011fcc_cbffd420-7156-4b81-aaa2-97c7f34614b2.jpg?v=1795339995"
+    ],
+    "specs": {
+      "Motor": "5.0 HP Copper Motor (220V Single-Phase)",
+      "Capacity": "180-500 kg/hr Paddy Rice Milling",
+      "Build": "Hardened Emery/Steel Screen + Dual Blower",
+      "Spec 4": "Commercial GST Invoice | Pan-India Spares"
+    },
+    "features": [
+      "Verified KRISHIGEARS KG-JNF20-SS specification build with GST Tax Invoice (HSN 8432)",
+      "Motor: 5.0 HP Copper Motor (220V Single-Phase)",
+      "Capacity: 180-500 kg/hr Paddy Rice Milling",
+      "Build: Hardened Emery/Steel Screen + Dual Blower",
+      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+    ],
+    "warranty": "12 months manufacturer warranty + KrishiGears PAN-India spare parts support.",
+    "video": "https://cdn.shopify.com/videos/c/vp/ec3a91c5d45e41e4aa482ae3c5af61b1/ec3a91c5d45e41e4aa482ae3c5af61b1.SD-480p-0.9Mbps-103924320.mp4",
+    "hsn": "8432",
+    "gst": 18,
+    "farmingtoolsHandle": "kg-stg-sun-jnf-20-40-ss-d0011fcc"
+  },
+  {
+    "brand": "KrishiGears",
+    "slug": "kg-jnf20-rice-dehusker",
+    "category": "farm-machinery",
+    "name": "KrishiGears KG-JNF20 5 HP Commercial Rice Dehusker & Polisher",
+    "model": "KG-JNF20",
+    "badges": [
+      "Commercial Duty",
+      "GST Billed"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-sun-jnf-20-40-be80b76c_937f679e-0a51-40a8-886e-b06547c23075.jpg?v=1795339994"
+    ],
+    "specs": {
+      "Motor": "5.0 HP Copper Motor (220V Single-Phase)",
+      "Capacity": "180-500 kg/hr Paddy Rice Milling",
+      "Build": "Hardened Emery/Steel Screen + Dual Blower",
+      "Spec 4": "Commercial GST Invoice | Pan-India Spares"
+    },
+    "features": [
+      "Verified KRISHIGEARS KG-JNF20 specification build with GST Tax Invoice (HSN 8432)",
+      "Motor: 5.0 HP Copper Motor (220V Single-Phase)",
+      "Capacity: 180-500 kg/hr Paddy Rice Milling",
+      "Build: Hardened Emery/Steel Screen + Dual Blower",
+      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+    ],
+    "warranty": "12 months manufacturer warranty + KrishiGears PAN-India spare parts support.",
+    "video": "https://cdn.shopify.com/videos/c/vp/8d9e3054cd81485b8bf2d11a7dc34fa0/8d9e3054cd81485b8bf2d11a7dc34fa0.SD-480p-0.9Mbps-103924377.mp4",
+    "hsn": "8432",
+    "gst": 18,
+    "farmingtoolsHandle": "kg-stg-sun-jnf-20-40-be80b76c"
+  },
+  {
+    "brand": "KrishiGears",
+    "slug": "kg-6000d-diesel-weeder",
+    "category": "power-weeders",
+    "name": "KrishiGears KG-6000D 6 HP Direct-Injection Diesel Power Weeder",
+    "model": "KG-6000D",
+    "badges": [
+      "Commercial Duty",
+      "GST Billed"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-sun-sa-6000d-fd52640a.jpg?v=1795272586"
+    ],
+    "specs": {
+      "Engine": "296cc 4-Stroke Diesel (6 HP)",
+      "Gearbox": "All-Gear Cast-Iron (2F + 1R + PTO)",
+      "Tilling": "550-900 mm Width | 24 Blade Set",
+      "Start": "Heavy-Duty Recoil + Decompressor"
+    },
+    "features": [
+      "Verified KRISHIGEARS KG-6000D specification build with GST Tax Invoice (HSN 8432)",
+      "Engine: 296cc 4-Stroke Diesel (6 HP)",
+      "Gearbox: All-Gear Cast-Iron (2F + 1R + PTO)",
+      "Tilling: 550-900 mm Width | 24 Blade Set",
+      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+    ],
+    "warranty": "12 months manufacturer warranty + KrishiGears PAN-India spare parts support.",
+    "video": "https://cdn.shopify.com/videos/c/vp/d2e1ac5632564844834c83dfc3bef521/d2e1ac5632564844834c83dfc3bef521.SD-480p-0.9Mbps-103924415.mp4",
+    "hsn": "8432",
+    "gst": 5,
+    "farmingtoolsHandle": "kg-stg-sun-sa-6000d-fd52640a"
+  },
+  {
+    "brand": "KrishiGears",
+    "slug": "kg-9000d-diesel-weeder",
+    "category": "power-weeders",
+    "name": "KrishiGears KG-9000D 9 HP Heavy-Duty Diesel Power Weeder (Electric Start)",
+    "model": "KG-9000D",
+    "badges": [
+      "Commercial Duty",
+      "GST Billed"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-sun-sa-9000-3f143c41_093dd7eb-edf9-4965-976a-1b2d99c213dd.jpg?v=1795339908"
+    ],
+    "specs": {
+      "Engine": "406cc 4-Stroke Diesel (9 HP)",
+      "Start": "12V Electric Key Start + Recoil",
+      "Gearbox": "All-Gear Cast-Iron (2F + 1R + PTO)",
+      "Tilling": "600-1050 mm Width | 32 Blade Set"
+    },
+    "features": [
+      "Verified KRISHIGEARS KG-9000D specification build with GST Tax Invoice (HSN 8432)",
+      "Engine: 406cc 4-Stroke Diesel (9 HP)",
+      "Start: 12V Electric Key Start + Recoil",
+      "Gearbox: All-Gear Cast-Iron (2F + 1R + PTO)",
+      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+    ],
+    "warranty": "12 months manufacturer warranty + KrishiGears PAN-India spare parts support.",
+    "video": "https://cdn.shopify.com/videos/c/vp/adab58da70ad4aaf97847073c90ed223/adab58da70ad4aaf97847073c90ed223.SD-480p-0.9Mbps-103924535.mp4",
+    "hsn": "8432",
+    "gst": 5,
+    "farmingtoolsHandle": "kg-stg-sun-sa-9000-3f143c41"
+  },
+  {
+    "brand": "KrishiGears",
+    "slug": "kg-rm40-rice-mill",
+    "category": "farm-machinery",
+    "name": "KrishiGears KG-RM40 3 HP Combined Rice Mill with Electric Motor",
+    "model": "KG-RM40",
+    "badges": [
+      "Commercial Duty",
+      "GST Billed"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-rm40-58ebbcf3_943536ae-ed65-4ef9-b161-d2ad35ebb9ce.jpg?v=1795339990"
+    ],
+    "specs": {
+      "Motor": "3.0 HP Copper Motor (220V Single-Phase)",
+      "Capacity": "180-500 kg/hr Paddy Rice Milling",
+      "Build": "Hardened Emery/Steel Screen + Dual Blower",
+      "Spec 4": "Commercial GST Invoice | Pan-India Spares"
+    },
+    "features": [
+      "Verified KRISHIGEARS KG-RM40 specification build with GST Tax Invoice (HSN 8437)",
+      "Motor: 3.0 HP Copper Motor (220V Single-Phase)",
+      "Capacity: 180-500 kg/hr Paddy Rice Milling",
+      "Build: Hardened Emery/Steel Screen + Dual Blower",
+      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+    ],
+    "warranty": "12 months manufacturer warranty + KrishiGears PAN-India spare parts support.",
+    "video": "https://cdn.shopify.com/videos/c/vp/87a2fdd794ba4a63b64e77d8d68ebf7c/87a2fdd794ba4a63b64e77d8d68ebf7c.SD-480p-0.9Mbps-103924590.mp4",
+    "hsn": "8437",
+    "gst": 18,
+    "farmingtoolsHandle": "kg-stg-x1-power-x1-rm40-58ebbcf3"
+  },
+  {
+    "brand": "KrishiGears",
+    "slug": "kg-ks34-power-sprayer",
+    "category": "farm-machinery",
+    "name": "KrishiGears KG-KS34 2-Stroke Portable Power Sprayer",
+    "model": "KG-KS34",
+    "badges": [
+      "Commercial Duty",
+      "GST Billed"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-ks34-0858cba2_c8c3740c-a5c1-48c2-a8b6-cfa0b936ccea.jpg?v=1795339944"
+    ],
+    "specs": {
+      "Engine": "26cc 2-Stroke Petrol (1.2 HP) | 25:1 Mix",
+      "Tank": "25 Litres High-Density Knapsack Tank",
+      "Pump": "Brass Pressure Pump (20-30 kg/cm2)",
+      "Includes": "Dual Lance + 3-Nozzle Gun"
+    },
+    "features": [
+      "Verified KRISHIGEARS KG-KS34 specification build with GST Tax Invoice (HSN 8424)",
+      "Engine: 26cc 2-Stroke Petrol (1.2 HP) | 25:1 Mix",
+      "Tank: 25 Litres High-Density Knapsack Tank",
+      "Pump: Brass Pressure Pump (20-30 kg/cm2)",
+      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+    ],
+    "warranty": "12 months manufacturer warranty + KrishiGears PAN-India spare parts support.",
+    "video": "https://cdn.shopify.com/videos/c/vp/f20c6d6c3c8b4c099aaf255c4dd49d91/f20c6d6c3c8b4c099aaf255c4dd49d91.SD-480p-0.9Mbps-103924692.mp4",
+    "hsn": "8424",
+    "gst": 18,
+    "farmingtoolsHandle": "kg-stg-x1-power-x1-ks34-0858cba2"
+  },
+  {
+    "brand": "KrishiGears",
+    "slug": "kg-ks35-power-sprayer",
+    "category": "farm-machinery",
+    "name": "KrishiGears KG-KS35 4-Stroke Portable Power Sprayer",
+    "model": "KG-KS35",
+    "badges": [
+      "Commercial Duty",
+      "GST Billed"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-ks35-e8c1ad5b_5bd3e1c9-762a-464f-81cf-32270a236148.jpg?v=1795339943"
+    ],
+    "specs": {
+      "Engine": "35.8cc 4-Stroke Petrol (1.5 HP)",
+      "Tank": "25 Litres High-Density Knapsack Tank",
+      "Pump": "Brass Pressure Pump (20-30 kg/cm2)",
+      "Fuel": "Pure Petrol + Separate 10W-30 Oil Sump"
+    },
+    "features": [
+      "Verified KRISHIGEARS KG-KS35 specification build with GST Tax Invoice (HSN 8424)",
+      "Engine: 35.8cc 4-Stroke Petrol (1.5 HP)",
+      "Tank: 25 Litres High-Density Knapsack Tank",
+      "Pump: Brass Pressure Pump (20-30 kg/cm2)",
+      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+    ],
+    "warranty": "12 months manufacturer warranty + KrishiGears PAN-India spare parts support.",
+    "video": "https://cdn.shopify.com/videos/c/vp/a5fce11884924bd2b78fa46503c10ed7/a5fce11884924bd2b78fa46503c10ed7.SD-480p-0.9Mbps-103924743.mp4",
+    "hsn": "8424",
+    "gst": 18,
+    "farmingtoolsHandle": "kg-stg-x1-power-x1-ks35-e8c1ad5b"
+  },
+  {
+    "brand": "KrishiGears",
+    "slug": "kg-pw280-pressure-washer",
+    "category": "farm-machinery",
+    "name": "KrishiGears KG-PW280 2800W Heavy-Duty Industrial Pressure Washer",
+    "model": "KG-PW280",
+    "badges": [
+      "Commercial Duty",
+      "GST Billed"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-pw-280-79df9fa6_de042c1a-e417-4c46-a9b1-c7b053653c22.jpg?v=1795339925"
+    ],
+    "specs": {
+      "Motor": "2800W (3.8 HP) Pure Copper Induction",
+      "Pressure": "180-220 Bar Max with Pressure Gauge",
+      "Flow": "9-13 L/Min | Auto Total-Stop Trigger",
+      "Suction": "Tap Connection + Bucket Self-Priming"
+    },
+    "features": [
+      "Verified KRISHIGEARS KG-PW280 specification build with GST Tax Invoice (HSN 8424)",
+      "Motor: 2800W (3.8 HP) Pure Copper Induction",
+      "Pressure: 180-220 Bar Max with Pressure Gauge",
+      "Flow: 9-13 L/Min | Auto Total-Stop Trigger",
+      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+    ],
+    "warranty": "12 months manufacturer warranty + KrishiGears PAN-India spare parts support.",
+    "video": "https://cdn.shopify.com/videos/c/vp/46defba18c9546f88eed5fb96f4b1fee/46defba18c9546f88eed5fb96f4b1fee.SD-480p-0.9Mbps-103924859.mp4",
+    "hsn": "8424",
+    "gst": 18,
+    "farmingtoolsHandle": "kg-stg-x1-power-x1-pw-280-79df9fa6"
+  },
+  {
+    "brand": "KrishiGears",
+    "slug": "kg-pw180-pressure-washer",
+    "category": "farm-machinery",
+    "name": "KrishiGears KG-PW180 2200W Commercial Pressure Washer",
+    "model": "KG-PW180",
+    "badges": [
+      "Commercial Duty",
+      "GST Billed"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-pw-180-ee69014e_7d6c0876-ff8c-49be-bb5b-ba90044b66fe.jpg?v=1795339926"
+    ],
+    "specs": {
+      "Motor": "2200W (3.0 HP) Pure Copper Induction",
+      "Pressure": "150-170 Bar Max with Pressure Gauge",
+      "Flow": "9-13 L/Min | Auto Total-Stop Trigger",
+      "Suction": "Tap Connection + Bucket Self-Priming"
+    },
+    "features": [
+      "Verified KRISHIGEARS KG-PW180 specification build with GST Tax Invoice (HSN 8424)",
+      "Motor: 2200W (3.0 HP) Pure Copper Induction",
+      "Pressure: 150-170 Bar Max with Pressure Gauge",
+      "Flow: 9-13 L/Min | Auto Total-Stop Trigger",
+      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+    ],
+    "warranty": "12 months manufacturer warranty + KrishiGears PAN-India spare parts support.",
+    "video": "https://cdn.shopify.com/videos/c/vp/cb2a6a6253c745bfa2164acd07c16c19/cb2a6a6253c745bfa2164acd07c16c19.SD-480p-0.9Mbps-103924902.mp4",
+    "hsn": "8424",
+    "gst": 18,
+    "farmingtoolsHandle": "kg-stg-x1-power-x1-pw-180-ee69014e"
+  },
+  {
+    "brand": "KrishiGears",
+    "slug": "kg-pw160-pressure-washer",
+    "category": "farm-machinery",
+    "name": "KrishiGears KG-PW160 1600W Compact Pressure Washer",
+    "model": "KG-PW160",
+    "badges": [
+      "Commercial Duty",
+      "GST Billed"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-pw-160-db50e61b_a2724162-266a-43e6-8dc2-f3b9b0ca2978.jpg?v=1795339931"
+    ],
+    "specs": {
+      "Motor": "1600W (2.1 HP) Pure Copper Induction",
+      "Pressure": "120-140 Bar Max with Pressure Gauge",
+      "Flow": "9-13 L/Min | Auto Total-Stop Trigger",
+      "Suction": "Tap Connection + Bucket Self-Priming"
+    },
+    "features": [
+      "Verified KRISHIGEARS KG-PW160 specification build with GST Tax Invoice (HSN 8424)",
+      "Motor: 1600W (2.1 HP) Pure Copper Induction",
+      "Pressure: 120-140 Bar Max with Pressure Gauge",
+      "Flow: 9-13 L/Min | Auto Total-Stop Trigger",
+      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+    ],
+    "warranty": "12 months manufacturer warranty + KrishiGears PAN-India spare parts support.",
+    "video": "https://cdn.shopify.com/videos/c/vp/641ca7ede45142c0968019111f3152fa/641ca7ede45142c0968019111f3152fa.SD-480p-0.9Mbps-103924942.mp4",
+    "hsn": "8424",
+    "gst": 18,
+    "farmingtoolsHandle": "kg-stg-x1-power-x1-pw-160-db50e61b"
+  },
+  {
+    "brand": "KrishiGears",
+    "slug": "kg-cs65-chainsaw",
+    "category": "farm-machinery",
+    "name": "KrishiGears KG-CS65 65cc 22\" High-Torque Timber Chainsaw",
+    "model": "KG-CS65",
+    "badges": [
+      "Commercial Duty",
+      "GST Billed"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-6500-63fe480d_a79c8547-5ae0-4b31-91c0-0010e5b7eb3e.jpg?v=1795339978"
+    ],
+    "specs": {
+      "Engine": "65cc 2-Stroke Petrol (3.8 HP)",
+      "Bar & Chain": "22-Inch Hardened Sprocket-Nose",
+      "Oiler": "Automatic Adjustable Worm-Gear Oiler",
+      "Safety": "Quick-Stop Front Hand Guard Brake"
+    },
+    "features": [
+      "Verified KRISHIGEARS KG-CS65 specification build with GST Tax Invoice (HSN 8432)",
+      "Engine: 65cc 2-Stroke Petrol (3.8 HP)",
+      "Bar & Chain: 22-Inch Hardened Sprocket-Nose",
+      "Oiler: Automatic Adjustable Worm-Gear Oiler",
+      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+    ],
+    "warranty": "12 months manufacturer warranty + KrishiGears PAN-India spare parts support.",
+    "video": "https://cdn.shopify.com/videos/c/vp/c5b4f26e795b41ae8c878c9fd3cca978/c5b4f26e795b41ae8c878c9fd3cca978.SD-480p-0.9Mbps-103925010.mp4",
+    "hsn": "8432",
+    "gst": 18,
+    "farmingtoolsHandle": "kg-stg-x1-power-x1-6500-63fe480d"
+  },
+  {
+    "brand": "KrishiGears",
+    "slug": "kg-cs6258-chainsaw",
+    "category": "farm-machinery",
+    "name": "KrishiGears KG-CS6258 58cc 22\" Professional Wood Chainsaw",
+    "model": "KG-CS6258",
+    "badges": [
+      "Commercial Duty",
+      "GST Billed"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-6258-84d215c0_987124b9-4bdc-48fa-99e0-7ddda7f5db90.jpg?v=1795339977"
+    ],
+    "specs": {
+      "Engine": "58cc 2-Stroke Petrol (3.4 HP)",
+      "Bar & Chain": "22-Inch Hardened Sprocket-Nose",
+      "Oiler": "Automatic Adjustable Worm-Gear Oiler",
+      "Safety": "Quick-Stop Front Hand Guard Brake"
+    },
+    "features": [
+      "Verified KRISHIGEARS KG-CS6258 specification build with GST Tax Invoice (HSN 8432)",
+      "Engine: 58cc 2-Stroke Petrol (3.4 HP)",
+      "Bar & Chain: 22-Inch Hardened Sprocket-Nose",
+      "Oiler: Automatic Adjustable Worm-Gear Oiler",
+      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+    ],
+    "warranty": "12 months manufacturer warranty + KrishiGears PAN-India spare parts support.",
+    "video": "https://cdn.shopify.com/videos/c/vp/d682d27ce4964f7f8af7ad954e255f29/d682d27ce4964f7f8af7ad954e255f29.SD-480p-0.9Mbps-103925053.mp4",
+    "hsn": "8432",
+    "gst": 18,
+    "farmingtoolsHandle": "kg-stg-x1-power-x1-6258-84d215c0"
+  },
+  {
+    "brand": "KrishiGears",
+    "slug": "kg-cs62-chainsaw",
+    "category": "farm-machinery",
+    "name": "KrishiGears KG-CS62 58cc 22\" Heavy-Duty Petrol Chainsaw",
+    "model": "KG-CS62",
+    "badges": [
+      "Commercial Duty",
+      "GST Billed"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-6200-3e3923a8_898a95c2-2cef-4ca8-b81f-329e67b68c65.jpg?v=1795339972"
+    ],
+    "specs": {
+      "Engine": "58cc 2-Stroke Petrol (3.4 HP)",
+      "Bar & Chain": "22-Inch Hardened Sprocket-Nose",
+      "Oiler": "Automatic Adjustable Worm-Gear Oiler",
+      "Safety": "Quick-Stop Front Hand Guard Brake"
+    },
+    "features": [
+      "Verified KRISHIGEARS KG-CS62 specification build with GST Tax Invoice (HSN 8432)",
+      "Engine: 58cc 2-Stroke Petrol (3.4 HP)",
+      "Bar & Chain: 22-Inch Hardened Sprocket-Nose",
+      "Oiler: Automatic Adjustable Worm-Gear Oiler",
+      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+    ],
+    "warranty": "12 months manufacturer warranty + KrishiGears PAN-India spare parts support.",
+    "video": "https://cdn.shopify.com/videos/c/vp/a133463936824617a2951e346f06e5d7/a133463936824617a2951e346f06e5d7.SD-480p-0.9Mbps-103925111.mp4",
+    "hsn": "8432",
+    "gst": 18,
+    "farmingtoolsHandle": "kg-stg-x1-power-x1-6200-3e3923a8"
+  },
+  {
+    "brand": "KrishiGears",
+    "slug": "kg-cs59-chainsaw",
+    "category": "farm-machinery",
+    "name": "KrishiGears KG-CS59 54.5cc 20\" Commercial Petrol Chainsaw",
+    "model": "KG-CS59",
+    "badges": [
+      "Commercial Duty",
+      "GST Billed"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-5900-587b6f13_fb4d153b-b9b5-4e10-8012-001fe94fba38.jpg?v=1795339971"
+    ],
+    "specs": {
+      "Engine": "54.5cc 2-Stroke Petrol (3.1 HP)",
+      "Bar & Chain": "20-Inch Hardened Sprocket-Nose",
+      "Oiler": "Automatic Adjustable Worm-Gear Oiler",
+      "Safety": "Quick-Stop Front Hand Guard Brake"
+    },
+    "features": [
+      "Verified KRISHIGEARS KG-CS59 specification build with GST Tax Invoice (HSN 8432)",
+      "Engine: 54.5cc 2-Stroke Petrol (3.1 HP)",
+      "Bar & Chain: 20-Inch Hardened Sprocket-Nose",
+      "Oiler: Automatic Adjustable Worm-Gear Oiler",
+      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+    ],
+    "warranty": "12 months manufacturer warranty + KrishiGears PAN-India spare parts support.",
+    "video": "https://cdn.shopify.com/videos/c/vp/af769dd935d84fe0984e8ae9dd3d81f4/af769dd935d84fe0984e8ae9dd3d81f4.SD-480p-0.9Mbps-103925160.mp4",
+    "hsn": "8432",
+    "gst": 18,
+    "farmingtoolsHandle": "kg-stg-x1-power-x1-5900-587b6f13"
+  },
+  {
+    "brand": "KrishiGears",
+    "slug": "kg-lm212-lawn-mower",
+    "category": "lawn-mowers",
+    "name": "KrishiGears KG-LM212 212cc 21\" Self-Propelled Lawn Mower",
+    "model": "KG-LM212",
+    "badges": [
+      "Commercial Duty",
+      "GST Billed"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-lmp-212-9794abfa_2ea5a052-e9bc-4edc-9790-49bc912766c5.jpg?v=1795339984"
+    ],
+    "specs": {
+      "Engine": "212cc 4-Stroke OHV Petrol (6.0 HP)",
+      "Drive": "Self-Propelled Rear-Wheel Drive",
+      "Deck": "20-21 in Steel | 60L Rear Grass Bag",
+      "Modes": "4-in-1 Bag, Side, Mulch, Rear Eject"
+    },
+    "features": [
+      "Verified KRISHIGEARS KG-LM212 specification build with GST Tax Invoice (HSN 8432)",
+      "Engine: 212cc 4-Stroke OHV Petrol (6.0 HP)",
+      "Drive: Self-Propelled Rear-Wheel Drive",
+      "Deck: 20-21 in Steel | 60L Rear Grass Bag",
+      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+    ],
+    "warranty": "12 months manufacturer warranty + KrishiGears PAN-India spare parts support.",
+    "video": "https://cdn.shopify.com/videos/c/vp/c52bf8c7eba2448abeb4b9d8eb7a26f9/c52bf8c7eba2448abeb4b9d8eb7a26f9.SD-480p-0.9Mbps-103925190.mp4",
+    "hsn": "8432",
+    "gst": 18,
+    "farmingtoolsHandle": "kg-stg-x1-power-x1-lmp-212-9794abfa"
+  },
+  {
+    "brand": "KrishiGears",
+    "slug": "kg-wp15-water-pump",
+    "category": "farm-machinery",
+    "name": "KrishiGears KG-WP15 2.5 HP 1.5-Inch Irrigation Water Pump",
+    "model": "KG-WP15",
+    "badges": [
+      "Commercial Duty",
+      "GST Billed"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-wp15-5c528ade_3ee96164-f062-4431-b7d6-e4156c31350c.jpg?v=1795339965"
+    ],
+    "specs": {
+      "Engine": "98cc 4-Stroke Petrol (2.5 HP)",
+      "Port": "1.5-Inch Threaded Flange + Couplers",
+      "Lift / Head": "7m Suction | 22-28m Delivery Head",
+      "Output": "8,000-22,000 LPH | Aluminum Volute"
+    },
+    "features": [
+      "Verified KRISHIGEARS KG-WP15 specification build with GST Tax Invoice (HSN 8413)",
+      "Engine: 98cc 4-Stroke Petrol (2.5 HP)",
+      "Port: 1.5-Inch Threaded Flange + Couplers",
+      "Lift / Head: 7m Suction | 22-28m Delivery Head",
+      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+    ],
+    "warranty": "12 months manufacturer warranty + KrishiGears PAN-India spare parts support.",
+    "video": "https://cdn.shopify.com/videos/c/vp/a54de2e1eb164d59aa3517425ced612f/a54de2e1eb164d59aa3517425ced612f.SD-480p-0.9Mbps-103925317.mp4",
+    "hsn": "8413",
+    "gst": 18,
+    "farmingtoolsHandle": "kg-stg-x1-power-x1-wp15-5c528ade"
+  },
+  {
+    "brand": "KrishiGears",
+    "slug": "kg-wp10-water-pump",
+    "category": "farm-machinery",
+    "name": "KrishiGears KG-WP10 1.5 HP 1-Inch Portable Water Pump",
+    "model": "KG-WP10",
+    "badges": [
+      "Commercial Duty",
+      "GST Billed"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-wp10-1eddd48f_febdf4ba-fd92-471a-bb30-7f30a349d1fb.jpg?v=1795339961"
+    ],
+    "specs": {
+      "Engine": "35cc 2-Stroke Petrol (1.5 HP)",
+      "Port": "1-Inch Threaded Flange + Couplers",
+      "Lift / Head": "7m Suction | 22-28m Delivery Head",
+      "Output": "8,000-22,000 LPH | Aluminum Volute"
+    },
+    "features": [
+      "Verified KRISHIGEARS KG-WP10 specification build with GST Tax Invoice (HSN 8413)",
+      "Engine: 35cc 2-Stroke Petrol (1.5 HP)",
+      "Port: 1-Inch Threaded Flange + Couplers",
+      "Lift / Head: 7m Suction | 22-28m Delivery Head",
+      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+    ],
+    "warranty": "12 months manufacturer warranty + KrishiGears PAN-India spare parts support.",
+    "video": "https://cdn.shopify.com/videos/c/vp/d9c7e2005daf498cbe6f2a2477e7da24/d9c7e2005daf498cbe6f2a2477e7da24.SD-480p-0.9Mbps-103925383.mp4",
+    "hsn": "8413",
+    "gst": 18,
+    "farmingtoolsHandle": "kg-stg-x1-power-x1-wp10-1eddd48f"
+  },
+  {
+    "brand": "KrishiGears",
+    "slug": "kg-st520-power-weeder",
+    "category": "power-weeders",
+    "name": "KrishiGears KG-ST520 2.2 HP 52cc 2-Stroke Portable Power Weeder",
+    "model": "KG-ST520",
+    "badges": [
+      "Commercial Duty",
+      "GST Billed"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-st520-884e45db_2ca6beb4-0eff-429e-8229-97b45daab866.jpg?v=1795339919"
+    ],
+    "specs": {
+      "Engine": "52cc 2-Stroke Petrol (2.2 HP)",
+      "Working": "300-450 mm Width | 75-125 mm Depth",
+      "Drive": "Centrifugal Clutch + Worm Gear",
+      "Weight": "17-21 kg Balanced Frame + Wheel"
+    },
+    "features": [
+      "Verified KRISHIGEARS KG-ST520 specification build with GST Tax Invoice (HSN 8432)",
+      "Engine: 52cc 2-Stroke Petrol (2.2 HP)",
+      "Working: 300-450 mm Width | 75-125 mm Depth",
+      "Drive: Centrifugal Clutch + Worm Gear",
+      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+    ],
+    "warranty": "12 months manufacturer warranty + KrishiGears PAN-India spare parts support.",
+    "video": "https://cdn.shopify.com/videos/c/vp/2ad0ffefb56a433bae18ded827d807e2/2ad0ffefb56a433bae18ded827d807e2.SD-480p-0.9Mbps-103925434.mp4",
+    "hsn": "8432",
+    "gst": 5,
+    "farmingtoolsHandle": "kg-stg-x1-power-x1-st520-884e45db"
+  },
+  {
+    "brand": "KrishiGears",
+    "slug": "kg-pse22-htp-pump",
+    "category": "farm-machinery",
+    "name": "KrishiGears KG-PSE22 22mm HTP Sprayer Pump Assembly",
+    "model": "KG-PSE22",
+    "badges": [
+      "Commercial Duty",
+      "GST Billed"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-pse22-554d73d4.jpg?v=1795272796"
+    ],
+    "specs": {
+      "Type": "Heavy Triple-Plunger 22mm HTP Pump",
+      "Flow & Pressure": "18-25 LPM | 20-45 kg/cm2",
+      "Power Required": "2 - 3 HP Motor or Engine",
+      "Build": "Brass Manifold + Ceramic/SS Plungers"
+    },
+    "features": [
+      "Verified KRISHIGEARS KG-PSE22 specification build with GST Tax Invoice (HSN 8424)",
+      "Type: Heavy Triple-Plunger 22mm HTP Pump",
+      "Flow & Pressure: 18-25 LPM | 20-45 kg/cm2",
+      "Power Required: 2 - 3 HP Motor or Engine",
+      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+    ],
+    "warranty": "12 months manufacturer warranty + KrishiGears PAN-India spare parts support.",
+    "video": "https://cdn.shopify.com/videos/c/vp/c86f841e995b45a6b0d4bf226eb9dfc2/c86f841e995b45a6b0d4bf226eb9dfc2.SD-480p-0.9Mbps-103925485.mp4",
+    "hsn": "8424",
+    "gst": 18,
+    "farmingtoolsHandle": "kg-stg-x1-power-x1-pse22-554d73d4"
+  },
+  {
+    "brand": "KrishiGears",
+    "slug": "kg-pse30-htp-pump",
+    "category": "farm-machinery",
+    "name": "KrishiGears KG-PSE30 30mm HTP Sprayer Pump Assembly",
+    "model": "KG-PSE30",
+    "badges": [
+      "Commercial Duty",
+      "GST Billed"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-pse-30-f7d8a1a7.jpg?v=1795272804"
+    ],
+    "specs": {
+      "Type": "Heavy Triple-Plunger 30mm HTP Pump",
+      "Flow & Pressure": "30-40 LPM | 20-45 kg/cm2",
+      "Power Required": "3 - 5 HP Motor or Engine",
+      "Build": "Brass Manifold + Ceramic/SS Plungers"
+    },
+    "features": [
+      "Verified KRISHIGEARS KG-PSE30 specification build with GST Tax Invoice (HSN 8424)",
+      "Type: Heavy Triple-Plunger 30mm HTP Pump",
+      "Flow & Pressure: 30-40 LPM | 20-45 kg/cm2",
+      "Power Required: 3 - 5 HP Motor or Engine",
+      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+    ],
+    "warranty": "12 months manufacturer warranty + KrishiGears PAN-India spare parts support.",
+    "video": "https://cdn.shopify.com/videos/c/vp/ebe2b3356ce5459786456cbd8b9d28e5/ebe2b3356ce5459786456cbd8b9d28e5.SD-480p-0.9Mbps-103925541.mp4",
+    "hsn": "8424",
+    "gst": 18,
+    "farmingtoolsHandle": "kg-stg-x1-power-x1-pse-30-f7d8a1a7"
+  },
+  {
+    "brand": "KrishiGears",
+    "slug": "kg-psk22-htp-pump",
+    "category": "farm-machinery",
+    "name": "KrishiGears KG-PSK22 22mm HTP Triple Piston Sprayer Pump",
+    "model": "KG-PSK22",
+    "badges": [
+      "Commercial Duty",
+      "GST Billed"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-psk22-a758ee7d.jpg?v=1795272781"
+    ],
+    "specs": {
+      "Type": "Heavy Triple-Plunger 22mm HTP Pump",
+      "Flow & Pressure": "18-25 LPM | 20-45 kg/cm2",
+      "Power Required": "2 - 3 HP Motor or Engine",
+      "Build": "Brass Manifold + Ceramic/SS Plungers"
+    },
+    "features": [
+      "Verified KRISHIGEARS KG-PSK22 specification build with GST Tax Invoice (HSN 8424)",
+      "Type: Heavy Triple-Plunger 22mm HTP Pump",
+      "Flow & Pressure: 18-25 LPM | 20-45 kg/cm2",
+      "Power Required: 2 - 3 HP Motor or Engine",
+      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+    ],
+    "warranty": "12 months manufacturer warranty + KrishiGears PAN-India spare parts support.",
+    "video": "https://cdn.shopify.com/videos/c/vp/1bfcedbf64914c4d89fb8fa0157632ca/1bfcedbf64914c4d89fb8fa0157632ca.SD-480p-0.9Mbps-103925597.mp4",
+    "hsn": "8424",
+    "gst": 18,
+    "farmingtoolsHandle": "kg-stg-x1-power-x1-psk22-a758ee7d"
+  },
+  {
+    "brand": "KrishiGears",
+    "slug": "kg-psk30-htp-pump",
+    "category": "farm-machinery",
+    "name": "KrishiGears KG-PSK30 30mm HTP Heavy-Duty Sprayer Pump",
+    "model": "KG-PSK30",
+    "badges": [
+      "Commercial Duty",
+      "GST Billed"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-psk30-9952bef4.jpg?v=1795272788"
+    ],
+    "specs": {
+      "Type": "Heavy Triple-Plunger 30mm HTP Pump",
+      "Flow & Pressure": "30-40 LPM | 20-45 kg/cm2",
+      "Power Required": "3 - 5 HP Motor or Engine",
+      "Build": "Brass Manifold + Ceramic/SS Plungers"
+    },
+    "features": [
+      "Verified KRISHIGEARS KG-PSK30 specification build with GST Tax Invoice (HSN 8424)",
+      "Type: Heavy Triple-Plunger 30mm HTP Pump",
+      "Flow & Pressure: 30-40 LPM | 20-45 kg/cm2",
+      "Power Required: 3 - 5 HP Motor or Engine",
+      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+    ],
+    "warranty": "12 months manufacturer warranty + KrishiGears PAN-India spare parts support.",
+    "video": "https://cdn.shopify.com/videos/c/vp/f8428feaf73340b4865476ab4fe70c86/f8428feaf73340b4865476ab4fe70c86.SD-480p-0.9Mbps-103925672.mp4",
+    "hsn": "8424",
+    "gst": 18,
+    "farmingtoolsHandle": "kg-stg-x1-power-x1-psk30-9952bef4"
+  },
+  {
+    "brand": "KrishiGears",
+    "slug": "kg-ps35d-knapsack-sprayer",
+    "category": "farm-machinery",
+    "name": "KrishiGears KG-PS35D 4-Stroke 25L Knapsack Power Sprayer",
+    "model": "KG-PS35D",
+    "badges": [
+      "Commercial Duty",
+      "GST Billed"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-ps35d-3a318bfa_f8ea1561-0a5e-4197-9cfd-d1a8017e8fd5.jpg?v=1795339937"
+    ],
+    "specs": {
+      "Engine": "35.8cc 4-Stroke Petrol (1.5 HP)",
+      "Tank": "25 Litres High-Density Knapsack Tank",
+      "Pump": "Brass Pressure Pump (20-30 kg/cm2)",
+      "Fuel": "Pure Petrol + Separate 10W-30 Oil Sump"
+    },
+    "features": [
+      "Verified KRISHIGEARS KG-PS35D specification build with GST Tax Invoice (HSN 8424)",
+      "Engine: 35.8cc 4-Stroke Petrol (1.5 HP)",
+      "Tank: 25 Litres High-Density Knapsack Tank",
+      "Pump: Brass Pressure Pump (20-30 kg/cm2)",
+      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+    ],
+    "warranty": "12 months manufacturer warranty + KrishiGears PAN-India spare parts support.",
+    "video": "https://cdn.shopify.com/videos/c/vp/385ce4a777204c358970c49ba00c6a84/385ce4a777204c358970c49ba00c6a84.SD-480p-0.9Mbps-103925726.mp4",
+    "hsn": "8424",
+    "gst": 18,
+    "farmingtoolsHandle": "kg-stg-x1-power-x1-ps35d-3a318bfa"
+  },
+  {
+    "brand": "KrishiGears",
+    "slug": "kg-ps34-knapsack-sprayer",
+    "category": "farm-machinery",
+    "name": "KrishiGears KG-PS34 2-Stroke 25L Knapsack Power Sprayer",
+    "model": "KG-PS34",
+    "badges": [
+      "Commercial Duty",
+      "GST Billed"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-ps34f-28954558_1f8c8b18-6db3-422c-b58b-f57b11c4ab46.jpg?v=1795339937"
+    ],
+    "specs": {
+      "Engine": "26cc 2-Stroke Petrol (1.2 HP) | 25:1 Mix",
+      "Tank": "25 Litres High-Density Knapsack Tank",
+      "Pump": "Brass Pressure Pump (20-30 kg/cm2)",
+      "Includes": "Dual Lance + 3-Nozzle Gun"
+    },
+    "features": [
+      "Verified KRISHIGEARS KG-PS34 specification build with GST Tax Invoice (HSN 8424)",
+      "Engine: 26cc 2-Stroke Petrol (1.2 HP) | 25:1 Mix",
+      "Tank: 25 Litres High-Density Knapsack Tank",
+      "Pump: Brass Pressure Pump (20-30 kg/cm2)",
+      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+    ],
+    "warranty": "12 months manufacturer warranty + KrishiGears PAN-India spare parts support.",
+    "video": "https://cdn.shopify.com/videos/c/vp/8d3285156daf45f69cfa3fea9efdf56a/8d3285156daf45f69cfa3fea9efdf56a.SD-480p-0.9Mbps-103925790.mp4",
+    "hsn": "8424",
+    "gst": 18,
+    "farmingtoolsHandle": "kg-stg-x1-power-x1-ps34f-28954558"
+  },
+  {
+    "brand": "KrishiGears",
+    "slug": "kg-jx35-sidepack-cutter",
+    "category": "brush-cutters",
+    "name": "KrishiGears KG-JX35 1.5 HP 35.8cc 4-Stroke Sidepack Brush Cutter",
+    "model": "KG-JX35",
+    "badges": [
+      "Commercial Duty",
+      "GST Billed"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-jx35-0640a7fd_afb7ab25-6129-46a3-8646-d7033f45b606.jpg?v=1795339950"
+    ],
+    "specs": {
+      "Engine": "35.8cc 4-Stroke Petrol (1.5 HP)",
+      "Style": "Balanced Sidepack + Double Harness",
+      "Shaft": "28mm Heavy-Duty 9-Spline Drive Shaft",
+      "Heads": "80T Carbide, 3T Blade & Nylon Head"
+    },
+    "features": [
+      "Verified KRISHIGEARS KG-JX35 specification build with GST Tax Invoice (HSN 8432)",
+      "Engine: 35.8cc 4-Stroke Petrol (1.5 HP)",
+      "Style: Balanced Sidepack + Double Harness",
+      "Shaft: 28mm Heavy-Duty 9-Spline Drive Shaft",
+      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+    ],
+    "warranty": "12 months manufacturer warranty + KrishiGears PAN-India spare parts support.",
+    "video": "https://cdn.shopify.com/videos/c/vp/0d9e3a78b9e14deaae88d58d2665a47f/0d9e3a78b9e14deaae88d58d2665a47f.SD-480p-0.9Mbps-103925878.mp4",
+    "hsn": "8432",
+    "gst": 5,
+    "farmingtoolsHandle": "kg-stg-x1-power-x1-jx35-0640a7fd"
+  },
+  {
+    "brand": "KrishiGears",
+    "slug": "kg-bc520-brush-cutter",
+    "category": "brush-cutters",
+    "name": "KrishiGears KG-BC520 2.2 HP 52cc 2-Stroke Brush Cutter",
+    "model": "KG-BC520",
+    "badges": [
+      "Commercial Duty",
+      "GST Billed"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-bch-520-81113749_ffcaa6d7-2c4c-4c95-b6f7-51762f73e5fc.jpg?v=1795339955"
+    ],
+    "specs": {
+      "Engine": "52cc 2-Stroke Petrol (2.2 HP) | 25:1 Mix",
+      "Style": "Ergonomic Padded Backpack Frame",
+      "Shaft": "28mm Heavy-Duty 9-Spline Drive Shaft",
+      "Heads": "80T Carbide, 3T Blade & Nylon Head"
+    },
+    "features": [
+      "Verified KRISHIGEARS KG-BC520 specification build with GST Tax Invoice (HSN 8432)",
+      "Engine: 52cc 2-Stroke Petrol (2.2 HP) | 25:1 Mix",
+      "Style: Ergonomic Padded Backpack Frame",
+      "Shaft: 28mm Heavy-Duty 9-Spline Drive Shaft",
+      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+    ],
+    "warranty": "12 months manufacturer warranty + KrishiGears PAN-India spare parts support.",
+    "video": "https://cdn.shopify.com/videos/c/vp/1e63e077f54f4f5d87cf40c10989b116/1e63e077f54f4f5d87cf40c10989b116.SD-480p-0.9Mbps-103925940.mp4",
+    "hsn": "8432",
+    "gst": 5,
+    "farmingtoolsHandle": "kg-stg-x1-power-bch-520-81113749"
+  },
+  {
+    "brand": "KrishiGears",
+    "slug": "kg-bc430-brush-cutter",
+    "category": "brush-cutters",
+    "name": "KrishiGears KG-BC430 1.7 HP 43cc 2-Stroke Brush Cutter",
+    "model": "KG-BC430",
+    "badges": [
+      "Commercial Duty",
+      "GST Billed"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-bch-430-96924feb_9f3e5b82-09db-40bc-b025-eef9b5580c2b.jpg?v=1795339949"
+    ],
+    "specs": {
+      "Engine": "43cc 2-Stroke Petrol (1.7 HP) | 25:1 Mix",
+      "Style": "Balanced Sidepack + Double Harness",
+      "Shaft": "28mm Heavy-Duty 9-Spline Drive Shaft",
+      "Heads": "80T Carbide, 3T Blade & Nylon Head"
+    },
+    "features": [
+      "Verified KRISHIGEARS KG-BC430 specification build with GST Tax Invoice (HSN 8432)",
+      "Engine: 43cc 2-Stroke Petrol (1.7 HP) | 25:1 Mix",
+      "Style: Balanced Sidepack + Double Harness",
+      "Shaft: 28mm Heavy-Duty 9-Spline Drive Shaft",
+      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+    ],
+    "warranty": "12 months manufacturer warranty + KrishiGears PAN-India spare parts support.",
+    "video": "https://cdn.shopify.com/videos/c/vp/0a97438e32854cf28a2173b042aaab0c/0a97438e32854cf28a2173b042aaab0c.SD-480p-0.9Mbps-103926044.mp4",
+    "hsn": "8432",
+    "gst": 5,
+    "farmingtoolsHandle": "kg-stg-x1-power-bch-430-96924feb"
+  },
+  {
+    "brand": "KrishiGears",
+    "slug": "kg-gx35-brush-cutter",
+    "category": "brush-cutters",
+    "name": "KrishiGears KG-GX35 1.5 HP 35.8cc 4-Stroke Brush Cutter",
+    "model": "KG-GX35",
+    "badges": [
+      "Commercial Duty",
+      "GST Billed"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-gx35lt-d69636d2_17e5c7f6-70a1-4bd1-8688-9d7b0d462815.jpg?v=1795339948"
+    ],
+    "specs": {
+      "Engine": "35.8cc 4-Stroke Petrol (1.5 HP)",
+      "Style": "Balanced Sidepack + Double Harness",
+      "Shaft": "28mm Heavy-Duty 9-Spline Drive Shaft",
+      "Heads": "80T Carbide, 3T Blade & Nylon Head"
+    },
+    "features": [
+      "Verified KRISHIGEARS KG-GX35 specification build with GST Tax Invoice (HSN 8432)",
+      "Engine: 35.8cc 4-Stroke Petrol (1.5 HP)",
+      "Style: Balanced Sidepack + Double Harness",
+      "Shaft: 28mm Heavy-Duty 9-Spline Drive Shaft",
+      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+    ],
+    "warranty": "12 months manufacturer warranty + KrishiGears PAN-India spare parts support.",
+    "video": "https://cdn.shopify.com/videos/c/vp/2f17f78a9f304f4a9d3178aefda91981/2f17f78a9f304f4a9d3178aefda91981.SD-480p-0.9Mbps-103926132.mp4",
+    "hsn": "8432",
+    "gst": 5,
+    "farmingtoolsHandle": "kg-stg-x1-power-x1-gx35lt-d69636d2"
+  },
+  {
+    "brand": "KrishiGears",
+    "slug": "kg-pw1550-pressure-washer",
+    "category": "farm-machinery",
+    "name": "KrishiGears KG-PW1550 1550W Portable Pressure Washer",
+    "model": "KG-PW1550",
+    "badges": [
+      "Commercial Duty",
+      "GST Billed"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-mitsuyama-myh-hpw-1550-50b44889_5875b1ea-8de0-4099-9293-b410f2bbcb21.jpg?v=1795339926"
+    ],
+    "specs": {
+      "Motor": "1550W (2.0 HP) Pure Copper Induction",
+      "Pressure": "120-140 Bar Max with Pressure Gauge",
+      "Flow": "9-13 L/Min | Auto Total-Stop Trigger",
+      "Suction": "Tap Connection + Bucket Self-Priming"
+    },
+    "features": [
+      "Verified KRISHIGEARS KG-PW1550 specification build with GST Tax Invoice (HSN 8424)",
+      "Motor: 1550W (2.0 HP) Pure Copper Induction",
+      "Pressure: 120-140 Bar Max with Pressure Gauge",
+      "Flow: 9-13 L/Min | Auto Total-Stop Trigger",
+      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+    ],
+    "warranty": "12 months manufacturer warranty + KrishiGears PAN-India spare parts support.",
+    "video": "https://cdn.shopify.com/videos/c/vp/0902db2547c24799ac3635ab61b3380b/0902db2547c24799ac3635ab61b3380b.SD-480p-0.9Mbps-103926186.mp4",
+    "hsn": "8424",
+    "gst": 18,
+    "farmingtoolsHandle": "kg-stg-mitsuyama-myh-hpw-1550-50b44889"
+  },
+  {
+    "brand": "KrishiGears",
+    "slug": "kg-pw1600-pressure-washer",
+    "category": "farm-machinery",
+    "name": "KrishiGears KG-PW1600 1600W High-Pressure Washer (Induction Motor)",
+    "model": "KG-PW1600",
+    "badges": [
+      "Commercial Duty",
+      "GST Billed"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-mitsuyama-my-hpw-1600-e8a7a3fc_cff2e651-3edd-48e9-b994-1f1659cf1a19.jpg?v=1795339920"
+    ],
+    "specs": {
+      "Motor": "1600W (2.1 HP) Pure Copper Induction",
+      "Pressure": "120-140 Bar Max with Pressure Gauge",
+      "Flow": "9-13 L/Min | Auto Total-Stop Trigger",
+      "Suction": "Tap Connection + Bucket Self-Priming"
+    },
+    "features": [
+      "Verified KRISHIGEARS KG-PW1600 specification build with GST Tax Invoice (HSN 8424)",
+      "Motor: 1600W (2.1 HP) Pure Copper Induction",
+      "Pressure: 120-140 Bar Max with Pressure Gauge",
+      "Flow: 9-13 L/Min | Auto Total-Stop Trigger",
+      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+    ],
+    "warranty": "12 months manufacturer warranty + KrishiGears PAN-India spare parts support.",
+    "video": "https://cdn.shopify.com/videos/c/vp/ac9f31cb2019474f9e2958d46ead8c0a/ac9f31cb2019474f9e2958d46ead8c0a.SD-480p-0.9Mbps-103926248.mp4",
+    "hsn": "8424",
+    "gst": 18,
+    "farmingtoolsHandle": "kg-stg-mitsuyama-my-hpw-1600-e8a7a3fc"
   }
 ];
 
