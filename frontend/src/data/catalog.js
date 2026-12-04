@@ -1827,7 +1827,7 @@ export const PRODUCTS = [
       "Self-propelled operation allows single-operator deployment"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears PAN-India spare parts support.",
-    "video": "https://www.youtube.com/watch?v=kCG3sNrBfBY",
+    "video": "https://cdn.shopify.com/videos/c/vp/ac1640416e414bf1866d3966e8867c4d/ac1640416e414bf1866d3966e8867c4d.SD-480p-0.9Mbps-103923878.mp4",
     "hsn": "8432",
     "gst": 18
   },
@@ -2019,7 +2019,7 @@ export const PRODUCTS = [
       "Eliminates manual digging fatigue in rocky and compacted clays"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears replacement parts support.",
-    "video": null,
+    "video": "https://cdn.shopify.com/videos/c/vp/d1c53cdbb99d418ba7f7a261fad1b4b9/d1c53cdbb99d418ba7f7a261fad1b4b9.SD-480p-0.9Mbps-103925251.mp4",
     "hsn": "8432",
     "gst": 12
   },
@@ -2295,7 +2295,7 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": null,
+    "video": "https://cdn.shopify.com/videos/c/vp/0612d0eddfbd4a0aa6caa2412bb54391/0612d0eddfbd4a0aa6caa2412bb54391.SD-480p-0.9Mbps-103924646.mp4",
     "hsn": "8432",
     "gst": 5
   },
