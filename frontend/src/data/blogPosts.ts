@@ -1716,8 +1716,8 @@ For agricultural workshops, mechanics, and equipment dealers across India, maint
   "2-stroke-brush-cutter-petrol-oil-ratio-calculator": {
     slug: "2-stroke-brush-cutter-petrol-oil-ratio-calculator",
     title: "1 Liter Petrol Me Kitna 2T Oil Padta Hai? 2-Stroke Brush Cutter Oil Ratio (1:25 vs 1:40)",
-    meta_title: "1L Petrol Me Kitna 2T Oil? 40ml vs 25ml Chart",
-    meta_description: "Exact 1L petrol 2T oil ratio for brush cutters & grass cutters: 40 ml/L (1:25) mineral oil or 25 ml/L (1:40) JASO-FD synthetic. Step-by-step Hindi + English chart.",
+    meta_title: "How Much 2T Oil for 1 Litre Petrol? 40ml vs 25ml Chart",
+    meta_description: "2-stroke brush cutter 2T oil ratio per 1 litre petrol: 40 ml (1:25) mineral or 25 ml (1:40) JASO-FD synthetic. Exact chart & Hindi/English guide.",
     excerpt: "Exact 2T oil quantity per 1 litre petrol for 2-stroke brush cutters (52cc/43cc/33cc): mix 40 ml standard 2T oil (1:25) or 25 ml JASO-FD synthetic (1:40) to prevent piston seizure.",
     cover_image: "/images/products/brush-cutter.webp",
     created_at: "2026-02-06T10:00:00Z",
