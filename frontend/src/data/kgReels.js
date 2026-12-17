@@ -10,7 +10,7 @@ export const KG_REELS = [
       "Tank: 3.6L Petrol (No 2T Oil Mixing) | GST Invoice"
     ],
     "shopify_handle": "krishigears-kg-7500-7hp-petrol-power-weeder",
-    "cdn_url": "https://cdn.shopify.com/videos/c/vp/f03a9d7f51c947ad8ad40aea14bc1668/f03a9d7f51c947ad8ad40aea14bc1668.SD-480p-0.9Mbps-103909097.mp4",
+    "cdn_url": "https://cdn.shopify.com/videos/c/vp/63b749b5372541069c43879300999ce1/63b749b5372541069c43879300999ce1.SD-480p-1.0Mbps-105527131.mp4",
     "thumb_url": "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg7500-studio-left.jpg?v=1796109285"
   },
   {
@@ -24,7 +24,7 @@ export const KG_REELS = [
       "Weight: 135 kg | 0.7-0.9 L/hr Diesel | Rear PTO"
     ],
     "shopify_handle": "krishigears-kg-186-back-rotary-diesel-weeder",
-    "cdn_url": "https://cdn.shopify.com/videos/c/vp/3346823850674f6dac9084a6f0e93a2c/3346823850674f6dac9084a6f0e93a2c.SD-480p-0.9Mbps-103907721.mp4",
+    "cdn_url": "https://cdn.shopify.com/videos/c/vp/b5f9aad52a464610ad9a470946ddfc74/b5f9aad52a464610ad9a470946ddfc74.SD-480p-1.0Mbps-105527201.mp4",
     "thumb_url": "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/krishigears-kg-186-back-rotary-diesel-weeder_03b24545-a526-4527-90d7-2469e5bcb23a.jpg?v=1795339908"
   },
   {
@@ -38,7 +38,7 @@ export const KG_REELS = [
       "Bits: 6-Inch (150mm) & 8-Inch (200mm) Compatible"
     ],
     "shopify_handle": "krishigears-kg-eea700-deep-earthing-auger",
-    "cdn_url": "https://cdn.shopify.com/videos/c/vp/9347ce733c16465ebe25003450ad1ec3/9347ce733c16465ebe25003450ad1ec3.SD-480p-0.9Mbps-103907761.mp4",
+    "cdn_url": "https://cdn.shopify.com/videos/c/vp/40866bb705394dca89771602423feb21/40866bb705394dca89771602423feb21.SD-480p-1.0Mbps-105527241.mp4",
     "thumb_url": "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/krishigears-kg-eea700-deep-earthing-auger_bd4e258d-7a81-4fd7-9aa4-42a959d60850.jpg?v=1795271982"
   },
   {
@@ -52,7 +52,7 @@ export const KG_REELS = [
       "Low Shatter Loss (<1%) | Independent Clutches"
     ],
     "shopify_handle": "kg-stg-reaper-2fp",
-    "cdn_url": "https://cdn.shopify.com/videos/c/vp/aca2eab71a6541eb8b450af96a888df3/aca2eab71a6541eb8b450af96a888df3.SD-480p-0.9Mbps-103907804.mp4",
+    "cdn_url": "https://cdn.shopify.com/videos/c/vp/167594bdc23b4c38acf97bd85f683ccf/167594bdc23b4c38acf97bd85f683ccf.SD-480p-1.2Mbps-105527285.mp4",
     "thumb_url": "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-reaper-2fp_65533e86-5278-4d77-b94b-38a7649febc1.jpg?v=1795340006"
   },
   {
@@ -80,7 +80,7 @@ export const KG_REELS = [
       "1-Year Service Support + Pan-India Spare Parts"
     ],
     "shopify_handle": "kg-stg-sun-6n100-sasfm3-66756afd",
-    "cdn_url": "https://cdn.shopify.com/videos/c/vp/a41b7fb0e5d54431b3b69bcf8fd8339a/a41b7fb0e5d54431b3b69bcf8fd8339a.SD-480p-0.9Mbps-103907876.mp4",
+    "cdn_url": "https://cdn.shopify.com/videos/c/vp/bd0eb93961134804acc4b3156d91b475/bd0eb93961134804acc4b3156d91b475.SD-480p-1.0Mbps-105527356.mp4",
     "thumb_url": "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-sun-6n100-sasfm3-66756afd_791b7726-b1c3-45e7-9f9c-0f2dcc8b9d51.jpg?v=1795339993"
   },
   {
@@ -94,7 +94,7 @@ export const KG_REELS = [
       "GST Tax Invoice + Pan-India Delivery"
     ],
     "shopify_handle": "kg-stg-sun-sa-03-5bedc6d5",
-    "cdn_url": "https://cdn.shopify.com/videos/c/vp/419bcb223e4a4165b0156029367591ba/419bcb223e4a4165b0156029367591ba.SD-480p-0.9Mbps-103907923.mp4",
+    "cdn_url": "https://cdn.shopify.com/videos/c/vp/30838ac261884fb7ba6cb7bf606db862/30838ac261884fb7ba6cb7bf606db862.SD-480p-1.0Mbps-105527392.mp4",
     "thumb_url": "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-sun-sa-03-5bedc6d5_b57235bc-9766-4e57-9e76-aa222f602bb0.jpg?v=1795340005"
   },
   {
@@ -108,7 +108,7 @@ export const KG_REELS = [
       "Ideal for Orchards, Row Crops & Plantations"
     ],
     "shopify_handle": "kg-stg-really-rapl-bs-100-2546f2dc",
-    "cdn_url": "https://cdn.shopify.com/videos/c/vp/b9e13cf967c74a1c8ca1c9563373d5de/b9e13cf967c74a1c8ca1c9563373d5de.SD-480p-0.9Mbps-103907951.mp4",
+    "cdn_url": "https://cdn.shopify.com/videos/c/vp/239649dd8e54401b9ef5e5c7784dd2e6/239649dd8e54401b9ef5e5c7784dd2e6.SD-480p-1.0Mbps-105527425.mp4",
     "thumb_url": "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-really-rapl-bs-100-2546f2dc_eadd7161-29f4-45e3-8ce2-6f8e19af4a06.jpg?v=1795339937"
   },
   {
@@ -122,7 +122,7 @@ export const KG_REELS = [
       "For Poultry Biosecurity, Dairy & Municipal Use"
     ],
     "shopify_handle": "kg-stg-really-r180-35d88dc2",
-    "cdn_url": "https://cdn.shopify.com/videos/c/vp/a9f42371e6d146ccb601f823507d4803/a9f42371e6d146ccb601f823507d4803.SD-480p-0.9Mbps-103907981.mp4",
+    "cdn_url": "https://cdn.shopify.com/videos/c/vp/14a40385b6e04adf86f659b35301c2f8/14a40385b6e04adf86f659b35301c2f8.SD-480p-1.0Mbps-105527470.mp4",
     "thumb_url": "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-really-r180-35d88dc2_5aef5aca-6480-4d22-bce3-dd2e7248faa6.jpg?v=1795339932"
   },
   {
@@ -136,7 +136,7 @@ export const KG_REELS = [
       "Safety: Centrifugal Clutch Disengages at Idle"
     ],
     "shopify_handle": "kg-stg-x1-power-x1-ea63-e61aa99e",
-    "cdn_url": "https://cdn.shopify.com/videos/c/vp/69654dd470f74fd884784f1538366308/69654dd470f74fd884784f1538366308.SD-480p-0.9Mbps-103908024.mp4",
+    "cdn_url": "https://cdn.shopify.com/videos/c/vp/ec74beb778504b7fb45dbf72cc2852a2/ec74beb778504b7fb45dbf72cc2852a2.SD-480p-1.0Mbps-105527510.mp4",
     "thumb_url": "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-ea63-e61aa99e_39b9b1c0-0928-4f6c-a7d5-a1e25eff9b20.jpg?v=1795339982"
   },
   {
@@ -164,7 +164,7 @@ export const KG_REELS = [
       "Discharge: 30,000-60,000 LPH High-Flow Output"
     ],
     "shopify_handle": "kg-stg-x1-power-x1-wp30-a016bdbf",
-    "cdn_url": "https://cdn.shopify.com/videos/c/vp/20f27145f1b24b8bbe81e17c46db75f0/20f27145f1b24b8bbe81e17c46db75f0.SD-480p-0.9Mbps-103908093.mp4",
+    "cdn_url": "https://cdn.shopify.com/videos/c/vp/0ed746a3959944cebe2691048834d68f/0ed746a3959944cebe2691048834d68f.SD-480p-1.2Mbps-105527555.mp4",
     "thumb_url": "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-wp30-a016bdbf_f2d9685e-8411-43b3-b1cc-835f41a71221.jpg?v=1795339967"
   },
   {
@@ -178,7 +178,7 @@ export const KG_REELS = [
       "Carry: Ergonomic Padded Backpack Frame + Guard"
     ],
     "shopify_handle": "kg-stg-x1-power-x1-gx50lt-1e1c9186",
-    "cdn_url": "https://cdn.shopify.com/videos/c/vp/bb4a12cfb06d4c3e97c45373c8662bb2/bb4a12cfb06d4c3e97c45373c8662bb2.SD-480p-0.9Mbps-103908126.mp4",
+    "cdn_url": "https://cdn.shopify.com/videos/c/vp/cb2dda7019cf42a1b55f3da841241958/cb2dda7019cf42a1b55f3da841241958.SD-480p-1.0Mbps-105527590.mp4",
     "thumb_url": "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-gx50lt-1e1c9186_b53203a9-048f-467e-ae08-cf293383172a.jpg?v=1795339956"
   },
   {
@@ -192,7 +192,7 @@ export const KG_REELS = [
       "Includes: Dual Lance + 3-Nozzle Mist Gun"
     ],
     "shopify_handle": "kg-stg-x1-power-x1-ps35n-254ca05b",
-    "cdn_url": "https://cdn.shopify.com/videos/c/vp/fcccd1cd73024c66be507518973fdd1f/fcccd1cd73024c66be507518973fdd1f.SD-480p-0.9Mbps-103908167.mp4",
+    "cdn_url": "https://cdn.shopify.com/videos/c/vp/3cddc9ec85ec414597e86d81f9859a98/3cddc9ec85ec414597e86d81f9859a98.SD-480p-1.0Mbps-105527633.mp4",
     "thumb_url": "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-ps35n-254ca05b_894f0444-7593-4c50-b233-e34b6ce0a747.jpg?v=1795339943"
   },
   {
@@ -206,7 +206,7 @@ export const KG_REELS = [
       "Safety: Hinged Steel Wheel Cover + Gearbox Control"
     ],
     "shopify_handle": "kg-stg-mitsuyama-my-cc-0-6-a62fc5b6",
-    "cdn_url": "https://cdn.shopify.com/videos/c/vp/18f1099bb43e4d3e97635590fc06f2e6/18f1099bb43e4d3e97635590fc06f2e6.SD-480p-0.9Mbps-103908216.mp4",
+    "cdn_url": "https://cdn.shopify.com/videos/c/vp/3c3db7c4c4d74f8f982d0afefbaef5bd/3c3db7c4c4d74f8f982d0afefbaef5bd.SD-480p-1.0Mbps-105527654.mp4",
     "thumb_url": "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-mitsuyama-my-cc-0-6-a62fc5b6_8b81b1ec-e422-4988-8b62-39c82601b923.jpg?v=1795339931"
   },
   {
@@ -220,7 +220,7 @@ export const KG_REELS = [
       "Safety: Slip Clutch & Shear-Bolt PTO Torque Guard"
     ],
     "shopify_handle": "krishigears-kg-tt200-tractor-chain-trencher",
-    "cdn_url": "https://cdn.shopify.com/videos/c/vp/68c06848a2804223b1081424d8079914/68c06848a2804223b1081424d8079914.SD-480p-0.9Mbps-103908238.mp4",
+    "cdn_url": "https://cdn.shopify.com/videos/c/vp/06607a96616943198a8e72ebdfece8b3/06607a96616943198a8e72ebdfece8b3.SD-480p-1.2Mbps-105527755.mp4",
     "thumb_url": "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/krishigears-kg-tt200-tractor-chain-trencher_801ae1ef-f140-4815-b271-3b36374a83de.jpg?v=1795271972"
   },
   {
@@ -234,7 +234,7 @@ export const KG_REELS = [
       "Recoil Start | TCI Ignition | GST Tax Invoice"
     ],
     "shopify_handle": "kg-stg-dw-888k-power-weeder",
-    "cdn_url": "https://cdn.shopify.com/videos/c/vp/7545c997db524fa7a25daf79abb78d16/7545c997db524fa7a25daf79abb78d16.SD-480p-0.9Mbps-103908262.mp4",
+    "cdn_url": "https://cdn.shopify.com/videos/c/vp/ca75835c192d41b898af5a87a89eab66/ca75835c192d41b898af5a87a89eab66.SD-480p-1.0Mbps-105527783.mp4",
     "thumb_url": "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-dw-888k-power-weeder_48a26e62-c77b-4340-8115-d177a65e310e.jpg?v=1795339914"
   },
   {
@@ -248,7 +248,7 @@ export const KG_REELS = [
       "Independent Cutter/Wheel Clutch | Lug Tyres"
     ],
     "shopify_handle": "kg-stg-riga-4g120-power-reaper",
-    "cdn_url": "https://cdn.shopify.com/videos/c/vp/e4b2c4f2523345dbac93dfd4220b9eeb/e4b2c4f2523345dbac93dfd4220b9eeb.SD-480p-0.9Mbps-103908292.mp4",
+    "cdn_url": "https://cdn.shopify.com/videos/c/vp/c37cc5a96e8e4f4fb53cec24d51d7aad/c37cc5a96e8e4f4fb53cec24d51d7aad.SD-480p-1.2Mbps-105527818.mp4",
     "thumb_url": "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-riga-4g120-power-reaper_5a86f629-cb3e-47aa-93cb-58e069fb3bf1.jpg?v=1795340010"
   },
   {
@@ -262,7 +262,7 @@ export const KG_REELS = [
       "Zero Belts | Recoil Start | Pan-India Spares"
     ],
     "shopify_handle": "krishigears-ba-021-petrol-power-weeder",
-    "cdn_url": "https://cdn.shopify.com/videos/c/vp/4c36830bbeb54691894356836f61b287/4c36830bbeb54691894356836f61b287.SD-480p-0.9Mbps-103908393.mp4",
+    "cdn_url": "https://cdn.shopify.com/videos/c/vp/92d4a0aeb3a94cdfb31cd7297bfabb82/92d4a0aeb3a94cdfb31cd7297bfabb82.SD-480p-1.2Mbps-105527851.mp4",
     "thumb_url": "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/krishigears-ba-021-petrol-power-weeder.jpg?v=1795339914"
   },
   {
@@ -276,7 +276,7 @@ export const KG_REELS = [
       "Includes: 80T Carbide Blade, 3T Blade, Nylon Head"
     ],
     "shopify_handle": "kg-stg-mecstroke-sm-68hp-18fab2c0",
-    "cdn_url": "https://cdn.shopify.com/videos/c/vp/0ebbabce79d54ca7b8a9f2dae2671656/0ebbabce79d54ca7b8a9f2dae2671656.SD-480p-0.9Mbps-103908427.mp4",
+    "cdn_url": "https://cdn.shopify.com/videos/c/vp/ac6c32990d674b8789bd4990c4edf230/ac6c32990d674b8789bd4990c4edf230.SD-480p-1.0Mbps-105527909.mp4",
     "thumb_url": "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-mecstroke-sm-68hp-18fab2c0_636935f9-854e-4b90-a9b0-4a4b2c09eaf8.jpg?v=1795339959"
   },
   {
@@ -290,7 +290,7 @@ export const KG_REELS = [
       "Mount: Universal 20mm Bore with Cross Locking Pin"
     ],
     "shopify_handle": "kg-stg-mecstroke-sm-bit150-5fa1b608",
-    "cdn_url": "https://cdn.shopify.com/videos/c/vp/01edc9d7cb0b456485af867a4f8e96f2/01edc9d7cb0b456485af867a4f8e96f2.SD-480p-0.9Mbps-103908461.mp4",
+    "cdn_url": "https://cdn.shopify.com/videos/c/vp/97f3c1aaf9a245e687bb01e47995ab9d/97f3c1aaf9a245e687bb01e47995ab9d.SD-480p-1.0Mbps-105527951.mp4",
     "thumb_url": "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-mecstroke-sm-bit150-5fa1b608_843503aa-ee58-4ca7-8da0-91619ce0f84e.jpg?v=1795339983"
   },
   {
@@ -304,7 +304,7 @@ export const KG_REELS = [
       "Fittings: Factory-Crimped Heavy Brass Couplers"
     ],
     "shopify_handle": "kg-stg-mecstroke-sm125nr-c956bd6f",
-    "cdn_url": "https://cdn.shopify.com/videos/c/vp/b2bb9100190d49b9b9ac355835f17fc7/b2bb9100190d49b9b9ac355835f17fc7.SD-480p-0.9Mbps-103908491.mp4",
+    "cdn_url": "https://cdn.shopify.com/videos/c/vp/59f9995715b64155b67b38e71d52dd42/59f9995715b64155b67b38e71d52dd42.SD-480p-1.0Mbps-105527982.mp4",
     "thumb_url": "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-mecstroke-sm125nr-c956bd6f.jpg?v=1795273050"
   },
   {
@@ -318,7 +318,7 @@ export const KG_REELS = [
       "Fittings: Factory-Crimped Heavy Brass Couplers"
     ],
     "shopify_handle": "kg-stg-mecstroke-sm126nr-0d068899",
-    "cdn_url": "https://cdn.shopify.com/videos/c/vp/2dd7525bf03c4e6696e60bc7bd8f4d2d/2dd7525bf03c4e6696e60bc7bd8f4d2d.SD-480p-0.9Mbps-103908510.mp4",
+    "cdn_url": "https://cdn.shopify.com/videos/c/vp/266e659744f9446c9ff3e5a9a1e920b5/266e659744f9446c9ff3e5a9a1e920b5.SD-480p-1.0Mbps-105528043.mp4",
     "thumb_url": "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-mecstroke-sm126nr-0d068899.jpg?v=1795273041"
   },
   {
@@ -332,7 +332,7 @@ export const KG_REELS = [
       "Built for Tough Bund Grass & Orchard Borders"
     ],
     "shopify_handle": "kg-stg-mecstroke-ms-tl-square-4f26efe0",
-    "cdn_url": "https://cdn.shopify.com/videos/c/vp/94bd180079554b82aebebe378468875f/94bd180079554b82aebebe378468875f.SD-480p-0.9Mbps-103908542.mp4",
+    "cdn_url": "https://cdn.shopify.com/videos/c/vp/1b282adde70c47a4bd544919934060cd/1b282adde70c47a4bd544919934060cd.SD-480p-1.0Mbps-105528065.mp4",
     "thumb_url": "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-mecstroke-ms-tl-square-4f26efe0_c14e189e-9928-4e79-aa04-4a38db9ee1c8.jpg?v=1795340017"
   },
   {
@@ -346,7 +346,7 @@ export const KG_REELS = [
       "Output: 8,000-22,000 LPH | Aluminum Volute"
     ],
     "shopify_handle": "kg-stg-mecstroke-mswp52-27bff501",
-    "cdn_url": "https://cdn.shopify.com/videos/c/vp/c03436f587fc40dbae9c87c877f383a1/c03436f587fc40dbae9c87c877f383a1.SD-480p-0.9Mbps-103908573.mp4",
+    "cdn_url": "https://cdn.shopify.com/videos/c/vp/44ec215dd1834d6a89fb8dec268696bd/44ec215dd1834d6a89fb8dec268696bd.SD-480p-1.0Mbps-105528117.mp4",
     "thumb_url": "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-mecstroke-mswp52-27bff501_67cfd7fd-3d52-4bfb-b69b-321a690867cd.jpg?v=1795339967"
   },
   {
@@ -360,7 +360,7 @@ export const KG_REELS = [
       "Output: 8,000-22,000 LPH | Aluminum Volute"
     ],
     "shopify_handle": "kg-stg-mecstroke-mswp35-8170ff2d",
-    "cdn_url": "https://cdn.shopify.com/videos/c/vp/a94e1a27d55e4410a4d84fce8a745089/a94e1a27d55e4410a4d84fce8a745089.SD-480p-0.9Mbps-103908605.mp4",
+    "cdn_url": "https://cdn.shopify.com/videos/c/vp/136c01f2b9754df58574606831080689/136c01f2b9754df58574606831080689.SD-480p-1.0Mbps-105528187.mp4",
     "thumb_url": "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-mecstroke-mswp35-8170ff2d_0beeae9f-cf88-4368-845a-dfd257cc9085.jpg?v=1795339961"
   },
   {
@@ -374,7 +374,7 @@ export const KG_REELS = [
       "Weight: 4.6 kg Ultra-Light Handheld Build"
     ],
     "shopify_handle": "kg-stg-mecstroke-eb-260-ebdbc680",
-    "cdn_url": "https://cdn.shopify.com/videos/c/vp/e1404300c6bf4d41aece4636715d33d2/e1404300c6bf4d41aece4636715d33d2.SD-480p-0.9Mbps-103908648.mp4",
+    "cdn_url": "https://cdn.shopify.com/videos/c/vp/cb7f591d2b314f5b9ba31e294544c891/cb7f591d2b314f5b9ba31e294544c891.SD-480p-1.2Mbps-105528222.mp4",
     "thumb_url": "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-mecstroke-eb-260-ebdbc680_da5477fe-3edd-493f-9660-ae946f97ed15.jpg?v=1795340017"
   },
   {
@@ -388,7 +388,7 @@ export const KG_REELS = [
       "Weight: 10.8 kg | Orchard & Road Clearing"
     ],
     "shopify_handle": "kg-stg-mecstroke-eb-9900-b2365bca",
-    "cdn_url": "https://cdn.shopify.com/videos/c/vp/be92a50154da4c51a2bbf8bc2b9aacaa/be92a50154da4c51a2bbf8bc2b9aacaa.SD-480p-0.9Mbps-103908674.mp4",
+    "cdn_url": "https://cdn.shopify.com/videos/c/vp/96d1a70ef0f1440f9e6f90cf1f48e8a0/96d1a70ef0f1440f9e6f90cf1f48e8a0.SD-480p-1.2Mbps-105528265.mp4",
     "thumb_url": "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-mecstroke-eb-9900-b2365bca_675b56ef-d2a1-4d65-acab-18c94b19878c.jpg?v=1795340015"
   },
   {
@@ -430,7 +430,7 @@ export const KG_REELS = [
       "Fuel: 25:1 Petrol + 2T Oil Premix"
     ],
     "shopify_handle": "kg-stg-mecstroke-sm-ht23-d53be687",
-    "cdn_url": "https://cdn.shopify.com/videos/c/vp/916a6a02af1d41efb6abb8ebda308352/916a6a02af1d41efb6abb8ebda308352.SD-480p-0.9Mbps-103908858.mp4",
+    "cdn_url": "https://cdn.shopify.com/videos/c/vp/86746345452c46768bc10dc88c8a7ece/86746345452c46768bc10dc88c8a7ece.SD-480p-1.0Mbps-105528323.mp4",
     "thumb_url": "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-mecstroke-sm-ht23-d53be687_4f765fad-4a74-4f9e-afc0-1e3f93bc97c4.jpg?v=1795340012"
   },
   {
@@ -444,7 +444,7 @@ export const KG_REELS = [
       "Gearbox: ~4.8 kg Cast-Aluminum Worm Gearbox"
     ],
     "shopify_handle": "kg-stg-mecstroke-sm-rc78144f-442f726e",
-    "cdn_url": "https://cdn.shopify.com/videos/c/vp/fbfbf8a0589747dfaad53c0e3c7f1cc0/fbfbf8a0589747dfaad53c0e3c7f1cc0.SD-480p-0.9Mbps-103908885.mp4",
+    "cdn_url": "https://cdn.shopify.com/videos/c/vp/330b48a6a9c84f8d9edde43a859346a7/330b48a6a9c84f8d9edde43a859346a7.SD-480p-1.0Mbps-105528414.mp4",
     "thumb_url": "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-mecstroke-sm-rc78144f-442f726e_3e0761b3-8eaa-45e7-bce8-5dbccc0464db.jpg?v=1795340011"
   },
   {
@@ -458,7 +458,7 @@ export const KG_REELS = [
       "Tilling: 600-1050 mm Width | 32 Blade Set"
     ],
     "shopify_handle": "kg-stg-mecstroke-ms-9000-c8496988",
-    "cdn_url": "https://cdn.shopify.com/videos/c/vp/8c9c34e3495943718a7223286f233f8f/8c9c34e3495943718a7223286f233f8f.SD-480p-0.9Mbps-103908949.mp4",
+    "cdn_url": "https://cdn.shopify.com/videos/c/vp/97cbbf57ed8742cba3f1f0c5f35493e1/97cbbf57ed8742cba3f1f0c5f35493e1.SD-480p-1.0Mbps-105528515.mp4",
     "thumb_url": "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-mecstroke-ms-9000-c8496988_838c35af-3711-46e5-831e-4d555595d07f.jpg?v=1795339909"
   },
   {
@@ -472,7 +472,7 @@ export const KG_REELS = [
       "Commercial GST Invoice | Pan-India Spares"
     ],
     "shopify_handle": "kg-stg-sun-sa-02a-61a40b99",
-    "cdn_url": "https://cdn.shopify.com/videos/c/vp/5e0e200595d1417687c1f05fd84fe58c/5e0e200595d1417687c1f05fd84fe58c.SD-480p-0.9Mbps-103909002.mp4",
+    "cdn_url": "https://cdn.shopify.com/videos/c/vp/afa3d77123bb4ebda6c2407595dc1d60/afa3d77123bb4ebda6c2407595dc1d60.SD-480p-1.0Mbps-105528543.mp4",
     "thumb_url": "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-sun-sa-02a-61a40b99_33386325-8087-4764-b8f9-e41dfcbe0e01.jpg?v=1795340004"
   },
   {
@@ -486,7 +486,7 @@ export const KG_REELS = [
       "Speed: 1-3 m/min | Self-Propelled Lug Wheels"
     ],
     "shopify_handle": "krishigears-kg-tr15d-commercial-chain-trencher",
-    "cdn_url": "https://cdn.shopify.com/videos/c/vp/ac1640416e414bf1866d3966e8867c4d/ac1640416e414bf1866d3966e8867c4d.SD-480p-0.9Mbps-103923878.mp4",
+    "cdn_url": "https://cdn.shopify.com/videos/c/vp/c88fa597305747af88b62207d3882524/c88fa597305747af88b62207d3882524.SD-480p-1.2Mbps-105528577.mp4",
     "thumb_url": "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/krishigears-kg-tr15d-commercial-chain-trencher_4040a923-087f-4085-9c46-e2600abc0ff6.jpg?v=1795271962"
   },
   {
@@ -500,7 +500,7 @@ export const KG_REELS = [
       "Includes: 80T Blade, 3T Blade, Nylon Head, Guard"
     ],
     "shopify_handle": "kg-stg-dw-sp-brush-cutter",
-    "cdn_url": "https://cdn.shopify.com/videos/c/vp/06a9a1a258904610addb4bc90a7e1ad1/06a9a1a258904610addb4bc90a7e1ad1.SD-480p-0.9Mbps-103923970.mp4",
+    "cdn_url": "https://cdn.shopify.com/videos/c/vp/1f2954784ce84bfc9dc9bcd0393e42cc/1f2954784ce84bfc9dc9bcd0393e42cc.SD-480p-1.0Mbps-105528651.mp4",
     "thumb_url": "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-dw-sp-brush-cutter_e8b67bc4-c550-468d-979d-f1ae6e54a24d.jpg?v=1795339954"
   },
   {
@@ -514,7 +514,7 @@ export const KG_REELS = [
       "Zero Belts | Recoil Start | GST Tax Invoice"
     ],
     "shopify_handle": "kg-stg-mecstroke-ms-7000-b98de1e6",
-    "cdn_url": "https://cdn.shopify.com/videos/c/vp/97f04c88dca2409db79e0a06ae22efd4/97f04c88dca2409db79e0a06ae22efd4.SD-480p-0.9Mbps-103924024.mp4",
+    "cdn_url": "https://cdn.shopify.com/videos/c/vp/f52002da9332400abf0f0bbca06773f9/f52002da9332400abf0f0bbca06773f9.SD-480p-1.0Mbps-105528689.mp4",
     "thumb_url": "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-mecstroke-ms-7000-b98de1e6_157bff0a-a293-4fb7-be89-9bb5730fe338.jpg?v=1795339914"
   },
   {
@@ -528,7 +528,7 @@ export const KG_REELS = [
       "Commercial GST Invoice | Pan-India Spares"
     ],
     "shopify_handle": "kg-stg-sun-sa-msfm-ba375ffb",
-    "cdn_url": "https://cdn.shopify.com/videos/c/vp/3295b36470a1459c8dc8ab3549ed30c1/3295b36470a1459c8dc8ab3549ed30c1.SD-480p-0.9Mbps-103924109.mp4",
+    "cdn_url": "https://cdn.shopify.com/videos/c/vp/65d280f046a34f9ca106ca4fd28b6321/65d280f046a34f9ca106ca4fd28b6321.SD-480p-1.0Mbps-105528756.mp4",
     "thumb_url": "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-sun-sa-msfm-ba375ffb_8f4d1724-7546-47ae-af05-b049dec87380.jpg?v=1795340001"
   },
   {
@@ -542,7 +542,7 @@ export const KG_REELS = [
       "Commercial GST Invoice | Pan-India Spares"
     ],
     "shopify_handle": "kg-stg-sun-ctnm-15d-57b10afe",
-    "cdn_url": "https://cdn.shopify.com/videos/c/vp/aff9791acc744478a741877f4d1014e2/aff9791acc744478a741877f4d1014e2.SD-480p-0.9Mbps-103924177.mp4",
+    "cdn_url": "https://cdn.shopify.com/videos/c/vp/09cdb51477524a09aa1aea2e418f32bd/09cdb51477524a09aa1aea2e418f32bd.SD-480p-1.0Mbps-105528877.mp4",
     "thumb_url": "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-sun-ctnm-15d-57b10afe_e2adbf29-8933-46ec-99ca-047b96611de0.jpg?v=1795340000"
   },
   {
@@ -556,7 +556,7 @@ export const KG_REELS = [
       "Commercial GST Invoice | Pan-India Spares"
     ],
     "shopify_handle": "kg-stg-sun-sa-6ln5000-42b61188",
-    "cdn_url": "https://cdn.shopify.com/videos/c/vp/c146dd709bbb4731853a2ead31ec2554/c146dd709bbb4731853a2ead31ec2554.SD-480p-0.9Mbps-103924225.mp4",
+    "cdn_url": "https://cdn.shopify.com/videos/c/vp/0e932c6b32e04a4f897e209cbc2a51ba/0e932c6b32e04a4f897e209cbc2a51ba.SD-480p-1.0Mbps-105528923.mp4",
     "thumb_url": "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-sun-sa-6ln5000-42b61188_a4c9ece8-ef75-403a-abe3-b63137acd020.jpg?v=1795339999"
   },
   {
@@ -570,7 +570,7 @@ export const KG_REELS = [
       "Commercial GST Invoice | Pan-India Spares"
     ],
     "shopify_handle": "kg-stg-sun-jnf-20-40-ss-d0011fcc",
-    "cdn_url": "https://cdn.shopify.com/videos/c/vp/ec3a91c5d45e41e4aa482ae3c5af61b1/ec3a91c5d45e41e4aa482ae3c5af61b1.SD-480p-0.9Mbps-103924320.mp4",
+    "cdn_url": "https://cdn.shopify.com/videos/c/vp/57c1eeb3828442ee81f1e6a9f6f6980f/57c1eeb3828442ee81f1e6a9f6f6980f.SD-480p-1.0Mbps-105528980.mp4",
     "thumb_url": "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-sun-jnf-20-40-ss-d0011fcc_cbffd420-7156-4b81-aaa2-97c7f34614b2.jpg?v=1795339995"
   },
   {
@@ -584,7 +584,7 @@ export const KG_REELS = [
       "Commercial GST Invoice | Pan-India Spares"
     ],
     "shopify_handle": "kg-stg-sun-jnf-20-40-be80b76c",
-    "cdn_url": "https://cdn.shopify.com/videos/c/vp/8d9e3054cd81485b8bf2d11a7dc34fa0/8d9e3054cd81485b8bf2d11a7dc34fa0.SD-480p-0.9Mbps-103924377.mp4",
+    "cdn_url": "https://cdn.shopify.com/videos/c/vp/8ca24951a1ce4b8eb9bb6126ab745698/8ca24951a1ce4b8eb9bb6126ab745698.SD-480p-1.0Mbps-105529060.mp4",
     "thumb_url": "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-sun-jnf-20-40-be80b76c_937f679e-0a51-40a8-886e-b06547c23075.jpg?v=1795339994"
   },
   {
@@ -598,7 +598,7 @@ export const KG_REELS = [
       "Start: Heavy-Duty Recoil + Decompressor"
     ],
     "shopify_handle": "kg-stg-sun-sa-6000d-fd52640a",
-    "cdn_url": "https://cdn.shopify.com/videos/c/vp/d2e1ac5632564844834c83dfc3bef521/d2e1ac5632564844834c83dfc3bef521.SD-480p-0.9Mbps-103924415.mp4",
+    "cdn_url": "https://cdn.shopify.com/videos/c/vp/cf155c7c34b74e8ebbfdce91fd8ee8dc/cf155c7c34b74e8ebbfdce91fd8ee8dc.SD-480p-1.0Mbps-105529132.mp4",
     "thumb_url": "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-sun-sa-6000d-fd52640a.jpg?v=1795272586"
   },
   {
@@ -612,7 +612,7 @@ export const KG_REELS = [
       "Tilling: 600-1050 mm Width | 32 Blade Set"
     ],
     "shopify_handle": "kg-stg-sun-sa-9000-3f143c41",
-    "cdn_url": "https://cdn.shopify.com/videos/c/vp/adab58da70ad4aaf97847073c90ed223/adab58da70ad4aaf97847073c90ed223.SD-480p-0.9Mbps-103924535.mp4",
+    "cdn_url": "https://cdn.shopify.com/videos/c/vp/8dd97e9305ef49ab8be84f2d084914d5/8dd97e9305ef49ab8be84f2d084914d5.SD-480p-1.0Mbps-105529176.mp4",
     "thumb_url": "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-sun-sa-9000-3f143c41_093dd7eb-edf9-4965-976a-1b2d99c213dd.jpg?v=1795339908"
   },
   {
@@ -626,7 +626,7 @@ export const KG_REELS = [
       "Commercial GST Invoice | Pan-India Spares"
     ],
     "shopify_handle": "kg-stg-x1-power-x1-rm40-58ebbcf3",
-    "cdn_url": "https://cdn.shopify.com/videos/c/vp/87a2fdd794ba4a63b64e77d8d68ebf7c/87a2fdd794ba4a63b64e77d8d68ebf7c.SD-480p-0.9Mbps-103924590.mp4",
+    "cdn_url": "https://cdn.shopify.com/videos/c/vp/4296ac26f63c4387a1e0e2ef46326be1/4296ac26f63c4387a1e0e2ef46326be1.SD-480p-1.0Mbps-105529242.mp4",
     "thumb_url": "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-rm40-58ebbcf3_943536ae-ed65-4ef9-b161-d2ad35ebb9ce.jpg?v=1795339990"
   },
   {
@@ -640,7 +640,7 @@ export const KG_REELS = [
       "Weight: 17-21 kg Lightweight Frame + Wheel"
     ],
     "shopify_handle": "kg-stg-x1-power-x1-mw-70-035bf2fc",
-    "cdn_url": "https://cdn.shopify.com/videos/c/vp/0612d0eddfbd4a0aa6caa2412bb54391/0612d0eddfbd4a0aa6caa2412bb54391.SD-480p-0.9Mbps-103924646.mp4",
+    "cdn_url": "https://cdn.shopify.com/videos/c/vp/17fda9d5e3474e1cbfbaa7819b647a79/17fda9d5e3474e1cbfbaa7819b647a79.SD-480p-1.0Mbps-105529300.mp4",
     "thumb_url": "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-mw-70-035bf2fc_0f4da2cd-4232-47c9-b6f8-a3ce6e457eaa.jpg?v=1795339919"
   },
   {
@@ -654,7 +654,7 @@ export const KG_REELS = [
       "Includes: Dual Lance + 3-Nozzle Gun"
     ],
     "shopify_handle": "kg-stg-x1-power-x1-ks34-0858cba2",
-    "cdn_url": "https://cdn.shopify.com/videos/c/vp/f20c6d6c3c8b4c099aaf255c4dd49d91/f20c6d6c3c8b4c099aaf255c4dd49d91.SD-480p-0.9Mbps-103924692.mp4",
+    "cdn_url": "https://cdn.shopify.com/videos/c/vp/bb3ce187a52547c1a9d7800e377fda66/bb3ce187a52547c1a9d7800e377fda66.SD-480p-1.0Mbps-105529358.mp4",
     "thumb_url": "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-ks34-0858cba2_c8c3740c-a5c1-48c2-a8b6-cfa0b936ccea.jpg?v=1795339944"
   },
   {
@@ -668,7 +668,7 @@ export const KG_REELS = [
       "Fuel: Pure Petrol + Separate 10W-30 Oil Sump"
     ],
     "shopify_handle": "kg-stg-x1-power-x1-ks35-e8c1ad5b",
-    "cdn_url": "https://cdn.shopify.com/videos/c/vp/a5fce11884924bd2b78fa46503c10ed7/a5fce11884924bd2b78fa46503c10ed7.SD-480p-0.9Mbps-103924743.mp4",
+    "cdn_url": "https://cdn.shopify.com/videos/c/vp/4b7f27e64ed746218414eaff06cb04fb/4b7f27e64ed746218414eaff06cb04fb.SD-480p-1.0Mbps-105529425.mp4",
     "thumb_url": "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-ks35-e8c1ad5b_5bd3e1c9-762a-464f-81cf-32270a236148.jpg?v=1795339943"
   },
   {
@@ -682,7 +682,7 @@ export const KG_REELS = [
       "Suction: Tap Connection + Bucket Self-Priming"
     ],
     "shopify_handle": "kg-stg-x1-power-x1-pw-280-79df9fa6",
-    "cdn_url": "https://cdn.shopify.com/videos/c/vp/46defba18c9546f88eed5fb96f4b1fee/46defba18c9546f88eed5fb96f4b1fee.SD-480p-0.9Mbps-103924859.mp4",
+    "cdn_url": "https://cdn.shopify.com/videos/c/vp/7e747456496d4df8a6c816edaab16636/7e747456496d4df8a6c816edaab16636.SD-480p-1.0Mbps-105529460.mp4",
     "thumb_url": "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-pw-280-79df9fa6_de042c1a-e417-4c46-a9b1-c7b053653c22.jpg?v=1795339925"
   },
   {
@@ -696,7 +696,7 @@ export const KG_REELS = [
       "Suction: Tap Connection + Bucket Self-Priming"
     ],
     "shopify_handle": "kg-stg-x1-power-x1-pw-180-ee69014e",
-    "cdn_url": "https://cdn.shopify.com/videos/c/vp/cb2a6a6253c745bfa2164acd07c16c19/cb2a6a6253c745bfa2164acd07c16c19.SD-480p-0.9Mbps-103924902.mp4",
+    "cdn_url": "https://cdn.shopify.com/videos/c/vp/6c53ab81a49e4538bf27dfbed9f541ef/6c53ab81a49e4538bf27dfbed9f541ef.SD-480p-1.0Mbps-105529516.mp4",
     "thumb_url": "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-pw-180-ee69014e_7d6c0876-ff8c-49be-bb5b-ba90044b66fe.jpg?v=1795339926"
   },
   {
@@ -710,7 +710,7 @@ export const KG_REELS = [
       "Suction: Tap Connection + Bucket Self-Priming"
     ],
     "shopify_handle": "kg-stg-x1-power-x1-pw-160-db50e61b",
-    "cdn_url": "https://cdn.shopify.com/videos/c/vp/641ca7ede45142c0968019111f3152fa/641ca7ede45142c0968019111f3152fa.SD-480p-0.9Mbps-103924942.mp4",
+    "cdn_url": "https://cdn.shopify.com/videos/c/vp/c62aba0e8825402b977694bc79984dfc/c62aba0e8825402b977694bc79984dfc.SD-480p-1.0Mbps-105529564.mp4",
     "thumb_url": "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-pw-160-db50e61b_a2724162-266a-43e6-8dc2-f3b9b0ca2978.jpg?v=1795339931"
   },
   {
@@ -794,7 +794,7 @@ export const KG_REELS = [
       "Frame: Two-Man Anti-Vibration Steel Handles"
     ],
     "shopify_handle": "kg-stg-x1-power-x1-ea70-3de94fe1",
-    "cdn_url": "https://cdn.shopify.com/videos/c/vp/d1c53cdbb99d418ba7f7a261fad1b4b9/d1c53cdbb99d418ba7f7a261fad1b4b9.SD-480p-0.9Mbps-103925251.mp4",
+    "cdn_url": "https://cdn.shopify.com/videos/c/vp/0579288e52a34547b7aa1449649c7e77/0579288e52a34547b7aa1449649c7e77.SD-480p-1.0Mbps-105529630.mp4",
     "thumb_url": "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-ea70-3de94fe1_d0b35ee9-e08c-4154-86e3-01f454092317.jpg?v=1795339979"
   },
   {
@@ -808,7 +808,7 @@ export const KG_REELS = [
       "Output: 8,000-22,000 LPH | Aluminum Volute"
     ],
     "shopify_handle": "kg-stg-x1-power-x1-wp15-5c528ade",
-    "cdn_url": "https://cdn.shopify.com/videos/c/vp/a54de2e1eb164d59aa3517425ced612f/a54de2e1eb164d59aa3517425ced612f.SD-480p-0.9Mbps-103925317.mp4",
+    "cdn_url": "https://cdn.shopify.com/videos/c/vp/2440a553fdb34e1388b98bb8ae2b40b9/2440a553fdb34e1388b98bb8ae2b40b9.SD-480p-1.2Mbps-105529660.mp4",
     "thumb_url": "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-wp15-5c528ade_3ee96164-f062-4431-b7d6-e4156c31350c.jpg?v=1795339965"
   },
   {
@@ -822,7 +822,7 @@ export const KG_REELS = [
       "Output: 8,000-22,000 LPH | Aluminum Volute"
     ],
     "shopify_handle": "kg-stg-x1-power-x1-wp10-1eddd48f",
-    "cdn_url": "https://cdn.shopify.com/videos/c/vp/d9c7e2005daf498cbe6f2a2477e7da24/d9c7e2005daf498cbe6f2a2477e7da24.SD-480p-0.9Mbps-103925383.mp4",
+    "cdn_url": "https://cdn.shopify.com/videos/c/vp/9163ea89d596490ca0bd5cabb81483dd/9163ea89d596490ca0bd5cabb81483dd.SD-480p-1.0Mbps-105529699.mp4",
     "thumb_url": "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-wp10-1eddd48f_febdf4ba-fd92-471a-bb30-7f30a349d1fb.jpg?v=1795339961"
   },
   {
@@ -836,7 +836,7 @@ export const KG_REELS = [
       "Weight: 17-21 kg Balanced Frame + Wheel"
     ],
     "shopify_handle": "kg-stg-x1-power-x1-st520-884e45db",
-    "cdn_url": "https://cdn.shopify.com/videos/c/vp/2ad0ffefb56a433bae18ded827d807e2/2ad0ffefb56a433bae18ded827d807e2.SD-480p-0.9Mbps-103925434.mp4",
+    "cdn_url": "https://cdn.shopify.com/videos/c/vp/1b47d15d0aaa4f16ad1638d836049e85/1b47d15d0aaa4f16ad1638d836049e85.SD-480p-1.2Mbps-105529719.mp4",
     "thumb_url": "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-st520-884e45db_2ca6beb4-0eff-429e-8229-97b45daab866.jpg?v=1795339919"
   },
   {
@@ -850,7 +850,7 @@ export const KG_REELS = [
       "Build: Brass Manifold + Ceramic/SS Plungers"
     ],
     "shopify_handle": "kg-stg-x1-power-x1-pse22-554d73d4",
-    "cdn_url": "https://cdn.shopify.com/videos/c/vp/c86f841e995b45a6b0d4bf226eb9dfc2/c86f841e995b45a6b0d4bf226eb9dfc2.SD-480p-0.9Mbps-103925485.mp4",
+    "cdn_url": "https://cdn.shopify.com/videos/c/vp/3744f276aa4e48d69739cdde4145416e/3744f276aa4e48d69739cdde4145416e.SD-480p-1.0Mbps-105529752.mp4",
     "thumb_url": "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-pse22-554d73d4.jpg?v=1795272796"
   },
   {
@@ -864,7 +864,7 @@ export const KG_REELS = [
       "Build: Brass Manifold + Ceramic/SS Plungers"
     ],
     "shopify_handle": "kg-stg-x1-power-x1-pse-30-f7d8a1a7",
-    "cdn_url": "https://cdn.shopify.com/videos/c/vp/ebe2b3356ce5459786456cbd8b9d28e5/ebe2b3356ce5459786456cbd8b9d28e5.SD-480p-0.9Mbps-103925541.mp4",
+    "cdn_url": "https://cdn.shopify.com/videos/c/vp/aab5ca2734824dae82a57d7c70fcbb2c/aab5ca2734824dae82a57d7c70fcbb2c.SD-480p-1.0Mbps-105529801.mp4",
     "thumb_url": "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-pse-30-f7d8a1a7.jpg?v=1795272804"
   },
   {
@@ -878,7 +878,7 @@ export const KG_REELS = [
       "Build: Brass Manifold + Ceramic/SS Plungers"
     ],
     "shopify_handle": "kg-stg-x1-power-x1-psk22-a758ee7d",
-    "cdn_url": "https://cdn.shopify.com/videos/c/vp/1bfcedbf64914c4d89fb8fa0157632ca/1bfcedbf64914c4d89fb8fa0157632ca.SD-480p-0.9Mbps-103925597.mp4",
+    "cdn_url": "https://cdn.shopify.com/videos/c/vp/3e6c1d07b97e44f99e47b9915205b856/3e6c1d07b97e44f99e47b9915205b856.SD-480p-1.0Mbps-105529842.mp4",
     "thumb_url": "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-psk22-a758ee7d.jpg?v=1795272781"
   },
   {
@@ -892,7 +892,7 @@ export const KG_REELS = [
       "Build: Brass Manifold + Ceramic/SS Plungers"
     ],
     "shopify_handle": "kg-stg-x1-power-x1-psk30-9952bef4",
-    "cdn_url": "https://cdn.shopify.com/videos/c/vp/f8428feaf73340b4865476ab4fe70c86/f8428feaf73340b4865476ab4fe70c86.SD-480p-0.9Mbps-103925672.mp4",
+    "cdn_url": "https://cdn.shopify.com/videos/c/vp/ed15e2b909fb45d38a1355de04bbde13/ed15e2b909fb45d38a1355de04bbde13.SD-480p-1.0Mbps-105529928.mp4",
     "thumb_url": "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-psk30-9952bef4.jpg?v=1795272788"
   },
   {
@@ -906,7 +906,7 @@ export const KG_REELS = [
       "Fuel: Pure Petrol + Separate 10W-30 Oil Sump"
     ],
     "shopify_handle": "kg-stg-x1-power-x1-ps35d-3a318bfa",
-    "cdn_url": "https://cdn.shopify.com/videos/c/vp/385ce4a777204c358970c49ba00c6a84/385ce4a777204c358970c49ba00c6a84.SD-480p-0.9Mbps-103925726.mp4",
+    "cdn_url": "https://cdn.shopify.com/videos/c/vp/e00264b5840d4513b72f86473d5a986c/e00264b5840d4513b72f86473d5a986c.SD-480p-1.0Mbps-105529962.mp4",
     "thumb_url": "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-ps35d-3a318bfa_f8ea1561-0a5e-4197-9cfd-d1a8017e8fd5.jpg?v=1795339937"
   },
   {
@@ -920,7 +920,7 @@ export const KG_REELS = [
       "Includes: Dual Lance + 3-Nozzle Gun"
     ],
     "shopify_handle": "kg-stg-x1-power-x1-ps34f-28954558",
-    "cdn_url": "https://cdn.shopify.com/videos/c/vp/8d3285156daf45f69cfa3fea9efdf56a/8d3285156daf45f69cfa3fea9efdf56a.SD-480p-0.9Mbps-103925790.mp4",
+    "cdn_url": "https://cdn.shopify.com/videos/c/vp/5f0924b0bf8f4df9b544d4426e2fb54c/5f0924b0bf8f4df9b544d4426e2fb54c.SD-480p-1.0Mbps-105530003.mp4",
     "thumb_url": "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-ps34f-28954558_1f8c8b18-6db3-422c-b58b-f57b11c4ab46.jpg?v=1795339937"
   },
   {
@@ -934,7 +934,7 @@ export const KG_REELS = [
       "Heads: 80T Carbide, 3T Blade & Nylon Head"
     ],
     "shopify_handle": "kg-stg-x1-power-x1-jx35-0640a7fd",
-    "cdn_url": "https://cdn.shopify.com/videos/c/vp/0d9e3a78b9e14deaae88d58d2665a47f/0d9e3a78b9e14deaae88d58d2665a47f.SD-480p-0.9Mbps-103925878.mp4",
+    "cdn_url": "https://cdn.shopify.com/videos/c/vp/0cf501164063471099c2cdd3cdd40511/0cf501164063471099c2cdd3cdd40511.SD-480p-1.0Mbps-105530065.mp4",
     "thumb_url": "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-jx35-0640a7fd_afb7ab25-6129-46a3-8646-d7033f45b606.jpg?v=1795339950"
   },
   {
@@ -948,7 +948,7 @@ export const KG_REELS = [
       "Heads: 80T Carbide, 3T Blade & Nylon Head"
     ],
     "shopify_handle": "kg-stg-x1-power-bch-520-81113749",
-    "cdn_url": "https://cdn.shopify.com/videos/c/vp/1e63e077f54f4f5d87cf40c10989b116/1e63e077f54f4f5d87cf40c10989b116.SD-480p-0.9Mbps-103925940.mp4",
+    "cdn_url": "https://cdn.shopify.com/videos/c/vp/4abd99051550452b8e7491a6819c011c/4abd99051550452b8e7491a6819c011c.SD-480p-1.2Mbps-105530086.mp4",
     "thumb_url": "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-bch-520-81113749_ffcaa6d7-2c4c-4c95-b6f7-51762f73e5fc.jpg?v=1795339955"
   },
   {
@@ -962,7 +962,7 @@ export const KG_REELS = [
       "Heads: 80T Carbide, 3T Blade & Nylon Head"
     ],
     "shopify_handle": "kg-stg-x1-power-bch-430-96924feb",
-    "cdn_url": "https://cdn.shopify.com/videos/c/vp/0a97438e32854cf28a2173b042aaab0c/0a97438e32854cf28a2173b042aaab0c.SD-480p-0.9Mbps-103926044.mp4",
+    "cdn_url": "https://cdn.shopify.com/videos/c/vp/35dbb7024b9a401a9adb848b333ba52a/35dbb7024b9a401a9adb848b333ba52a.SD-480p-1.0Mbps-105530133.mp4",
     "thumb_url": "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-bch-430-96924feb_9f3e5b82-09db-40bc-b025-eef9b5580c2b.jpg?v=1795339949"
   },
   {
@@ -976,7 +976,7 @@ export const KG_REELS = [
       "Heads: 80T Carbide, 3T Blade & Nylon Head"
     ],
     "shopify_handle": "kg-stg-x1-power-x1-gx35lt-d69636d2",
-    "cdn_url": "https://cdn.shopify.com/videos/c/vp/2f17f78a9f304f4a9d3178aefda91981/2f17f78a9f304f4a9d3178aefda91981.SD-480p-0.9Mbps-103926132.mp4",
+    "cdn_url": "https://cdn.shopify.com/videos/c/vp/9c250d16e2db441381da86b7f841672f/9c250d16e2db441381da86b7f841672f.SD-480p-1.0Mbps-105530190.mp4",
     "thumb_url": "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-gx35lt-d69636d2_17e5c7f6-70a1-4bd1-8688-9d7b0d462815.jpg?v=1795339948"
   },
   {
@@ -990,7 +990,7 @@ export const KG_REELS = [
       "Suction: Tap Connection + Bucket Self-Priming"
     ],
     "shopify_handle": "kg-stg-mitsuyama-myh-hpw-1550-50b44889",
-    "cdn_url": "https://cdn.shopify.com/videos/c/vp/0902db2547c24799ac3635ab61b3380b/0902db2547c24799ac3635ab61b3380b.SD-480p-0.9Mbps-103926186.mp4",
+    "cdn_url": "https://cdn.shopify.com/videos/c/vp/aac1dee9f30245ada614e4c09bf64de1/aac1dee9f30245ada614e4c09bf64de1.SD-480p-1.0Mbps-105530232.mp4",
     "thumb_url": "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-mitsuyama-myh-hpw-1550-50b44889_5875b1ea-8de0-4099-9293-b410f2bbcb21.jpg?v=1795339926"
   },
   {
@@ -1004,7 +1004,7 @@ export const KG_REELS = [
       "Suction: Tap Connection + Bucket Self-Priming"
     ],
     "shopify_handle": "kg-stg-mitsuyama-my-hpw-1600-e8a7a3fc",
-    "cdn_url": "https://cdn.shopify.com/videos/c/vp/ac9f31cb2019474f9e2958d46ead8c0a/ac9f31cb2019474f9e2958d46ead8c0a.SD-480p-0.9Mbps-103926248.mp4",
+    "cdn_url": "https://cdn.shopify.com/videos/c/vp/d00f58c2e5f541058076c6e880a0c45d/d00f58c2e5f541058076c6e880a0c45d.SD-480p-1.0Mbps-105530281.mp4",
     "thumb_url": "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-mitsuyama-my-hpw-1600-e8a7a3fc_cff2e651-3edd-48e9-b994-1f1659cf1a19.jpg?v=1795339920"
   }
 ];
