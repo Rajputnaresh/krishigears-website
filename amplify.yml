@@ -12,7 +12,7 @@ applications:
             - npm run build
         postBuild:
           commands:
-            - rm -rf .next/cache
+            - rm -rf .next/cache .next/dev
             - find .next -name "*.map" -delete
       artifacts:
         baseDirectory: .next

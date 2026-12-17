@@ -5,10 +5,11 @@ import { PRODUCTS, CATEGORIES } from '@/data/catalog';
 import Page from "@/pages_temp/ProductDetail.jsx";
 import { clampTitle, clampDescription } from "@/lib/seo-metadata";
 
+export const dynamicParams = true;
+export const revalidate = 86400;
+
 export async function generateStaticParams() {
-  return PRODUCTS.map((product) => ({
-    slug: product.slug,
-  }));
+  return [];
 }
 
 export async function generateMetadata({

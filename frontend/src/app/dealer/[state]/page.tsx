@@ -52,8 +52,11 @@ const STATE_NAMES: Record<string, string> = {
   "west-bengal": "West Bengal",
 };
 
+export const dynamicParams = true;
+export const revalidate = 86400;
+
 export async function generateStaticParams() {
-  return Object.keys(STATE_NAMES).map((state) => ({ state }));
+  return [];
 }
 
 export async function generateMetadata({

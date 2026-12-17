@@ -6,10 +6,11 @@ import BlogPostClient from '@/pages_temp/BlogPost.jsx';
 
 const BlogPostView = BlogPostClient as React.ComponentType<{ initialPost?: any }>;
 
+export const dynamicParams = true;
+export const revalidate = 86400;
+
 export async function generateStaticParams() {
-  return BLOG_POSTS_ARRAY.map((post) => ({
-    slug: post.slug,
-  }));
+  return [];
 }
 
 function extractFaqs(raw: string): Array<{ question: string; answer: string }> {

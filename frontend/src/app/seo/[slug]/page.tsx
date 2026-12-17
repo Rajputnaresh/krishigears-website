@@ -9,19 +9,7 @@ export const dynamicParams = true;
 export const revalidate = 86400;
 
 export async function generateStaticParams() {
-  const params: Array<{ slug: string }> = [];
-  
-  // National pages
-  SEO_PAGES.forEach((page) => {
-    params.push({ slug: page.slug });
-  });
-
-  // Top priority geo pages pre-rendered at build time; all other 1,380+ districts are served via on-demand ISR
-  GEO_SEO_PAGES.slice(0, 100).forEach((page) => {
-    params.push({ slug: page.slug });
-  });
-
-  return params;
+  return [];
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {

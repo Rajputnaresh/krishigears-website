@@ -102,24 +102,11 @@ function resolveLocation(locationSlug: string): { locationName: string; location
   return { locationName, locationData: locations[locationName] };
 }
 
-// Generate static params for ISR
+// Serve geo-category routes via on-demand ISR to stay well under Amplify compute bundle limits
+export const dynamicParams = true;
+
 export async function generateStaticParams() {
-  const params: { slug: string }[] = [];
-
-  PRE_RENDER_GEO_CATEGORIES.forEach(categorySlug => {
-    params.push({ slug: `${categorySlug}-in-india` });
-  });
-
-  Object.entries(locations).forEach(([locationName, data]) => {
-    if (data.major_district) {
-      const locationSlug = toLocationSlug(locationName);
-      PRE_RENDER_GEO_CATEGORIES.forEach(categorySlug => {
-        params.push({ slug: `${categorySlug}-in-${locationSlug}` });
-      });
-    }
-  });
-  
-  return params;
+  return [];
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
