@@ -193,7 +193,7 @@ For agricultural workshops, mechanics, and equipment dealers across India, maint
     slug: "carburetor-overflow-petrol-leakage-fix",
     title: "Power Weeder Carburetor Overflow: How to Fix Petrol Leaking from Air Filter",
     meta_title: "Carburetor Overflow Fix: Petrol Leaking Repair",
-    meta_description: "Stop petrol overflowing from power weeder or brush cutter air filter & carburetor bowl: clean stuck float needle, check Viton tip, add in-line filter (168F/170F/GX35).",
+    meta_description: "Fix carburetor overflow & petrol leakage without removing the carb: clean stuck float needle, inspect Viton tip & add an in-line filter (168F/170F/GX35).",
     excerpt: "Direct fix for carburetor petrol overflow: shut off fuel cock, clean the float bowl & stuck brass float needle seat, inspect rubber viton tip, and splice an in-line fuel filter.",
     cover_image: "/images/products/carburetor.webp",
     created_at: "2026-01-03T10:00:00Z",
