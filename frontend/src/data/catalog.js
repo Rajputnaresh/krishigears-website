@@ -81,6 +81,8 @@ const FARMINGTOOLS_COLLECTION_HANDLES = {
   "commercial-food-dehydrators": "commercial-food-dehydrators",
   "crop-reapers": "power-reapers",
   "farm-machinery": "krishigears",
+  "food-processing-machinery": "krishigears",
+  "material-handling-equipment": "krishigears",
   "lawn-mowers": "lawn-mowers",
   "chaff-cutters": "chaff-cutters",
   "chain-saws": "chainsaws",
@@ -346,6 +348,22 @@ export const CATEGORIES = [
     image: COVER.earthAuger,
     featured: false,
     short: "Single-man & trolley earth augers (52cc–70cc) and 7.5 HP vertical deep-earthing bore rigs with tungsten carbide drill bits for plantation, fencing, and solar projects.",
+  },
+  {
+    slug: "food-processing-machinery",
+    name: "Food Processing & Flour Mills",
+    icon: Package,
+    image: "/images/catalog/onboarding/cat-food-processing.webp",
+    featured: false,
+    short: "Domestic & commercial flour mills, SS/MS pulverisers, dough kneaders, oil expellers, vegetable cutters, juicers, dryers, and snack-making machines.",
+  },
+  {
+    slug: "material-handling-equipment",
+    name: "Material Handling Equipment",
+    icon: Settings,
+    image: "/images/catalog/onboarding/cat-mhe.webp",
+    featured: false,
+    short: "Heavy-duty 3T/5T pallet trucks, manual & electric stackers, platform trolleys, scissor lift tables, drum trolleys, and warehouse handling gear.",
   },
 ];
 
@@ -1260,11 +1278,11 @@ export const PRODUCTS = [
       "Tilling Depth": "10 cm"
     },
     "features": [
-      "Genuine KrishiGears branded product",
+      "OEM-supplied diesel power weeder — confirm brand decal on quotation",
       "Backed by manufacturer warranty",
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
-      "Genuine KrishiGears commercial agricultural machinery",
+      "Commercial-duty agricultural machinery supplied with GST invoice",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
@@ -1322,11 +1340,11 @@ export const PRODUCTS = [
       "Tilling Depth": "10 cm"
     },
     "features": [
-      "Genuine KrishiGears branded product",
+      "OEM-supplied diesel power weeder — confirm brand decal on quotation",
       "Backed by manufacturer warranty",
       "PAN India delivery from KrishiGears",
       "Genuine spare parts availability",
-      "Genuine KrishiGears commercial agricultural machinery",
+      "Commercial-duty agricultural machinery supplied with GST invoice",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN India direct drop-ship dispatch from KrishiGears Express Network",
@@ -13740,6 +13758,5043 @@ export const PRODUCTS = [
     ],
     "warranty": "12 months manufacturer warranty (confirm terms per exact model on quotation).",
     "hsn": "8419",
+    "gst": 18
+  },
+  {
+    "slug": "kg-mhe-manual-hydraulic-stacker",
+    "category": "material-handling-equipment",
+    "name": "KrishiGears Manual Hydraulic Pallet Stacker (1T / 2T / 3T)",
+    "model": "KG-MHE-STK-1T",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Warehouse & Industrial"
+    ],
+    "price": 37530,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/mhe_stacker.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Material Handling Equipment",
+      "Variants": "3 configurations",
+      "Price Range": "₹37,530 – ₹83,550",
+      "GST": "18% (HSN 8427 / 8716)",
+      "1 Ton": "₹37,530 (KG-MHE-STK-1T)",
+      "2 Ton": "₹45,400 (KG-MHE-STK-2T)",
+      "3 Ton": "₹83,550 (KG-MHE-STK-3T)"
+    },
+    "features": [
+      "Commercial-grade steel construction for warehouse, mandi & agri-processing floors",
+      "Multiple capacities / fork dimensions available on quotation",
+      "18% GST invoice and Pan-India dispatch from KrishiGears"
+    ],
+    "applications": [
+      "Warehouse & cold-storage pallet movement",
+      "Agro-processing plant & FPO godowns",
+      "Factory & drum handling operations"
+    ],
+    "benefits": [
+      "Reduces manual lifting fatigue and speeds dispatch loading",
+      "Verified 25% gross margin retail floor with bulk dealer pricing on RFQ"
+    ],
+    "warranty": "12 months manufacturer warranty (confirm terms per model on quotation).",
+    "hsn": "8427",
+    "gst": 18
+  },
+  {
+    "slug": "kg-mhe-platform-trolley-heavy-duty",
+    "category": "material-handling-equipment",
+    "name": "KrishiGears Heavy-Duty Platform Trolley (150–600 Kg)",
+    "model": "KG-MHE-PT-150P",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Warehouse & Industrial"
+    ],
+    "price": 3780,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/mhe_platform_trolley.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Material Handling Equipment",
+      "Variants": "4 configurations",
+      "Price Range": "₹3,780 – ₹7,560",
+      "GST": "18% (HSN 8427 / 8716)",
+      "150 Kg Plastic (50x70 cm)": "₹3,780 (KG-MHE-PT-150P)",
+      "300 Kg Plastic (60x90 cm)": "₹4,650 (KG-MHE-PT-300P)",
+      "500 Kg Plastic (63x106 cm)": "₹6,770 (KG-MHE-PT-500P)",
+      "600 Kg Iron (60x100 cm)": "₹7,560 (KG-MHE-PT-600I)"
+    },
+    "features": [
+      "Commercial-grade steel construction for warehouse, mandi & agri-processing floors",
+      "Multiple capacities / fork dimensions available on quotation",
+      "18% GST invoice and Pan-India dispatch from KrishiGears"
+    ],
+    "applications": [
+      "Warehouse & cold-storage pallet movement",
+      "Agro-processing plant & FPO godowns",
+      "Factory & drum handling operations"
+    ],
+    "benefits": [
+      "Reduces manual lifting fatigue and speeds dispatch loading",
+      "Verified 25% gross margin retail floor with bulk dealer pricing on RFQ"
+    ],
+    "warranty": "12 months manufacturer warranty (confirm terms per model on quotation).",
+    "hsn": "8427",
+    "gst": 18
+  },
+  {
+    "slug": "kg-mhe-3-ton-hand-pallet-truck",
+    "category": "material-handling-equipment",
+    "name": "KrishiGears 3 Ton Heavy-Duty Hand Pallet Truck",
+    "model": "KG-MHE-212",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Warehouse & Industrial"
+    ],
+    "price": 15420,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/mhe_pallet_3t.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Material Handling Equipment",
+      "Variants": "4 configurations",
+      "Price Range": "₹15,420 – ₹17,000",
+      "GST": "18% (HSN 8427 / 8716)",
+      "800mm Fork (MHE-212)": "₹16,520 (KG-MHE-212)",
+      "900mm Fork (MHE-213)": "₹16,520 (KG-MHE-213)",
+      "685x1220 PU Wheel": "₹17,000 (KG-MHE-PT-3T-PU)",
+      "685x1220 Plastic Wheel": "₹15,420 (KG-MHE-PT-3T-PL)"
+    },
+    "features": [
+      "Commercial-grade steel construction for warehouse, mandi & agri-processing floors",
+      "Multiple capacities / fork dimensions available on quotation",
+      "18% GST invoice and Pan-India dispatch from KrishiGears"
+    ],
+    "applications": [
+      "Warehouse & cold-storage pallet movement",
+      "Agro-processing plant & FPO godowns",
+      "Factory & drum handling operations"
+    ],
+    "benefits": [
+      "Reduces manual lifting fatigue and speeds dispatch loading",
+      "Verified 25% gross margin retail floor with bulk dealer pricing on RFQ"
+    ],
+    "warranty": "12 months manufacturer warranty (confirm terms per model on quotation).",
+    "hsn": "8427",
+    "gst": 18
+  },
+  {
+    "slug": "kg-mhe-5-ton-hand-pallet-truck",
+    "category": "material-handling-equipment",
+    "name": "KrishiGears 5 Ton Heavy-Duty Hand Pallet Truck",
+    "model": "KG-MHE-205",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Warehouse & Industrial"
+    ],
+    "price": 44840,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/mhe_pallet_5t.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Material Handling Equipment",
+      "Variants": "2 configurations",
+      "Price Range": "₹44,840 – ₹46,420",
+      "GST": "18% (HSN 8427 / 8716)",
+      "550mm Fork (MHE-205)": "₹44,840 (KG-MHE-205)",
+      "685mm Fork": "₹46,420 (KG-MHE-205W)"
+    },
+    "features": [
+      "Commercial-grade steel construction for warehouse, mandi & agri-processing floors",
+      "Multiple capacities / fork dimensions available on quotation",
+      "18% GST invoice and Pan-India dispatch from KrishiGears"
+    ],
+    "applications": [
+      "Warehouse & cold-storage pallet movement",
+      "Agro-processing plant & FPO godowns",
+      "Factory & drum handling operations"
+    ],
+    "benefits": [
+      "Reduces manual lifting fatigue and speeds dispatch loading",
+      "Verified 25% gross margin retail floor with bulk dealer pricing on RFQ"
+    ],
+    "warranty": "12 months manufacturer warranty (confirm terms per model on quotation).",
+    "hsn": "8427",
+    "gst": 18
+  },
+  {
+    "slug": "kg-mhe-3-ton-low-height-pallet-truck",
+    "category": "material-handling-equipment",
+    "name": "KrishiGears 3 Ton Low-Height Pallet Truck (45mm)",
+    "model": "KG-MHE-207",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Warehouse & Industrial"
+    ],
+    "price": 36980,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/mhe_pallet_low.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Material Handling Equipment",
+      "Variants": "1 configurations",
+      "Price Range": "₹36,980",
+      "GST": "18% (HSN 8427 / 8716)",
+      "45mm Low Height (MHE-207)": "₹36,980 (KG-MHE-207)"
+    },
+    "features": [
+      "Commercial-grade steel construction for warehouse, mandi & agri-processing floors",
+      "Multiple capacities / fork dimensions available on quotation",
+      "18% GST invoice and Pan-India dispatch from KrishiGears"
+    ],
+    "applications": [
+      "Warehouse & cold-storage pallet movement",
+      "Agro-processing plant & FPO godowns",
+      "Factory & drum handling operations"
+    ],
+    "benefits": [
+      "Reduces manual lifting fatigue and speeds dispatch loading",
+      "Verified 25% gross margin retail floor with bulk dealer pricing on RFQ"
+    ],
+    "warranty": "12 months manufacturer warranty (confirm terms per model on quotation).",
+    "hsn": "8427",
+    "gst": 18
+  },
+  {
+    "slug": "kg-mhe-weight-scale-pallet-truck",
+    "category": "material-handling-equipment",
+    "name": "KrishiGears Weight Scale Hydraulic Pallet Truck (2T / 3T)",
+    "model": "KG-MHE-210",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Warehouse & Industrial"
+    ],
+    "price": 43270,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/mhe_pallet_scale.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Material Handling Equipment",
+      "Variants": "3 configurations",
+      "Price Range": "₹43,270 – ₹45,630",
+      "GST": "18% (HSN 8427 / 8716)",
+      "2 Ton 550mm (MHE-210)": "₹43,270 (KG-MHE-210)",
+      "3 Ton 550mm (MHE-208)": "₹44,060 (KG-MHE-208)",
+      "3 Ton 685mm (MHE-209)": "₹45,630 (KG-MHE-209)"
+    },
+    "features": [
+      "Commercial-grade steel construction for warehouse, mandi & agri-processing floors",
+      "Multiple capacities / fork dimensions available on quotation",
+      "18% GST invoice and Pan-India dispatch from KrishiGears"
+    ],
+    "applications": [
+      "Warehouse & cold-storage pallet movement",
+      "Agro-processing plant & FPO godowns",
+      "Factory & drum handling operations"
+    ],
+    "benefits": [
+      "Reduces manual lifting fatigue and speeds dispatch loading",
+      "Verified 25% gross margin retail floor with bulk dealer pricing on RFQ"
+    ],
+    "warranty": "12 months manufacturer warranty (confirm terms per model on quotation).",
+    "hsn": "8427",
+    "gst": 18
+  },
+  {
+    "slug": "kg-mhe-hydraulic-scissor-pallet-truck",
+    "category": "material-handling-equipment",
+    "name": "KrishiGears Hydraulic Scissor Lift Pallet Truck (1.5 Ton)",
+    "model": "KG-MHE-211",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Warehouse & Industrial"
+    ],
+    "price": 53340,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/mhe_pallet_scissor.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Material Handling Equipment",
+      "Variants": "4 configurations",
+      "Price Range": "₹53,340 – ₹136,100",
+      "GST": "18% (HSN 8427 / 8716)",
+      "1.5T Standard (MHE-211)": "₹53,500 (KG-MHE-211)",
+      "1.5T Manual 550x1150": "₹53,340 (KG-MHE-SC-15-550)",
+      "1.5T Manual 685x1150": "₹53,340 (KG-MHE-SC-15-685)",
+      "1.5T Heavy 685x1150": "₹136,100 (KG-MHE-HSC-15-685)"
+    },
+    "features": [
+      "Commercial-grade steel construction for warehouse, mandi & agri-processing floors",
+      "Multiple capacities / fork dimensions available on quotation",
+      "18% GST invoice and Pan-India dispatch from KrishiGears"
+    ],
+    "applications": [
+      "Warehouse & cold-storage pallet movement",
+      "Agro-processing plant & FPO godowns",
+      "Factory & drum handling operations"
+    ],
+    "benefits": [
+      "Reduces manual lifting fatigue and speeds dispatch loading",
+      "Verified 25% gross margin retail floor with bulk dealer pricing on RFQ"
+    ],
+    "warranty": "12 months manufacturer warranty (confirm terms per model on quotation).",
+    "hsn": "8427",
+    "gst": 18
+  },
+  {
+    "slug": "kg-mhe-stainless-steel-pallet-truck-3t",
+    "category": "material-handling-equipment",
+    "name": "KrishiGears 3 Ton Stainless Steel Hand Pallet Truck",
+    "model": "KG-MHE-SS-3T-550",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Warehouse & Industrial"
+    ],
+    "price": 79460,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/mhe_pallet_ss.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Material Handling Equipment",
+      "Variants": "4 configurations",
+      "Price Range": "₹79,460 – ₹111,240",
+      "GST": "18% (HSN 8427 / 8716)",
+      "Full SS 550x1150": "₹111,240 (KG-MHE-SS-3T-550)",
+      "Full SS 685x1220": "₹111,240 (KG-MHE-SS-3T-685)",
+      "Normal SS 550x1150": "₹79,460 (KG-MHE-NSS-3T-550)",
+      "Normal SS 685x1220": "₹79,460 (KG-MHE-NSS-3T-685)"
+    },
+    "features": [
+      "Commercial-grade steel construction for warehouse, mandi & agri-processing floors",
+      "Multiple capacities / fork dimensions available on quotation",
+      "18% GST invoice and Pan-India dispatch from KrishiGears"
+    ],
+    "applications": [
+      "Warehouse & cold-storage pallet movement",
+      "Agro-processing plant & FPO godowns",
+      "Factory & drum handling operations"
+    ],
+    "benefits": [
+      "Reduces manual lifting fatigue and speeds dispatch loading",
+      "Verified 25% gross margin retail floor with bulk dealer pricing on RFQ"
+    ],
+    "warranty": "12 months manufacturer warranty (confirm terms per model on quotation).",
+    "hsn": "8427",
+    "gst": 18
+  },
+  {
+    "slug": "kg-mhe-automatic-pallet-truck-offroad",
+    "category": "material-handling-equipment",
+    "name": "KrishiGears Automatic Pallet Truck with Off-Road Wheels",
+    "model": "KG-MHE-218",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Warehouse & Industrial"
+    ],
+    "price": 119580,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/mhe_auto_pallet_offroad.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Material Handling Equipment",
+      "Variants": "2 configurations",
+      "Price Range": "₹119,580",
+      "GST": "18% (HSN 8427 / 8716)",
+      "550mm Fork (MHE-218)": "₹119,580 (KG-MHE-218)",
+      "685mm Fork (MHE-219)": "₹119,580 (KG-MHE-219)"
+    },
+    "features": [
+      "Commercial-grade steel construction for warehouse, mandi & agri-processing floors",
+      "Multiple capacities / fork dimensions available on quotation",
+      "18% GST invoice and Pan-India dispatch from KrishiGears"
+    ],
+    "applications": [
+      "Warehouse & cold-storage pallet movement",
+      "Agro-processing plant & FPO godowns",
+      "Factory & drum handling operations"
+    ],
+    "benefits": [
+      "Reduces manual lifting fatigue and speeds dispatch loading",
+      "Verified 25% gross margin retail floor with bulk dealer pricing on RFQ"
+    ],
+    "warranty": "12 months manufacturer warranty (confirm terms per model on quotation).",
+    "hsn": "8427",
+    "gst": 18
+  },
+  {
+    "slug": "kg-mhe-3-ton-reel-pallet-truck",
+    "category": "material-handling-equipment",
+    "name": "KrishiGears 3 Ton Reel & Drum Pallet Truck",
+    "model": "KG-MHE-220",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Warehouse & Industrial"
+    ],
+    "price": 49560,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/mhe_reel_pallet_3t.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Material Handling Equipment",
+      "Variants": "3 configurations",
+      "Price Range": "₹49,560 – ₹62,150",
+      "GST": "18% (HSN 8427 / 8716)",
+      "500x1500mm (MHE-220)": "₹49,560 (KG-MHE-220)",
+      "700x1500mm (MHE-221)": "₹57,430 (KG-MHE-221)",
+      "812x1800mm": "₹62,150 (KG-MHE-222)"
+    },
+    "features": [
+      "Commercial-grade steel construction for warehouse, mandi & agri-processing floors",
+      "Multiple capacities / fork dimensions available on quotation",
+      "18% GST invoice and Pan-India dispatch from KrishiGears"
+    ],
+    "applications": [
+      "Warehouse & cold-storage pallet movement",
+      "Agro-processing plant & FPO godowns",
+      "Factory & drum handling operations"
+    ],
+    "benefits": [
+      "Reduces manual lifting fatigue and speeds dispatch loading",
+      "Verified 25% gross margin retail floor with bulk dealer pricing on RFQ"
+    ],
+    "warranty": "12 months manufacturer warranty (confirm terms per model on quotation).",
+    "hsn": "8427",
+    "gst": 18
+  },
+  {
+    "slug": "kg-mhe-electric-drum-stacker-350kg",
+    "category": "material-handling-equipment",
+    "name": "KrishiGears Electric Drum Stacker 350 Kg (Heavy Duty)",
+    "model": "KG-MHE-601",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Warehouse & Industrial"
+    ],
+    "price": 177790,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/mhe_drum_stacker.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Material Handling Equipment",
+      "Variants": "1 configurations",
+      "Price Range": "₹177,790",
+      "GST": "18% (HSN 8427 / 8716)",
+      "350 Kg (MHE-601)": "₹177,790 (KG-MHE-601)"
+    },
+    "features": [
+      "Commercial-grade steel construction for warehouse, mandi & agri-processing floors",
+      "Multiple capacities / fork dimensions available on quotation",
+      "18% GST invoice and Pan-India dispatch from KrishiGears"
+    ],
+    "applications": [
+      "Warehouse & cold-storage pallet movement",
+      "Agro-processing plant & FPO godowns",
+      "Factory & drum handling operations"
+    ],
+    "benefits": [
+      "Reduces manual lifting fatigue and speeds dispatch loading",
+      "Verified 25% gross margin retail floor with bulk dealer pricing on RFQ"
+    ],
+    "warranty": "12 months manufacturer warranty (confirm terms per model on quotation).",
+    "hsn": "8427",
+    "gst": 18
+  },
+  {
+    "slug": "kg-mhe-hydraulic-drum-trolley-300kg",
+    "category": "material-handling-equipment",
+    "name": "KrishiGears Hydraulic Drum Trolley 300 Kg",
+    "model": "KG-MHE-603",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Warehouse & Industrial"
+    ],
+    "price": 18880,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/mhe_drum_trolley.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Material Handling Equipment",
+      "Variants": "1 configurations",
+      "Price Range": "₹18,880",
+      "GST": "18% (HSN 8427 / 8716)",
+      "300 Kg (MHE-603)": "₹18,880 (KG-MHE-603)"
+    },
+    "features": [
+      "Commercial-grade steel construction for warehouse, mandi & agri-processing floors",
+      "Multiple capacities / fork dimensions available on quotation",
+      "18% GST invoice and Pan-India dispatch from KrishiGears"
+    ],
+    "applications": [
+      "Warehouse & cold-storage pallet movement",
+      "Agro-processing plant & FPO godowns",
+      "Factory & drum handling operations"
+    ],
+    "benefits": [
+      "Reduces manual lifting fatigue and speeds dispatch loading",
+      "Verified 25% gross margin retail floor with bulk dealer pricing on RFQ"
+    ],
+    "warranty": "12 months manufacturer warranty (confirm terms per model on quotation).",
+    "hsn": "8427",
+    "gst": 18
+  },
+  {
+    "slug": "kg-mhe-low-position-drum-carrier-500kg",
+    "category": "material-handling-equipment",
+    "name": "KrishiGears Low-Position Drum Carrier 500 Kg",
+    "model": "KG-MHE-604",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Warehouse & Industrial"
+    ],
+    "price": 12280,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/mhe_drum_low.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Material Handling Equipment",
+      "Variants": "1 configurations",
+      "Price Range": "₹12,280",
+      "GST": "18% (HSN 8427 / 8716)",
+      "500 Kg (MHE-604)": "₹12,280 (KG-MHE-604)"
+    },
+    "features": [
+      "Commercial-grade steel construction for warehouse, mandi & agri-processing floors",
+      "Multiple capacities / fork dimensions available on quotation",
+      "18% GST invoice and Pan-India dispatch from KrishiGears"
+    ],
+    "applications": [
+      "Warehouse & cold-storage pallet movement",
+      "Agro-processing plant & FPO godowns",
+      "Factory & drum handling operations"
+    ],
+    "benefits": [
+      "Reduces manual lifting fatigue and speeds dispatch loading",
+      "Verified 25% gross margin retail floor with bulk dealer pricing on RFQ"
+    ],
+    "warranty": "12 months manufacturer warranty (confirm terms per model on quotation).",
+    "hsn": "8427",
+    "gst": 18
+  },
+  {
+    "slug": "kg-mhe-v-shape-oil-drum-truck-350kg",
+    "category": "material-handling-equipment",
+    "name": "KrishiGears Light Oil Drum Truck V-Shape 350 Kg",
+    "model": "KG-MHE-605",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Warehouse & Industrial"
+    ],
+    "price": 35400,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/mhe_drum_vshape.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Material Handling Equipment",
+      "Variants": "1 configurations",
+      "Price Range": "₹35,400",
+      "GST": "18% (HSN 8427 / 8716)",
+      "350 Kg (MHE-605)": "₹35,400 (KG-MHE-605)"
+    },
+    "features": [
+      "Commercial-grade steel construction for warehouse, mandi & agri-processing floors",
+      "Multiple capacities / fork dimensions available on quotation",
+      "18% GST invoice and Pan-India dispatch from KrishiGears"
+    ],
+    "applications": [
+      "Warehouse & cold-storage pallet movement",
+      "Agro-processing plant & FPO godowns",
+      "Factory & drum handling operations"
+    ],
+    "benefits": [
+      "Reduces manual lifting fatigue and speeds dispatch loading",
+      "Verified 25% gross margin retail floor with bulk dealer pricing on RFQ"
+    ],
+    "warranty": "12 months manufacturer warranty (confirm terms per model on quotation).",
+    "hsn": "8427",
+    "gst": 18
+  },
+  {
+    "slug": "kg-mhe-oil-drum-tipper-450kg",
+    "category": "material-handling-equipment",
+    "name": "KrishiGears Multifunctional Oil Drum Tipper 450 Kg",
+    "model": "KG-MHE-606",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Warehouse & Industrial"
+    ],
+    "price": 70020,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/mhe_drum_tipper.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Material Handling Equipment",
+      "Variants": "1 configurations",
+      "Price Range": "₹70,020",
+      "GST": "18% (HSN 8427 / 8716)",
+      "450 Kg (MHE-606)": "₹70,020 (KG-MHE-606)"
+    },
+    "features": [
+      "Commercial-grade steel construction for warehouse, mandi & agri-processing floors",
+      "Multiple capacities / fork dimensions available on quotation",
+      "18% GST invoice and Pan-India dispatch from KrishiGears"
+    ],
+    "applications": [
+      "Warehouse & cold-storage pallet movement",
+      "Agro-processing plant & FPO godowns",
+      "Factory & drum handling operations"
+    ],
+    "benefits": [
+      "Reduces manual lifting fatigue and speeds dispatch loading",
+      "Verified 25% gross margin retail floor with bulk dealer pricing on RFQ"
+    ],
+    "warranty": "12 months manufacturer warranty (confirm terms per model on quotation).",
+    "hsn": "8427",
+    "gst": 18
+  },
+  {
+    "slug": "kg-mhe-double-scissor-lift-table-5ft",
+    "category": "material-handling-equipment",
+    "name": "KrishiGears Double Scissor Lift Table Trolley (5 Ft)",
+    "model": "KG-MHE-305",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Warehouse & Industrial"
+    ],
+    "price": 33830,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/mhe_double_scissor.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Material Handling Equipment",
+      "Variants": "3 configurations",
+      "Price Range": "₹33,830 – ₹65,300",
+      "GST": "18% (HSN 8427 / 8716)",
+      "500 Kg (MHE-305)": "₹33,830 (KG-MHE-305)",
+      "800 Kg (MHE-306)": "₹55,860 (KG-MHE-306)",
+      "1000 Kg (MHE-307)": "₹65,300 (KG-MHE-307)"
+    },
+    "features": [
+      "Commercial-grade steel construction for warehouse, mandi & agri-processing floors",
+      "Multiple capacities / fork dimensions available on quotation",
+      "18% GST invoice and Pan-India dispatch from KrishiGears"
+    ],
+    "applications": [
+      "Warehouse & cold-storage pallet movement",
+      "Agro-processing plant & FPO godowns",
+      "Factory & drum handling operations"
+    ],
+    "benefits": [
+      "Reduces manual lifting fatigue and speeds dispatch loading",
+      "Verified 25% gross margin retail floor with bulk dealer pricing on RFQ"
+    ],
+    "warranty": "12 months manufacturer warranty (confirm terms per model on quotation).",
+    "hsn": "8427",
+    "gst": 18
+  },
+  {
+    "slug": "kg-mhe-scissor-table-roller-500kg",
+    "category": "material-handling-equipment",
+    "name": "KrishiGears Scissor Lift Table with Roller Top (500 Kg)",
+    "model": "KG-MHE-308S",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Warehouse & Industrial"
+    ],
+    "price": 67660,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/mhe_scissor_roller.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Material Handling Equipment",
+      "Variants": "2 configurations",
+      "Price Range": "₹67,660 – ₹71,590",
+      "GST": "18% (HSN 8427 / 8716)",
+      "Single Scissor (MHE-308S)": "₹67,660 (KG-MHE-308S)",
+      "Double Scissor (MHE-308D)": "₹71,590 (KG-MHE-308D)"
+    },
+    "features": [
+      "Commercial-grade steel construction for warehouse, mandi & agri-processing floors",
+      "Multiple capacities / fork dimensions available on quotation",
+      "18% GST invoice and Pan-India dispatch from KrishiGears"
+    ],
+    "applications": [
+      "Warehouse & cold-storage pallet movement",
+      "Agro-processing plant & FPO godowns",
+      "Factory & drum handling operations"
+    ],
+    "benefits": [
+      "Reduces manual lifting fatigue and speeds dispatch loading",
+      "Verified 25% gross margin retail floor with bulk dealer pricing on RFQ"
+    ],
+    "warranty": "12 months manufacturer warranty (confirm terms per model on quotation).",
+    "hsn": "8427",
+    "gst": 18
+  },
+  {
+    "slug": "kg-mhe-scissor-table-ball-bearing-500kg",
+    "category": "material-handling-equipment",
+    "name": "KrishiGears Scissor Lift Table with Ball Bearing Top (500 Kg)",
+    "model": "KG-MHE-309S",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Warehouse & Industrial"
+    ],
+    "price": 67660,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/mhe_scissor_ball.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Material Handling Equipment",
+      "Variants": "2 configurations",
+      "Price Range": "₹67,660 – ₹71,590",
+      "GST": "18% (HSN 8427 / 8716)",
+      "Single Scissor (MHE-309S)": "₹67,660 (KG-MHE-309S)",
+      "Double Scissor (MHE-309D)": "₹71,590 (KG-MHE-309D)"
+    },
+    "features": [
+      "Commercial-grade steel construction for warehouse, mandi & agri-processing floors",
+      "Multiple capacities / fork dimensions available on quotation",
+      "18% GST invoice and Pan-India dispatch from KrishiGears"
+    ],
+    "applications": [
+      "Warehouse & cold-storage pallet movement",
+      "Agro-processing plant & FPO godowns",
+      "Factory & drum handling operations"
+    ],
+    "benefits": [
+      "Reduces manual lifting fatigue and speeds dispatch loading",
+      "Verified 25% gross margin retail floor with bulk dealer pricing on RFQ"
+    ],
+    "warranty": "12 months manufacturer warranty (confirm terms per model on quotation).",
+    "hsn": "8427",
+    "gst": 18
+  },
+  {
+    "slug": "kg-mhe-battery-scissor-trolley",
+    "category": "material-handling-equipment",
+    "name": "KrishiGears Battery Operated Scissor Lift Trolley",
+    "model": "KG-MHE-310",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Warehouse & Industrial"
+    ],
+    "price": 136100,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/mhe_battery_scissor.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Material Handling Equipment",
+      "Variants": "4 configurations",
+      "Price Range": "₹136,100 – ₹188,800",
+      "GST": "18% (HSN 8427 / 8716)",
+      "500 Kg 2000mm (MHE-310)": "₹136,100 (KG-MHE-310)",
+      "500 Kg 3000mm (MHE-311)": "₹155,290 (KG-MHE-311)",
+      "500 Kg 3000mm w/ Railing": "₹188,800 (KG-MHE-310R)",
+      "1000 Kg 1700mm (MHE-312)": "₹171,500 (KG-MHE-312)"
+    },
+    "features": [
+      "Commercial-grade steel construction for warehouse, mandi & agri-processing floors",
+      "Multiple capacities / fork dimensions available on quotation",
+      "18% GST invoice and Pan-India dispatch from KrishiGears"
+    ],
+    "applications": [
+      "Warehouse & cold-storage pallet movement",
+      "Agro-processing plant & FPO godowns",
+      "Factory & drum handling operations"
+    ],
+    "benefits": [
+      "Reduces manual lifting fatigue and speeds dispatch loading",
+      "Verified 25% gross margin retail floor with bulk dealer pricing on RFQ"
+    ],
+    "warranty": "12 months manufacturer warranty (confirm terms per model on quotation).",
+    "hsn": "8427",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-fully-automatic-domestic-flour-mill-1hp-2hp",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears Fully Automatic Domestic Flour Mill (1HP / 2HP)",
+    "model": "KG-FP-01",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 14790,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-00.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "11 variants",
+      "Price Range": "₹14,790 – ₹25,810",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "1HP Discover 8\"x4\"": "₹14,790 (KG-FP-01-01)",
+      "1HP Semi Modular 8\"x4\"": "₹15,580 (KG-FP-01-02)",
+      "1HP Galaxy 8\"x4\"": "₹16,210 (KG-FP-01-03)",
+      "1HP Fortune 8\"x4\"": "₹17,620 (KG-FP-01-04)",
+      "1HP Wood King 8\"x4\"": "₹17,780 (KG-FP-01-05)",
+      "1HP Kitchen King 8\"x4\"": "₹17,940 (KG-FP-01-06)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-ss-pulveriser-machine-2hp-3hp",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears SS Pulveriser Machine (2HP / 3HP)",
+    "model": "KG-FP-02",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 15890,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-01.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "6 variants",
+      "Price Range": "₹15,890 – ₹28,950",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "2HP Pulveriser Fully Auto 10\"x4\"": "₹16,370 (KG-FP-02-01)",
+      "3HP Pulveriser Fully Auto 10\"x5\"": "₹21,720 (KG-FP-02-02)",
+      "2HP Pulveriser Semi Auto 10\"x4\"": "₹15,890 (KG-FP-02-03)",
+      "3HP Pulveriser Semi Auto 10\"x5\"": "₹21,400 (KG-FP-02-04)",
+      "Packbody 10\"x5\"": "₹24,860 (KG-FP-02-05)",
+      "3HP Pulveriser Semi Auto Deluxe Sh": "₹28,950 (KG-FP-02-06)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-commercial-jumbo-pulveriser-2hp-7-5hp",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears Commercial Jumbo Pulveriser (2HP–7.5HP)",
+    "model": "KG-FP-03",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 24080,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-02.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "9 variants",
+      "Price Range": "₹24,080 – ₹95,820",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "2HP Pulveriser 10\"x4\"": "₹24,080 (KG-FP-03-01)",
+      "3HP Pulveriser 10\"x5\"": "₹27,220 (KG-FP-03-02)",
+      "3HP Pulveriser 10\"x6\"": "₹28,800 (KG-FP-03-03)",
+      "3HP Pulveriser Deluxe 12\"x6\"": "₹35,560 (KG-FP-03-04)",
+      "5HP Pulveriser - Single Phase 12\"x": "₹52,870 (KG-FP-03-05)",
+      "5HP Pulveriser - Three Phase 12\"x6": "₹52,870 (KG-FP-03-06)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-ms-body-pulveriser-machine-2hp-3hp",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears MS Body Pulveriser Machine (2HP / 3HP)",
+    "model": "KG-FP-04",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 18100,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-03.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "4 variants",
+      "Price Range": "₹18,100 – ₹38,080",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "2HP MS Pulveriser 10\"x4\"": "₹18,100 (KG-FP-04-01)",
+      "3HP MS Pulveriser 10\"x5\"": "₹23,130 (KG-FP-04-02)",
+      "3HP MS Pulveriser 10\"x6\"": "₹31,470 (KG-FP-04-03)",
+      "3HP MS Pulveriser Deluxe 10\"x8\"": "₹38,080 (KG-FP-04-04)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-pulveriser-machine-without-motor-ci-aluminium",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears Pulveriser Machine Without Motor (CI / Aluminium)",
+    "model": "KG-FP-05",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 14160,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-04.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "7 variants",
+      "Price Range": "₹14,160 – ₹46,420",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "Pulveriser Without Motor 10\"x4\" CI": "₹15,740 (KG-FP-05-01)",
+      "Pulveriser Without Motor 12\"x5\" CI": "₹20,770 (KG-FP-05-02)",
+      "Chamber 14\"x7\" & 6\"x3\" CI": "₹46,420 (KG-FP-05-03)",
+      "Pulveriser Without Motor 10\"x5\" Al": "₹14,160 (KG-FP-05-04)",
+      "Pulveriser Without Motor 10\"x6\" Al": "₹15,740 (KG-FP-05-05)",
+      "Pulveriser Without Motor SS Hopper": "₹14,950 (KG-FP-05-06)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-3hp-blower-pulveriser-10x5",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears 3HP Blower Pulveriser (10x5)",
+    "model": "KG-FP-06",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 51290,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-05.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "1 variants",
+      "Price Range": "₹51,290",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "3HP Blower Pulveriser 10\"x5\"": "₹51,290 (KG-FP-06-01)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-table-top-flour-mill-square-1hp-2hp",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears Table Top Flour Mill – Square (1HP–2HP)",
+    "model": "KG-FP-07",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 11490,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-06.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "3 variants",
+      "Price Range": "₹11,490 – ₹16,680",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "Table Top Flourmill 1HP 6 Inch": "₹11,490 (KG-FP-07-01)",
+      "Table Top Flourmill 1.25HP 6 Inch": "₹12,590 (KG-FP-07-02)",
+      "Table Top Flourmill 2HP 6 Inch": "₹16,680 (KG-FP-07-03)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-flour-mixing-dough-kneader-gear-box-type",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears Flour Mixing / Dough Kneader – Gear Box Type",
+    "model": "KG-FP-08",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 9130,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-07.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "4 variants",
+      "Price Range": "₹9,130 – ₹31,000",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "2Kg Dough Kneader 0.25HP": "₹9,130 (KG-FP-08-01)",
+      "5Kg Dough Kneader 0.5HP": "₹17,310 (KG-FP-08-02)",
+      "10Kg Dough Kneader 1HP": "₹29,740 (KG-FP-08-03)",
+      "15Kg Dough Kneader 1HP": "₹31,000 (KG-FP-08-04)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-flour-mixing-dough-kneader-v-belt-type",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears Flour Mixing / Dough Kneader – V-Belt Type",
+    "model": "KG-FP-09",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 31470,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-08.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "5 variants",
+      "Price Range": "₹31,470 – ₹89,680",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "10Kg Dough Kneader 1HP": "₹31,470 (KG-FP-09-01)",
+      "15Kg Dough Kneader 1HP": "₹33,040 (KG-FP-09-02)",
+      "20Kg Dough Kneader 1.5HP": "₹41,380 (KG-FP-09-03)",
+      "25Kg Dough Kneader 1.5HP": "₹45,470 (KG-FP-09-04)",
+      "50Kg Dough Kneader - Three Phase 3": "₹89,680 (KG-FP-09-05)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-dough-ball-cutting-machine-compressor-type-0-5hp",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears Dough Ball Cutting Machine – Compressor Type (0.5HP)",
+    "model": "KG-FP-10",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 50350,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-09.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "1 variants",
+      "Price Range": "₹50,350",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "0.5HP 1500 to 2000 Pcs. / Hour 20g": "₹50,350 (KG-FP-10-01)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-dough-ball-cutting-machine-lever-type-1hp",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears Dough Ball Cutting Machine – Lever Type (1HP)",
+    "model": "KG-FP-11",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 58220,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-10.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "1 variants",
+      "Price Range": "₹58,220",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "Size : 2-3 Kg 4gm to 80gm": "₹58,220 (KG-FP-11-01)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-chapati-pressing-machine-without-bhatti-900-1000-pcs-hr",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears Chapati Pressing Machine Without Bhatti (900–1000 Pcs/Hr)",
+    "model": "KG-FP-12",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 66080,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-11.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "1 variants",
+      "Price Range": "₹66,080",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "Bhatti 900 to 1000 Pcs.": "₹66,080 (KG-FP-12-01)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-semi-automatic-chapati-machine-900-1000-pcs-hr",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears Semi-Automatic Chapati Machine (900–1000 Pcs/Hr)",
+    "model": "KG-FP-13",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 4720,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-12.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "2 variants",
+      "Price Range": "₹4,720 – ₹94,400",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "Semi Automatic Chapati Machine 900": "₹94,400 (KG-FP-13-01)",
+      "Stand -": "₹4,720 (KG-FP-13-02)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-automatic-conveyor-chapati-machine-500-2000-pcs-hr",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears Automatic Conveyor Chapati Machine (500–2000 Pcs/Hr)",
+    "model": "KG-FP-14",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 243870,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-13.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "3 variants",
+      "Price Range": "₹243,870 – ₹503,470",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "Automatic Chapati Machine - 500 Pc": "₹243,870 (KG-FP-14-01)",
+      "Automatic Chapati Machine - 1000 P": "₹267,470 (KG-FP-14-02)",
+      "Automatic Chapati Machine - 2000 P": "₹503,470 (KG-FP-14-03)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-commercial-gravy-making-machine-2hp-7-5hp",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears Commercial Gravy Making Machine (2HP–7.5HP)",
+    "model": "KG-FP-15",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 12900,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-14.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "4 variants",
+      "Price Range": "₹12,900 – ₹69,230",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "2HP Gravy Machine 6\"x3\"": "₹12,900 (KG-FP-15-01)",
+      "3HP Gravy Machine 9\"x4\"": "₹16,210 (KG-FP-15-02)",
+      "5HP Gravy Machine 12\"x4\"": "₹31,470 (KG-FP-15-03)",
+      "7.5HP Gravy Machine - Three Phase ": "₹69,230 (KG-FP-15-04)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-heavy-duty-mixer-grinder-square-body",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears Heavy-Duty Mixer Grinder – Square Body",
+    "model": "KG-FP-16",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 11650,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-15.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "4 variants",
+      "Price Range": "₹11,650 – ₹14,160",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "1.5HP Mixer Grinder 5 Ltr.": "₹11,650 (KG-FP-16-01)",
+      "2HP Mixer Grinder 5 Ltr.": "₹12,590 (KG-FP-16-02)",
+      "2HP Mixer Grinder 10 Ltr.": "₹13,220 (KG-FP-16-03)",
+      "2HP Mixer Grinder - with pipe 10 L": "₹14,160 (KG-FP-16-04)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-heavy-duty-mixer-grinder-tilting-type",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears Heavy-Duty Mixer Grinder – Tilting Type",
+    "model": "KG-FP-17",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 13060,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-16.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "4 variants",
+      "Price Range": "₹13,060 – ₹21,720",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "1.5HP Mixer Grinder 5 Ltr.": "₹13,060 (KG-FP-17-01)",
+      "2HP Mixer Grinder 5 Ltr.": "₹14,480 (KG-FP-17-02)",
+      "2HP Mixer Grinder 10 Ltr.": "₹15,420 (KG-FP-17-03)",
+      "3HP Mixer Grinder - with metal dha": "₹21,720 (KG-FP-17-04)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-heavy-duty-mixer-grinder-round-body",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears Heavy-Duty Mixer Grinder – Round Body",
+    "model": "KG-FP-18",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 15420,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-17.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "4 variants",
+      "Price Range": "₹15,420 – ₹22,820",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "1.5HP Mixer Grinder 5 Ltr.": "₹15,420 (KG-FP-18-01)",
+      "2HP Mixer Grinder 5 Ltr.": "₹16,210 (KG-FP-18-02)",
+      "2HP Mixer Grinder 10 Ltr.": "₹17,000 (KG-FP-18-03)",
+      "3HP Mixer Grinder 14 Ltr.": "₹22,820 (KG-FP-18-04)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-heavy-duty-mixer-grinder-v-belt-drive",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears Heavy-Duty Mixer Grinder – V-Belt Drive",
+    "model": "KG-FP-19",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 33520,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-18.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "3 variants",
+      "Price Range": "₹33,520 – ₹56,640",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "1HP Mixer Grinder 10 Ltr.": "₹33,520 (KG-FP-19-01)",
+      "1.5HP Mixer Grinder 15 Ltr.": "₹41,850 (KG-FP-19-02)",
+      "2HP Mixer Grinder 20 Ltr.": "₹56,640 (KG-FP-19-03)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-1hp-commercial-vegetable-cutter-8-blades",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears 1HP Commercial Vegetable Cutter (8 Blades)",
+    "model": "KG-FP-20",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 21240,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-19.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "1 variants",
+      "Price Range": "₹21,240",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "1HP Vegetable Cutter 8 Nos.": "₹21,240 (KG-FP-20-01)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-2hp-commercial-vegetable-cutter-7-blades",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears 2HP Commercial Vegetable Cutter (7 Blades)",
+    "model": "KG-FP-21",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 53500,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-20.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "1 variants",
+      "Price Range": "₹53,500",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "2HP Vegetable Cutter 7 Nos.": "₹53,500 (KG-FP-21-01)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-1hp-deluxe-vegetable-cutter-7-blades",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears 1HP Deluxe Vegetable Cutter (7 Blades)",
+    "model": "KG-FP-22",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 30680,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-21.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "1 variants",
+      "Price Range": "₹30,680",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "1HP Vegetable Cutter - Deluxe 7 No": "₹30,680 (KG-FP-22-01)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-1hp-vegetable-chopper-machine-40-50-kg-hr",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears 1HP Vegetable Chopper Machine (40–50 Kg/Hr)",
+    "model": "KG-FP-23",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 14950,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-22.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "1 variants",
+      "Price Range": "₹14,950",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "1HP Vegetable Chopper Machine 40-5": "₹14,950 (KG-FP-23-01)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-1hp-kadukas-machine-slice-shred",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears 1HP Kadukas Machine (Slice & Shred)",
+    "model": "KG-FP-24",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 15740,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-23.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "1 variants",
+      "Price Range": "₹15,740",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "1HP Kadukas Machine 2 (Slice & Shr": "₹15,740 (KG-FP-24-01)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-hand-operated-chilli-cutter-ss-ms",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears Hand Operated Chilli Cutter (SS/MS)",
+    "model": "KG-FP-25",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 6610,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-24.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "1 variants",
+      "Price Range": "₹6,610",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "Hand Operated Chilli Cutter S.S. &": "₹6,610 (KG-FP-25-01)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-electric-chilli-onion-cutting-machine-1hp-2hp",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears Electric Chilli & Onion Cutting Machine (1HP / 2HP)",
+    "model": "KG-FP-26",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 11170,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-25.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "2 variants",
+      "Price Range": "₹11,170 – ₹20,770",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "1HP Chilli Cutter 6.5\"x3.5\"": "₹11,170 (KG-FP-26-01)",
+      "2HP Chilli Cutter 8\"x4\"": "₹20,770 (KG-FP-26-02)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-kadukas-bhuka-laddu-crusher-1hp-with-motor-stand",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears Kadukas Bhuka / Laddu Crusher (1HP with Motor & Stand)",
+    "model": "KG-FP-27",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 20770,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-26.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "1 variants",
+      "Price Range": "₹20,770",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "Bhuka Machine With Motor & Stand 1": "₹20,770 (KG-FP-27-01)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-kadukas-bhuka-laddu-crusher-without-motor",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears Kadukas Bhuka / Laddu Crusher (Without Motor)",
+    "model": "KG-FP-28",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 6610,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-27.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "1 variants",
+      "Price Range": "₹6,610",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "Bhuka Machine Without Motor & Stan": "₹6,610 (KG-FP-28-01)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-1hp-cabbage-cutting-machine-14-in-drum",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears 1HP Cabbage Cutting Machine (14 in Drum)",
+    "model": "KG-FP-29",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 24390,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-28.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "1 variants",
+      "Price Range": "₹24,390",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "1HP Cabbage Cutting Machine DIA 14": "₹24,390 (KG-FP-29-01)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-0-5hp-onion-slicer-machine-100-150-kg-hr",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears 0.5HP Onion Slicer Machine (100–150 Kg/Hr)",
+    "model": "KG-FP-30",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 15740,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-29.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "1 variants",
+      "Price Range": "₹15,740",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "0.5HP Onion Slicer Machine 100-150": "₹15,740 (KG-FP-30-01)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-32-no-chutney-keema-machine",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears 32 No. Chutney / Keema Machine",
+    "model": "KG-FP-31",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 7240,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-30.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "2 variants",
+      "Price Range": "₹7,240 – ₹19,200",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "1HP Keema Machine Box/Stand": "₹19,200 (KG-FP-31-01)",
+      "Keema Machine - Without Motor -": "₹7,240 (KG-FP-31-02)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-besan-mixing-machine-10-15-20-kg",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears Besan Mixing Machine (10 / 15 / 20 Kg)",
+    "model": "KG-FP-32",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 33830,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-31.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "3 variants",
+      "Price Range": "₹33,830 – ₹41,700",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "10Kg Besan Mixing Machine 1HP": "₹33,830 (KG-FP-32-01)",
+      "15Kg Besan Mixing Machine 1HP": "₹37,760 (KG-FP-32-02)",
+      "20Kg Besan Mixing Machine 1.5HP": "₹41,700 (KG-FP-32-03)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-namkeen-farshan-making-machine",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears Namkeen / Farshan Making Machine",
+    "model": "KG-FP-33",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 23600,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-32.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "3 variants",
+      "Price Range": "₹23,600 – ₹53,500",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "7\" Namkeen Machine 0.5HP": "₹23,600 (KG-FP-33-01)",
+      "9\" Namkeen Machine 1HP": "₹25,960 (KG-FP-33-02)",
+      "10\" Namkeen Machine 1.5HP": "₹53,500 (KG-FP-33-03)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-0-25hp-fafda-making-machine",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears 0.25HP Fafda Making Machine",
+    "model": "KG-FP-34",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 24080,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-33.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "1 variants",
+      "Price Range": "₹24,080",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "0.25HP Fafda Making Machine 152x70": "₹24,080 (KG-FP-34-01)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-1-5hp-nylon-sev-machine-20-jali",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears 1.5HP Nylon Sev Machine (20 Jali)",
+    "model": "KG-FP-35",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 92830,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-34.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "1 variants",
+      "Price Range": "₹92,830",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "1.5HP Nylon Sev Machine 20 Nos.": "₹92,830 (KG-FP-35-01)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-commercial-potato-peeler-machine-10-25-kg",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears Commercial Potato Peeler Machine (10–25 Kg)",
+    "model": "KG-FP-36",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 21240,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-35.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "4 variants",
+      "Price Range": "₹21,240 – ₹40,440",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "10Kg Potato Peeler - 1HP 14x13 Inc": "₹21,240 (KG-FP-36-01)",
+      "15Kg Potato Peeler - 1HP 15.5x15 I": "₹27,380 (KG-FP-36-02)",
+      "20Kg Potato Peeler 1.5HP 15.5x18 I": "₹32,260 (KG-FP-36-03)",
+      "25Kg Potato Peeler 1.5HP 17x20 Inc": "₹40,440 (KG-FP-36-04)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-0-5hp-potato-slicer-machine",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears 0.5HP Potato Slicer Machine",
+    "model": "KG-FP-37",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 28320,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-36.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "1 variants",
+      "Price Range": "₹28,320",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "0.5HP Potato Slicer Machine 3": "₹28,320 (KG-FP-37-01)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-1hp-banana-slicer-machine",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears 1HP Banana Slicer Machine",
+    "model": "KG-FP-38",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 28320,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-37.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "1 variants",
+      "Price Range": "₹28,320",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "1HP Banana Slicer Machine 3": "₹28,320 (KG-FP-38-01)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-10kg-regular-oil-dryer-deoiler-1hp",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears 10Kg Regular Oil Dryer / Deoiler (1HP)",
+    "model": "KG-FP-39",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 29900,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-38.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "1 variants",
+      "Price Range": "₹29,900",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "10Kg Reguler Dryer Machine - 1HP 1": "₹29,900 (KG-FP-39-01)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-tilting-oil-dryer-deoiler-15-30-kg",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears Tilting Oil Dryer / Deoiler (15 / 30 Kg)",
+    "model": "KG-FP-40",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 34620,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-39.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "2 variants",
+      "Price Range": "₹34,620 – ₹49,560",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "15Kg Tilting Dryer Machine - 1HP 1": "₹34,620 (KG-FP-40-01)",
+      "30Kg Tilting Dryer Machine - 1.5HP": "₹49,560 (KG-FP-40-02)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-manual-french-fry-cutter-casting-body",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears Manual French Fry Cutter (Casting Body)",
+    "model": "KG-FP-41",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 3620,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-40.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "1 variants",
+      "Price Range": "₹3,620",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "Casting Body - French Fry Cutter 7": "₹3,620 (KG-FP-41-01)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-manual-french-fry-cutter-plastic-die",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears Manual French Fry Cutter (Plastic Die)",
+    "model": "KG-FP-42",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 2520,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-41.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "1 variants",
+      "Price Range": "₹2,520",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "Plastic Die - French Fry Cutter 7m": "₹2,520 (KG-FP-42-01)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-electric-auto-french-fries-cutter",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears Electric Auto French Fries Cutter",
+    "model": "KG-FP-43",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 24390,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-42.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "1 variants",
+      "Price Range": "₹24,390",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "Box) 7mm / 10mm": "₹24,390 (KG-FP-43-01)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-manual-potato-chips-cutter-adjustable",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears Manual Potato Chips Cutter (Adjustable)",
+    "model": "KG-FP-44",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 2520,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-43.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "2 variants",
+      "Price Range": "₹2,520 – ₹3,940",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "2 Blade - Manual Potato Chips Cutt": "₹2,520 (KG-FP-44-01)",
+      "3 Blade - Manual Potato Chips Cutt": "₹3,940 (KG-FP-44-02)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-namkeen-masala-mixer-machine-1-5-5-ft",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears Namkeen / Masala Mixer Machine (1.5–5 Ft)",
+    "model": "KG-FP-45",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 30530,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-44.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "4 variants",
+      "Price Range": "₹30,530 – ₹94,400",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "1.5 Feet Masala/Namkeen Mixer Mach": "₹30,530 (KG-FP-45-01)",
+      "2 Feet Masala/Namkeen Mixer Machin": "₹36,980 (KG-FP-45-02)",
+      "3 Feet Masala/Namkeen Mixer Machin": "₹72,380 (KG-FP-45-03)",
+      "5 Feet Masala/Namkeen Mixer Machin": "₹94,400 (KG-FP-45-04)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-0-5hp-pan-coating-flavoring-machine-20-in",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears 0.5HP Pan Coating / Flavoring Machine (20 in)",
+    "model": "KG-FP-46",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 42480,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-45.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "1 variants",
+      "Price Range": "₹42,480",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "0.5HP Pan Coating - Tilting (20 In": "₹42,480 (KG-FP-46-01)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-1hp-pan-coating-flavoring-machine-24-27-in",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears 1HP Pan Coating / Flavoring Machine (24 / 27 in)",
+    "model": "KG-FP-47",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 49560,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-46.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "2 variants",
+      "Price Range": "₹49,560 – ₹62,940",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "1HP Pan Coating - Tilting (24 Inch": "₹49,560 (KG-FP-47-01)",
+      "1HP Pan Coating - Square (27 Inch)": "₹62,940 (KG-FP-47-02)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-electric-kadai-table-top-12-15-ltr",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears Electric Kadai – Table Top (12 / 15 Ltr)",
+    "model": "KG-FP-48",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 11490,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-47.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "2 variants",
+      "Price Range": "₹11,490 – ₹14,160",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "12 Ltr. Electric Kadai - Table Top": "₹11,490 (KG-FP-48-01)",
+      "15 Ltr. Electric Kadai - Table Top": "₹14,160 (KG-FP-48-02)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-electric-kadai-stand-type-12-30-ltr",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears Electric Kadai – Stand Type (12–30 Ltr)",
+    "model": "KG-FP-49",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 23920,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-48.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "4 variants",
+      "Price Range": "₹23,920 – ₹36,190",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "12 Ltr. Electric Kadai - Stand Typ": "₹23,920 (KG-FP-49-01)",
+      "15 Ltr. Electric Kadai - Stand Typ": "₹27,220 (KG-FP-49-02)",
+      "20 Ltr. Electric Kadai - Stand Typ": "₹28,800 (KG-FP-49-03)",
+      "30 Ltr. Electric Kadai - Stand Typ": "₹36,190 (KG-FP-49-04)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-electric-kadai-batch-fryer-30-100-ltr",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears Electric Kadai Batch Fryer (30–100 Ltr)",
+    "model": "KG-FP-50",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 51920,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-49.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "4 variants",
+      "Price Range": "₹51,920 – ₹102,270",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "30 Ltr. Electric Kadai - Batch Fry": "₹51,920 (KG-FP-50-01)",
+      "50 Ltr. Electric Kadai - Batch Fry": "₹70,800 (KG-FP-50-02)",
+      "75 Ltr. Electric Kadai - Batch Fry": "₹84,960 (KG-FP-50-03)",
+      "100 Ltr. Electric Kadai - Batch Fr": "₹102,270 (KG-FP-50-04)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-ss-chula-stock-pot-burner",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears SS Chula / Stock Pot Burner",
+    "model": "KG-FP-51",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 16520,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-50.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "3 variants",
+      "Price Range": "₹16,520 – ₹37,290",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "SS Chula - Single Burner": "₹16,520 (KG-FP-51-01)",
+      "SS Chula - Double Burner": "₹25,650 (KG-FP-51-02)",
+      "SS Chula - Three Burner": "₹37,290 (KG-FP-51-03)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-round-bowl-bain-marie-4-12-bowl",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears Round Bowl Bain Marie (4–12 Bowl)",
+    "model": "KG-FP-52",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 20770,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-51.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "5 variants",
+      "Price Range": "₹20,770 – ₹37,130",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "4 Bowl Bain Marie": "₹20,770 (KG-FP-52-01)",
+      "6 Bowl Bain Marie": "₹26,440 (KG-FP-52-02)",
+      "8 Bowl Bain Marie": "₹32,260 (KG-FP-52-03)",
+      "10 Bowl Bain Marie": "₹36,980 (KG-FP-52-04)",
+      "12 Bowl Bain Marie": "₹37,130 (KG-FP-52-05)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-0-25hp-samosa-patti-machine",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears 0.25HP Samosa Patti Machine",
+    "model": "KG-FP-53",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 26750,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-52.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "1 variants",
+      "Price Range": "₹26,750",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "0.25HP Samosa Patti Machine (Rolle": "₹26,750 (KG-FP-53-01)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-1-5hp-2-worm-dough-sheet-machine-8-in",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears 1.5HP 2-Worm Dough Sheet Machine (8 in)",
+    "model": "KG-FP-54",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 49560,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-53.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "1 variants",
+      "Price Range": "₹49,560",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "2 Worm Sheet Machine - 1.5HP 8 Inc": "₹49,560 (KG-FP-54-01)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-2-in-1-dough-kneader-sheeter-1-5hp",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears 2-in-1 Dough Kneader & Sheeter (1.5HP)",
+    "model": "KG-FP-55",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 64510,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-54.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "1 variants",
+      "Price Range": "₹64,510",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "(Bowl Size : 2-3Kg) 8 Inch x 12 mm": "₹64,510 (KG-FP-55-01)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-manual-manchurian-gota-making-machine",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears Manual Manchurian (Gota) Making Machine",
+    "model": "KG-FP-56",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 11800,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-55.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "1 variants",
+      "Price Range": "₹11,800",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "Manchurian (Gota) Making Machine 5": "₹11,800 (KG-FP-56-01)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-0-5hp-automatic-manchurian-machine",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears 0.5HP Automatic Manchurian Machine",
+    "model": "KG-FP-57",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 58220,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-56.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "1 variants",
+      "Price Range": "₹58,220",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "0.5HP Automatic Manchurian Machine": "₹58,220 (KG-FP-57-01)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-400w-cold-press-oil-expeller-0-25hp",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears 400W Cold Press Oil Expeller (0.25HP)",
+    "model": "KG-FP-58",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 17940,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-57.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "1 variants",
+      "Price Range": "₹17,940",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "400 Watt Oil Expeller 0.25HP": "₹17,940 (KG-FP-58-01)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-commercial-oil-expeller-600w-1600w",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears Commercial Oil Expeller (600W / 1600W)",
+    "model": "KG-FP-59",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 24080,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-58.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "2 variants",
+      "Price Range": "₹24,080 – ₹56,640",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "600 Watt Oil Expeller 0.5HP": "₹24,080 (KG-FP-59-01)",
+      "1600 Watt Oil Expeller 1HP": "₹56,640 (KG-FP-59-02)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-commercial-sandwich-griller",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears Commercial Sandwich Griller",
+    "model": "KG-FP-60",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 8970,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-59.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "2 variants",
+      "Price Range": "₹8,970 – ₹14,160",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "Sandwich Griller - Single 11\"x11\"": "₹8,970 (KG-FP-60-01)",
+      "Sandwich Griller - Jumbo 16\"x16\"": "₹14,160 (KG-FP-60-02)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-commercial-sandwich-toaster",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears Commercial Sandwich Toaster",
+    "model": "KG-FP-61",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 10230,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-60.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "1 variants",
+      "Price Range": "₹10,230",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "Sandwich Toaster 11\"x12\"": "₹10,230 (KG-FP-61-01)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-electric-pizza-oven-4-8-pizza",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears Electric Pizza Oven (4–8 Pizza)",
+    "model": "KG-FP-62",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 9920,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-61.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "4 variants",
+      "Price Range": "₹9,920 – ₹22,340",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "10x16 Pizza Oven 4 Pizza": "₹9,920 (KG-FP-62-01)",
+      "12x18 Pizza Oven 6 Pizza": "₹15,740 (KG-FP-62-02)",
+      "18x18 Pizza Oven 8 Pizza": "₹20,770 (KG-FP-62-03)",
+      "13x25 Pizza Oven - Jumbo 4 Pizza": "₹22,340 (KG-FP-62-04)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-instant-masala-grinder-400g-3000g",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears Instant Masala Grinder (400g–3000g)",
+    "model": "KG-FP-63",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 11330,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-62.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "5 variants",
+      "Price Range": "₹11,330 – ₹24,390",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "400 Gram - Instant Masala Grinder ": "₹11,330 (KG-FP-63-01)",
+      "500 Gram - Instant Masala Grinder ": "₹12,430 (KG-FP-63-02)",
+      "1000 Gram - Instant Masala Grinder": "₹15,740 (KG-FP-63-03)",
+      "2000 Gram - Instant Masala Grinder": "₹17,310 (KG-FP-63-04)",
+      "3000 Gram - Instant Masala Grinder": "₹24,390 (KG-FP-63-05)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-commercial-masala-grinder-garlic-peeler",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears Commercial Masala Grinder & Garlic Peeler",
+    "model": "KG-FP-64",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 12280,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-63.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "2 variants",
+      "Price Range": "₹12,280 – ₹53,500",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "3HP Masala Grinder 12\"x5\"": "₹53,500 (KG-FP-64-01)",
+      "0.25HP Garlic Peeler": "₹12,280 (KG-FP-64-02)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-ss-idly-steamer-6-12-tray",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears SS Idly Steamer (6–12 Tray)",
+    "model": "KG-FP-65",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 30530,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-64.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "4 variants",
+      "Price Range": "₹30,530 – ₹38,710",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "6 Tray Idly Steamer 14\"x18\"": "₹30,530 (KG-FP-65-01)",
+      "8 Tray Idly Steamer 14\"x18\"": "₹33,830 (KG-FP-65-02)",
+      "10 Tray Idly Steamer 14\"x18\"": "₹37,130 (KG-FP-65-03)",
+      "12 Tray Idly Steamer 14\"x18\"": "₹38,710 (KG-FP-65-04)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-ss-khaman-dhokla-steamer-6-12-tray",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears SS Khaman Dhokla Steamer (6–12 Tray)",
+    "model": "KG-FP-66",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 32260,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-65.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "4 variants",
+      "Price Range": "₹32,260 – ₹41,700",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "6 Tray Khaman Steamer 14\"x18\"x2.5\"": "₹32,260 (KG-FP-66-01)",
+      "8 Tray Khaman Steamer 14\"x18\"x2.5\"": "₹37,130 (KG-FP-66-02)",
+      "10 Tray Khaman Steamer 14\"x18\"x2.5": "₹39,340 (KG-FP-66-03)",
+      "12 Tray Khaman Steamer 14\"x18\"x2.5": "₹41,700 (KG-FP-66-04)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-khichiya-making-machine-5-50-kg",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears Khichiya Making Machine (5–50 Kg)",
+    "model": "KG-FP-67",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 39340,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-66.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "6 variants",
+      "Price Range": "₹39,340 – ₹113,280",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "5Kg Khichiya Machine - 0.5HP": "₹39,340 (KG-FP-67-01)",
+      "10Kg Khichiya Machine - 1HP": "₹45,470 (KG-FP-67-02)",
+      "15Kg Khichiya Machine - 1HP": "₹47,200 (KG-FP-67-03)",
+      "20Kg Khichiya Machine - 1.5HP": "₹52,710 (KG-FP-67-04)",
+      "30Kg Khichiya Machine - 2HP": "₹60,260 (KG-FP-67-05)",
+      "50Kg Khichiya Machine - 3HP (Three": "₹113,280 (KG-FP-67-06)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-0-5hp-papad-rolling-machine",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears 0.5HP Papad Rolling Machine",
+    "model": "KG-FP-68",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 25180,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-67.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "1 variants",
+      "Price Range": "₹25,180",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "0.5HP Papad Rolling Machine 50-60 ": "₹25,180 (KG-FP-68-01)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-commercial-multi-juicer-machine",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears Commercial Multi Juicer Machine",
+    "model": "KG-FP-69",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 11170,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-68.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "3 variants",
+      "Price Range": "₹11,170 – ₹17,780",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "0.25HP Multi Juicer - Small 2 Glas": "₹11,170 (KG-FP-69-01)",
+      "0.5HP Multi Juicer - Medium 4 Glas": "₹14,790 (KG-FP-69-02)",
+      "1HP Multi Juicer - Big 8 Glass/Bat": "₹17,780 (KG-FP-69-03)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-0-5hp-orange-juicer-machine",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears 0.5HP Orange Juicer Machine",
+    "model": "KG-FP-70",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 19670,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-69.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "1 variants",
+      "Price Range": "₹19,670",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "0.5HP Orange Juicer Machine Alumin": "₹19,670 (KG-FP-70-01)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-electric-sugarcane-juicer-1-5hp-ss-304",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears Electric Sugarcane Juicer (1.5HP, SS 304)",
+    "model": "KG-FP-71",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 34620,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-70.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "2 variants",
+      "Price Range": "₹34,620 – ₹37,760",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "1.5HP Sugarcane Juicer - Shakti Th": "₹34,620 (KG-FP-71-01)",
+      "1.5HP Sugarcane Juicer - Maha Shak": "₹37,760 (KG-FP-71-02)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-petrol-sugarcane-juicer-machine-ss-304",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears Petrol Sugarcane Juicer Machine (SS 304)",
+    "model": "KG-FP-72",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 26750,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-71.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "1 variants",
+      "Price Range": "₹26,750",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "Fuel Consumption 1 Ltr. per hour D": "₹26,750 (KG-FP-72-01)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-commercial-mango-pulp-machine-50-1000-kg",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears Commercial Mango Pulp Machine (50–1000 Kg)",
+    "model": "KG-FP-73",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 42010,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-72.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "4 variants",
+      "Price Range": "₹42,010 – ₹198,240",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "50Kg Mango Pulp - Small 1HP": "₹42,010 (KG-FP-73-01)",
+      "200Kg Mango Pulp - Medium 1.5HP": "₹60,580 (KG-FP-73-02)",
+      "400Kg Mango Pulp - Jumbo 1.5HP": "₹77,100 (KG-FP-73-03)",
+      "1000Kg Mango Pulp - Jumbo 1.5HP": "₹198,240 (KG-FP-73-04)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-1hp-coconut-scraper-machine",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears 1HP Coconut Scraper Machine",
+    "model": "KG-FP-74",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 10860,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-73.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "1 variants",
+      "Price Range": "₹10,860",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "1HP Coconut Scraper 10-15 Kg": "₹10,860 (KG-FP-74-01)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-0-25hp-dry-fruit-tukda-machine",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears 0.25HP Dry Fruit Tukda Machine",
+    "model": "KG-FP-75",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 22340,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-74.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "1 variants",
+      "Price Range": "₹22,340",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "0.25HP Dry Fruit Tukda 30-35 Kg": "₹22,340 (KG-FP-75-01)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-1hp-dry-fruit-chips-powder-machine",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears 1HP Dry Fruit Chips & Powder Machine",
+    "model": "KG-FP-76",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 21400,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-75.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "1 variants",
+      "Price Range": "₹21,400",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "1HP Dry Fruit Chips & Powder Machi": "₹21,400 (KG-FP-76-01)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-1hp-wet-dal-kaju-paste-machine",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears 1HP Wet Dal / Kaju Paste Machine",
+    "model": "KG-FP-77",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 21240,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-76.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "1 variants",
+      "Price Range": "₹21,240",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "1HP Wet Dal / Kaju Paste Machine 3": "₹21,240 (KG-FP-77-01)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-mawa-khoya-machine-55-110-ltr",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears Mawa Khoya Machine (55 / 110 Ltr)",
+    "model": "KG-FP-78",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 92520,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-77.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "2 variants",
+      "Price Range": "₹92,520 – ₹108,250",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "55 Ltr. Mawa Khoya Machine 0.5HP": "₹92,520 (KG-FP-78-01)",
+      "110 Ltr. Mawa Khoya Machine 1HP": "₹108,250 (KG-FP-78-02)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-tilting-mawa-khoya-machine-55-110-ltr",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears Tilting Mawa Khoya Machine (55 / 110 Ltr)",
+    "model": "KG-FP-79",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 100700,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-78.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "2 variants",
+      "Price Range": "₹100,700 – ₹116,430",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "55 Ltr. Mawa Khoya Machine - Tilti": "₹100,700 (KG-FP-79-01)",
+      "110 Ltr. Mawa Khoya Machine - Tilt": "₹116,430 (KG-FP-79-02)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-1-5hp-kaju-musti-machine-28-in",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears 1.5HP Kaju Musti Machine (28 in)",
+    "model": "KG-FP-80",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 78670,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-79.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "1 variants",
+      "Price Range": "₹78,670",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "1.5HP Kaju Musti Machine 28 Inch": "₹78,670 (KG-FP-80-01)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-commercial-halwa-machine-2-4-ft",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears Commercial Halwa Machine (2–4 Ft)",
+    "model": "KG-FP-81",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 138460,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-80.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "3 variants",
+      "Price Range": "₹138,460 – ₹223,420",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "2 Feet Halwa Machine 0.5HP": "₹138,460 (KG-FP-81-01)",
+      "3 Feet Halwa Machine 1HP": "₹163,630 (KG-FP-81-02)",
+      "4 Feet Halwa Machine 2HP": "₹223,420 (KG-FP-81-03)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-1-5hp-besan-laddu-machine",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears 1.5HP Besan Laddu Machine",
+    "model": "KG-FP-82",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 165200,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-81.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "1 variants",
+      "Price Range": "₹165,200",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "1.5HP Besan Laddu Machine 40 to 45": "₹165,200 (KG-FP-82-01)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-automatic-gulab-jamun-machine",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears Automatic Gulab Jamun Machine",
+    "model": "KG-FP-83",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 324110,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-82.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "1 variants",
+      "Price Range": "₹324,110",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "Three (1HP, 120v, 180v) 5 to 60 Gr": "₹324,110 (KG-FP-83-01)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-3-blade-ss-salad-cutting-machine",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears 3-Blade SS Salad Cutting Machine",
+    "model": "KG-FP-84",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 3310,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-83.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "1 variants",
+      "Price Range": "₹3,310",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "Salad Cutting Machine - 3 Blade St": "₹3,310 (KG-FP-84-01)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-commercial-soup-pot-black-ms-body-10-ltr",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears Commercial Soup Pot – Black MS Body (10 Ltr)",
+    "model": "KG-FP-85",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 3940,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-84.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "1 variants",
+      "Price Range": "₹3,940",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "Black MS Body 10 Ltr.": "₹3,940 (KG-FP-85-01)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-commercial-soup-pot-ss-body-10-ltr",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears Commercial Soup Pot – SS Body (10 Ltr)",
+    "model": "KG-FP-86",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 6300,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-85.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "1 variants",
+      "Price Range": "₹6,300",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "Steel Body 10 Ltr.": "₹6,300 (KG-FP-86-01)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-commercial-popcorn-machine-ss-body",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears Commercial Popcorn Machine – SS Body",
+    "model": "KG-FP-87",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 15580,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-86.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "1 variants",
+      "Price Range": "₹15,580",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "SS Body 250 Gram": "₹15,580 (KG-FP-87-01)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-commercial-popcorn-machine-ms-body",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears Commercial Popcorn Machine – MS Body",
+    "model": "KG-FP-88",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 17000,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-87.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "1 variants",
+      "Price Range": "₹17,000",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "MS Body 250 Gram": "₹17,000 (KG-FP-88-01)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-ss-chapati-bhatti",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears SS Chapati Bhatti",
+    "model": "KG-FP-89",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 15740,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-88.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "4 variants",
+      "Price Range": "₹15,740 – ₹22,820",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "18\"x36\"x12\"": "₹15,740 (KG-FP-89-01)",
+      "18\"x36\"x32\"": "₹17,310 (KG-FP-89-02)",
+      "24\"x36\"x12\"": "₹19,670 (KG-FP-89-03)",
+      "24\"x36\"x32\"": "₹22,820 (KG-FP-89-04)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-ss-dosa-bhatti",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears SS Dosa Bhatti",
+    "model": "KG-FP-90",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 14950,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-89.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "4 variants",
+      "Price Range": "₹14,950 – ₹23,130",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "18\"x36\"x12\"": "₹14,950 (KG-FP-90-01)",
+      "18\"x36\"x32\"": "₹16,520 (KG-FP-90-02)",
+      "18\"x48\"x12\"": "₹20,770 (KG-FP-90-03)",
+      "18\"x48\"x32\"": "₹23,130 (KG-FP-90-04)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-4-ltr-single-electric-deep-fryer",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears 4 Ltr Single Electric Deep Fryer",
+    "model": "KG-FP-91",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 3620,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-90.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "1 variants",
+      "Price Range": "₹3,620",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "4 Ltr. Deep Fryer Electric Single": "₹3,620 (KG-FP-91-01)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-8-ltr-electric-deep-fryer-single-double",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears 8 Ltr Electric Deep Fryer (Single / Double)",
+    "model": "KG-FP-92",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 4720,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-91.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "2 variants",
+      "Price Range": "₹4,720 – ₹6,930",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "8 Ltr. Deep Fryer Electric Single": "₹4,720 (KG-FP-92-01)",
+      "8 Ltr. Deep Fryer Electric Double": "₹6,930 (KG-FP-92-02)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fp-valona-madhani-butter-churner-milky-series",
+    "category": "food-processing-machinery",
+    "name": "KrishiGears Valona / Madhani Butter Churner – Milky Series",
+    "model": "KG-FP-93",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Processing"
+    ],
+    "price": 4720,
+    "comparePrice": null,
+    "images": [
+      "/images/catalog/onboarding/fp-92.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Category": "Food Processing Machinery",
+      "Models": "6 variants",
+      "Price Range": "₹4,720 – ₹10,860",
+      "GST": "18% (HSN 8437 / 8438)",
+      "Warranty": "12 months ex-works",
+      "10 Ltr. Valona 80 watt 10 Inch": "₹4,720 (KG-FP-93-01)",
+      "30 Ltr. Valona 85 watt 10 Inch": "₹6,300 (KG-FP-93-02)",
+      "40 Ltr. Valona 125 watt 14 Inch": "₹6,930 (KG-FP-93-03)",
+      "60 Ltr. Valona 170 watt 17 Inch": "₹8,340 (KG-FP-93-04)",
+      "80 Ltr. Valona 180 watt 24 Inch": "₹9,920 (KG-FP-93-05)",
+      "100 Ltr. Valona 310 watt 27 Inch": "₹10,860 (KG-FP-93-06)"
+    },
+    "features": [
+      "Heavy-duty commercial food-processing & value-addition build",
+      "Multiple motor / chamber / capacity configurations available",
+      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "Pan-India freight dispatch coordinated by KrishiGears"
+    ],
+    "applications": [
+      "FPO, SHG & MSME food processing units",
+      "Flour mills, masala units, sweet shops & agro-catering",
+      "PMFME value-added farm produce enterprises"
+    ],
+    "benefits": [
+      "High daily throughput with consistent commercial output",
+      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+    ],
+    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "hsn": "8438",
     "gst": 18
   }
 ];
