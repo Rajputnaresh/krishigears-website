@@ -1,9 +1,9 @@
-name: Automated SEO & Security Health Audit
+name: Automated Daily SEO, GEO & AEO Health Audit
 
 on:
   schedule:
-    # Run every Monday at 06:00 UTC (11:30 AM IST)
-    - cron: '0 6 * * 1'
+    # Run daily at 03:00 UTC (08:30 AM IST) — 365 days/year
+    - cron: '0 3 * * *'
   workflow_dispatch:
 
 jobs:
@@ -39,3 +39,64 @@ jobs:
           python3 /tmp/claude-seo/scripts/page_checks.py --url https://krishigears.com
           echo "=== Auditing farmingtools.in On-Page Quality ==="
           python3 /tmp/claude-seo/scripts/page_checks.py --url https://farmingtools.in
+
+      - name: Run Daily GEO / AEO / Hero & Content Regression Checks
+        run: |
+          python3 - << 'EOF'
+          import re, sys, requests
+
+          URLS = [
+              "https://krishigears.com/",
+              "https://krishigears.com/llms.txt",
+              "https://krishigears.com/llms-full.txt",
+              "https://krishigears.com/robots.txt",
+              "https://krishigears.com/sitemap.xml",
+              "https://krishigears.com/products/kg-tr15d-trencher",
+              "https://krishigears.com/products/category/material-handling-equipment",
+              "https://krishigears.com/products/category/food-processing-machinery",
+              "https://krishigears.com/blog/food-dehydrator-machine-price-india-kg-fd05-to-kg-fd116-guide",
+              "https://krishigears.com/blog/hand-pallet-truck-hydraulic-stacker-drum-lifter-price-india-2026",
+              "https://krishigears.com/blog/masala-pulverizer-atta-chakki-oil-expeller-price-india-2026",
+              "https://krishigears.com/blog/chain-trencher-trench-digger-machine-price-india-tr15d-guide",
+              "https://krishigears.com/blog/back-rotary-power-weeder-price-india-2026-rear-tine-buying-guide",
+              "https://krishigears.com/blog/4-stroke-brush-cutter-machine-price-india-2026-buyers-guide",
+              "https://farmingtools.in/robots.txt",
+              "https://farmingtools.in/sitemap.xml",
+              "https://farmingtools.in/collections/commercial-food-dehydrators",
+              "https://farmingtools.in/collections/material-handling-equipment",
+              "https://farmingtools.in/collections/food-processing-machinery",
+              "https://farmingtools.in/collections/rear-rotary-power-weeders",
+              "https://farmingtools.in/collections/portable-trenchers",
+              "https://farmingtools.in/products/mecstroke-tr15d-portable-trencher",
+              "https://farmingtools.in/products/krishigears-kg-fd05-5-tray-food-dehydrator",
+              "https://farmingtools.in/products/krishigears-3-ton-hand-pallet-truck",
+          ]
+
+          BOGUS_YT = ["KRJFfkK0eJM", "EsLWgk1cdIE", "XErTJ11jW2o", "Dk8QFoE-h2k"]
+          failures = []
+          for u in URLS:
+              try:
+                  r = requests.get(u, timeout=20, headers={"User-Agent": "KrishiGears-SEO-Monitor/1.0"})
+                  ok = r.status_code == 200
+                  print(f"[{'OK' if ok else 'FAIL'}] {r.status_code} {u}")
+                  if not ok:
+                      failures.append(f"HTTP {r.status_code}: {u}")
+                      continue
+                  body = r.text
+                  for bad_id in BOGUS_YT:
+                      if bad_id in body:
+                          failures.append(f"Bogus YouTube ID {bad_id} found on {u}")
+                  if u.endswith(".html") or ("/products/" in u or "/blog/" in u):
+                      if "application/ld+json" not in body:
+                          print(f"  WARN: no JSON-LD schema detected on {u}")
+              except Exception as exc:
+                  print(f"[FAIL] {u}: {exc}")
+                  failures.append(f"Error on {u}: {exc}")
+
+          if failures:
+              print("\nFAILURES:")
+              for f in failures:
+                  print(" -", f)
+              sys.exit(1)
+          print(f"\nAll {len(URLS)} SEO/GEO/AEO checks passed.")
+          EOF

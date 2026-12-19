@@ -31,7 +31,7 @@ export const BLOG_POSTS: Record<string, BlogPostData> = {
 
 ## 1. Fast-Moving Wholesale Spare Parts Catalog
 
-KrishiGears supplies precision-machined, tested replacement assemblies across all standard 170F (7HP petrol), 177F (9HP petrol), 173F (5.5HP diesel), and 186F (10HP diesel) agricultural weeders:
+KrishiGears supplies precision-machined, tested replacement assemblies across all standard 170F (7.5HP petrol), 177F (9HP petrol), 173F (5.5HP diesel), and 186F (10HP diesel) agricultural weeders:
 
 - **Carburetor Assemblies:** Genuine standard jetting assemblies for 170F/177F engines (preventing rich-fuel bogging and sediment clogging).
 - **Gearbox Oil Seals (Viton Grade):** High-heat resistant oil seals preventing axle shaft leaks during continuous wet-land paddy weeding.
@@ -88,7 +88,7 @@ To apply for an authorized district dealership, visit our [Dealer Application Po
   "power-weeder-not-starting-recoil-pull-troubleshooting": {
     slug: "power-weeder-not-starting-recoil-pull-troubleshooting",
     title: "Why Your Power Weeder Won't Start: 7 Field Fixes for Recoil Pull Resistance",
-    excerpt: "Diagnose why your 7HP petrol or diesel power weeder won't start: hydro-lock, stiff recoil rope, flooded carburetor, spark plug fouling, and fuel cock blockage.",
+    excerpt: "Diagnose why your 7.5HP petrol or diesel power weeder won't start: hydro-lock, stiff recoil rope, flooded carburetor, spark plug fouling, and fuel cock blockage.",
     cover_image: "/images/products/weeder.webp",
     created_at: "2026-01-01T10:00:00Z",
     tags: ["Troubleshooting", "Starting Issue", "Engine", "Field Fix"],
@@ -97,7 +97,7 @@ To apply for an authorized district dealership, visit our [Dealer Application Po
 ## Step 1: Check Recoil Pull Resistance
 If the recoil rope is stiff and will not pull smoothly:
 - **Hydro-lock Check:** If the machine was tilted forward during transport, engine oil or fuel may have seeped above the piston head. Remove the spark plug and pull the recoil 5 times to eject excess oil/fuel from the cylinder.
-- **Decompression Lever (Diesel Only):** On diesel weeders (KG-/186F), you must engage the decompression lever before pulling to relieve the high cylinder pressure.
+- **Decompression Lever (Diesel Only):** On diesel weeders (173F/186F), you must engage the decompression lever before pulling to relieve the high cylinder pressure.
 
 ## Step 2: Spark Plug Diagnostics (Petrol)
 Unscrew the spark plug with a 16mm socket:
@@ -134,7 +134,7 @@ For agricultural workshops, mechanics, and equipment dealers across India, maint
 
 - **Surface Hardening:** Cultivator tines, auger tips, and drive shafts must carry induction hardening (HRC 48–52) to resist abrasion in quartz and gravel soils.
 - **Viton Seals:** Use double-lip Viton oil seals on rotor output shafts to withstand high soil friction and prevent oil contamination.
-- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7HP, 9HP petrol engines, KG-/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
+- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7.5HP, 9HP petrol engines, 173F/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
 
 ## Frequently Asked Field Questions & Expert Answers\n\n### Q: How do I know if my engine has blown piston rings or a bad valve seal?\n**Expert Resolution:** Bluish exhaust smoke under heavy throttle indicates worn piston rings burning oil. White smoke on cold start that disappears after warming up is normal moisture; persistent dense white smoke suggests fuel contamination.\n\n### Q: Why does my engine backfire through the carburetor?\n**Expert Resolution:** Backfiring through the intake indicates an overly lean fuel mixture, a sticking intake valve, or retarded ignition timing from a sheared flywheel woodruff key.\n\n### Q: How do I store a farm machinery engine over the off-season?\n**Expert Resolution:** Drain the fuel tank and run the engine until the carburetor bowl is completely dry. Remove the spark plug, inject 5ml of clean engine oil into the cylinder, pull the recoil 3 times to coat the bore, and store with valves closed.\n\n`
   },
@@ -185,7 +185,7 @@ For agricultural workshops, mechanics, and equipment dealers across India, maint
 
 - **Surface Hardening:** Cultivator tines, auger tips, and drive shafts must carry induction hardening (HRC 48–52) to resist abrasion in quartz and gravel soils.
 - **Viton Seals:** Use double-lip Viton oil seals on rotor output shafts to withstand high soil friction and prevent oil contamination.
-- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7HP, 9HP petrol engines, KG-/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
+- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7.5HP, 9HP petrol engines, 173F/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
 
 ## Frequently Asked Field Questions & Expert Answers\n\n### Q: How do I know if my engine has blown piston rings or a bad valve seal?\n**Expert Resolution:** Bluish exhaust smoke under heavy throttle indicates worn piston rings burning oil. White smoke on cold start that disappears after warming up is normal moisture; persistent dense white smoke suggests fuel contamination.\n\n### Q: Why does my engine backfire through the carburetor?\n**Expert Resolution:** Backfiring through the intake indicates an overly lean fuel mixture, a sticking intake valve, or retarded ignition timing from a sheared flywheel woodruff key.\n\n### Q: How do I store a farm machinery engine over the off-season?\n**Expert Resolution:** Drain the fuel tank and run the engine until the carburetor bowl is completely dry. Remove the spark plug, inject 5ml of clean engine oil into the cylinder, pull the recoil 3 times to coat the bore, and store with valves closed.\n\n\n\n---\n\n**Need parts for this repair?** KrishiGears stocks [power weeder spare parts — carburetors, fuel filters, injector lines](/products/category/power-weeder-spare-parts) procured per order — MOQ 2 units, GST invoicing, dealer wholesale pricing on request.`
   },
@@ -236,7 +236,7 @@ For agricultural workshops, mechanics, and equipment dealers across India, maint
 
 - **Surface Hardening:** Cultivator tines, auger tips, and drive shafts must carry induction hardening (HRC 48–52) to resist abrasion in quartz and gravel soils.
 - **Viton Seals:** Use double-lip Viton oil seals on rotor output shafts to withstand high soil friction and prevent oil contamination.
-- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7HP, 9HP petrol engines, KG-/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
+- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7.5HP, 9HP petrol engines, 173F/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
 
 ## Frequently Asked Field Questions & Expert Answers\n\n### Q: How do I know if my engine has blown piston rings or a bad valve seal?\n**Expert Resolution:** Bluish exhaust smoke under heavy throttle indicates worn piston rings burning oil. White smoke on cold start that disappears after warming up is normal moisture; persistent dense white smoke suggests fuel contamination.\n\n### Q: Why does my engine backfire through the carburetor?\n**Expert Resolution:** Backfiring through the intake indicates an overly lean fuel mixture, a sticking intake valve, or retarded ignition timing from a sheared flywheel woodruff key.\n\n### Q: How do I store a farm machinery engine over the off-season?\n**Expert Resolution:** Drain the fuel tank and run the engine until the carburetor bowl is completely dry. Remove the spark plug, inject 5ml of clean engine oil into the cylinder, pull the recoil 3 times to coat the bore, and store with valves closed.\n\n`
   },
@@ -287,7 +287,7 @@ For agricultural workshops, mechanics, and equipment dealers across India, maint
 
 - **Surface Hardening:** Cultivator tines, auger tips, and drive shafts must carry induction hardening (HRC 48–52) to resist abrasion in quartz and gravel soils.
 - **Viton Seals:** Use double-lip Viton oil seals on rotor output shafts to withstand high soil friction and prevent oil contamination.
-- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7HP, 9HP petrol engines, KG-/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
+- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7.5HP, 9HP petrol engines, 173F/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
 
 ## Frequently Asked Field Questions & Expert Answers\n\n### Q: How do I know if my engine has blown piston rings or a bad valve seal?\n**Expert Resolution:** Bluish exhaust smoke under heavy throttle indicates worn piston rings burning oil. White smoke on cold start that disappears after warming up is normal moisture; persistent dense white smoke suggests fuel contamination.\n\n### Q: Why does my engine backfire through the carburetor?\n**Expert Resolution:** Backfiring through the intake indicates an overly lean fuel mixture, a sticking intake valve, or retarded ignition timing from a sheared flywheel woodruff key.\n\n### Q: How do I store a farm machinery engine over the off-season?\n**Expert Resolution:** Drain the fuel tank and run the engine until the carburetor bowl is completely dry. Remove the spark plug, inject 5ml of clean engine oil into the cylinder, pull the recoil 3 times to coat the bore, and store with valves closed.\n\n`
   },
@@ -340,7 +340,7 @@ For agricultural workshops, mechanics, and equipment dealers across India, maint
 
 - **Surface Hardening:** Cultivator tines, auger tips, and drive shafts must carry induction hardening (HRC 48–52) to resist abrasion in quartz and gravel soils.
 - **Viton Seals:** Use double-lip Viton oil seals on rotor output shafts to withstand high soil friction and prevent oil contamination.
-- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7HP, 9HP petrol engines, KG-/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
+- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7.5HP, 9HP petrol engines, 173F/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
 
 ## Frequently Asked Field Questions & Expert Answers\n\n### Q: How do I know if my engine has blown piston rings or a bad valve seal?\n**Expert Resolution:** Bluish exhaust smoke under heavy throttle indicates worn piston rings burning oil. White smoke on cold start that disappears after warming up is normal moisture; persistent dense white smoke suggests fuel contamination.\n\n### Q: Why does my engine backfire through the carburetor?\n**Expert Resolution:** Backfiring through the intake indicates an overly lean fuel mixture, a sticking intake valve, or retarded ignition timing from a sheared flywheel woodruff key.\n\n### Q: How do I store a farm machinery engine over the off-season?\n**Expert Resolution:** Drain the fuel tank and run the engine until the carburetor bowl is completely dry. Remove the spark plug, inject 5ml of clean engine oil into the cylinder, pull the recoil 3 times to coat the bore, and store with valves closed.\n\n`
   },
@@ -390,7 +390,7 @@ For agricultural workshops, mechanics, and equipment dealers across India, maint
 
 - **Surface Hardening:** Cultivator tines, auger tips, and drive shafts must carry induction hardening (HRC 48–52) to resist abrasion in quartz and gravel soils.
 - **Viton Seals:** Use double-lip Viton oil seals on rotor output shafts to withstand high soil friction and prevent oil contamination.
-- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7HP, 9HP petrol engines, KG-/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
+- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7.5HP, 9HP petrol engines, 173F/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
 
 ## Frequently Asked Field Questions & Expert Answers\n\n### Q: How do I know if my engine has blown piston rings or a bad valve seal?\n**Expert Resolution:** Bluish exhaust smoke under heavy throttle indicates worn piston rings burning oil. White smoke on cold start that disappears after warming up is normal moisture; persistent dense white smoke suggests fuel contamination.\n\n### Q: Why does my engine backfire through the carburetor?\n**Expert Resolution:** Backfiring through the intake indicates an overly lean fuel mixture, a sticking intake valve, or retarded ignition timing from a sheared flywheel woodruff key.\n\n### Q: How do I store a farm machinery engine over the off-season?\n**Expert Resolution:** Drain the fuel tank and run the engine until the carburetor bowl is completely dry. Remove the spark plug, inject 5ml of clean engine oil into the cylinder, pull the recoil 3 times to coat the bore, and store with valves closed.\n\n`
   },
@@ -401,7 +401,7 @@ For agricultural workshops, mechanics, and equipment dealers across India, maint
     cover_image: "/images/products/carburetor.webp",
     created_at: "2026-01-07T10:00:00Z",
     tags: ["Oil Sensor", "Terraced Farming", "Electrical", "Field Fix"],
-    content: `Most 7HP and 9HP petrol power weeders come equipped with an automatic Yellow-Wire Low-Oil Alert Sensor installed inside the crankcase.
+    content: `Most 7.5HP and 9HP petrol power weeders come equipped with an automatic Yellow-Wire Low-Oil Alert Sensor installed inside the crankcase.
 
 ## The Problem: Shutting Down on Terraces and Slopes
 When tilling on hillside terraces, bund edges, or sloping potato beds, the engine tilts at a 20° to 30° angle. 
@@ -440,7 +440,7 @@ For agricultural workshops, mechanics, and equipment dealers across India, maint
 
 - **Surface Hardening:** Cultivator tines, auger tips, and drive shafts must carry induction hardening (HRC 48–52) to resist abrasion in quartz and gravel soils.
 - **Viton Seals:** Use double-lip Viton oil seals on rotor output shafts to withstand high soil friction and prevent oil contamination.
-- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7HP, 9HP petrol engines, KG-/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
+- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7.5HP, 9HP petrol engines, 173F/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
 
 ## Frequently Asked Field Questions & Expert Answers\n\n### Q: How do I know if my engine has blown piston rings or a bad valve seal?\n**Expert Resolution:** Bluish exhaust smoke under heavy throttle indicates worn piston rings burning oil. White smoke on cold start that disappears after warming up is normal moisture; persistent dense white smoke suggests fuel contamination.\n\n### Q: Why does my engine backfire through the carburetor?\n**Expert Resolution:** Backfiring through the intake indicates an overly lean fuel mixture, a sticking intake valve, or retarded ignition timing from a sheared flywheel woodruff key.\n\n### Q: How do I store a farm machinery engine over the off-season?\n**Expert Resolution:** Drain the fuel tank and run the engine until the carburetor bowl is completely dry. Remove the spark plug, inject 5ml of clean engine oil into the cylinder, pull the recoil 3 times to coat the bore, and store with valves closed.\n\n`
   },
@@ -489,7 +489,7 @@ For agricultural workshops, mechanics, and equipment dealers across India, maint
 
 - **Surface Hardening:** Cultivator tines, auger tips, and drive shafts must carry induction hardening (HRC 48–52) to resist abrasion in quartz and gravel soils.
 - **Viton Seals:** Use double-lip Viton oil seals on rotor output shafts to withstand high soil friction and prevent oil contamination.
-- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7HP, 9HP petrol engines, KG-/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
+- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7.5HP, 9HP petrol engines, 173F/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
 
 ## Frequently Asked Field Questions & Expert Answers\n\n### Q: How do I know if my engine has blown piston rings or a bad valve seal?\n**Expert Resolution:** Bluish exhaust smoke under heavy throttle indicates worn piston rings burning oil. White smoke on cold start that disappears after warming up is normal moisture; persistent dense white smoke suggests fuel contamination.\n\n### Q: Why does my engine backfire through the carburetor?\n**Expert Resolution:** Backfiring through the intake indicates an overly lean fuel mixture, a sticking intake valve, or retarded ignition timing from a sheared flywheel woodruff key.\n\n### Q: How do I store a farm machinery engine over the off-season?\n**Expert Resolution:** Drain the fuel tank and run the engine until the carburetor bowl is completely dry. Remove the spark plug, inject 5ml of clean engine oil into the cylinder, pull the recoil 3 times to coat the bore, and store with valves closed.\n\n`
   },
@@ -525,7 +525,7 @@ Power weeders and intercultivators are the backbone of row-crop weed management 
 
 | Specification / Inspection Parameter | Standard OEM Value | Tolerance Limit / Replacement Trigger |
 | :--- | :--- | :--- |
-| Engine Oil Viscosity & Grade | 20W-40 4T API-SL (0.6L for 7HP Petrol, 1.1L for KG- Diesel) | Change every 50 operating hours; replace immediately if blackened |
+| Engine Oil Viscosity & Grade | 20W-40 4T API-SL (0.6L for 7.5HP Petrol, 1.1L for KG- Diesel) | Change every 50 operating hours; replace immediately if blackened |
 | Transmission Gearbox Oil | SAE 90 or 85W-140 Heavy Duty Extreme Pressure Oil | 1.8L to 2.2L capacity; inspect level weekly via check bolt |
 | Spark Plug Gap (Petrol Engines) | 0.70 mm – 0.80 mm (Torch F7RTC / NGK BPR6ES) | Replace spark plug every 100 hours or when electrode erodes >0.90 mm |
 | Carburetor Float Height & Needle Tip | 17.0 mm float height; Viton rubber-tipped needle | Replace needle valve if tip shows groove wear or fails seal test |
@@ -537,7 +537,7 @@ For agricultural workshops, mechanics, and equipment dealers across India, maint
 
 - **Surface Hardening:** Cultivator tines, auger tips, and drive shafts must carry induction hardening (HRC 48–52) to resist abrasion in quartz and gravel soils.
 - **Viton Seals:** Use double-lip Viton oil seals on rotor output shafts to withstand high soil friction and prevent oil contamination.
-- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7HP, 9HP petrol engines, KG-/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
+- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7.5HP, 9HP petrol engines, 173F/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
 
 ## Frequently Asked Field Questions & Expert Answers\n\n### Q: What is the correct engine oil change schedule for power weeders?\n**Expert Resolution:** First oil change must be performed at 5 to 8 running hours (break-in period) to flush out factory machining metal dust. Subsequent changes should occur every 45 to 50 field hours using genuine 20W-40 4T oil.\n\n### Q: Why does my power weeder slip gears or pop into neutral during tilling?\n**Expert Resolution:** Gear slippage is typically caused by stretched shift linkage cables, worn dog clutch teeth on the transmission shaft, or weakened detent ball springs inside the selector fork assembly.\n\n### Q: Can I run ethanol-blended E20 petrol in power weeders?\n**Expert Resolution:** Standard small engines tolerate up to 10% ethanol. E20 petrol causes accelerated degradation of rubber float needle tips, fuel hoses, and aluminum bowl oxidation if left stagnant. Always install a brass-mesh in-line filter and drain the carburetor bowl before multi-week storage.\n\n`
   },
@@ -585,7 +585,7 @@ For agricultural workshops, mechanics, and equipment dealers across India, maint
 
 - **Surface Hardening:** Cultivator tines, auger tips, and drive shafts must carry induction hardening (HRC 48–52) to resist abrasion in quartz and gravel soils.
 - **Viton Seals:** Use double-lip Viton oil seals on rotor output shafts to withstand high soil friction and prevent oil contamination.
-- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7HP, 9HP petrol engines, KG-/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
+- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7.5HP, 9HP petrol engines, 173F/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
 
 ## Frequently Asked Field Questions & Expert Answers\n\n### Q: How do I know if my engine has blown piston rings or a bad valve seal?\n**Expert Resolution:** Bluish exhaust smoke under heavy throttle indicates worn piston rings burning oil. White smoke on cold start that disappears after warming up is normal moisture; persistent dense white smoke suggests fuel contamination.\n\n### Q: Why does my engine backfire through the carburetor?\n**Expert Resolution:** Backfiring through the intake indicates an overly lean fuel mixture, a sticking intake valve, or retarded ignition timing from a sheared flywheel woodruff key.\n\n### Q: How do I store a farm machinery engine over the off-season?\n**Expert Resolution:** Drain the fuel tank and run the engine until the carburetor bowl is completely dry. Remove the spark plug, inject 5ml of clean engine oil into the cylinder, pull the recoil 3 times to coat the bore, and store with valves closed.\n\n`
   },
@@ -627,7 +627,7 @@ Power weeders and intercultivators are the backbone of row-crop weed management 
 
 | Specification / Inspection Parameter | Standard OEM Value | Tolerance Limit / Replacement Trigger |
 | :--- | :--- | :--- |
-| Engine Oil Viscosity & Grade | 20W-40 4T API-SL (0.6L for 7HP Petrol, 1.1L for KG- Diesel) | Change every 50 operating hours; replace immediately if blackened |
+| Engine Oil Viscosity & Grade | 20W-40 4T API-SL (0.6L for 7.5HP Petrol, 1.1L for KG- Diesel) | Change every 50 operating hours; replace immediately if blackened |
 | Transmission Gearbox Oil | SAE 90 or 85W-140 Heavy Duty Extreme Pressure Oil | 1.8L to 2.2L capacity; inspect level weekly via check bolt |
 | Spark Plug Gap (Petrol Engines) | 0.70 mm – 0.80 mm (Torch F7RTC / NGK BPR6ES) | Replace spark plug every 100 hours or when electrode erodes >0.90 mm |
 | Carburetor Float Height & Needle Tip | 17.0 mm float height; Viton rubber-tipped needle | Replace needle valve if tip shows groove wear or fails seal test |
@@ -639,7 +639,7 @@ For agricultural workshops, mechanics, and equipment dealers across India, maint
 
 - **Surface Hardening:** Cultivator tines, auger tips, and drive shafts must carry induction hardening (HRC 48–52) to resist abrasion in quartz and gravel soils.
 - **Viton Seals:** Use double-lip Viton oil seals on rotor output shafts to withstand high soil friction and prevent oil contamination.
-- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7HP, 9HP petrol engines, KG-/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
+- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7.5HP, 9HP petrol engines, 173F/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
 
 ## Frequently Asked Field Questions & Expert Answers\n\n### Q: What is the correct engine oil change schedule for power weeders?\n**Expert Resolution:** First oil change must be performed at 5 to 8 running hours (break-in period) to flush out factory machining metal dust. Subsequent changes should occur every 45 to 50 field hours using genuine 20W-40 4T oil.\n\n### Q: Why does my power weeder slip gears or pop into neutral during tilling?\n**Expert Resolution:** Gear slippage is typically caused by stretched shift linkage cables, worn dog clutch teeth on the transmission shaft, or weakened detent ball springs inside the selector fork assembly.\n\n### Q: Can I run ethanol-blended E20 petrol in power weeders?\n**Expert Resolution:** Standard small engines tolerate up to 10% ethanol. E20 petrol causes accelerated degradation of rubber float needle tips, fuel hoses, and aluminum bowl oxidation if left stagnant. Always install a brass-mesh in-line filter and drain the carburetor bowl before multi-week storage.\n\n`
   },
@@ -680,7 +680,7 @@ Power weeders and intercultivators are the backbone of row-crop weed management 
 
 | Specification / Inspection Parameter | Standard OEM Value | Tolerance Limit / Replacement Trigger |
 | :--- | :--- | :--- |
-| Engine Oil Viscosity & Grade | 20W-40 4T API-SL (0.6L for 7HP Petrol, 1.1L for KG- Diesel) | Change every 50 operating hours; replace immediately if blackened |
+| Engine Oil Viscosity & Grade | 20W-40 4T API-SL (0.6L for 7.5HP Petrol, 1.1L for KG- Diesel) | Change every 50 operating hours; replace immediately if blackened |
 | Transmission Gearbox Oil | SAE 90 or 85W-140 Heavy Duty Extreme Pressure Oil | 1.8L to 2.2L capacity; inspect level weekly via check bolt |
 | Spark Plug Gap (Petrol Engines) | 0.70 mm – 0.80 mm (Torch F7RTC / NGK BPR6ES) | Replace spark plug every 100 hours or when electrode erodes >0.90 mm |
 | Carburetor Float Height & Needle Tip | 17.0 mm float height; Viton rubber-tipped needle | Replace needle valve if tip shows groove wear or fails seal test |
@@ -692,7 +692,7 @@ For agricultural workshops, mechanics, and equipment dealers across India, maint
 
 - **Surface Hardening:** Cultivator tines, auger tips, and drive shafts must carry induction hardening (HRC 48–52) to resist abrasion in quartz and gravel soils.
 - **Viton Seals:** Use double-lip Viton oil seals on rotor output shafts to withstand high soil friction and prevent oil contamination.
-- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7HP, 9HP petrol engines, KG-/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
+- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7.5HP, 9HP petrol engines, 173F/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
 
 ## Frequently Asked Field Questions & Expert Answers\n\n### Q: What is the correct engine oil change schedule for power weeders?\n**Expert Resolution:** First oil change must be performed at 5 to 8 running hours (break-in period) to flush out factory machining metal dust. Subsequent changes should occur every 45 to 50 field hours using genuine 20W-40 4T oil.\n\n### Q: Why does my power weeder slip gears or pop into neutral during tilling?\n**Expert Resolution:** Gear slippage is typically caused by stretched shift linkage cables, worn dog clutch teeth on the transmission shaft, or weakened detent ball springs inside the selector fork assembly.\n\n### Q: Can I run ethanol-blended E20 petrol in power weeders?\n**Expert Resolution:** Standard small engines tolerate up to 10% ethanol. E20 petrol causes accelerated degradation of rubber float needle tips, fuel hoses, and aluminum bowl oxidation if left stagnant. Always install a brass-mesh in-line filter and drain the carburetor bowl before multi-week storage.\n\n`
   },
@@ -728,7 +728,7 @@ Power weeders and intercultivators are the backbone of row-crop weed management 
 
 | Specification / Inspection Parameter | Standard OEM Value | Tolerance Limit / Replacement Trigger |
 | :--- | :--- | :--- |
-| Engine Oil Viscosity & Grade | 20W-40 4T API-SL (0.6L for 7HP Petrol, 1.1L for KG- Diesel) | Change every 50 operating hours; replace immediately if blackened |
+| Engine Oil Viscosity & Grade | 20W-40 4T API-SL (0.6L for 7.5HP Petrol, 1.1L for KG- Diesel) | Change every 50 operating hours; replace immediately if blackened |
 | Transmission Gearbox Oil | SAE 90 or 85W-140 Heavy Duty Extreme Pressure Oil | 1.8L to 2.2L capacity; inspect level weekly via check bolt |
 | Spark Plug Gap (Petrol Engines) | 0.70 mm – 0.80 mm (Torch F7RTC / NGK BPR6ES) | Replace spark plug every 100 hours or when electrode erodes >0.90 mm |
 | Carburetor Float Height & Needle Tip | 17.0 mm float height; Viton rubber-tipped needle | Replace needle valve if tip shows groove wear or fails seal test |
@@ -740,7 +740,7 @@ For agricultural workshops, mechanics, and equipment dealers across India, maint
 
 - **Surface Hardening:** Cultivator tines, auger tips, and drive shafts must carry induction hardening (HRC 48–52) to resist abrasion in quartz and gravel soils.
 - **Viton Seals:** Use double-lip Viton oil seals on rotor output shafts to withstand high soil friction and prevent oil contamination.
-- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7HP, 9HP petrol engines, KG-/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
+- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7.5HP, 9HP petrol engines, 173F/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
 
 ## Frequently Asked Field Questions & Expert Answers\n\n### Q: What is the correct engine oil change schedule for power weeders?\n**Expert Resolution:** First oil change must be performed at 5 to 8 running hours (break-in period) to flush out factory machining metal dust. Subsequent changes should occur every 45 to 50 field hours using genuine 20W-40 4T oil.\n\n### Q: Why does my power weeder slip gears or pop into neutral during tilling?\n**Expert Resolution:** Gear slippage is typically caused by stretched shift linkage cables, worn dog clutch teeth on the transmission shaft, or weakened detent ball springs inside the selector fork assembly.\n\n### Q: Can I run ethanol-blended E20 petrol in power weeders?\n**Expert Resolution:** Standard small engines tolerate up to 10% ethanol. E20 petrol causes accelerated degradation of rubber float needle tips, fuel hoses, and aluminum bowl oxidation if left stagnant. Always install a brass-mesh in-line filter and drain the carburetor bowl before multi-week storage.\n\n`
   },
@@ -778,7 +778,7 @@ Power weeders and intercultivators are the backbone of row-crop weed management 
 
 | Specification / Inspection Parameter | Standard OEM Value | Tolerance Limit / Replacement Trigger |
 | :--- | :--- | :--- |
-| Engine Oil Viscosity & Grade | 20W-40 4T API-SL (0.6L for 7HP Petrol, 1.1L for KG- Diesel) | Change every 50 operating hours; replace immediately if blackened |
+| Engine Oil Viscosity & Grade | 20W-40 4T API-SL (0.6L for 7.5HP Petrol, 1.1L for KG- Diesel) | Change every 50 operating hours; replace immediately if blackened |
 | Transmission Gearbox Oil | SAE 90 or 85W-140 Heavy Duty Extreme Pressure Oil | 1.8L to 2.2L capacity; inspect level weekly via check bolt |
 | Spark Plug Gap (Petrol Engines) | 0.70 mm – 0.80 mm (Torch F7RTC / NGK BPR6ES) | Replace spark plug every 100 hours or when electrode erodes >0.90 mm |
 | Carburetor Float Height & Needle Tip | 17.0 mm float height; Viton rubber-tipped needle | Replace needle valve if tip shows groove wear or fails seal test |
@@ -790,7 +790,7 @@ For agricultural workshops, mechanics, and equipment dealers across India, maint
 
 - **Surface Hardening:** Cultivator tines, auger tips, and drive shafts must carry induction hardening (HRC 48–52) to resist abrasion in quartz and gravel soils.
 - **Viton Seals:** Use double-lip Viton oil seals on rotor output shafts to withstand high soil friction and prevent oil contamination.
-- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7HP, 9HP petrol engines, KG-/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
+- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7.5HP, 9HP petrol engines, 173F/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
 
 ## Frequently Asked Field Questions & Expert Answers\n\n### Q: What is the correct engine oil change schedule for power weeders?\n**Expert Resolution:** First oil change must be performed at 5 to 8 running hours (break-in period) to flush out factory machining metal dust. Subsequent changes should occur every 45 to 50 field hours using genuine 20W-40 4T oil.\n\n### Q: Why does my power weeder slip gears or pop into neutral during tilling?\n**Expert Resolution:** Gear slippage is typically caused by stretched shift linkage cables, worn dog clutch teeth on the transmission shaft, or weakened detent ball springs inside the selector fork assembly.\n\n### Q: Can I run ethanol-blended E20 petrol in power weeders?\n**Expert Resolution:** Standard small engines tolerate up to 10% ethanol. E20 petrol causes accelerated degradation of rubber float needle tips, fuel hoses, and aluminum bowl oxidation if left stagnant. Always install a brass-mesh in-line filter and drain the carburetor bowl before multi-week storage.\n\n`
   },
@@ -830,7 +830,7 @@ Power weeders and intercultivators are the backbone of row-crop weed management 
 
 | Specification / Inspection Parameter | Standard OEM Value | Tolerance Limit / Replacement Trigger |
 | :--- | :--- | :--- |
-| Engine Oil Viscosity & Grade | 20W-40 4T API-SL (0.6L for 7HP Petrol, 1.1L for KG- Diesel) | Change every 50 operating hours; replace immediately if blackened |
+| Engine Oil Viscosity & Grade | 20W-40 4T API-SL (0.6L for 7.5HP Petrol, 1.1L for KG- Diesel) | Change every 50 operating hours; replace immediately if blackened |
 | Transmission Gearbox Oil | SAE 90 or 85W-140 Heavy Duty Extreme Pressure Oil | 1.8L to 2.2L capacity; inspect level weekly via check bolt |
 | Spark Plug Gap (Petrol Engines) | 0.70 mm – 0.80 mm (Torch F7RTC / NGK BPR6ES) | Replace spark plug every 100 hours or when electrode erodes >0.90 mm |
 | Carburetor Float Height & Needle Tip | 17.0 mm float height; Viton rubber-tipped needle | Replace needle valve if tip shows groove wear or fails seal test |
@@ -842,7 +842,7 @@ For agricultural workshops, mechanics, and equipment dealers across India, maint
 
 - **Surface Hardening:** Cultivator tines, auger tips, and drive shafts must carry induction hardening (HRC 48–52) to resist abrasion in quartz and gravel soils.
 - **Viton Seals:** Use double-lip Viton oil seals on rotor output shafts to withstand high soil friction and prevent oil contamination.
-- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7HP, 9HP petrol engines, KG-/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
+- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7.5HP, 9HP petrol engines, 173F/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
 
 ## Frequently Asked Field Questions & Expert Answers\n\n### Q: What is the correct engine oil change schedule for power weeders?\n**Expert Resolution:** First oil change must be performed at 5 to 8 running hours (break-in period) to flush out factory machining metal dust. Subsequent changes should occur every 45 to 50 field hours using genuine 20W-40 4T oil.\n\n### Q: Why does my power weeder slip gears or pop into neutral during tilling?\n**Expert Resolution:** Gear slippage is typically caused by stretched shift linkage cables, worn dog clutch teeth on the transmission shaft, or weakened detent ball springs inside the selector fork assembly.\n\n### Q: Can I run ethanol-blended E20 petrol in power weeders?\n**Expert Resolution:** Standard small engines tolerate up to 10% ethanol. E20 petrol causes accelerated degradation of rubber float needle tips, fuel hoses, and aluminum bowl oxidation if left stagnant. Always install a brass-mesh in-line filter and drain the carburetor bowl before multi-week storage.\n\n`
   },
@@ -881,7 +881,7 @@ Power weeders and intercultivators are the backbone of row-crop weed management 
 
 | Specification / Inspection Parameter | Standard OEM Value | Tolerance Limit / Replacement Trigger |
 | :--- | :--- | :--- |
-| Engine Oil Viscosity & Grade | 20W-40 4T API-SL (0.6L for 7HP Petrol, 1.1L for KG- Diesel) | Change every 50 operating hours; replace immediately if blackened |
+| Engine Oil Viscosity & Grade | 20W-40 4T API-SL (0.6L for 7.5HP Petrol, 1.1L for KG- Diesel) | Change every 50 operating hours; replace immediately if blackened |
 | Transmission Gearbox Oil | SAE 90 or 85W-140 Heavy Duty Extreme Pressure Oil | 1.8L to 2.2L capacity; inspect level weekly via check bolt |
 | Spark Plug Gap (Petrol Engines) | 0.70 mm – 0.80 mm (Torch F7RTC / NGK BPR6ES) | Replace spark plug every 100 hours or when electrode erodes >0.90 mm |
 | Carburetor Float Height & Needle Tip | 17.0 mm float height; Viton rubber-tipped needle | Replace needle valve if tip shows groove wear or fails seal test |
@@ -893,7 +893,7 @@ For agricultural workshops, mechanics, and equipment dealers across India, maint
 
 - **Surface Hardening:** Cultivator tines, auger tips, and drive shafts must carry induction hardening (HRC 48–52) to resist abrasion in quartz and gravel soils.
 - **Viton Seals:** Use double-lip Viton oil seals on rotor output shafts to withstand high soil friction and prevent oil contamination.
-- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7HP, 9HP petrol engines, KG-/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
+- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7.5HP, 9HP petrol engines, 173F/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
 
 ## Frequently Asked Field Questions & Expert Answers\n\n### Q: What is the correct engine oil change schedule for power weeders?\n**Expert Resolution:** First oil change must be performed at 5 to 8 running hours (break-in period) to flush out factory machining metal dust. Subsequent changes should occur every 45 to 50 field hours using genuine 20W-40 4T oil.\n\n### Q: Why does my power weeder slip gears or pop into neutral during tilling?\n**Expert Resolution:** Gear slippage is typically caused by stretched shift linkage cables, worn dog clutch teeth on the transmission shaft, or weakened detent ball springs inside the selector fork assembly.\n\n### Q: Can I run ethanol-blended E20 petrol in power weeders?\n**Expert Resolution:** Standard small engines tolerate up to 10% ethanol. E20 petrol causes accelerated degradation of rubber float needle tips, fuel hoses, and aluminum bowl oxidation if left stagnant. Always install a brass-mesh in-line filter and drain the carburetor bowl before multi-week storage.\n\n`
   },
@@ -929,7 +929,7 @@ Power weeders and intercultivators are the backbone of row-crop weed management 
 
 | Specification / Inspection Parameter | Standard OEM Value | Tolerance Limit / Replacement Trigger |
 | :--- | :--- | :--- |
-| Engine Oil Viscosity & Grade | 20W-40 4T API-SL (0.6L for 7HP Petrol, 1.1L for KG- Diesel) | Change every 50 operating hours; replace immediately if blackened |
+| Engine Oil Viscosity & Grade | 20W-40 4T API-SL (0.6L for 7.5HP Petrol, 1.1L for KG- Diesel) | Change every 50 operating hours; replace immediately if blackened |
 | Transmission Gearbox Oil | SAE 90 or 85W-140 Heavy Duty Extreme Pressure Oil | 1.8L to 2.2L capacity; inspect level weekly via check bolt |
 | Spark Plug Gap (Petrol Engines) | 0.70 mm – 0.80 mm (Torch F7RTC / NGK BPR6ES) | Replace spark plug every 100 hours or when electrode erodes >0.90 mm |
 | Carburetor Float Height & Needle Tip | 17.0 mm float height; Viton rubber-tipped needle | Replace needle valve if tip shows groove wear or fails seal test |
@@ -941,7 +941,7 @@ For agricultural workshops, mechanics, and equipment dealers across India, maint
 
 - **Surface Hardening:** Cultivator tines, auger tips, and drive shafts must carry induction hardening (HRC 48–52) to resist abrasion in quartz and gravel soils.
 - **Viton Seals:** Use double-lip Viton oil seals on rotor output shafts to withstand high soil friction and prevent oil contamination.
-- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7HP, 9HP petrol engines, KG-/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
+- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7.5HP, 9HP petrol engines, 173F/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
 
 ## Frequently Asked Field Questions & Expert Answers\n\n### Q: What is the correct engine oil change schedule for power weeders?\n**Expert Resolution:** First oil change must be performed at 5 to 8 running hours (break-in period) to flush out factory machining metal dust. Subsequent changes should occur every 45 to 50 field hours using genuine 20W-40 4T oil.\n\n### Q: Why does my power weeder slip gears or pop into neutral during tilling?\n**Expert Resolution:** Gear slippage is typically caused by stretched shift linkage cables, worn dog clutch teeth on the transmission shaft, or weakened detent ball springs inside the selector fork assembly.\n\n### Q: Can I run ethanol-blended E20 petrol in power weeders?\n**Expert Resolution:** Standard small engines tolerate up to 10% ethanol. E20 petrol causes accelerated degradation of rubber float needle tips, fuel hoses, and aluminum bowl oxidation if left stagnant. Always install a brass-mesh in-line filter and drain the carburetor bowl before multi-week storage.\n\n`
   },
@@ -974,7 +974,7 @@ Power weeders and intercultivators are the backbone of row-crop weed management 
 
 | Specification / Inspection Parameter | Standard OEM Value | Tolerance Limit / Replacement Trigger |
 | :--- | :--- | :--- |
-| Engine Oil Viscosity & Grade | 20W-40 4T API-SL (0.6L for 7HP Petrol, 1.1L for KG- Diesel) | Change every 50 operating hours; replace immediately if blackened |
+| Engine Oil Viscosity & Grade | 20W-40 4T API-SL (0.6L for 7.5HP Petrol, 1.1L for KG- Diesel) | Change every 50 operating hours; replace immediately if blackened |
 | Transmission Gearbox Oil | SAE 90 or 85W-140 Heavy Duty Extreme Pressure Oil | 1.8L to 2.2L capacity; inspect level weekly via check bolt |
 | Spark Plug Gap (Petrol Engines) | 0.70 mm – 0.80 mm (Torch F7RTC / NGK BPR6ES) | Replace spark plug every 100 hours or when electrode erodes >0.90 mm |
 | Carburetor Float Height & Needle Tip | 17.0 mm float height; Viton rubber-tipped needle | Replace needle valve if tip shows groove wear or fails seal test |
@@ -986,7 +986,7 @@ For agricultural workshops, mechanics, and equipment dealers across India, maint
 
 - **Surface Hardening:** Cultivator tines, auger tips, and drive shafts must carry induction hardening (HRC 48–52) to resist abrasion in quartz and gravel soils.
 - **Viton Seals:** Use double-lip Viton oil seals on rotor output shafts to withstand high soil friction and prevent oil contamination.
-- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7HP, 9HP petrol engines, KG-/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
+- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7.5HP, 9HP petrol engines, 173F/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
 
 ## Frequently Asked Field Questions & Expert Answers\n\n### Q: What is the correct engine oil change schedule for power weeders?\n**Expert Resolution:** First oil change must be performed at 5 to 8 running hours (break-in period) to flush out factory machining metal dust. Subsequent changes should occur every 45 to 50 field hours using genuine 20W-40 4T oil.\n\n### Q: Why does my power weeder slip gears or pop into neutral during tilling?\n**Expert Resolution:** Gear slippage is typically caused by stretched shift linkage cables, worn dog clutch teeth on the transmission shaft, or weakened detent ball springs inside the selector fork assembly.\n\n### Q: Can I run ethanol-blended E20 petrol in power weeders?\n**Expert Resolution:** Standard small engines tolerate up to 10% ethanol. E20 petrol causes accelerated degradation of rubber float needle tips, fuel hoses, and aluminum bowl oxidation if left stagnant. Always install a brass-mesh in-line filter and drain the carburetor bowl before multi-week storage.\n\n`
   },
@@ -1025,7 +1025,7 @@ Power weeders and intercultivators are the backbone of row-crop weed management 
 
 | Specification / Inspection Parameter | Standard OEM Value | Tolerance Limit / Replacement Trigger |
 | :--- | :--- | :--- |
-| Engine Oil Viscosity & Grade | 20W-40 4T API-SL (0.6L for 7HP Petrol, 1.1L for KG- Diesel) | Change every 50 operating hours; replace immediately if blackened |
+| Engine Oil Viscosity & Grade | 20W-40 4T API-SL (0.6L for 7.5HP Petrol, 1.1L for KG- Diesel) | Change every 50 operating hours; replace immediately if blackened |
 | Transmission Gearbox Oil | SAE 90 or 85W-140 Heavy Duty Extreme Pressure Oil | 1.8L to 2.2L capacity; inspect level weekly via check bolt |
 | Spark Plug Gap (Petrol Engines) | 0.70 mm – 0.80 mm (Torch F7RTC / NGK BPR6ES) | Replace spark plug every 100 hours or when electrode erodes >0.90 mm |
 | Carburetor Float Height & Needle Tip | 17.0 mm float height; Viton rubber-tipped needle | Replace needle valve if tip shows groove wear or fails seal test |
@@ -1037,7 +1037,7 @@ For agricultural workshops, mechanics, and equipment dealers across India, maint
 
 - **Surface Hardening:** Cultivator tines, auger tips, and drive shafts must carry induction hardening (HRC 48–52) to resist abrasion in quartz and gravel soils.
 - **Viton Seals:** Use double-lip Viton oil seals on rotor output shafts to withstand high soil friction and prevent oil contamination.
-- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7HP, 9HP petrol engines, KG-/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
+- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7.5HP, 9HP petrol engines, 173F/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
 
 ## Frequently Asked Field Questions & Expert Answers\n\n### Q: What is the correct engine oil change schedule for power weeders?\n**Expert Resolution:** First oil change must be performed at 5 to 8 running hours (break-in period) to flush out factory machining metal dust. Subsequent changes should occur every 45 to 50 field hours using genuine 20W-40 4T oil.\n\n### Q: Why does my power weeder slip gears or pop into neutral during tilling?\n**Expert Resolution:** Gear slippage is typically caused by stretched shift linkage cables, worn dog clutch teeth on the transmission shaft, or weakened detent ball springs inside the selector fork assembly.\n\n### Q: Can I run ethanol-blended E20 petrol in power weeders?\n**Expert Resolution:** Standard small engines tolerate up to 10% ethanol. E20 petrol causes accelerated degradation of rubber float needle tips, fuel hoses, and aluminum bowl oxidation if left stagnant. Always install a brass-mesh in-line filter and drain the carburetor bowl before multi-week storage.\n\n`
   },
@@ -1087,7 +1087,7 @@ For agricultural workshops, mechanics, and equipment dealers across India, maint
 
 - **Surface Hardening:** Cultivator tines, auger tips, and drive shafts must carry induction hardening (HRC 48–52) to resist abrasion in quartz and gravel soils.
 - **Viton Seals:** Use double-lip Viton oil seals on rotor output shafts to withstand high soil friction and prevent oil contamination.
-- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7HP, 9HP petrol engines, KG-/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
+- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7.5HP, 9HP petrol engines, 173F/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
 
 ## Frequently Asked Field Questions & Expert Answers\n\n### Q: How do I know if my engine has blown piston rings or a bad valve seal?\n**Expert Resolution:** Bluish exhaust smoke under heavy throttle indicates worn piston rings burning oil. White smoke on cold start that disappears after warming up is normal moisture; persistent dense white smoke suggests fuel contamination.\n\n### Q: Why does my engine backfire through the carburetor?\n**Expert Resolution:** Backfiring through the intake indicates an overly lean fuel mixture, a sticking intake valve, or retarded ignition timing from a sheared flywheel woodruff key.\n\n### Q: How do I store a farm machinery engine over the off-season?\n**Expert Resolution:** Drain the fuel tank and run the engine until the carburetor bowl is completely dry. Remove the spark plug, inject 5ml of clean engine oil into the cylinder, pull the recoil 3 times to coat the bore, and store with valves closed.\n\n`
   },
@@ -1109,7 +1109,7 @@ As valves settle into their seats, the clearance between the rocker arm and valv
 On 2-stroke baby weeders and diesel engines, heavy carbon soot plugs the spark arrestor mesh inside the exhaust muffler. The engine cannot exhale exhaust gases, creating backpressure that kills power under load. Remove the spark arrestor screen and burn off carbon with a blowtorch.
 
 ## 3. Cylinder Compression Test
-Screw a compression gauge into the spark plug hole. A healthy 7HP petrol engine should register **90 to 120 PSI**. Anything below 70 PSI indicates worn piston rings or leaking valve seats.
+Screw a compression gauge into the spark plug hole. A healthy 7.5HP petrol engine should register **90 to 120 PSI**. Anything below 70 PSI indicates worn piston rings or leaking valve seats.
 
 ## Technical Engineering Context & Field Dynamics
 
@@ -1137,7 +1137,7 @@ For agricultural workshops, mechanics, and equipment dealers across India, maint
 
 - **Surface Hardening:** Cultivator tines, auger tips, and drive shafts must carry induction hardening (HRC 48–52) to resist abrasion in quartz and gravel soils.
 - **Viton Seals:** Use double-lip Viton oil seals on rotor output shafts to withstand high soil friction and prevent oil contamination.
-- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7HP, 9HP petrol engines, KG-/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
+- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7.5HP, 9HP petrol engines, 173F/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
 
 ## Frequently Asked Field Questions & Expert Answers\n\n### Q: How do I know if my engine has blown piston rings or a bad valve seal?\n**Expert Resolution:** Bluish exhaust smoke under heavy throttle indicates worn piston rings burning oil. White smoke on cold start that disappears after warming up is normal moisture; persistent dense white smoke suggests fuel contamination.\n\n### Q: Why does my engine backfire through the carburetor?\n**Expert Resolution:** Backfiring through the intake indicates an overly lean fuel mixture, a sticking intake valve, or retarded ignition timing from a sheared flywheel woodruff key.\n\n### Q: How do I store a farm machinery engine over the off-season?\n**Expert Resolution:** Drain the fuel tank and run the engine until the carburetor bowl is completely dry. Remove the spark plug, inject 5ml of clean engine oil into the cylinder, pull the recoil 3 times to coat the bore, and store with valves closed.\n\n`
   },
@@ -1173,7 +1173,7 @@ Power weeders and intercultivators are the backbone of row-crop weed management 
 
 | Specification / Inspection Parameter | Standard OEM Value | Tolerance Limit / Replacement Trigger |
 | :--- | :--- | :--- |
-| Engine Oil Viscosity & Grade | 20W-40 4T API-SL (0.6L for 7HP Petrol, 1.1L for KG- Diesel) | Change every 50 operating hours; replace immediately if blackened |
+| Engine Oil Viscosity & Grade | 20W-40 4T API-SL (0.6L for 7.5HP Petrol, 1.1L for KG- Diesel) | Change every 50 operating hours; replace immediately if blackened |
 | Transmission Gearbox Oil | SAE 90 or 85W-140 Heavy Duty Extreme Pressure Oil | 1.8L to 2.2L capacity; inspect level weekly via check bolt |
 | Spark Plug Gap (Petrol Engines) | 0.70 mm – 0.80 mm (Torch F7RTC / NGK BPR6ES) | Replace spark plug every 100 hours or when electrode erodes >0.90 mm |
 | Carburetor Float Height & Needle Tip | 17.0 mm float height; Viton rubber-tipped needle | Replace needle valve if tip shows groove wear or fails seal test |
@@ -1185,7 +1185,7 @@ For agricultural workshops, mechanics, and equipment dealers across India, maint
 
 - **Surface Hardening:** Cultivator tines, auger tips, and drive shafts must carry induction hardening (HRC 48–52) to resist abrasion in quartz and gravel soils.
 - **Viton Seals:** Use double-lip Viton oil seals on rotor output shafts to withstand high soil friction and prevent oil contamination.
-- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7HP, 9HP petrol engines, KG-/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
+- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7.5HP, 9HP petrol engines, 173F/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
 
 ## Frequently Asked Field Questions & Expert Answers\n\n### Q: What is the correct engine oil change schedule for power weeders?\n**Expert Resolution:** First oil change must be performed at 5 to 8 running hours (break-in period) to flush out factory machining metal dust. Subsequent changes should occur every 45 to 50 field hours using genuine 20W-40 4T oil.\n\n### Q: Why does my power weeder slip gears or pop into neutral during tilling?\n**Expert Resolution:** Gear slippage is typically caused by stretched shift linkage cables, worn dog clutch teeth on the transmission shaft, or weakened detent ball springs inside the selector fork assembly.\n\n### Q: Can I run ethanol-blended E20 petrol in power weeders?\n**Expert Resolution:** Standard small engines tolerate up to 10% ethanol. E20 petrol causes accelerated degradation of rubber float needle tips, fuel hoses, and aluminum bowl oxidation if left stagnant. Always install a brass-mesh in-line filter and drain the carburetor bowl before multi-week storage.\n\n`
   },
@@ -1196,7 +1196,7 @@ For agricultural workshops, mechanics, and equipment dealers across India, maint
     cover_image: "/images/products/weeder.webp",
     created_at: "2026-01-23T10:00:00Z",
     tags: ["Blade Selection", "C-Blades", "L-Blades", "Soil Agronomy"],
-    content: `Using the wrong rotary blades turns an efficient 7HP weeder into a fuel-wasting machine that skips over hard soil or gets bogged down in mud.
+    content: `Using the wrong rotary blades turns an efficient 7.5HP weeder into a fuel-wasting machine that skips over hard soil or gets bogged down in mud.
 
 ## 1. Curved 'C' Blades (The General Agronomy Standard)
 * **Design:** Smooth sweeping curvature that enters soil at a slicing angle.
@@ -1226,7 +1226,7 @@ Power weeders and intercultivators are the backbone of row-crop weed management 
 
 | Specification / Inspection Parameter | Standard OEM Value | Tolerance Limit / Replacement Trigger |
 | :--- | :--- | :--- |
-| Engine Oil Viscosity & Grade | 20W-40 4T API-SL (0.6L for 7HP Petrol, 1.1L for KG- Diesel) | Change every 50 operating hours; replace immediately if blackened |
+| Engine Oil Viscosity & Grade | 20W-40 4T API-SL (0.6L for 7.5HP Petrol, 1.1L for KG- Diesel) | Change every 50 operating hours; replace immediately if blackened |
 | Transmission Gearbox Oil | SAE 90 or 85W-140 Heavy Duty Extreme Pressure Oil | 1.8L to 2.2L capacity; inspect level weekly via check bolt |
 | Spark Plug Gap (Petrol Engines) | 0.70 mm – 0.80 mm (Torch F7RTC / NGK BPR6ES) | Replace spark plug every 100 hours or when electrode erodes >0.90 mm |
 | Carburetor Float Height & Needle Tip | 17.0 mm float height; Viton rubber-tipped needle | Replace needle valve if tip shows groove wear or fails seal test |
@@ -1238,7 +1238,7 @@ For agricultural workshops, mechanics, and equipment dealers across India, maint
 
 - **Surface Hardening:** Cultivator tines, auger tips, and drive shafts must carry induction hardening (HRC 48–52) to resist abrasion in quartz and gravel soils.
 - **Viton Seals:** Use double-lip Viton oil seals on rotor output shafts to withstand high soil friction and prevent oil contamination.
-- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7HP, 9HP petrol engines, KG-/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
+- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7.5HP, 9HP petrol engines, 173F/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
 
 ## Frequently Asked Field Questions & Expert Answers\n\n### Q: What is the correct engine oil change schedule for power weeders?\n**Expert Resolution:** First oil change must be performed at 5 to 8 running hours (break-in period) to flush out factory machining metal dust. Subsequent changes should occur every 45 to 50 field hours using genuine 20W-40 4T oil.\n\n### Q: Why does my power weeder slip gears or pop into neutral during tilling?\n**Expert Resolution:** Gear slippage is typically caused by stretched shift linkage cables, worn dog clutch teeth on the transmission shaft, or weakened detent ball springs inside the selector fork assembly.\n\n### Q: Can I run ethanol-blended E20 petrol in power weeders?\n**Expert Resolution:** Standard small engines tolerate up to 10% ethanol. E20 petrol causes accelerated degradation of rubber float needle tips, fuel hoses, and aluminum bowl oxidation if left stagnant. Always install a brass-mesh in-line filter and drain the carburetor bowl before multi-week storage.\n\n`
   },
@@ -1276,7 +1276,7 @@ Power weeders and intercultivators are the backbone of row-crop weed management 
 
 | Specification / Inspection Parameter | Standard OEM Value | Tolerance Limit / Replacement Trigger |
 | :--- | :--- | :--- |
-| Engine Oil Viscosity & Grade | 20W-40 4T API-SL (0.6L for 7HP Petrol, 1.1L for KG- Diesel) | Change every 50 operating hours; replace immediately if blackened |
+| Engine Oil Viscosity & Grade | 20W-40 4T API-SL (0.6L for 7.5HP Petrol, 1.1L for KG- Diesel) | Change every 50 operating hours; replace immediately if blackened |
 | Transmission Gearbox Oil | SAE 90 or 85W-140 Heavy Duty Extreme Pressure Oil | 1.8L to 2.2L capacity; inspect level weekly via check bolt |
 | Spark Plug Gap (Petrol Engines) | 0.70 mm – 0.80 mm (Torch F7RTC / NGK BPR6ES) | Replace spark plug every 100 hours or when electrode erodes >0.90 mm |
 | Carburetor Float Height & Needle Tip | 17.0 mm float height; Viton rubber-tipped needle | Replace needle valve if tip shows groove wear or fails seal test |
@@ -1288,7 +1288,7 @@ For agricultural workshops, mechanics, and equipment dealers across India, maint
 
 - **Surface Hardening:** Cultivator tines, auger tips, and drive shafts must carry induction hardening (HRC 48–52) to resist abrasion in quartz and gravel soils.
 - **Viton Seals:** Use double-lip Viton oil seals on rotor output shafts to withstand high soil friction and prevent oil contamination.
-- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7HP, 9HP petrol engines, KG-/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
+- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7.5HP, 9HP petrol engines, 173F/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
 
 ## Frequently Asked Field Questions & Expert Answers\n\n### Q: What is the correct engine oil change schedule for power weeders?\n**Expert Resolution:** First oil change must be performed at 5 to 8 running hours (break-in period) to flush out factory machining metal dust. Subsequent changes should occur every 45 to 50 field hours using genuine 20W-40 4T oil.\n\n### Q: Why does my power weeder slip gears or pop into neutral during tilling?\n**Expert Resolution:** Gear slippage is typically caused by stretched shift linkage cables, worn dog clutch teeth on the transmission shaft, or weakened detent ball springs inside the selector fork assembly.\n\n### Q: Can I run ethanol-blended E20 petrol in power weeders?\n**Expert Resolution:** Standard small engines tolerate up to 10% ethanol. E20 petrol causes accelerated degradation of rubber float needle tips, fuel hoses, and aluminum bowl oxidation if left stagnant. Always install a brass-mesh in-line filter and drain the carburetor bowl before multi-week storage.\n\n`
   },
@@ -1321,7 +1321,7 @@ Power weeders and intercultivators are the backbone of row-crop weed management 
 
 | Specification / Inspection Parameter | Standard OEM Value | Tolerance Limit / Replacement Trigger |
 | :--- | :--- | :--- |
-| Engine Oil Viscosity & Grade | 20W-40 4T API-SL (0.6L for 7HP Petrol, 1.1L for KG- Diesel) | Change every 50 operating hours; replace immediately if blackened |
+| Engine Oil Viscosity & Grade | 20W-40 4T API-SL (0.6L for 7.5HP Petrol, 1.1L for KG- Diesel) | Change every 50 operating hours; replace immediately if blackened |
 | Transmission Gearbox Oil | SAE 90 or 85W-140 Heavy Duty Extreme Pressure Oil | 1.8L to 2.2L capacity; inspect level weekly via check bolt |
 | Spark Plug Gap (Petrol Engines) | 0.70 mm – 0.80 mm (Torch F7RTC / NGK BPR6ES) | Replace spark plug every 100 hours or when electrode erodes >0.90 mm |
 | Carburetor Float Height & Needle Tip | 17.0 mm float height; Viton rubber-tipped needle | Replace needle valve if tip shows groove wear or fails seal test |
@@ -1333,7 +1333,7 @@ For agricultural workshops, mechanics, and equipment dealers across India, maint
 
 - **Surface Hardening:** Cultivator tines, auger tips, and drive shafts must carry induction hardening (HRC 48–52) to resist abrasion in quartz and gravel soils.
 - **Viton Seals:** Use double-lip Viton oil seals on rotor output shafts to withstand high soil friction and prevent oil contamination.
-- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7HP, 9HP petrol engines, KG-/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
+- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7.5HP, 9HP petrol engines, 173F/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
 
 ## Frequently Asked Field Questions & Expert Answers\n\n### Q: What is the correct engine oil change schedule for power weeders?\n**Expert Resolution:** First oil change must be performed at 5 to 8 running hours (break-in period) to flush out factory machining metal dust. Subsequent changes should occur every 45 to 50 field hours using genuine 20W-40 4T oil.\n\n### Q: Why does my power weeder slip gears or pop into neutral during tilling?\n**Expert Resolution:** Gear slippage is typically caused by stretched shift linkage cables, worn dog clutch teeth on the transmission shaft, or weakened detent ball springs inside the selector fork assembly.\n\n### Q: Can I run ethanol-blended E20 petrol in power weeders?\n**Expert Resolution:** Standard small engines tolerate up to 10% ethanol. E20 petrol causes accelerated degradation of rubber float needle tips, fuel hoses, and aluminum bowl oxidation if left stagnant. Always install a brass-mesh in-line filter and drain the carburetor bowl before multi-week storage.\n\n`
   },
@@ -1369,7 +1369,7 @@ Power weeders and intercultivators are the backbone of row-crop weed management 
 
 | Specification / Inspection Parameter | Standard OEM Value | Tolerance Limit / Replacement Trigger |
 | :--- | :--- | :--- |
-| Engine Oil Viscosity & Grade | 20W-40 4T API-SL (0.6L for 7HP Petrol, 1.1L for KG- Diesel) | Change every 50 operating hours; replace immediately if blackened |
+| Engine Oil Viscosity & Grade | 20W-40 4T API-SL (0.6L for 7.5HP Petrol, 1.1L for KG- Diesel) | Change every 50 operating hours; replace immediately if blackened |
 | Transmission Gearbox Oil | SAE 90 or 85W-140 Heavy Duty Extreme Pressure Oil | 1.8L to 2.2L capacity; inspect level weekly via check bolt |
 | Spark Plug Gap (Petrol Engines) | 0.70 mm – 0.80 mm (Torch F7RTC / NGK BPR6ES) | Replace spark plug every 100 hours or when electrode erodes >0.90 mm |
 | Carburetor Float Height & Needle Tip | 17.0 mm float height; Viton rubber-tipped needle | Replace needle valve if tip shows groove wear or fails seal test |
@@ -1381,7 +1381,7 @@ For agricultural workshops, mechanics, and equipment dealers across India, maint
 
 - **Surface Hardening:** Cultivator tines, auger tips, and drive shafts must carry induction hardening (HRC 48–52) to resist abrasion in quartz and gravel soils.
 - **Viton Seals:** Use double-lip Viton oil seals on rotor output shafts to withstand high soil friction and prevent oil contamination.
-- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7HP, 9HP petrol engines, KG-/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
+- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7.5HP, 9HP petrol engines, 173F/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
 
 ## Frequently Asked Field Questions & Expert Answers\n\n### Q: What is the correct engine oil change schedule for power weeders?\n**Expert Resolution:** First oil change must be performed at 5 to 8 running hours (break-in period) to flush out factory machining metal dust. Subsequent changes should occur every 45 to 50 field hours using genuine 20W-40 4T oil.\n\n### Q: Why does my power weeder slip gears or pop into neutral during tilling?\n**Expert Resolution:** Gear slippage is typically caused by stretched shift linkage cables, worn dog clutch teeth on the transmission shaft, or weakened detent ball springs inside the selector fork assembly.\n\n### Q: Can I run ethanol-blended E20 petrol in power weeders?\n**Expert Resolution:** Standard small engines tolerate up to 10% ethanol. E20 petrol causes accelerated degradation of rubber float needle tips, fuel hoses, and aluminum bowl oxidation if left stagnant. Always install a brass-mesh in-line filter and drain the carburetor bowl before multi-week storage.\n\n`
   },
@@ -1416,7 +1416,7 @@ Power weeders and intercultivators are the backbone of row-crop weed management 
 
 | Specification / Inspection Parameter | Standard OEM Value | Tolerance Limit / Replacement Trigger |
 | :--- | :--- | :--- |
-| Engine Oil Viscosity & Grade | 20W-40 4T API-SL (0.6L for 7HP Petrol, 1.1L for KG- Diesel) | Change every 50 operating hours; replace immediately if blackened |
+| Engine Oil Viscosity & Grade | 20W-40 4T API-SL (0.6L for 7.5HP Petrol, 1.1L for KG- Diesel) | Change every 50 operating hours; replace immediately if blackened |
 | Transmission Gearbox Oil | SAE 90 or 85W-140 Heavy Duty Extreme Pressure Oil | 1.8L to 2.2L capacity; inspect level weekly via check bolt |
 | Spark Plug Gap (Petrol Engines) | 0.70 mm – 0.80 mm (Torch F7RTC / NGK BPR6ES) | Replace spark plug every 100 hours or when electrode erodes >0.90 mm |
 | Carburetor Float Height & Needle Tip | 17.0 mm float height; Viton rubber-tipped needle | Replace needle valve if tip shows groove wear or fails seal test |
@@ -1428,7 +1428,7 @@ For agricultural workshops, mechanics, and equipment dealers across India, maint
 
 - **Surface Hardening:** Cultivator tines, auger tips, and drive shafts must carry induction hardening (HRC 48–52) to resist abrasion in quartz and gravel soils.
 - **Viton Seals:** Use double-lip Viton oil seals on rotor output shafts to withstand high soil friction and prevent oil contamination.
-- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7HP, 9HP petrol engines, KG-/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
+- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7.5HP, 9HP petrol engines, 173F/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
 
 ## Frequently Asked Field Questions & Expert Answers\n\n### Q: What is the correct engine oil change schedule for power weeders?\n**Expert Resolution:** First oil change must be performed at 5 to 8 running hours (break-in period) to flush out factory machining metal dust. Subsequent changes should occur every 45 to 50 field hours using genuine 20W-40 4T oil.\n\n### Q: Why does my power weeder slip gears or pop into neutral during tilling?\n**Expert Resolution:** Gear slippage is typically caused by stretched shift linkage cables, worn dog clutch teeth on the transmission shaft, or weakened detent ball springs inside the selector fork assembly.\n\n### Q: Can I run ethanol-blended E20 petrol in power weeders?\n**Expert Resolution:** Standard small engines tolerate up to 10% ethanol. E20 petrol causes accelerated degradation of rubber float needle tips, fuel hoses, and aluminum bowl oxidation if left stagnant. Always install a brass-mesh in-line filter and drain the carburetor bowl before multi-week storage.\n\n`
   },
@@ -1460,7 +1460,7 @@ Power weeders and intercultivators are the backbone of row-crop weed management 
 
 | Specification / Inspection Parameter | Standard OEM Value | Tolerance Limit / Replacement Trigger |
 | :--- | :--- | :--- |
-| Engine Oil Viscosity & Grade | 20W-40 4T API-SL (0.6L for 7HP Petrol, 1.1L for KG- Diesel) | Change every 50 operating hours; replace immediately if blackened |
+| Engine Oil Viscosity & Grade | 20W-40 4T API-SL (0.6L for 7.5HP Petrol, 1.1L for KG- Diesel) | Change every 50 operating hours; replace immediately if blackened |
 | Transmission Gearbox Oil | SAE 90 or 85W-140 Heavy Duty Extreme Pressure Oil | 1.8L to 2.2L capacity; inspect level weekly via check bolt |
 | Spark Plug Gap (Petrol Engines) | 0.70 mm – 0.80 mm (Torch F7RTC / NGK BPR6ES) | Replace spark plug every 100 hours or when electrode erodes >0.90 mm |
 | Carburetor Float Height & Needle Tip | 17.0 mm float height; Viton rubber-tipped needle | Replace needle valve if tip shows groove wear or fails seal test |
@@ -1472,7 +1472,7 @@ For agricultural workshops, mechanics, and equipment dealers across India, maint
 
 - **Surface Hardening:** Cultivator tines, auger tips, and drive shafts must carry induction hardening (HRC 48–52) to resist abrasion in quartz and gravel soils.
 - **Viton Seals:** Use double-lip Viton oil seals on rotor output shafts to withstand high soil friction and prevent oil contamination.
-- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7HP, 9HP petrol engines, KG-/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
+- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7.5HP, 9HP petrol engines, 173F/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
 
 ## Frequently Asked Field Questions & Expert Answers\n\n### Q: What is the correct engine oil change schedule for power weeders?\n**Expert Resolution:** First oil change must be performed at 5 to 8 running hours (break-in period) to flush out factory machining metal dust. Subsequent changes should occur every 45 to 50 field hours using genuine 20W-40 4T oil.\n\n### Q: Why does my power weeder slip gears or pop into neutral during tilling?\n**Expert Resolution:** Gear slippage is typically caused by stretched shift linkage cables, worn dog clutch teeth on the transmission shaft, or weakened detent ball springs inside the selector fork assembly.\n\n### Q: Can I run ethanol-blended E20 petrol in power weeders?\n**Expert Resolution:** Standard small engines tolerate up to 10% ethanol. E20 petrol causes accelerated degradation of rubber float needle tips, fuel hoses, and aluminum bowl oxidation if left stagnant. Always install a brass-mesh in-line filter and drain the carburetor bowl before multi-week storage.\n\n`
   },
@@ -1505,7 +1505,7 @@ Power weeders and intercultivators are the backbone of row-crop weed management 
 
 | Specification / Inspection Parameter | Standard OEM Value | Tolerance Limit / Replacement Trigger |
 | :--- | :--- | :--- |
-| Engine Oil Viscosity & Grade | 20W-40 4T API-SL (0.6L for 7HP Petrol, 1.1L for KG- Diesel) | Change every 50 operating hours; replace immediately if blackened |
+| Engine Oil Viscosity & Grade | 20W-40 4T API-SL (0.6L for 7.5HP Petrol, 1.1L for KG- Diesel) | Change every 50 operating hours; replace immediately if blackened |
 | Transmission Gearbox Oil | SAE 90 or 85W-140 Heavy Duty Extreme Pressure Oil | 1.8L to 2.2L capacity; inspect level weekly via check bolt |
 | Spark Plug Gap (Petrol Engines) | 0.70 mm – 0.80 mm (Torch F7RTC / NGK BPR6ES) | Replace spark plug every 100 hours or when electrode erodes >0.90 mm |
 | Carburetor Float Height & Needle Tip | 17.0 mm float height; Viton rubber-tipped needle | Replace needle valve if tip shows groove wear or fails seal test |
@@ -1517,7 +1517,7 @@ For agricultural workshops, mechanics, and equipment dealers across India, maint
 
 - **Surface Hardening:** Cultivator tines, auger tips, and drive shafts must carry induction hardening (HRC 48–52) to resist abrasion in quartz and gravel soils.
 - **Viton Seals:** Use double-lip Viton oil seals on rotor output shafts to withstand high soil friction and prevent oil contamination.
-- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7HP, 9HP petrol engines, KG-/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
+- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7.5HP, 9HP petrol engines, 173F/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
 
 ## Frequently Asked Field Questions & Expert Answers\n\n### Q: What is the correct engine oil change schedule for power weeders?\n**Expert Resolution:** First oil change must be performed at 5 to 8 running hours (break-in period) to flush out factory machining metal dust. Subsequent changes should occur every 45 to 50 field hours using genuine 20W-40 4T oil.\n\n### Q: Why does my power weeder slip gears or pop into neutral during tilling?\n**Expert Resolution:** Gear slippage is typically caused by stretched shift linkage cables, worn dog clutch teeth on the transmission shaft, or weakened detent ball springs inside the selector fork assembly.\n\n### Q: Can I run ethanol-blended E20 petrol in power weeders?\n**Expert Resolution:** Standard small engines tolerate up to 10% ethanol. E20 petrol causes accelerated degradation of rubber float needle tips, fuel hoses, and aluminum bowl oxidation if left stagnant. Always install a brass-mesh in-line filter and drain the carburetor bowl before multi-week storage.\n\n`
   },
@@ -1549,7 +1549,7 @@ Power weeders and intercultivators are the backbone of row-crop weed management 
 
 | Specification / Inspection Parameter | Standard OEM Value | Tolerance Limit / Replacement Trigger |
 | :--- | :--- | :--- |
-| Engine Oil Viscosity & Grade | 20W-40 4T API-SL (0.6L for 7HP Petrol, 1.1L for KG- Diesel) | Change every 50 operating hours; replace immediately if blackened |
+| Engine Oil Viscosity & Grade | 20W-40 4T API-SL (0.6L for 7.5HP Petrol, 1.1L for KG- Diesel) | Change every 50 operating hours; replace immediately if blackened |
 | Transmission Gearbox Oil | SAE 90 or 85W-140 Heavy Duty Extreme Pressure Oil | 1.8L to 2.2L capacity; inspect level weekly via check bolt |
 | Spark Plug Gap (Petrol Engines) | 0.70 mm – 0.80 mm (Torch F7RTC / NGK BPR6ES) | Replace spark plug every 100 hours or when electrode erodes >0.90 mm |
 | Carburetor Float Height & Needle Tip | 17.0 mm float height; Viton rubber-tipped needle | Replace needle valve if tip shows groove wear or fails seal test |
@@ -1561,7 +1561,7 @@ For agricultural workshops, mechanics, and equipment dealers across India, maint
 
 - **Surface Hardening:** Cultivator tines, auger tips, and drive shafts must carry induction hardening (HRC 48–52) to resist abrasion in quartz and gravel soils.
 - **Viton Seals:** Use double-lip Viton oil seals on rotor output shafts to withstand high soil friction and prevent oil contamination.
-- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7HP, 9HP petrol engines, KG-/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
+- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7.5HP, 9HP petrol engines, 173F/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
 
 ## Frequently Asked Field Questions & Expert Answers\n\n### Q: What is the correct engine oil change schedule for power weeders?\n**Expert Resolution:** First oil change must be performed at 5 to 8 running hours (break-in period) to flush out factory machining metal dust. Subsequent changes should occur every 45 to 50 field hours using genuine 20W-40 4T oil.\n\n### Q: Why does my power weeder slip gears or pop into neutral during tilling?\n**Expert Resolution:** Gear slippage is typically caused by stretched shift linkage cables, worn dog clutch teeth on the transmission shaft, or weakened detent ball springs inside the selector fork assembly.\n\n### Q: Can I run ethanol-blended E20 petrol in power weeders?\n**Expert Resolution:** Standard small engines tolerate up to 10% ethanol. E20 petrol causes accelerated degradation of rubber float needle tips, fuel hoses, and aluminum bowl oxidation if left stagnant. Always install a brass-mesh in-line filter and drain the carburetor bowl before multi-week storage.\n\n`
   },
@@ -1594,7 +1594,7 @@ Power weeders and intercultivators are the backbone of row-crop weed management 
 
 | Specification / Inspection Parameter | Standard OEM Value | Tolerance Limit / Replacement Trigger |
 | :--- | :--- | :--- |
-| Engine Oil Viscosity & Grade | 20W-40 4T API-SL (0.6L for 7HP Petrol, 1.1L for KG- Diesel) | Change every 50 operating hours; replace immediately if blackened |
+| Engine Oil Viscosity & Grade | 20W-40 4T API-SL (0.6L for 7.5HP Petrol, 1.1L for KG- Diesel) | Change every 50 operating hours; replace immediately if blackened |
 | Transmission Gearbox Oil | SAE 90 or 85W-140 Heavy Duty Extreme Pressure Oil | 1.8L to 2.2L capacity; inspect level weekly via check bolt |
 | Spark Plug Gap (Petrol Engines) | 0.70 mm – 0.80 mm (Torch F7RTC / NGK BPR6ES) | Replace spark plug every 100 hours or when electrode erodes >0.90 mm |
 | Carburetor Float Height & Needle Tip | 17.0 mm float height; Viton rubber-tipped needle | Replace needle valve if tip shows groove wear or fails seal test |
@@ -1606,7 +1606,7 @@ For agricultural workshops, mechanics, and equipment dealers across India, maint
 
 - **Surface Hardening:** Cultivator tines, auger tips, and drive shafts must carry induction hardening (HRC 48–52) to resist abrasion in quartz and gravel soils.
 - **Viton Seals:** Use double-lip Viton oil seals on rotor output shafts to withstand high soil friction and prevent oil contamination.
-- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7HP, 9HP petrol engines, KG-/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
+- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7.5HP, 9HP petrol engines, 173F/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
 
 ## Frequently Asked Field Questions & Expert Answers\n\n### Q: What is the correct engine oil change schedule for power weeders?\n**Expert Resolution:** First oil change must be performed at 5 to 8 running hours (break-in period) to flush out factory machining metal dust. Subsequent changes should occur every 45 to 50 field hours using genuine 20W-40 4T oil.\n\n### Q: Why does my power weeder slip gears or pop into neutral during tilling?\n**Expert Resolution:** Gear slippage is typically caused by stretched shift linkage cables, worn dog clutch teeth on the transmission shaft, or weakened detent ball springs inside the selector fork assembly.\n\n### Q: Can I run ethanol-blended E20 petrol in power weeders?\n**Expert Resolution:** Standard small engines tolerate up to 10% ethanol. E20 petrol causes accelerated degradation of rubber float needle tips, fuel hoses, and aluminum bowl oxidation if left stagnant. Always install a brass-mesh in-line filter and drain the carburetor bowl before multi-week storage.\n\n`
   },
@@ -1658,7 +1658,7 @@ For agricultural workshops, mechanics, and equipment dealers across India, maint
 
 - **Surface Hardening:** Cultivator tines, auger tips, and drive shafts must carry induction hardening (HRC 48–52) to resist abrasion in quartz and gravel soils.
 - **Viton Seals:** Use double-lip Viton oil seals on rotor output shafts to withstand high soil friction and prevent oil contamination.
-- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7HP, 9HP petrol engines, KG-/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
+- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7.5HP, 9HP petrol engines, 173F/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
 
 ## Frequently Asked Field Questions & Expert Answers\n\n### Q: Why does my 2-stroke brush cutter bog down when I pull the throttle?\n**Expert Resolution:** Bogging under load is usually caused by a partially clogged carburetor main jet, a stiffened metering diaphragm that cannot pulse fuel, or an exhaust spark arrestor screen blocked with 2T carbon soot.\n\n### Q: Why does my nylon trimmer line snap repeatedly inside the head?\n**Expert Resolution:** Trimmer line breaks rapidly if operated too close to masonry stones, if using degraded brittle line stored in dry sunlight, or if running oversized gauge line (>2.7mm) that overheats the eyelet grommets.\n\n### Q: How do I avoid gearhead overheating when harvesting paddy?\n**Expert Resolution:** Grease the bevel gear head every morning with high-temp lithium grease and periodically clear wound weed fibers from behind the anti-wrap flanged collar.\n\n`
   },
@@ -1709,7 +1709,7 @@ For agricultural workshops, mechanics, and equipment dealers across India, maint
 
 - **Surface Hardening:** Cultivator tines, auger tips, and drive shafts must carry induction hardening (HRC 48–52) to resist abrasion in quartz and gravel soils.
 - **Viton Seals:** Use double-lip Viton oil seals on rotor output shafts to withstand high soil friction and prevent oil contamination.
-- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7HP, 9HP petrol engines, KG-/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
+- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7.5HP, 9HP petrol engines, 173F/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
 
 ## Frequently Asked Field Questions & Expert Answers\n\n### Q: Why does my 2-stroke brush cutter bog down when I pull the throttle?\n**Expert Resolution:** Bogging under load is usually caused by a partially clogged carburetor main jet, a stiffened metering diaphragm that cannot pulse fuel, or an exhaust spark arrestor screen blocked with 2T carbon soot.\n\n### Q: Why does my nylon trimmer line snap repeatedly inside the head?\n**Expert Resolution:** Trimmer line breaks rapidly if operated too close to masonry stones, if using degraded brittle line stored in dry sunlight, or if running oversized gauge line (>2.7mm) that overheats the eyelet grommets.\n\n### Q: How do I avoid gearhead overheating when harvesting paddy?\n**Expert Resolution:** Grease the bevel gear head every morning with high-temp lithium grease and periodically clear wound weed fibers from behind the anti-wrap flanged collar.\n\n`
   },
@@ -1772,7 +1772,7 @@ For agricultural workshops, mechanics, and equipment dealers across India, maint
 
 - **Surface Hardening:** Cultivator tines, auger tips, and drive shafts must carry induction hardening (HRC 48–52) to resist abrasion in quartz and gravel soils.
 - **Viton Seals:** Use double-lip Viton oil seals on rotor output shafts to withstand high soil friction and prevent oil contamination.
-- **Model-Verified Fitment:** KrishiGears sources dimension-checked spare parts order-per-sale for 168F/170F (7 HP petrol), 173F/178F/186F (diesel), and 33cc–68cc 2-stroke / GX35 4-stroke equipment after verifying your machine model plate and shaft size ([see 168F/170F/GX35 fitment guide](/spare-parts/168f-170f-gx35-fitment-guide)).
+- **Model-Verified Fitment:** KrishiGears sources dimension-checked spare parts order-per-sale for 168F/170F (7.5 HP petrol), 173F/178F/186F (diesel), and 33cc–68cc 2-stroke / GX35 4-stroke equipment after verifying your machine model plate and shaft size ([see 168F/170F/GX35 fitment guide](/spare-parts/168f-170f-gx35-fitment-guide)).
 
 ## Frequently Asked Field Questions & Expert Answers
 
@@ -1823,7 +1823,7 @@ For agricultural workshops, mechanics, and equipment dealers across India, maint
 
 - **Surface Hardening:** Cultivator tines, auger tips, and drive shafts must carry induction hardening (HRC 48–52) to resist abrasion in quartz and gravel soils.
 - **Viton Seals:** Use double-lip Viton oil seals on rotor output shafts to withstand high soil friction and prevent oil contamination.
-- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7HP, 9HP petrol engines, KG-/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
+- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7.5HP, 9HP petrol engines, 173F/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
 
 ## Frequently Asked Field Questions & Expert Answers\n\n### Q: Why does my 2-stroke brush cutter bog down when I pull the throttle?\n**Expert Resolution:** Bogging under load is usually caused by a partially clogged carburetor main jet, a stiffened metering diaphragm that cannot pulse fuel, or an exhaust spark arrestor screen blocked with 2T carbon soot.\n\n### Q: Why does my nylon trimmer line snap repeatedly inside the head?\n**Expert Resolution:** Trimmer line breaks rapidly if operated too close to masonry stones, if using degraded brittle line stored in dry sunlight, or if running oversized gauge line (>2.7mm) that overheats the eyelet grommets.\n\n### Q: How do I avoid gearhead overheating when harvesting paddy?\n**Expert Resolution:** Grease the bevel gear head every morning with high-temp lithium grease and periodically clear wound weed fibers from behind the anti-wrap flanged collar.\n\n`
   },
@@ -1868,7 +1868,7 @@ For agricultural workshops, mechanics, and equipment dealers across India, maint
 
 - **Surface Hardening:** Cultivator tines, auger tips, and drive shafts must carry induction hardening (HRC 48–52) to resist abrasion in quartz and gravel soils.
 - **Viton Seals:** Use double-lip Viton oil seals on rotor output shafts to withstand high soil friction and prevent oil contamination.
-- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7HP, 9HP petrol engines, KG-/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
+- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7.5HP, 9HP petrol engines, 173F/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
 
 ## Frequently Asked Field Questions & Expert Answers\n\n### Q: Why does my 2-stroke brush cutter bog down when I pull the throttle?\n**Expert Resolution:** Bogging under load is usually caused by a partially clogged carburetor main jet, a stiffened metering diaphragm that cannot pulse fuel, or an exhaust spark arrestor screen blocked with 2T carbon soot.\n\n### Q: Why does my nylon trimmer line snap repeatedly inside the head?\n**Expert Resolution:** Trimmer line breaks rapidly if operated too close to masonry stones, if using degraded brittle line stored in dry sunlight, or if running oversized gauge line (>2.7mm) that overheats the eyelet grommets.\n\n### Q: How do I avoid gearhead overheating when harvesting paddy?\n**Expert Resolution:** Grease the bevel gear head every morning with high-temp lithium grease and periodically clear wound weed fibers from behind the anti-wrap flanged collar.\n\n`
   },
@@ -1913,7 +1913,7 @@ For agricultural workshops, mechanics, and equipment dealers across India, maint
 
 - **Surface Hardening:** Cultivator tines, auger tips, and drive shafts must carry induction hardening (HRC 48–52) to resist abrasion in quartz and gravel soils.
 - **Viton Seals:** Use double-lip Viton oil seals on rotor output shafts to withstand high soil friction and prevent oil contamination.
-- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7HP, 9HP petrol engines, KG-/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
+- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7.5HP, 9HP petrol engines, 173F/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
 
 ## Frequently Asked Field Questions & Expert Answers\n\n### Q: What causes sudden earth auger kickback during drilling?\n**Expert Resolution:** Violent torque kickback happens when the spiral blade strikes an underground rock or tree root while the centrifugal clutch fails to slip, transferring the full 3HP engine torque directly to the operator handles.\n\n### Q: How do I prevent the auger bit from getting stuck in heavy black cotton soil?\n**Expert Resolution:** In sticky clay and black cotton soils, drill in 6-inch increments, lifting the spinning bit to fling spoil out of the hole before drilling deeper. Never force the auger downward with body weight.\n\n### Q: What gear oil should be filled in earth auger reduction gearboxes?\n**Expert Resolution:** Use SAE 85W-140 or 80W-90 Extreme Pressure (EP) gear lubricant. Fill only to the level check plug to prevent oil seal blowouts from thermal expansion.\n\n`
   },
@@ -1947,7 +1947,7 @@ Power weeders and intercultivators are the backbone of row-crop weed management 
 
 | Specification / Inspection Parameter | Standard OEM Value | Tolerance Limit / Replacement Trigger |
 | :--- | :--- | :--- |
-| Engine Oil Viscosity & Grade | 20W-40 4T API-SL (0.6L for 7HP Petrol, 1.1L for KG- Diesel) | Change every 50 operating hours; replace immediately if blackened |
+| Engine Oil Viscosity & Grade | 20W-40 4T API-SL (0.6L for 7.5HP Petrol, 1.1L for KG- Diesel) | Change every 50 operating hours; replace immediately if blackened |
 | Transmission Gearbox Oil | SAE 90 or 85W-140 Heavy Duty Extreme Pressure Oil | 1.8L to 2.2L capacity; inspect level weekly via check bolt |
 | Spark Plug Gap (Petrol Engines) | 0.70 mm – 0.80 mm (Torch F7RTC / NGK BPR6ES) | Replace spark plug every 100 hours or when electrode erodes >0.90 mm |
 | Carburetor Float Height & Needle Tip | 17.0 mm float height; Viton rubber-tipped needle | Replace needle valve if tip shows groove wear or fails seal test |
@@ -1959,7 +1959,7 @@ For agricultural workshops, mechanics, and equipment dealers across India, maint
 
 - **Surface Hardening:** Cultivator tines, auger tips, and drive shafts must carry induction hardening (HRC 48–52) to resist abrasion in quartz and gravel soils.
 - **Viton Seals:** Use double-lip Viton oil seals on rotor output shafts to withstand high soil friction and prevent oil contamination.
-- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7HP, 9HP petrol engines, KG-/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
+- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7.5HP, 9HP petrol engines, 173F/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
 
 ## Frequently Asked Field Questions & Expert Answers\n\n### Q: What is the correct engine oil change schedule for power weeders?\n**Expert Resolution:** First oil change must be performed at 5 to 8 running hours (break-in period) to flush out factory machining metal dust. Subsequent changes should occur every 45 to 50 field hours using genuine 20W-40 4T oil.\n\n### Q: Why does my power weeder slip gears or pop into neutral during tilling?\n**Expert Resolution:** Gear slippage is typically caused by stretched shift linkage cables, worn dog clutch teeth on the transmission shaft, or weakened detent ball springs inside the selector fork assembly.\n\n### Q: Can I run ethanol-blended E20 petrol in power weeders?\n**Expert Resolution:** Standard small engines tolerate up to 10% ethanol. E20 petrol causes accelerated degradation of rubber float needle tips, fuel hoses, and aluminum bowl oxidation if left stagnant. Always install a brass-mesh in-line filter and drain the carburetor bowl before multi-week storage.\n\n`
   },
@@ -1996,7 +1996,7 @@ Power weeders and intercultivators are the backbone of row-crop weed management 
 
 | Specification / Inspection Parameter | Standard OEM Value | Tolerance Limit / Replacement Trigger |
 | :--- | :--- | :--- |
-| Engine Oil Viscosity & Grade | 20W-40 4T API-SL (0.6L for 7HP Petrol, 1.1L for KG- Diesel) | Change every 50 operating hours; replace immediately if blackened |
+| Engine Oil Viscosity & Grade | 20W-40 4T API-SL (0.6L for 7.5HP Petrol, 1.1L for KG- Diesel) | Change every 50 operating hours; replace immediately if blackened |
 | Transmission Gearbox Oil | SAE 90 or 85W-140 Heavy Duty Extreme Pressure Oil | 1.8L to 2.2L capacity; inspect level weekly via check bolt |
 | Spark Plug Gap (Petrol Engines) | 0.70 mm – 0.80 mm (Torch F7RTC / NGK BPR6ES) | Replace spark plug every 100 hours or when electrode erodes >0.90 mm |
 | Carburetor Float Height & Needle Tip | 17.0 mm float height; Viton rubber-tipped needle | Replace needle valve if tip shows groove wear or fails seal test |
@@ -2008,7 +2008,7 @@ For agricultural workshops, mechanics, and equipment dealers across India, maint
 
 - **Surface Hardening:** Cultivator tines, auger tips, and drive shafts must carry induction hardening (HRC 48–52) to resist abrasion in quartz and gravel soils.
 - **Viton Seals:** Use double-lip Viton oil seals on rotor output shafts to withstand high soil friction and prevent oil contamination.
-- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7HP, 9HP petrol engines, KG-/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
+- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7.5HP, 9HP petrol engines, 173F/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
 
 ## Frequently Asked Field Questions & Expert Answers\n\n### Q: What is the correct engine oil change schedule for power weeders?\n**Expert Resolution:** First oil change must be performed at 5 to 8 running hours (break-in period) to flush out factory machining metal dust. Subsequent changes should occur every 45 to 50 field hours using genuine 20W-40 4T oil.\n\n### Q: Why does my power weeder slip gears or pop into neutral during tilling?\n**Expert Resolution:** Gear slippage is typically caused by stretched shift linkage cables, worn dog clutch teeth on the transmission shaft, or weakened detent ball springs inside the selector fork assembly.\n\n### Q: Can I run ethanol-blended E20 petrol in power weeders?\n**Expert Resolution:** Standard small engines tolerate up to 10% ethanol. E20 petrol causes accelerated degradation of rubber float needle tips, fuel hoses, and aluminum bowl oxidation if left stagnant. Always install a brass-mesh in-line filter and drain the carburetor bowl before multi-week storage.\n\n`
   },
@@ -2059,7 +2059,7 @@ For agricultural workshops, mechanics, and equipment dealers across India, maint
 
 - **Surface Hardening:** Cultivator tines, auger tips, and drive shafts must carry induction hardening (HRC 48–52) to resist abrasion in quartz and gravel soils.
 - **Viton Seals:** Use double-lip Viton oil seals on rotor output shafts to withstand high soil friction and prevent oil contamination.
-- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7HP, 9HP petrol engines, KG-/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
+- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7.5HP, 9HP petrol engines, 173F/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
 
 ## Frequently Asked Field Questions & Expert Answers\n\n### Q: How can agricultural machinery dealers increase their spare parts profitability?\n**Expert Resolution:** Focus on bundling consumable service kits (air filters, spark plugs, carburetors, cables, gear oil) with every seasonal service rather than selling parts piecemeal.\n\n### Q: What are the main reasons state DBT subsidy applications get rejected?\n**Expert Resolution:** Submissions typically fail due to mismatched engine serial numbers between the physical plate and invoice, missing FMTTI/SRFMTTI batch test certificates, or incorrect GST portal filing categories.\n\n### Q: What warranty support does KrishiGears offer to authorized dealers?\n**Expert Resolution:** KrishiGears provides genuine OEM-spec components, model-matched fitment support, marketing collateral, and tracked courier dispatch coordinated from our Jaipur logistics desk.\n\n`
   },
@@ -2107,7 +2107,7 @@ For agricultural workshops, mechanics, and equipment dealers across India, maint
 
 - **Surface Hardening:** Cultivator tines, auger tips, and drive shafts must carry induction hardening (HRC 48–52) to resist abrasion in quartz and gravel soils.
 - **Viton Seals:** Use double-lip Viton oil seals on rotor output shafts to withstand high soil friction and prevent oil contamination.
-- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7HP, 9HP petrol engines, KG-/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
+- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7.5HP, 9HP petrol engines, 173F/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
 
 ## Frequently Asked Field Questions & Expert Answers\n\n### Q: How can agricultural machinery dealers increase their spare parts profitability?\n**Expert Resolution:** Focus on bundling consumable service kits (air filters, spark plugs, carburetors, cables, gear oil) with every seasonal service rather than selling parts piecemeal.\n\n### Q: What are the main reasons state DBT subsidy applications get rejected?\n**Expert Resolution:** Submissions typically fail due to mismatched engine serial numbers between the physical plate and invoice, missing FMTTI/SRFMTTI batch test certificates, or incorrect GST portal filing categories.\n\n### Q: What warranty support does KrishiGears offer to authorized dealers?\n**Expert Resolution:** KrishiGears provides genuine OEM-spec components, model-matched fitment support, marketing collateral, and tracked courier dispatch coordinated from our Jaipur logistics desk.\n\n`
   },
@@ -2296,7 +2296,7 @@ However, traditional agricultural dealerships frequently struggle with seasonal 
 Traditional machinery distribution models required dealers to invest ₹10–15 lakh upfront to stock multiple container-loads of machinery before sowing season began. If monsoon rains were delayed or unseasonal weather altered crop planning, unsold machinery depreciated on showroom floors, incurring high financing costs.
 
 ### The Lean On-Demand Protocol
-1. **Starter Display MOQ:** Authorized KrishiGears dealers maintain a lean starter showroom display of just **2 machinery units** (e.g., one 7HP petrol power weeder and one 9HP/10HP diesel unit).
+1. **Starter Display MOQ:** Authorized KrishiGears dealers maintain a lean starter showroom display of just **2 machinery units** (e.g., one 7.5HP petrol power weeder and one 9HP/10HP diesel unit).
 2. **On-Demand Dispatch:** When a farmer commits with a booking advance, the dealership places an order through the central distributor or depot. Commercial machines dispatch directly from regional OEM partner depots with 3 to 5-day surface delivery.
 3. **Protected Profit Margins:** Standard dealer margins of **15% to 25% on machines** ensure healthy gross returns without speculative inventory risk.
 4. **Working Capital Velocity:** By turning inventory 15 to 20 times per year rather than 2 to 3 times, dealership Return on Capital Employed (ROCE) exceeds 45%.
@@ -2353,7 +2353,7 @@ Equipment dealers who operate a dedicated 1-bay service workshop retain over 85%
 "power-weeder-price-in-india-2026-b2b-dealer-wholesale-guide": {
     slug: "power-weeder-price-in-india-2026-b2b-dealer-wholesale-guide",
     title: "Power Weeder Price in India 2026: Complete Wholesale & Dealer Price Guide",
-    excerpt: "Commercial price breakdown of 7HP petrol, 5.5HP diesel, and 9HP/10HP heavy-duty power weeders across India with subsidy margins and distributor discounts.",
+    excerpt: "Commercial price breakdown of 7.5HP petrol, 5.5HP diesel, and 9HP/10HP heavy-duty power weeders across India with subsidy margins and distributor discounts.",
     cover_image: "/images/products/weeder.webp",
     created_at: "2026-03-01T10:00:00Z",
     tags: ["Power Weeder Price", "Wholesale", "Dealership Economics", "Commercial Quotations"],
@@ -2363,8 +2363,8 @@ Equipment dealers who operate a dedicated 1-bay service workshop retain over 85%
 
 | Power Weeder Model & Capacity | Wholesale Dealer Cost Range | Retail Farmer Price (Approx) | DBT Subsidy Benefit (40-50%) |
 | :--- | :--- | :--- | :--- |
-| **7 HP Petrol (Recoil Start, 212cc)** | ₹24,000 – ₹28,000 | ₹34,000 – ₹38,000 | ₹12,000 – ₹17,000 subsidy reimbursement |
-| **7 HP Petrol (Key Electric Start)** | ₹28,000 – ₹32,000 | ₹38,000 – ₹44,000 | ₹14,000 – ₹19,000 subsidy reimbursement |
+| **7.5 HP Petrol (Recoil Start, 212cc)** | ₹24,000 – ₹28,000 | ₹34,000 – ₹38,000 | ₹12,000 – ₹17,000 subsidy reimbursement |
+| **7.5 HP Petrol (Key Electric Start)** | ₹28,000 – ₹32,000 | ₹38,000 – ₹44,000 | ₹14,000 – ₹19,000 subsidy reimbursement |
 | **5.5 HP Diesel (173F Engine)** | ₹32,000 – ₹36,000 | ₹42,000 – ₹48,000 | ₹16,000 – ₹22,000 subsidy reimbursement |
 | **9 HP Petrol (Wolf Series, 270cc)** | ₹34,000 – ₹38,000 | ₹45,000 – ₹52,000 | ₹18,000 – ₹25,000 subsidy reimbursement |
 | **10 HP Diesel (186F Dual PTO)** | ₹42,000 – ₹48,000 | ₹56,000 – ₹65,000 | ₹22,000 – ₹30,000 subsidy reimbursement |
@@ -2502,7 +2502,7 @@ Contact KrishiGears sales or your local authorized dealer for an official profor
     title: "Power Weeder Subsidy in Madhya Pradesh 2026: e-Krishi Yantra Anudan",
     meta_title: "Power Weeder Subsidy in MP 2026",
     meta_description: "MP e-Krishi Yantra Anudan power weeder subsidy 2026: 40% to 50% DBT grant, lottery registration, required documents & KrishiGears quotation.",
-    excerpt: "How MP farmers and FPOs can claim up to 50% DBT subsidy on 7HP & 9HP petrol/diesel power weeders through e-Krishi Yantra Anudan portal.",
+    excerpt: "How MP farmers and FPOs can claim up to 50% DBT subsidy on 7.5HP & 9HP petrol/diesel power weeders through e-Krishi Yantra Anudan portal.",
     cover_image: "/images/products/weeder.webp",
     created_at: "2026-03-05T10:00:00Z",
     tags: ['Madhya Pradesh Subsidy', 'e-Krishi Yantra', 'Power Weeder', 'DBT Portal'],
@@ -2737,7 +2737,7 @@ Contact KrishiGears sales or your local authorized dealer for an official profor
     title: "Power Weeder Subsidy in Haryana 2026: AgriHaryana CRM Portal Guide",
     meta_title: "Power Weeder Subsidy in Haryana 2026",
     meta_description: "AgriHaryana portal power weeder subsidy 2026: SMAM online registration, 40% to 50% grant, Meri Fasal Mera Byora & KrishiGears quotation.",
-    excerpt: "Detailed guidelines on getting up to 50% subsidy on mini cultivators and 7HP weeders for paddy, cotton, and vegetable growers in Haryana.",
+    excerpt: "Detailed guidelines on getting up to 50% subsidy on mini cultivators and 7.5HP weeders for paddy, cotton, and vegetable growers in Haryana.",
     cover_image: "/images/products/weeder.webp",
     created_at: "2026-03-05T10:00:00Z",
     tags: ['Haryana Subsidy', 'AgriHaryana CRM', 'Power Weeder', 'SMAM Scheme'],
@@ -3154,26 +3154,26 @@ A mechanized earth auger drills a uniform, deep post hole in under 45 seconds. K
   "solar-earthing-bore-auger-machine-20ft-deep-hole-guide": {
     slug: "solar-earthing-bore-auger-machine-20ft-deep-hole-guide",
     title: "Solar Earthing Bore Auger Machine (20 Ft Depth): KG-EEA700 vs Handheld Earth Augers",
-    excerpt: "Technical guide for solar EPC contractors and electrical teams choosing between the 7 HP vertical guided KG-EEA700 deep earthing rig and handheld 63cc/70cc post hole diggers.",
+    excerpt: "Technical guide for solar EPC contractors and electrical teams choosing between the 7.5 HP vertical guided KG-EEA700 deep earthing rig and handheld 63cc/70cc post hole diggers.",
     cover_image: "/images/products/earth-auger.webp",
     created_at: "2026-12-01T10:10:00Z",
     tags: ["Solar Earthing Auger", "Post Hole Digger", "KG-EEA700", "KG-EA70", "KG-EA63"],
     meta_title: "20 Ft Solar Earthing Auger KG-EEA700 Guide",
-    meta_description: "Compare KrishiGears KG-EEA700 7 HP vertical guided 20-ft solar earthing rig (Rs 48,500) vs KG-EA63 & KG-EA70 handheld post hole diggers for solar & fencing.",
+    meta_description: "Compare KrishiGears KG-EEA700 7.5 HP vertical guided 20-ft solar earthing rig (Rs 48,500) vs KG-EA63 & KG-EA70 handheld post hole diggers for solar & fencing.",
     content: `Utility solar parks, telecom towers, and substation lightning arresters require vertical 10-foot to 20-foot chemical earthing pits to hit stable low-resistance soil strata. Standard 2-stroke handheld earth augers top out at 3–5 feet and stall or twist dangerously under deep clay torque.
 
 ## 1. Earthing Rig vs Handheld Auger Comparison
 
 | Model | Engine & Frame | Maximum Bore Depth | Bit Compatibility | Retail Benchmark (Incl. GST) |
 | :--- | :--- | :--- | :--- | :--- |
-| **KrishiGears KG-EEA700** | 7 HP (212cc 4-Stroke) + 6-ft Upright Guide Tower | **Up to 20 Ft** (modular 5-ft connecting rods) | 4-inch (100mm) tungsten-carbide bit | ₹48,500 |
+| **KrishiGears KG-EEA700** | 7.5 HP (212cc 4-Stroke) + 6-ft Upright Guide Tower | **Up to 20 Ft** (modular 5-ft connecting rods) | 4-inch (100mm) tungsten-carbide bit | ₹48,500 |
 | **KrishiGears KG-EA70** | 3.5 HP (70cc) Handheld / Commercial | 3–5 Ft | 4 to 12 inch (20mm shaft) | ₹15,400 |
 | **KrishiGears KG-EA63** | 3.0 HP (63cc) Handheld | 2.5–4 Ft | 4 to 8 inch (20mm shaft) | ₹12,490 |
 
 ## 2. How to Drill a Clean 20-Ft Solar Earthing Bore with KG-EEA700
 
 1. **Anchor & Plumb the Guide Tower**: Position the welded vertical tower over the marked pit location and stabilize the base legs on level ground.
-2. **Bore the First 5-Ft Pilot Section**: Engage the 7 HP gearbox smoothly to drive the carbide bit and first 5-ft rod down, clearing loose soil every 1.5–2 feet.
+2. **Bore the First 5-Ft Pilot Section**: Engage the 7.5 HP gearbox smoothly to drive the carbide bit and first 5-ft rod down, clearing loose soil every 1.5–2 feet.
 3. **Couple Modular 5-Ft Rods**: Lock successive 5-ft extension rods with high-tensile pins until reaching the 10-ft, 15-ft, or 20-ft target depth for copper-bonded electrode placement and chemical backfill.
 
 ## Frequently Asked Questions (Earthing & Post Hole Diggers)
@@ -3190,19 +3190,19 @@ A mechanized earth auger drills a uniform, deep post hole in under 45 seconds. K
   "back-rotary-vs-front-rotary-power-weeder-india-sugarcane-guide": {
     slug: "back-rotary-vs-front-rotary-power-weeder-india-sugarcane-guide",
     title: "Back Rotary vs Front Rotary Power Weeder in India: KG-186 10 HP Diesel vs KG-7500",
-    excerpt: "Learn when Indian farmers and dealers need a 10 HP rear-rotary diesel power tiller (KG-186-BR) vs a 7 HP front-rotary petrol weeder (KG-7500) for sugarcane, cotton, and orchards.",
+    excerpt: "Learn when Indian farmers and dealers need a 10 HP rear-rotary diesel power tiller (KG-186-BR) vs a 7.5 HP front-rotary petrol weeder (KG-7500) for sugarcane, cotton, and orchards.",
     cover_image: "/images/products/weeder.webp",
     created_at: "2026-12-01T10:15:00Z",
     tags: ["Back Rotary Power Weeder", "Power Tiller Price", "KG-186-BR", "KG-7500", "Sugarcane Weeder"],
     meta_title: "Back Rotary vs Front Rotary Power Weeder",
-    meta_description: "Compare 10 HP diesel back-rotary power weeder KG-186-BR (Rs 74,900) vs 7 HP petrol front-rotary KG-7500 (Rs 32,000) for sugarcane, black soil & orchards.",
+    meta_description: "Compare 10 HP diesel back-rotary power weeder KG-186-BR (Rs 74,900) vs 7.5 HP petrol front-rotary KG-7500 (Rs 32,000) for sugarcane, black soil & orchards.",
     content: `Choosing between a front-rotary power weeder (where blades replace the front drive wheels) and a rear-rotary PTO power weeder (where pneumatic drive wheels pull an independent rear rotavator box) is the single most important decision for sugarcane, orchard, and black cotton soil farmers.
 
 ## 1. Technical Comparison: Rear-Rotary vs Front-Rotary
 
 | Parameter | KrishiGears KG-186-BR (Back Rotary) | KrishiGears KG-7500 / KG-750 (Front Rotary) |
 | :--- | :--- | :--- |
-| **Engine & Fuel** | 10 HP (460cc 186F Diesel) | 7 HP (212cc 170F Petrol, Full Gear) |
+| **Engine & Fuel** | 10 HP (460cc 186F Diesel) | 7.5 HP (212cc 170F Petrol, Full Gear) |
 | **Traction & Stability** | Independent drive wheels + rear PTO rotor (minimal machine bounce) | Blades drive forward directly (lighter, tighter turning) |
 | **Best Crops & Soil** | Sugarcane ratoon, hard black cotton soil, deep horticulture | Vegetable beds, cotton rows, nurseries, 1–4 acre loam |
 | **Retail Benchmark** | ₹74,900 (incl. GST) | ₹32,000 – ₹34,500 (incl. GST) |
@@ -3210,7 +3210,7 @@ A mechanized earth auger drills a uniform, deep post hole in under 45 seconds. K
 ## 2. Matching the Machine to Your Soil & Acreage
 
 1. **Evaluate Soil Hardness**: If you work dry black cotton soil, clay clods, or sugarcane trash, choose the heavier 10 HP diesel KG-186-BR so independent wheel traction stops rotor jumping.
-2. **Measure Row Width & Turning Space**: For narrow vegetable ridges or orchard drip rows requiring tight headland turns, choose a 7 HP gear-drive petrol weeder with adjustable 24–42 inch tines.
+2. **Measure Row Width & Turning Space**: For narrow vegetable ridges or orchard drip rows requiring tight headland turns, choose a 7.5 HP gear-drive petrol weeder with adjustable 24–42 inch tines.
 3. **Confirm Spare & Attachment Continuity**: Verify standard 170F or 186F shaft splines and ridger/cage-wheel attachments before ordering.
 
 ## Frequently Asked Questions (Power Tillers & Weeders)
@@ -3221,13 +3221,13 @@ A mechanized earth auger drills a uniform, deep post hole in under 45 seconds. K
 ### Q: Are 5% GST invoices provided for power weeders and tillers?
 **Expert Resolution:** Agricultural soil-working tillers and weeders carry 5% GST under HSN 8432 on official KRISHIGEARS INDIA PRIVATE LIMITED tax invoices.
 
-### Q: Can dealers mix 7 HP petrol and 10 HP diesel models in an initial order?
+### Q: Can dealers mix 7.5 HP petrol and 10 HP diesel models in an initial order?
 **Expert Resolution:** Yes, starter dealer onboarding begins at 2 units with exact delivered pricing and dispatch terms confirmed on quotation.`
   },
   "gehu-dhan-katne-ki-machine-power-reaper-guide-india": {
     slug: "gehu-dhan-katne-ki-machine-power-reaper-guide-india",
     title: "Gehu & Dhan Katne Ki Machine: KrishiGears Power Reaper vs Brush Cutter Guide (2026)",
-    excerpt: "Compare 7 HP 4-ft self-propelled crop reapers (KG-CR120 & KG-4G120) against 4-stroke GX35 brush cutters with 80T paddy blades for wheat, rice, and fodder harvesting.",
+    excerpt: "Compare 7.5 HP 4-ft self-propelled crop reapers (KG-CR120 & KG-4G120) against 4-stroke GX35 brush cutters with 80T paddy blades for wheat, rice, and fodder harvesting.",
     cover_image: "/images/products/reaper.webp",
     created_at: "2026-12-01T10:20:00Z",
     tags: ["Gehu Katne Ki Machine", "Power Reaper", "Ghas Katne Ki Machine", "KG-CR120", "KG-GX35"],
@@ -3239,8 +3239,8 @@ A mechanized earth auger drills a uniform, deep post hole in under 45 seconds. K
 
 | Machine | Engine & Cutting Width | Output / Terrain | Best For | Retail Benchmark (Incl. GST) |
 | :--- | :--- | :--- | :--- | :--- |
-| **KrishiGears KG-CR120** | 7 HP Self-Propelled, 4-Foot (1200mm) Bar | ~0.8–1 Acre/hr on level fields | Commercial wheat, paddy & soybean harvesting | ₹64,500 |
-| **KrishiGears KG-4G120** | 7 HP Heavy Front-Mount Reaper | Heavy dense crop stands | Custom hiring & large flat plots | ₹64,500 |
+| **KrishiGears KG-CR120** | 7.5 HP Self-Propelled, 4-Foot (1200mm) Bar | ~0.8–1 Acre/hr on level fields | Commercial wheat, paddy & soybean harvesting | ₹64,500 |
+| **KrishiGears KG-4G120** | 7.5 HP Heavy Front-Mount Reaper | Heavy dense crop stands | Custom hiring & large flat plots | ₹64,500 |
 | **KrishiGears KG-GX35** | 35.8cc 4-Stroke Pure Petrol + 80T TCT Blade | Terraced hills, wet bunds, orchards | Small holdings, fodder grass & bund clearing | ₹10,990 |
 
 ## 2. Pre-Harvest Machine Setup Steps
@@ -3514,6 +3514,261 @@ Browse eligible machine categories on [West Bengal Dealer Network](/dealer/west-
 
 ### Q: How do West Bengal dealers and farmers request GST proforma invoices?
 **Expert Resolution:** Contact the KrishiGears desk via [West Bengal Dealer Support](/dealer/west-bengal) or [Bulk Order](/bulk-order) with your block/district and required machine model.`
+  },
+  "food-dehydrator-machine-price-india-kg-fd05-to-kg-fd116-guide": {
+    slug: "food-dehydrator-machine-price-india-kg-fd05-to-kg-fd116-guide",
+    title: "Food Dehydrator Machine Price in India (2026): KG-FD05 to KG-FD116 Vegetable & Fruit Dryer Guide",
+    excerpt: "Compare live KrishiGears stainless steel food dehydrator prices in India from ₹11,340 (KG-FD05 5-tray) to ₹2,09,340 (KG-FD116 116-tray). Covers vegetable & fruit drying, hot-air vs freeze dryers, and FPO buying checklist.",
+    cover_image: "/images/products/dehydrator.webp",
+    created_at: "2026-12-19T18:30:00Z",
+    tags: ["Food Dehydrator", "Vegetable Dehydrator", "Fruit Dryer", "Agro Processing", "KG-FD16"],
+    meta_title: "Food Dehydrator Price India 2026 | KG-FD05–FD116",
+    meta_description: "Commercial stainless steel food dehydrator machine price in India: ₹11,340 to ₹2,09,340 (5 to 116 trays). Compare vegetable, fruit & spice drying vs freeze dryers.",
+    content: `**Quick Answer:** Commercial stainless steel electric food dehydrator machine prices in India start at **₹11,340** for a 5-tray unit (\`KG-FD05\`) and scale to **₹21,340** for a 16-tray unit (\`KG-FD16\`) and **₹1,76,000–₹2,09,340** for 80–116 tray industrial units (\`KG-FD80\` / \`KG-FD116\`). These are hot-air tray dryers—distinct from vacuum freeze dryers, which cost substantially more and preserve freeze-dried crunch.
+
+## 1. Live KrishiGears Food Dehydrator Price List (2026)
+
+| Model | Trays | Ideal Use Case | Retail Benchmark (Incl. GST*) |
+| :--- | :--- | :--- | :--- |
+| **KrishiGears KG-FD05** | 5 Trays | Home agro-startups, trial spice/herb batches | **₹11,340** |
+| **KrishiGears KG-FD08** | 8 Trays | Small farm kitchens, dried mango/tomato/methi | **₹14,670** |
+| **KrishiGears KG-FD10 (Digital)** | 10 Trays | Controlled vegetable & fruit drying batches | **₹17,070** |
+| **KrishiGears KG-FD16** | 16 Trays | Growing D2C brands, SHGs & spice processors | **₹21,340** |
+| **KrishiGears KG-FD80 (Industrial)** | 80 Trays | Commercial dehydration units & FPOs | **₹1,76,000** |
+| **KrishiGears KG-FD116 (Industrial)** | 116 Trays | High-volume onion, garlic, ginger & herb plants | **₹2,09,340** |
+
+*Confirm exact freight, electrical phase requirement, tray dimensions, and dispatch timing in your GST quotation before ordering. Machines are ordered per confirmed sale.*
+
+## 2. Vegetable & Fruit Dehydrator vs Freeze Dryer: Which Should You Buy?
+
+- **Hot-Air Stainless Steel Dehydrators (\`KG-FD05\`–\`KG-FD116\`):** Circulate temperature-controlled warm air to remove moisture efficiently for dried onion flakes, garlic powder, ginger, turmeric, leafy greens, tomato chips, and mango slices. Lowest entry investment and operating cost per kg.
+- **Vacuum Freeze Dryers:** Sublimate ice directly under vacuum to preserve shape and instant rehydration for premium berries, dairy, and ready-to-eat meals, at a much higher capital and power cost. *(Note: KrishiGears solar and freeze-dryer SKUs \`KG-SD01\`, \`KG-SD02\`, and \`KG-DFD06\` remain held in draft awaiting verified photographs—ask our desk for current project-order availability.)*
+
+## 3. Where to Buy or Request FPO / Dealer Quotes
+
+- **Single-unit online purchase (GST invoice + pan-India transport):** [Commercial Food Dehydrators on FarmingTools.in](https://farmingtools.in/collections/commercial-food-dehydrators)
+- **Bulk / FPO / SHG quotations (MOQ & freight):** [KrishiGears Bulk Order Desk](/bulk-order) or WhatsApp **+91 60060 78815**
+
+## Frequently Asked Questions (Food Dehydrator & Vegetable Dryer FAQ)
+
+### Q: What is the price of a commercial food dehydrator machine in India?
+**Answer:** Stainless steel electric tray dehydrators range from **₹11,340** (\`5-tray KG-FD05\`) and **₹21,340** (\`16-tray KG-FD16\`) up to **₹1,76,000** (\`80-tray KG-FD80\`) and **₹2,09,340** (\`116-tray KG-FD116\`). Final delivered pricing depends on transport zone and confirmed configuration.
+
+### Q: Can one vegetable dehydrator dry onions, garlic, ginger, and fruits?
+**Answer:** Yes—stainless steel tray dehydrators handle vegetables, fruits, leafy herbs, chillies, and spices by adjusting batch load, slice thickness, and airflow/temperature settings. Always verify exact tray spacing and power supply before scheduling commercial runs.
+
+### Q: Are hot-air tray dehydrators the same as freeze dryers?
+**Answer:** No. Hot-air dehydrators evaporate moisture using heated airflow and suit flakes, chips, and powders at much lower machine cost. Freeze dryers operate under vacuum and freezing temperatures for ultra-low-moisture premium products.`
+  },
+  "hand-pallet-truck-hydraulic-stacker-drum-lifter-price-india-2026": {
+    slug: "hand-pallet-truck-hydraulic-stacker-drum-lifter-price-india-2026",
+    title: "Hand Pallet Truck, Hydraulic Stacker & Drum Lifter Price in India (2026): Warehouse & Mandi Guide",
+    excerpt: "Complete 2026 India price guide for 19 live KrishiGears Material Handling Equipment SKUs: 3T/5T hand pallet trucks, manual hydraulic stackers, drum lifters, scissor lift tables, and heavy-duty platform trolleys.",
+    cover_image: "/images/products/weeder.webp",
+    created_at: "2026-12-19T18:30:00Z",
+    tags: ["Material Handling", "Hand Pallet Truck", "Hydraulic Stacker", "Drum Lifter", "Scissor Lift Table"],
+    meta_title: "Hand Pallet Truck & Stacker Price India 2026",
+    meta_description: "Live prices for KrishiGears 3T & 5T hand pallet trucks (₹15,420+), hydraulic stackers (₹37,530+), drum lifters & scissor lift tables across India with GST invoice.",
+    content: `**Quick Answer:** In India (2026), KrishiGears **heavy-duty platform trolleys** start at **₹3,780**, **3 Ton hand pallet trucks** start at **₹15,420**, **hydraulic drum trolleys** start at **₹18,880**, and **manual hydraulic pallet stackers (1T–3T)** start at **₹37,530**—all shipped pan-India with GST tax invoices.
+
+## 1. Material Handling Equipment Price List (KrishiGears 2026)
+
+| Equipment Type | Capacity / Spec | Live Price Range | Ideal Facility |
+| :--- | :--- | :--- | :--- |
+| **Heavy-Duty Platform Trolley** | 150–600 Kg | **₹3,780–₹7,560** | Mandi shops, kirana depots, seed stores |
+| **Low-Position Drum Carrier** | 500 Kg | **₹12,280** | Oil, agro-chemical & edible oil drums |
+| **3 Ton Hand Pallet Truck** | 3 Ton standard | **₹15,420–₹17,000** | Warehouses, grain godowns, cold storages |
+| **Hydraulic Drum Trolley** | 300 Kg | **₹18,880** | Fertilizer, lubricant & food-grade drums |
+| **Double Scissor Lift Table** | 5 Ft height | **₹33,830–₹65,300** | Packing lines, die loading, dispatch docks |
+| **3 Ton Low-Height Pallet Truck** | 45 mm lowered height | **₹36,980** | Low-clearance skids & imported pallets |
+| **Manual Hydraulic Pallet Stacker** | 1T / 2T / 3T | **₹37,530–₹83,550** | Vertical racking & tempo/truck loading |
+| **Weight Scale Hydraulic Pallet Truck** | 2T / 3T | **₹43,270–₹45,630** | Incoming weigh-and-move mandi operations |
+| **5 Ton Hand Pallet Truck** | 5 Ton heavy duty | **₹44,840–₹46,420** | Industrial machinery & steel yards |
+| **Oil Drum Tipper (Multifunctional)** | 450 Kg | **₹70,020** | Pouring/tilting liquid & spice oil drums |
+| **3 Ton Stainless Steel Pallet Truck** | 3 Ton SS body | **₹79,460–₹1,11,240** | Dairy, food-processing & washdown floors |
+| **Electric Drum Stacker** | 350 Kg | **₹1,77,790** | High-frequency drum stacking |
+| **Battery Scissor Lift Trolley** | Powered lift | **₹1,36,100–₹1,88,800** | Automated warehouses & assembly bays |
+
+*Final freight, wheel material (nylon/PU), fork length, and lift height are confirmed in your quotation before dispatch.*
+
+## 2. Choosing Between Hand Pallet Truck, Stacker & Scissor Lift
+
+- **Need horizontal floor movement of palletized grain/fertilizer bags?** Choose a **3 Ton Hand Pallet Truck** (\`₹15,420–₹17,000\`)—or **Stainless Steel 3T** for wet food/dairy plants.
+- **Need vertical lifting onto trucks or racks?** Choose a **Manual Hydraulic Stacker** (\`1T / 2T / 3T\`, \`₹37,530+\`).
+- **Need safe 200L oil/chemical drum handling?** Pick **Low-Position Drum Carrier** (\`500 kg\`), **Hydraulic Drum Trolley** (\`300 kg\`), or **Oil Drum Tipper** (\`450 kg\`).
+- **Need ergonomic waist-height loading?** Use a **Scissor Lift Table** (\`double scissor\`, \`roller top\`, or \`ball-bearing top\`).
+
+Browse all 19 SKUs on [Material Handling Equipment on FarmingTools.in](https://farmingtools.in/collections/material-handling-equipment) or request fleet/warehouse quotes via [KrishiGears Bulk Order](/bulk-order).
+
+## Frequently Asked Questions (Material Handling Equipment FAQ)
+
+### Q: What is the price of a 3 Ton hand pallet truck in India?
+**Answer:** KrishiGears 3 Ton heavy-duty hand pallet trucks are priced at **₹15,420–₹17,000** (standard MS), **₹36,980** (45 mm low-height), **₹43,270–₹45,630** (built-in weighing scale), and **₹79,460–₹1,11,240** (stainless steel for food/dairy plants).
+
+### Q: How do I choose a manual hydraulic stacker vs a pallet truck?
+**Answer:** A pallet truck only lifts pallets a few centimetres off the floor for horizontal movement. A hydraulic stacker lifts pallets vertically for stacking on racks or loading tempos and pickup vehicles.`
+  },
+  "masala-pulverizer-atta-chakki-oil-expeller-price-india-2026": {
+    slug: "masala-pulverizer-atta-chakki-oil-expeller-price-india-2026",
+    title: "Masala Pulverizer, Commercial Atta Chakki & Oil Expeller Price in India (2026 Food Processing Guide)",
+    excerpt: "Compare verified 2026 prices across KrishiGears food processing machinery: instant masala grinders (₹11,330+), flour mills (₹11,490+), cold-press oil expellers (₹17,940+), dough kneaders (₹9,130+), and vegetable cutters.",
+    cover_image: "/images/products/dehydrator.webp",
+    created_at: "2026-12-19T18:30:00Z",
+    tags: ["Food Processing", "Masala Pulverizer", "Atta Chakki", "Oil Expeller", "Agro Processing"],
+    meta_title: "Masala Pulverizer & Atta Chakki Price India 2026",
+    meta_description: "Live KrishiGears prices for masala grinders (₹11,330+), domestic/commercial flour mills, cold-press oil expellers (₹17,940+), dough kneaders & rice mills in India.",
+    content: `**Quick Answer:** Commercial food-processing startup machines in India (2026) start at **₹9,130** for gear-box **dough kneaders**, **₹11,330** for **instant masala grinders**, **₹11,490** for **1HP–2HP flour mills / atta chakkis**, **₹14,950** for **1HP vegetable choppers**, and **₹17,940** for **400W cold-press oil expellers**—across 93 live KrishiGears SKUs with GST invoices.
+
+## 1. KrishiGears Food Processing Machinery Price Snapshot (2026)
+
+| Category / Machine | Capacity / Motor Range | Live Price Range | Primary Buyer |
+| :--- | :--- | :--- | :--- |
+| **Flour Mixing / Dough Kneader (Gear Box)** | Commercial batch | **₹9,130–₹31,000** | Bakeries, dhabas, cloud kitchens |
+| **Instant Masala Grinder** | 400 g – 3,000 g | **₹11,330–₹24,390** | Spice brands, kirana stores, SHGs |
+| **Table Top Flour Mill (Square)** | 1HP – 2HP | **₹11,490–₹16,680** | Home businesses & fresh-atta retail |
+| **Commercial Masala Grinder & Garlic Peeler** | Multi-capacity | **₹12,280–₹53,500** | Catering units & spice processors |
+| **Commercial Gravy Making Machine** | 2HP – 7.5HP | **₹12,900–₹69,230** | Hotels, hostels & wedding caterers |
+| **Fully Automatic Domestic Flour Mill** | 1HP / 2HP | **₹14,790–₹25,810** | Households & boutique grain mills |
+| **1HP Vegetable Chopper / Cutter** | 40–50 kg/hr · 7–8 blades | **₹14,950–₹30,680** | Canteens, mess kitchens, hotels |
+| **Cold Press Oil Expeller** | 400W (0.25HP) to 1600W | **₹17,940–₹56,640** | Mustard/groundnut/sesame FPOs |
+| **Namkeen / Masala Mixer & Deoiler** | 10–30 kg / 1.5–5 ft | **₹23,600–₹94,400** | Snack & namkeen manufacturers |
+| **Mawa / Khoya Making Machine** | 55 / 110 Ltr | **₹92,520–₹1,08,250** | Dairy plants & sweet shops |
+
+*Single-phase vs three-phase motor compatibility, chamber material, and output kg/hr must be verified on your model quotation prior to dispatch.*
+
+## 2. How to Match Machine Power to Your Kitchen or Micro-Mill
+
+- **Fresh Spice & Dry Masala Grinding (\`₹11,330+\`):** Instant batch grinders handle dry turmeric, coriander, chilli, and whole spices cleanly without overheating aroma oils on small batches.
+- **Cold-Press Oil Extraction (\`₹17,940–₹56,640\`):** Match 400W units for home/sample retail counters and 600W–1600W commercial expellers for continuous mustard, peanut, or coconut pressing.
+- **Combine Processing With Dehydration:** Pairing a **vegetable cutter** + **stainless steel food dehydrator (\`KG-FD16\`)** + **masala grinder** lets Indian FPOs and SHGs convert fresh onion, garlic, ginger, or turmeric into packaged powder lines.
+
+Explore all 94 catalog entries in [Food Processing Machinery on FarmingTools.in](https://farmingtools.in/collections/food-processing-machinery) or request turnkey FPO quotes at [KrishiGears Bulk Order](/bulk-order).
+
+## Frequently Asked Questions (Masala Pulverizer, Atta Chakki & Oil Expeller FAQ)
+
+### Q: How much does a masala pulverizer / instant grinder cost in India?
+**Answer:** KrishiGears instant masala grinders (\`400g–3000g\`) start at **₹11,330–₹24,390**, and heavy-duty commercial masala grinder / garlic peeler combinations run **₹12,280–₹53,500** including GST.
+
+### Q: Can I run a 1HP–2HP atta chakki or cold-press oil expeller on home electricity?
+**Answer:** Most 1HP–2HP table-top/domestic flour mills and 400W–600W cold-press oil expellers run on standard single-phase 220V–240V AC supply, subject to proper MCB rating and earthing—always confirm exact phase rating on your quotation.`
+  },
+  "chain-trencher-trench-digger-machine-price-india-tr15d-guide": {
+    slug: "chain-trencher-trench-digger-machine-price-india-tr15d-guide",
+    title: "Chain Trencher & Trench Digger Machine Price in India (2026): Wheeled Single vs Double Chain (TR15D)",
+    excerpt: "Contractor guide to self-propelled wheeled chain trenchers (NOT crawler tracks) in India. Compare TR15D single chain (150×900 mm) vs double chain (300×500–600 mm) and tractor-mounted KG-TT200 pricing.",
+    cover_image: "/images/catalog/hero-verified/tr15d-wheeled-front.webp",
+    created_at: "2026-12-19T18:30:00Z",
+    tags: ["Chain Trencher", "Trench Digger", "TR15D", "Drip Irrigation", "Solar Cabling"],
+    meta_title: "Chain Trencher Price India 2026 | Wheeled TR15D",
+    meta_description: "Self-propelled 15 HP diesel wheeled chain trencher price in India: ₹3,50,000–₹3,91,510 (pneumatic tires, single vs double chain). Compare TR15D vs tractor trencher.",
+    content: `**Quick Answer:** Self-propelled **15 HP diesel wheeled chain trencher** prices in India start at **₹3,50,000** (\`KrishiGears KG-TR15D\` single chain) to **₹3,91,510** (\`Mecstroke TR15D\` double chain). Critically, these walk-behind units ride on **heavy-duty pneumatic rubber tires (NOT crawler tracks)**—making transport, turning, and field steering straightforward for solar, OFC, and HDPE drip contractors.
+
+## 1. Wheeled Chain Trencher Comparison (Single vs Double Chain)
+
+| Model | Chain Configuration | Trench Width × Depth | Drive / Engine | Price Benchmark |
+| :--- | :--- | :--- | :--- | :--- |
+| **KrishiGears KG-TR15D** | Single / Double Chain | 150×900 mm (SC) · 300×500–600 mm (DC) | 15 HP 455cc Diesel · Pneumatic Tires | **₹3,50,000–₹3,90,000** |
+| **Mecstroke TR15D** | Single / Double Chain | 150×900 mm (SC) · 300×500–600 mm (DC) | 15 HP 455cc Diesel · Self Start · Tires | **₹3,74,360–₹3,91,510** |
+| **KrishiGears KG-TT200** | Tractor-Mounted PTO | Up to 800 mm × 2,000 mm | 120–180 HP Tractor PTO Creeper | **₹4,00,000** |
+
+*Manufacturer spec note: Trench width and depth are inversely proportional on a 15 HP diesel frame—wider double-chain setups run shallower (\`500–600 mm\`) to protect the chain and gearbox from soil overload.*
+
+## 2. Pneumatic Rubber Tires vs Crawler Tracks
+
+- **Why wheeled pneumatic tires matter:** The \`TR15D\` uses heavy-duty pneumatic rubber tires with a front positioning guide wheel and a **360° rotatable, height-adjustable handle**, plus a **hydraulic boom lift controller**. Do not confuse wheeled self-propelled trenchers with rubber crawler-track trenchers.
+- **Included manufacturer spare kit:** English manual, tool kit, sprocket, filter, lift switch, steering cable, chain connectors (2), chains (2), V-belts (2), nuts (4), and screws (4). *(Confirm final kit contents on your quotation.)*
+
+## 3. Single Chain vs Double Chain — Which Should Contractors Pick?
+
+- **Single Chain (\`12–20 cm\` width, \`80–100 cm\` depth):** Best for optical fiber cable (OFC), electrical conduit, and narrow drip sub-main pipelines where deeper vertical cuts matter.
+- **Double Chain (\`25–30 cm\` width, \`50–70 cm\` depth):** Best for wider irrigation headers, dual cable ducts, and orchard fertilizer/drainage trenches.
+
+See live specs and photos on [KG-TR15D Trencher](/products/kg-tr15d-trencher) or [Portable Trenchers on FarmingTools.in](https://farmingtools.in/collections/portable-trenchers).
+
+## Frequently Asked Questions (Chain Trencher / Trench Digger FAQ)
+
+### Q: Do TR15D portable trenchers run on crawler tracks or tires?
+**Answer:** TR15D self-propelled trenchers run on **heavy-duty pneumatic rubber tires** (NOT crawler tracks), paired with a front guide wheel and hydraulic cutting-boom lift.
+
+### Q: How fast can a 15 HP wheeled chain trencher dig?
+**Answer:** Up to **100 m/hr** depending on soil hardness, moisture, stones, and selected chain width/depth.`
+  },
+  "back-rotary-power-weeder-price-india-2026-rear-tine-buying-guide": {
+    slug: "back-rotary-power-weeder-price-india-2026-rear-tine-buying-guide",
+    title: "Back Rotary Power Weeder Price in India (2026): Rear-Tine 9HP–10HP Petrol & Diesel Buying Guide",
+    excerpt: "Compare 2026 back rotary (rear-tine) power weeder prices in India: Double Wolf 950A (₹58,800), KrishiGears KG-186 (₹74,900), and X1-186BR (₹1,43,990). Learn when rear-tine beats front-tine weeders.",
+    cover_image: "/images/products/weeder.webp",
+    created_at: "2026-12-19T18:30:00Z",
+    tags: ["Back Rotary Power Weeder", "Rear Tine Weeder", "Power Weeder Price", "Sugarcane", "KG-186"],
+    meta_title: "Back Rotary Power Weeder Price India 2026",
+    meta_description: "Back rotary power weeder price in India: ₹58,800 (9HP petrol) to ₹74,900–₹1,43,990 (10HP diesel). Compare rear-tine vs front-tine for sugarcane & hard soil.",
+    content: `**Quick Answer:** **Back rotary (rear-tine) power weeder** prices in India (2026) range from **₹58,800** (\`Double Wolf 950A\` 9 HP petrol) to **₹74,900** (\`KrishiGears KG-186\` 10 HP diesel) and **₹1,43,990** (\`X1 Power X1-186BR\` diesel). Compared with front-tine 7.5HP weeders, rear-tine machines keep heavy rotary blades behind self-propelled drive wheels—cutting operator recoil and delivering deeper seedbeds in hard black cotton soil and sugarcane ratoons.
+
+## 1. Live Back-Rotary Power Weeder Models & Prices (2026)
+
+| Model | Engine / Fuel | Drive Type | Live Price | Best Suited For |
+| :--- | :--- | :--- | :--- | :--- |
+| **Double Wolf 950A** | 9 HP 177F Petrol | Rear-Tine Back Rotary | **₹58,800** | Dry-land vegetable beds, orchard strips |
+| **KrishiGears KG-186** | 10 HP 186F Diesel | Rear-Tine Back Rotary | **₹74,900** | Hard black soil, sugarcane, deep tillage |
+| **X1 Power X1-186BR** | 186F Diesel | Heavy Rear-Tine Back Rotary | **₹1,43,990** | Commercial contract cultivation |
+
+*Confirm exact HP label, rotary box width, tyre size, and included attachments before ordering.*
+
+## 2. Back Rotary (Rear-Tine) vs Front-Tine 7.5HP Power Weeder
+
+- **Operator Fatigue:** Front-tine 7.5HP petrol weeders pull the machine forward via rotating tines—affordable and agile for narrow vegetable rows, but bouncy in hard clay. Rear-tine machines propel themselves with rubber tires while the trailing rotary box pulverizes soil smoothly.
+- **Seedbed Finish:** Rear-tine gearboxes produce finer, flatter tilth in one pass, making them preferred by **sugarcane, banana, turmeric, and orchard growers**.
+- **Budget & Transport:** Choose a **7.5HP front-tine petrol weeder** if your land is light-to-medium loam under 2 acres and budget is tight; step up to a **9HP–10HP back rotary** for heavy soil, 3+ acres, or commercial hiring.
+
+Browse [Rear-Rotary Power Weeders on FarmingTools.in](https://farmingtools.in/collections/rear-rotary-power-weeders) or request dealer slab pricing at [KrishiGears Bulk Order](/bulk-order).
+
+## Frequently Asked Questions (Back Rotary Power Weeder FAQ)
+
+### Q: What is the price of a back rotary power weeder in India?
+**Answer:** Entry petrol back rotary weeders like the \`Double Wolf 950A\` (9 HP) start around **₹58,800**, while 10 HP diesel models (\`KrishiGears KG-186\`) start at **₹74,900** and heavy commercial units reach **₹1,43,990**.
+
+### Q: Is diesel or petrol better for a back rotary weeder?
+**Answer:** Diesel (\`186F\`) costs more upfront but delivers higher low-RPM torque and lower fuel expense per acre for heavy clay soils and high annual hours. Petrol (\`177F\`) keeps purchase weight and upfront cost lower for seasonal vegetable farms.`
+  },
+  "4-stroke-brush-cutter-machine-price-india-2026-buyers-guide": {
+    slug: "4-stroke-brush-cutter-machine-price-india-2026-buyers-guide",
+    title: "Brush Cutter Machine Price in India (2026): 4-Stroke vs 2-Stroke, Side-Pack vs Backpack Guide",
+    excerpt: "Complete 2026 India brush cutter & grass cutting machine guide: compare 35cc 4-stroke vs 50cc/52cc 2-stroke, side-pack vs backpack ergonomics, paddy harvester guards, and live prices from ₹14,210.",
+    cover_image: "/images/products/brush-cutter.webp",
+    created_at: "2026-12-19T18:30:00Z",
+    tags: ["Brush Cutter", "4-Stroke Brush Cutter", "Grass Cutting Machine", "Backpack Brush Cutter", "Paddy Harvester"],
+    meta_title: "4-Stroke Brush Cutter Price India 2026 | Buying Guide",
+    meta_description: "Brush cutter machine price in India (2026): 35cc 4-stroke & 50cc backpack kits from ₹14,210–₹19,000. Compare side-pack vs backpack, blades & grass cutting use.",
+    content: `**Quick Answer:** Reliable agricultural **backpack brush cutters** start at **₹14,210** (\`RBD 35cc\` with tiller) to **₹19,000** (\`RBD 50cc\` full-attachment kit). Choose **4-stroke pure petrol (\`35cc\`)** for zero oil-mixing, quieter operation, and lower smoke; choose **2-stroke (\`50cc–52cc\`)** for thick woody scrub, sugarcane trash, and maximum cutting torque per rupee.
+
+## 1. Live Brush Cutter Comparison (Verified 2026 Prices)
+
+| Model | Engine / Style | Attachments Included | Live Price | Best Use Case |
+| :--- | :--- | :--- | :--- | :--- |
+| **RBD 35cc Backpack + Tiller** | 35cc Backpack | Tiller attachment | **₹14,210** | Bund trimming + light inter-row weeding |
+| **RBD 50cc Backpack (Standard)** | 50cc Backpack | Without tiller | **₹16,000** | Heavy field grass & paddy bunds |
+| **RBD 50cc Backpack 2-in-1** | 50cc Backpack | With tiller attachment | **₹16,000** | Grass clearing + orchard weeding |
+| **RBD 35cc Backpack Full Kit** | 35cc Backpack | All attachments | **₹18,500** | All-round farm grass & small garden work |
+| **RBD 50cc Backpack + Chainsaw** | 50cc Backpack | Chainsaw pruning head | **₹19,000** | Orchard branch pruning + tall brush |
+| **RBD 50cc Backpack Full Kit** | 50cc Backpack | All attachments | **₹19,000** | Heavy commercial clearing & paddy harvest |
+
+*Always verify exact stroke type (2-stroke oil mix vs 4-stroke pure petrol) and blade guards on the selected model page before starting.*
+
+## 2. Side-Pack vs Backpack & Blade Selection Guide
+
+- **Side-Pack Brush Cutter:** Better balance and lighter dead weight on flat lawns, orchards, and short-duration home grass cutting.
+- **Backpack Brush Cutter:** Transfers engine weight onto padded twin shoulder straps with a flexible drive shaft—essential for long hours on uneven terraces, steep bunds, and paddy harvesting.
+- **Pick the Right Head:** Nylon tap-and-go line for soft lawn grass near walls/trees; **3T blade** for dense weeds and fodder; **80T carbide blade** for woody scrub, sugarcane, and paddy/wheat crop cutting (paired with crop collector guard).
+
+Browse all 59 models in [Brush Cutters on FarmingTools.in](https://farmingtools.in/collections/brush-cutters) or request bulk dealer rates on [KrishiGears Brush Cutters](/products/category/brush-cutters).
+
+## Frequently Asked Questions (Brush Cutter & Grass Cutting Machine FAQ)
+
+### Q: What is the difference between a 4-stroke and 2-stroke brush cutter?
+**Answer:** A 4-stroke (\`35cc\`) runs on pure petrol with a separate engine-oil sump—easier starts, less smoke, and simpler daily fueling. A 2-stroke (\`50cc–52cc\`) burns a pre-mixed petrol + 2T oil blend for stronger peak RPM and lower weight in thick woody brush.
+
+### Q: What is the safest way to use a brush cutter as a small grass cutting machine for home or farm?
+**Answer:** Use a nylon trimmer head (not steel blades) around stones, fencing, and concrete edges, wear eye/shin protection, and always keep the debris guard securely bolted.`
   },
 };
 
