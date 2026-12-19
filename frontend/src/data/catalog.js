@@ -432,7 +432,11 @@ export const PRODUCTS = [
     ],
     "price": 26000,
     "images": [
-      "/images/catalog/kg-170f.webp"
+      "/images/catalog/clicked/pw-riga-italy-ks1000-170f-hero.webp",
+      "/images/catalog/clicked/pw-riga-italy-ks1000-170f-side.webp",
+      "/images/catalog/clicked/pw-riga-italy-ks1000-170f-front.webp",
+      "/images/catalog/clicked/pw-riga-italy-ks1000-170f-rear.webp",
+      "/images/catalog/clicked/pw-riga-italy-ks1000-170f-nameplate.webp"
     ],
     "specs": {
       "Engine": "4 Stroke Petrol",
@@ -691,7 +695,10 @@ export const PRODUCTS = [
     ],
     "price": 14500,
     "images": [
-      "/images/catalog/kg-baby-weeder.webp"
+      "/images/catalog/clicked/mini-weeder-4hp-82cc-hero.webp",
+      "/images/catalog/clicked/mini-weeder-4hp-82cc-front.webp",
+      "/images/catalog/clicked/mini-weeder-4hp-82cc-side.webp",
+      "/images/catalog/clicked/mini-weeder-4hp-82cc-rear.webp"
     ],
     "specs": {
       "Type": "Compact Baby Weeder",
@@ -1231,7 +1238,10 @@ export const PRODUCTS = [
     "price": 58000,
     "comparePrice": 68000,
     "images": [
-      "/images/catalog/kg-1000d-kibao.webp"
+      "/images/catalog/clicked/pw-7hp-diesel-173f-b1000d-hero.webp",
+      "/images/catalog/clicked/pw-7hp-diesel-173f-b1000d-side.webp",
+      "/images/catalog/clicked/pw-7hp-diesel-173f-b1000d-front.webp",
+      "/images/catalog/clicked/pw-7hp-diesel-173f-b1000d-rear.webp"
     ],
     "specs": {
       "Starting": "Manual",
@@ -1288,7 +1298,10 @@ export const PRODUCTS = [
     "price": 58000,
     "comparePrice": 68000,
     "images": [
-      "/images/catalog/bi-bi-1000.webp"
+      "/images/catalog/clicked/pw-7hp-diesel-173f-b1000d-hero.webp",
+      "/images/catalog/clicked/pw-7hp-diesel-173f-b1000d-side.webp",
+      "/images/catalog/clicked/pw-7hp-diesel-173f-b1000d-front.webp",
+      "/images/catalog/clicked/pw-7hp-diesel-173f-b1000d-rear.webp"
     ],
     "specs": {
       "Starting": "Manual",
@@ -1402,7 +1415,10 @@ export const PRODUCTS = [
     "price": 58000,
     "comparePrice": 68000,
     "images": [
-      "/images/catalog/kg-1150d-manual.webp"
+      "/images/catalog/clicked/pw-x1-1150e-186fa-diesel-hero.webp",
+      "/images/catalog/clicked/pw-x1-1150e-186fa-diesel-side.webp",
+      "/images/catalog/clicked/pw-x1-1150e-186fa-diesel-front.webp",
+      "/images/catalog/clicked/pw-x1-1150e-186fa-diesel-rear.webp"
     ],
     "specs": {
       "Starting": "Manual",
@@ -1458,7 +1474,10 @@ export const PRODUCTS = [
     "price": 68000,
     "comparePrice": 78000,
     "images": [
-      "/images/catalog/kg-1150d-electric.webp"
+      "/images/catalog/clicked/pw-x1-1150e-186fa-diesel-hero.webp",
+      "/images/catalog/clicked/pw-x1-1150e-186fa-diesel-side.webp",
+      "/images/catalog/clicked/pw-x1-1150e-186fa-diesel-front.webp",
+      "/images/catalog/clicked/pw-x1-1150e-186fa-diesel-rear.webp"
     ],
     "specs": {
       "Starting": "Electric",
@@ -1514,7 +1533,11 @@ export const PRODUCTS = [
     "price": 68000,
     "comparePrice": 78000,
     "images": [
-      "/images/catalog/kg-188d-recoil.webp"
+      "/images/catalog/clicked/pw-12hp-188fa-1200k-hero.webp",
+      "/images/catalog/clicked/pw-12hp-188fa-1200k-front.webp",
+      "/images/catalog/clicked/pw-12hp-188fa-1200k-side.webp",
+      "/images/catalog/clicked/pw-12hp-188fa-1200k-rear.webp",
+      "/images/catalog/clicked/pw-12hp-188fa-1200k-nameplate.webp"
     ],
     "specs": {
       "Starting": "Recoil",
@@ -1570,7 +1593,11 @@ export const PRODUCTS = [
     "price": 68000,
     "comparePrice": 78000,
     "images": [
-      "/images/catalog/kg-188d-electric.webp"
+      "/images/catalog/clicked/pw-12hp-188fa-1200k-hero.webp",
+      "/images/catalog/clicked/pw-12hp-188fa-1200k-front.webp",
+      "/images/catalog/clicked/pw-12hp-188fa-1200k-side.webp",
+      "/images/catalog/clicked/pw-12hp-188fa-1200k-rear.webp",
+      "/images/catalog/clicked/pw-12hp-188fa-1200k-nameplate.webp"
     ],
     "specs": {
       "Starting": "Electric",
@@ -13408,6 +13435,43 @@ export const PRODUCTS = [
     "hsn": "8424",
     "gst": 18,
     "farmingtoolsHandle": "kg-stg-mitsuyama-my-hpw-1600-e8a7a3fc"
+  },
+  {
+    "slug": "double-wolf-950a-back-rotary",
+    "category": "power-weeders",
+    "name": "Double Wolf 950A 9 HP Petrol Back Rotary Power Weeder (177F Gear-Driven)",
+    "model": "950A / 177F",
+    "brand": "Double Wolf",
+    "badges": ["Back Rotary", "Gear-Driven", "Real Unit Photos"],
+    "price": 0,
+    "images": [
+      "/images/catalog/clicked/double-wolf-950a-177f-hero.webp",
+      "/images/catalog/clicked/double-wolf-950a-177f-rear-tine.webp",
+      "/images/catalog/clicked/double-wolf-950a-177f-front34.webp",
+      "/images/catalog/clicked/double-wolf-950a-177f-front.webp",
+      "/images/catalog/clicked/double-wolf-950a-177f-nameplate.webp"
+    ],
+    "specs": {
+      "Model": "950A (verified nameplate)",
+      "Engine": "177F 4-Stroke Petrol",
+      "Rotary Type": "Back Rotary (Rear-Tine)",
+      "Tilling Scope": "800–1300 mm",
+      "Tilling Depth": "150–300 mm",
+      "Driving Model": "Gear-driven",
+      "Max Power": "9.0 (4.8) kW / 3600 RPM",
+      "N.W. / G.W.": "138.5 / 152 kg"
+    },
+    "features": [
+      "Rear-tine (back rotary) shielded blade assembly for safer inter-row tilling",
+      "Gear-driven heavy-duty transmission (no belt slip in hard soil)",
+      "Wide 800–1300 mm tilling width with 150–300 mm depth",
+      "Real unit inspected photos; color and accessories may vary across batches"
+    ],
+    "applications": ["Sugarcane inter-row weeding", "Cotton & orchard cultivation", "Hard dryland preparation"],
+    "benefits": ["Balanced rear-tine traction", "Low operator fatigue", "PAN-India spare parts support"],
+    "warranty": "Manufacturer warranty per brand terms + KrishiGears PAN-India spare parts support.",
+    "hsn": "8432",
+    "gst": 5
   }
 ];
 
