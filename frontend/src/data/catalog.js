@@ -657,7 +657,8 @@ export const PRODUCTS = [
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "hsn": "8432",
-    "gst": 5
+    "gst": 5,
+    "video": "https://www.youtube.com/watch?v=MB_yQ1EkmUo"
   },
   {
     "brand": "KrishiGears",
@@ -700,7 +701,8 @@ export const PRODUCTS = [
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
     "hsn": "8432",
-    "gst": 5
+    "gst": 5,
+    "video": "https://www.youtube.com/watch?v=tW62bIWnJwc"
   },
   {
     "brand": "KrishiGears",
@@ -2208,7 +2210,10 @@ export const PRODUCTS = [
     "price": 36000,
     "comparePrice": null,
     "images": [
-      "/images/catalog/bi-bi-600.webp"
+      "/images/catalog/bi-bi-600.webp",
+      "https://bushraimpex.com/machines/Bi-600 ATV Series 2.png",
+      "https://bushraimpex.com/machines/Bi-600 ATV Series.png",
+      "https://bushraimpex.com/machines/Bi-600%20ATV%20Series.png"
     ],
     "specs": {
       "Starting": "Recoil",
@@ -2262,7 +2267,9 @@ export const PRODUCTS = [
     "price": 36000,
     "comparePrice": null,
     "images": [
-      "/images/catalog/bi-bi-600p-h-l.webp"
+      "/images/catalog/bi-bi-600p-h-l.webp",
+      "https://bushraimpex.com/machines/Bi-600P HL Series.png",
+      "https://bushraimpex.com/machines/Bi-600P%20HL%20Series.png"
     ],
     "specs": {
       "Transmission": "Gear Drive",
@@ -2317,7 +2324,9 @@ export const PRODUCTS = [
     "price": 24000,
     "comparePrice": 28000,
     "images": [
-      "/images/catalog/kg-mw-70-mini.webp"
+      "/images/catalog/kg-mw-70-mini.webp",
+      "https://bushraimpex.com/machines/X1-MW-70 Mini Weeder.png",
+      "https://bushraimpex.com/machines/X1-MW-70%20Mini%20Weeder.png"
     ],
     "specs": {
       "Engine Model": "1E48F-S",
@@ -2402,7 +2411,6 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=XErTJ11jW2o",
     "hsn": "8432",
     "gst": 5
   },
@@ -2453,7 +2461,6 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=XErTJ11jW2o",
     "hsn": "8432",
     "gst": 5
   },
@@ -2504,7 +2511,6 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=XErTJ11jW2o",
     "hsn": "8432",
     "gst": 5
   },
@@ -2555,7 +2561,6 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=XErTJ11jW2o",
     "hsn": "8432",
     "gst": 5
   },
@@ -2605,7 +2610,6 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=XErTJ11jW2o",
     "hsn": "8432",
     "gst": 5
   },
@@ -2656,7 +2660,6 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=XErTJ11jW2o",
     "hsn": "8432",
     "gst": 5
   },
@@ -2707,7 +2710,6 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=XErTJ11jW2o",
     "hsn": "8432",
     "gst": 5
   },
@@ -2758,7 +2760,6 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=XErTJ11jW2o",
     "hsn": "8432",
     "gst": 5
   },
@@ -2809,7 +2810,6 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=XErTJ11jW2o",
     "hsn": "8432",
     "gst": 5
   },
@@ -2860,7 +2860,6 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=XErTJ11jW2o",
     "hsn": "8432",
     "gst": 5
   },
@@ -2910,7 +2909,6 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=XErTJ11jW2o",
     "hsn": "8432",
     "gst": 5
   },
@@ -2960,7 +2958,6 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=XErTJ11jW2o",
     "hsn": "8432",
     "gst": 5
   },
@@ -3011,7 +3008,6 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=XErTJ11jW2o",
     "hsn": "8432",
     "gst": 5
   },
@@ -3062,7 +3058,6 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=XErTJ11jW2o",
     "hsn": "8432",
     "gst": 5
   },
@@ -3113,7 +3108,6 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=XErTJ11jW2o",
     "hsn": "8432",
     "gst": 5
   },
@@ -3164,7 +3158,6 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=XErTJ11jW2o",
     "hsn": "8432",
     "gst": 5
   },
@@ -3215,7 +3208,6 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=XErTJ11jW2o",
     "hsn": "8432",
     "gst": 5
   },
@@ -3266,7 +3258,6 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=XErTJ11jW2o",
     "hsn": "8432",
     "gst": 5
   },
@@ -3317,7 +3308,6 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=XErTJ11jW2o",
     "hsn": "8432",
     "gst": 5
   },
@@ -3368,7 +3358,6 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=XErTJ11jW2o",
     "hsn": "8432",
     "gst": 5
   },
@@ -3419,7 +3408,6 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=XErTJ11jW2o",
     "hsn": "8432",
     "gst": 5
   },
@@ -3466,7 +3454,6 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=XErTJ11jW2o",
     "hsn": "8432",
     "gst": 5
   },
@@ -3517,7 +3504,6 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=Dk8QFoE-h2k",
     "hsn": "8432",
     "gst": 5
   },
@@ -3568,7 +3554,6 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=XErTJ11jW2o",
     "hsn": "8432",
     "gst": 5
   },
@@ -3619,7 +3604,6 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=XErTJ11jW2o",
     "hsn": "8432",
     "gst": 5
   },
@@ -3670,7 +3654,6 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=XErTJ11jW2o",
     "hsn": "8432",
     "gst": 5
   },
@@ -3720,7 +3703,6 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=XErTJ11jW2o",
     "hsn": "8432",
     "gst": 5
   },
@@ -3771,7 +3753,6 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=XErTJ11jW2o",
     "hsn": "8432",
     "gst": 5
   },
@@ -3821,7 +3802,6 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=XErTJ11jW2o",
     "hsn": "8432",
     "gst": 5
   },
@@ -3871,7 +3851,6 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=XErTJ11jW2o",
     "hsn": "8432",
     "gst": 5
   },
@@ -3922,7 +3901,6 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=EsLWgk1cdIE",
     "hsn": "8432",
     "gst": 5
   },
@@ -3973,7 +3951,6 @@ export const PRODUCTS = [
       "Ergonomic backpack / shoulder harness reduces operator fatigue"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=EsLWgk1cdIE",
     "hsn": "8467",
     "gst": 18
   },
@@ -4024,7 +4001,6 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=EsLWgk1cdIE",
     "hsn": "8432",
     "gst": 5
   },
@@ -4073,7 +4049,6 @@ export const PRODUCTS = [
       "Automated chain lubrication system"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=EsLWgk1cdIE",
     "hsn": "8467",
     "gst": 18
   },
@@ -4174,7 +4149,6 @@ export const PRODUCTS = [
       "Dual-operator safety handle bars with emergency throttle stop"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=EsLWgk1cdIE",
     "hsn": "8432",
     "gst": 5
   },
@@ -4224,7 +4198,6 @@ export const PRODUCTS = [
       "Compact carry frame for easy field mobility"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=EsLWgk1cdIE",
     "hsn": "8413",
     "gst": 18
   },
@@ -4325,7 +4298,6 @@ export const PRODUCTS = [
       "High-capacity grass collector reduces manual bagging toil"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=EsLWgk1cdIE",
     "hsn": "8433",
     "gst": 5
   },
@@ -4376,7 +4348,6 @@ export const PRODUCTS = [
       "High-capacity grass collector reduces manual bagging toil"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=EsLWgk1cdIE",
     "hsn": "8433",
     "gst": 5
   },
@@ -4427,7 +4398,6 @@ export const PRODUCTS = [
       "High-capacity grass collector reduces manual bagging toil"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=EsLWgk1cdIE",
     "hsn": "8433",
     "gst": 5
   },
@@ -4477,7 +4447,6 @@ export const PRODUCTS = [
       "Heavy-duty vibration-free steel frame"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=EsLWgk1cdIE",
     "hsn": "8436",
     "gst": 5
   },
@@ -4522,7 +4491,6 @@ export const PRODUCTS = [
       "Genuine replacement spare parts procured per order"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=EsLWgk1cdIE",
     "hsn": "8467",
     "gst": 18
   },
@@ -5064,7 +5032,6 @@ export const PRODUCTS = [
       "High-capacity grass collector reduces manual bagging toil"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=EsLWgk1cdIE",
     "hsn": "8433",
     "gst": 5
   },
@@ -5114,7 +5081,6 @@ export const PRODUCTS = [
       "High-capacity grass collector reduces manual bagging toil"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=EsLWgk1cdIE",
     "hsn": "8433",
     "gst": 5
   },
@@ -5165,7 +5131,6 @@ export const PRODUCTS = [
       "High-capacity grass collector reduces manual bagging toil"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=EsLWgk1cdIE",
     "hsn": "8433",
     "gst": 5
   },
@@ -5216,7 +5181,6 @@ export const PRODUCTS = [
       "High-capacity grass collector reduces manual bagging toil"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=EsLWgk1cdIE",
     "hsn": "8433",
     "gst": 5
   },
@@ -5267,7 +5231,6 @@ export const PRODUCTS = [
       "High-capacity grass collector reduces manual bagging toil"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=EsLWgk1cdIE",
     "hsn": "8433",
     "gst": 5
   },
@@ -5318,7 +5281,6 @@ export const PRODUCTS = [
       "High-capacity grass collector reduces manual bagging toil"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=EsLWgk1cdIE",
     "hsn": "8433",
     "gst": 5
   },
@@ -5369,7 +5331,6 @@ export const PRODUCTS = [
       "High-capacity grass collector reduces manual bagging toil"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=EsLWgk1cdIE",
     "hsn": "8433",
     "gst": 5
   },
@@ -5420,7 +5381,6 @@ export const PRODUCTS = [
       "High-capacity grass collector reduces manual bagging toil"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=EsLWgk1cdIE",
     "hsn": "8433",
     "gst": 5
   },
@@ -5471,7 +5431,6 @@ export const PRODUCTS = [
       "High-capacity grass collector reduces manual bagging toil"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=EsLWgk1cdIE",
     "hsn": "8433",
     "gst": 5
   },
@@ -5521,7 +5480,6 @@ export const PRODUCTS = [
       "High-capacity grass collector reduces manual bagging toil"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=EsLWgk1cdIE",
     "hsn": "8433",
     "gst": 5
   },
@@ -5621,7 +5579,6 @@ export const PRODUCTS = [
       "High-capacity grass collector reduces manual bagging toil"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=EsLWgk1cdIE",
     "hsn": "8433",
     "gst": 5
   },
@@ -5723,7 +5680,6 @@ export const PRODUCTS = [
       "High-capacity grass collector reduces manual bagging toil"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=EsLWgk1cdIE",
     "hsn": "8433",
     "gst": 5
   },
@@ -5774,7 +5730,6 @@ export const PRODUCTS = [
       "High-capacity grass collector reduces manual bagging toil"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=EsLWgk1cdIE",
     "hsn": "8433",
     "gst": 5
   },
@@ -5825,7 +5780,6 @@ export const PRODUCTS = [
       "High-capacity grass collector reduces manual bagging toil"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=EsLWgk1cdIE",
     "hsn": "8433",
     "gst": 5
   },
@@ -6182,7 +6136,6 @@ export const PRODUCTS = [
       "High-capacity grass collector reduces manual bagging toil"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=EsLWgk1cdIE",
     "hsn": "8433",
     "gst": 5
   },
@@ -6233,7 +6186,6 @@ export const PRODUCTS = [
       "High-capacity grass collector reduces manual bagging toil"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=EsLWgk1cdIE",
     "hsn": "8433",
     "gst": 5
   },
@@ -6283,7 +6235,6 @@ export const PRODUCTS = [
       "Readily available OEM replacement spare parts"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=EsLWgk1cdIE",
     "hsn": "8432",
     "gst": 5
   },
@@ -6333,7 +6284,6 @@ export const PRODUCTS = [
       "High-capacity grass collector reduces manual bagging toil"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=EsLWgk1cdIE",
     "hsn": "8433",
     "gst": 5
   },
@@ -6435,7 +6385,6 @@ export const PRODUCTS = [
       "High-capacity grass collector reduces manual bagging toil"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=EsLWgk1cdIE",
     "hsn": "8433",
     "gst": 5
   },
@@ -6537,7 +6486,6 @@ export const PRODUCTS = [
       "Ergonomic backpack / shoulder harness reduces operator fatigue"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=EsLWgk1cdIE",
     "hsn": "8467",
     "gst": 18
   },
@@ -6584,7 +6532,6 @@ export const PRODUCTS = [
       "High-capacity grass collector reduces manual bagging toil"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=EsLWgk1cdIE",
     "hsn": "8433",
     "gst": 5
   },
@@ -6635,7 +6582,6 @@ export const PRODUCTS = [
       "High-capacity grass collector reduces manual bagging toil"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=EsLWgk1cdIE",
     "hsn": "8433",
     "gst": 5
   },
@@ -6788,7 +6734,6 @@ export const PRODUCTS = [
       "High-capacity grass collector reduces manual bagging toil"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=EsLWgk1cdIE",
     "hsn": "8433",
     "gst": 5
   },
@@ -6839,7 +6784,6 @@ export const PRODUCTS = [
       "Ergonomic backpack / shoulder harness reduces operator fatigue"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=EsLWgk1cdIE",
     "hsn": "8467",
     "gst": 18
   },
@@ -6890,7 +6834,6 @@ export const PRODUCTS = [
       "High-capacity grass collector reduces manual bagging toil"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=EsLWgk1cdIE",
     "hsn": "8433",
     "gst": 5
   },
@@ -6941,7 +6884,6 @@ export const PRODUCTS = [
       "High-capacity grass collector reduces manual bagging toil"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=EsLWgk1cdIE",
     "hsn": "8433",
     "gst": 5
   },
@@ -6992,7 +6934,6 @@ export const PRODUCTS = [
       "High-capacity grass collector reduces manual bagging toil"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=EsLWgk1cdIE",
     "hsn": "8433",
     "gst": 5
   },
@@ -7043,7 +6984,6 @@ export const PRODUCTS = [
       "Ergonomic backpack / shoulder harness reduces operator fatigue"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=EsLWgk1cdIE",
     "hsn": "8467",
     "gst": 18
   },
@@ -7094,7 +7034,6 @@ export const PRODUCTS = [
       "Ergonomic backpack / shoulder harness reduces operator fatigue"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=EsLWgk1cdIE",
     "hsn": "8467",
     "gst": 18
   },
@@ -7145,7 +7084,6 @@ export const PRODUCTS = [
       "Ergonomic backpack / shoulder harness reduces operator fatigue"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=EsLWgk1cdIE",
     "hsn": "8467",
     "gst": 18
   },
@@ -7196,7 +7134,6 @@ export const PRODUCTS = [
       "Ergonomic backpack / shoulder harness reduces operator fatigue"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=EsLWgk1cdIE",
     "hsn": "8467",
     "gst": 18
   },
@@ -7246,7 +7183,6 @@ export const PRODUCTS = [
       "Ergonomic backpack / shoulder harness reduces operator fatigue"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=EsLWgk1cdIE",
     "hsn": "8467",
     "gst": 18
   },
@@ -7297,7 +7233,6 @@ export const PRODUCTS = [
       "Ergonomic backpack / shoulder harness reduces operator fatigue"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=EsLWgk1cdIE",
     "hsn": "8467",
     "gst": 18
   },
@@ -7450,7 +7385,6 @@ export const PRODUCTS = [
       "Ergonomic backpack / shoulder harness reduces operator fatigue"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=EsLWgk1cdIE",
     "hsn": "8467",
     "gst": 18
   },
@@ -7552,7 +7486,6 @@ export const PRODUCTS = [
       "Ergonomic backpack / shoulder harness reduces operator fatigue"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=EsLWgk1cdIE",
     "hsn": "8467",
     "gst": 18
   },
@@ -7603,7 +7536,6 @@ export const PRODUCTS = [
       "Ergonomic backpack / shoulder harness reduces operator fatigue"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=EsLWgk1cdIE",
     "hsn": "8467",
     "gst": 18
   },
@@ -7654,7 +7586,6 @@ export const PRODUCTS = [
       "Ergonomic backpack / shoulder harness reduces operator fatigue"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=EsLWgk1cdIE",
     "hsn": "8467",
     "gst": 18
   },
@@ -7705,7 +7636,6 @@ export const PRODUCTS = [
       "Ergonomic backpack / shoulder harness reduces operator fatigue"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=EsLWgk1cdIE",
     "hsn": "8467",
     "gst": 18
   },
@@ -7798,7 +7728,6 @@ export const PRODUCTS = [
       "Ergonomic backpack / shoulder harness reduces operator fatigue"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=EsLWgk1cdIE",
     "hsn": "8467",
     "gst": 18
   },
@@ -7849,7 +7778,6 @@ export const PRODUCTS = [
       "Ergonomic backpack / shoulder harness reduces operator fatigue"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=EsLWgk1cdIE",
     "hsn": "8467",
     "gst": 18
   },
@@ -7900,7 +7828,6 @@ export const PRODUCTS = [
       "Ergonomic backpack / shoulder harness reduces operator fatigue"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=EsLWgk1cdIE",
     "hsn": "8467",
     "gst": 18
   },
@@ -7947,7 +7874,6 @@ export const PRODUCTS = [
       "Ergonomic backpack / shoulder harness reduces operator fatigue"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=EsLWgk1cdIE",
     "hsn": "8467",
     "gst": 18
   },
@@ -7994,7 +7920,6 @@ export const PRODUCTS = [
       "Ergonomic backpack / shoulder harness reduces operator fatigue"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=EsLWgk1cdIE",
     "hsn": "8467",
     "gst": 18
   },
@@ -8042,7 +7967,6 @@ export const PRODUCTS = [
       "Ergonomic backpack / shoulder harness reduces operator fatigue"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=EsLWgk1cdIE",
     "hsn": "8467",
     "gst": 18
   },
@@ -8100,9 +8024,9 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
     "hsn": "8432",
-    "gst": 5
+    "gst": 5,
+    "video": "https://www.youtube.com/watch?v=VsoCx32SJl8"
   },
   {
     "slug": "rly-170f",
@@ -8158,9 +8082,9 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
     "hsn": "8432",
-    "gst": 5
+    "gst": 5,
+    "video": "https://www.youtube.com/watch?v=VsoCx32SJl8"
   },
   {
     "slug": "rly-cr-r50-b",
@@ -8211,7 +8135,6 @@ export const PRODUCTS = [
       "Significant reduction in harvesting labor costs during peak season"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
     "hsn": "8433",
     "gst": 5,
     "priceNotice": "Indicative base price: confirmed quotation subject to cutter bar width and tractor/engine mounting specs."
@@ -8265,7 +8188,6 @@ export const PRODUCTS = [
       "Significant reduction in harvesting labor costs during peak season"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
     "hsn": "8433",
     "gst": 5,
     "priceNotice": "Indicative base price: confirmed quotation subject to cutter bar width and tractor/engine mounting specs."
@@ -8319,7 +8241,6 @@ export const PRODUCTS = [
       "Significant reduction in harvesting labor costs during peak season"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
     "hsn": "8433",
     "gst": 5,
     "priceNotice": "Indicative base price: confirmed quotation subject to cutter bar width and tractor/engine mounting specs."
@@ -8374,7 +8295,6 @@ export const PRODUCTS = [
       "Significant reduction in harvesting labor costs during peak season"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
     "hsn": "8433",
     "gst": 5,
     "priceNotice": "Indicative base price: confirmed quotation subject to cutter bar width and tractor/engine mounting specs."
@@ -8431,7 +8351,6 @@ export const PRODUCTS = [
       "Significant reduction in harvesting labor costs during peak season"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
     "hsn": "8433",
     "gst": 5,
     "priceNotice": "Indicative base price: confirmed quotation subject to cutter bar width and tractor/engine mounting specs."
@@ -8491,7 +8410,6 @@ export const PRODUCTS = [
       "Significant reduction in harvesting labor costs during peak season"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
     "hsn": "8433",
     "gst": 5,
     "priceNotice": "Indicative base price: confirmed quotation subject to cutter bar width and tractor/engine mounting specs."
@@ -8551,7 +8469,6 @@ export const PRODUCTS = [
       "Significant reduction in harvesting labor costs during peak season"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
     "hsn": "8433",
     "gst": 5,
     "priceNotice": "Indicative base price: confirmed quotation subject to cutter bar width and tractor/engine mounting specs."
@@ -8614,7 +8531,6 @@ export const PRODUCTS = [
       "Significant reduction in harvesting labor costs during peak season"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
     "hsn": "8433",
     "gst": 5,
     "priceNotice": "Indicative base price: confirmed quotation subject to cutter bar width and tractor/engine mounting specs."
@@ -8675,7 +8591,6 @@ export const PRODUCTS = [
       "Significant reduction in harvesting labor costs during peak season"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
     "hsn": "8433",
     "gst": 5,
     "priceNotice": "Indicative base price: confirmed quotation subject to cutter bar width and tractor/engine mounting specs."
@@ -8740,7 +8655,6 @@ export const PRODUCTS = [
       "Significant reduction in harvesting labor costs during peak season"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
     "hsn": "8433",
     "gst": 5,
     "priceNotice": "Indicative base price: confirmed quotation subject to cutter bar width and tractor/engine mounting specs."
@@ -9006,9 +8920,9 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
     "hsn": "8432",
-    "gst": 5
+    "gst": 5,
+    "video": "https://www.youtube.com/watch?v=nkRqMu6Vg9c"
   },
   {
     "slug": "rly-rh-3800d",
@@ -9066,9 +8980,9 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
     "hsn": "8432",
-    "gst": 5
+    "gst": 5,
+    "video": "https://www.youtube.com/watch?v=PhpDKwwD8P0"
   },
   {
     "slug": "rly-rh-3800g-sp",
@@ -9125,9 +9039,9 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
     "hsn": "8432",
-    "gst": 5
+    "gst": 5,
+    "video": "https://www.youtube.com/watch?v=rcK9SEWUIgg"
   },
   {
     "slug": "rly-rh-3800g",
@@ -9186,9 +9100,9 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
     "hsn": "8432",
-    "gst": 5
+    "gst": 5,
+    "video": "https://www.youtube.com/watch?v=4D9oSwaOMds"
   },
   {
     "slug": "rly-rh-2600",
@@ -9248,9 +9162,9 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
     "hsn": "8432",
-    "gst": 5
+    "gst": 5,
+    "video": "https://www.youtube.com/watch?v=Jq3QhvR6vQo"
   },
   {
     "slug": "rly-rh-2000",
@@ -9309,9 +9223,9 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
     "hsn": "8432",
-    "gst": 5
+    "gst": 5,
+    "video": "https://www.youtube.com/watch?v=GLFbhme3q-o"
   },
   {
     "slug": "rly-rap-l-rh-6301",
@@ -9365,9 +9279,9 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
     "hsn": "8432",
-    "gst": 5
+    "gst": 5,
+    "video": "https://www.youtube.com/watch?v=MsESNW2Lw9o"
   },
   {
     "slug": "rly-my-300g",
@@ -9422,9 +9336,9 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
     "hsn": "8432",
-    "gst": 5
+    "gst": 5,
+    "video": "https://www.youtube.com/watch?v=wT2guo2vykk"
   },
   {
     "slug": "rly-my-573d-upgraded",
@@ -9479,9 +9393,9 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
     "hsn": "8432",
-    "gst": 5
+    "gst": 5,
+    "video": "https://www.youtube.com/watch?v=yHplBY2aolo"
   },
   {
     "slug": "rly-my-550g",
@@ -9530,9 +9444,9 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
     "hsn": "8432",
-    "gst": 5
+    "gst": 5,
+    "video": "https://www.youtube.com/watch?v=269ibONKkDk"
   },
   {
     "slug": "rly-my-470g-hl",
@@ -9582,9 +9496,9 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
     "hsn": "8432",
-    "gst": 5
+    "gst": 5,
+    "video": "https://www.youtube.com/watch?v=ir6SxHbADeY"
   },
   {
     "slug": "rly-my-473d-upgraded",
@@ -9642,9 +9556,9 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
     "hsn": "8432",
-    "gst": 5
+    "gst": 5,
+    "video": "https://www.youtube.com/watch?v=L1lMBoAhZZ0"
   },
   {
     "slug": "rly-my-800gh",
@@ -9660,7 +9574,10 @@ export const PRODUCTS = [
     "price": 48000,
     "comparePrice": 56000,
     "images": [
-      "/images/catalog/rly-my-800gh.webp"
+      "/images/catalog/rly-my-800gh.webp",
+      "https://reallyagritech.com/wp-content/uploads/2025/05/MY-800GH-scaled.jpg",
+      "https://reallyagritech.com/wp-content/uploads/2025/05/微信图片_20250319132400-1.jpg",
+      "https://reallyagritech.com/wp-content/uploads/2025/05/微信图片_20250319132357-1.jpg"
     ],
     "specs": {
       "Model": "MY-800GH",
@@ -9699,7 +9616,6 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
     "hsn": "8432",
     "gst": 5
   },
@@ -9759,9 +9675,9 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
     "hsn": "8432",
-    "gst": 5
+    "gst": 5,
+    "video": "https://www.youtube.com/watch?v=3caFNOGZp6w"
   },
   {
     "slug": "rly-my-750gh",
@@ -9777,7 +9693,10 @@ export const PRODUCTS = [
     "price": 48000,
     "comparePrice": 56000,
     "images": [
-      "/images/catalog/rly-my-750gh.webp"
+      "/images/catalog/rly-my-750gh.webp",
+      "https://reallyagritech.com/wp-content/uploads/2025/05/MY-750GH-scaled.jpg",
+      "https://reallyagritech.com/wp-content/uploads/2025/05/微信图片_20250313152935.jpg",
+      "https://reallyagritech.com/wp-content/uploads/2025/05/微信图片_20250313152957.jpg"
     ],
     "specs": {
       "Model": "MY-750GH",
@@ -9817,7 +9736,6 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
     "hsn": "8432",
     "gst": 5
   },
@@ -9875,9 +9793,9 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
     "hsn": "8432",
-    "gst": 5
+    "gst": 5,
+    "video": "https://www.youtube.com/watch?v=W0nOdMcamCE"
   },
   {
     "slug": "rly-my-600g",
@@ -9893,7 +9811,10 @@ export const PRODUCTS = [
     "price": 42000,
     "comparePrice": 49000,
     "images": [
-      "/images/catalog/rly-my-600g.webp"
+      "/images/catalog/rly-my-600g.webp",
+      "https://reallyagritech.com/wp-content/uploads/2025/03/MY-600G-.jpg",
+      "https://reallyagritech.com/wp-content/uploads/2025/03/MY-600G-1-1.jpg",
+      "https://reallyagritech.com/wp-content/uploads/2025/03/MY-600G-1.jpg"
     ],
     "specs": {
       "Model": "MY-600G",
@@ -9931,9 +9852,9 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
     "hsn": "8432",
-    "gst": 5
+    "gst": 5,
+    "video": "https://www.youtube.com/watch?v=1H2wY6Tf1YQ"
   },
   {
     "slug": "rly-my-673d-kama-engine",
@@ -9989,7 +9910,6 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
     "hsn": "8432",
     "gst": 5
   },
@@ -10041,9 +9961,9 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
     "hsn": "8432",
-    "gst": 5
+    "gst": 5,
+    "video": "https://www.youtube.com/watch?v=T9FhEhaZngo"
   },
   {
     "slug": "rly-my-685d-de-kama-engine",
@@ -10098,7 +10018,6 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
     "hsn": "8432",
     "gst": 5
   },
@@ -10159,7 +10078,6 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
     "hsn": "8432",
     "gst": 5
   },
@@ -10221,9 +10139,9 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
     "hsn": "8432",
-    "gst": 5
+    "gst": 5,
+    "video": "https://www.youtube.com/watch?v=yHplBY2aolo"
   },
   {
     "slug": "rly-my-578d",
@@ -10283,9 +10201,9 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
     "hsn": "8432",
-    "gst": 5
+    "gst": 5,
+    "video": "https://www.youtube.com/watch?v=Kxh0zchNuMw"
   },
   {
     "slug": "kg-my-585d",
@@ -10342,7 +10260,6 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
     "hsn": "8432",
     "gst": 5
   },
@@ -10406,7 +10323,6 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
     "hsn": "8432",
     "gst": 5
   },
@@ -10467,7 +10383,6 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
     "hsn": "8432",
     "gst": 5
   },
@@ -10528,7 +10443,6 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
     "hsn": "8432",
     "gst": 5
   },
@@ -10589,9 +10503,9 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
     "hsn": "8432",
-    "gst": 5
+    "gst": 5,
+    "video": "https://www.youtube.com/watch?v=L1lMBoAhZZ0"
   },
   {
     "slug": "rly-my-470g",
@@ -10652,9 +10566,9 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
     "hsn": "8432",
-    "gst": 5
+    "gst": 5,
+    "video": "https://www.youtube.com/watch?v=ir6SxHbADeY"
   },
   {
     "slug": "rly-my-450g",
@@ -10713,7 +10627,6 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
     "hsn": "8432",
     "gst": 5
   },
@@ -10774,7 +10687,6 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
     "hsn": "8432",
     "gst": 5
   },
@@ -10833,9 +10745,9 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
     "hsn": "8432",
-    "gst": 5
+    "gst": 5,
+    "video": "https://www.youtube.com/watch?v=3gjU1Ybtb10"
   },
   {
     "slug": "rly-my-360g",
@@ -10891,9 +10803,9 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
     "hsn": "8432",
-    "gst": 5
+    "gst": 5,
+    "video": "https://www.youtube.com/watch?v=2Yp4xsMhtkQ"
   },
   {
     "slug": "rly-my-373d",
@@ -10950,9 +10862,9 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
     "hsn": "8432",
-    "gst": 5
+    "gst": 5,
+    "video": "https://www.youtube.com/watch?v=72bSCq8HP0M"
   },
   {
     "slug": "rly-rapl-sm-g90",
@@ -10998,7 +10910,6 @@ export const PRODUCTS = [
       "Readily available OEM replacement spare parts"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
     "hsn": "8433",
     "gst": 5
   },
@@ -11049,7 +10960,6 @@ export const PRODUCTS = [
       "Readily available OEM replacement spare parts"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
     "hsn": "8433",
     "gst": 5
   },
@@ -11101,9 +11011,9 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
     "hsn": "8432",
-    "gst": 5
+    "gst": 5,
+    "video": "https://www.youtube.com/watch?v=2eT-PCl364E"
   },
   {
     "slug": "rly-rapl-apw-6000g",
@@ -11153,9 +11063,9 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
     "hsn": "8432",
-    "gst": 5
+    "gst": 5,
+    "video": "https://www.youtube.com/watch?v=LMiOYEk-LsM"
   },
   {
     "slug": "rly-rapl-apw-5000g",
@@ -11205,9 +11115,9 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
     "hsn": "8432",
-    "gst": 5
+    "gst": 5,
+    "video": "https://www.youtube.com/watch?v=VD0wYkgW8K0"
   },
   {
     "slug": "rly-my-573d",
@@ -11261,9 +11171,9 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
     "hsn": "8432",
-    "gst": 5
+    "gst": 5,
+    "video": "https://www.youtube.com/watch?v=yHplBY2aolo"
   },
   {
     "slug": "rly-my-470-gh",
@@ -11279,7 +11189,10 @@ export const PRODUCTS = [
     "price": 39000,
     "comparePrice": 46000,
     "images": [
-      "/images/catalog/rly-my-470-gh.webp"
+      "/images/catalog/rly-my-470-gh.webp",
+      "https://reallyagritech.com/wp-content/uploads/2026/08/16-1-scaled.jpg",
+      "https://reallyagritech.com/wp-content/uploads/2026/08/15-1-scaled.jpg",
+      "https://reallyagritech.com/wp-content/uploads/2026/08/17-1-scaled.jpg"
     ],
     "specs": {
       "ENGINE": "170F PETROL",
@@ -11314,9 +11227,9 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
     "hsn": "8432",
-    "gst": 5
+    "gst": 5,
+    "video": "https://www.youtube.com/watch?v=ir6SxHbADeY"
   },
   {
     "slug": "rly-my-550g-es",
@@ -11371,7 +11284,6 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
     "hsn": "8432",
     "gst": 5
   },
@@ -11389,7 +11301,10 @@ export const PRODUCTS = [
     "price": 56000,
     "comparePrice": 66000,
     "images": [
-      "/images/catalog/rly-my-585d.webp"
+      "/images/catalog/rly-my-585d.webp",
+      "https://reallyagritech.com/wp-content/uploads/2025/05/MY-585-DE.jpg",
+      "https://reallyagritech.com/wp-content/uploads/2025/05/d2c7e9c4b577226690969bceafa67a9-scaled.jpg",
+      "https://reallyagritech.com/wp-content/uploads/2025/05/44bf36821e73185d7f73ca7581c8c52-scaled.jpg"
     ],
     "specs": {
       "ENGINE": "186F DIESEL ENGINE",
@@ -11424,7 +11339,6 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
     "hsn": "8432",
     "gst": 5
   },
@@ -11442,7 +11356,10 @@ export const PRODUCTS = [
     "price": 39000,
     "comparePrice": 46000,
     "images": [
-      "/images/catalog/rly-my-585-de.webp"
+      "/images/catalog/rly-my-585-de.webp",
+      "https://reallyagritech.com/wp-content/uploads/2025/05/MY-585-DE.jpg",
+      "https://reallyagritech.com/wp-content/uploads/2025/05/d2c7e9c4b577226690969bceafa67a9-scaled.jpg",
+      "https://reallyagritech.com/wp-content/uploads/2025/05/44bf36821e73185d7f73ca7581c8c52-scaled.jpg"
     ],
     "specs": {
       "ENGINE": "186F DIESEL ENGINE",
@@ -11477,7 +11394,6 @@ export const PRODUCTS = [
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
-    "video": "https://www.youtube.com/watch?v=KRJFfkK0eJM",
     "hsn": "8432",
     "gst": 5
   },
@@ -11588,7 +11504,10 @@ export const PRODUCTS = [
       "GST Billed"
     ],
     "images": [
-      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-really-rapl-bs-100-2546f2dc_eadd7161-29f4-45e3-8ce2-6f8e19af4a06.jpg?v=1795339937"
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-really-rapl-bs-100-2546f2dc_eadd7161-29f4-45e3-8ce2-6f8e19af4a06.jpg?v=1795339937",
+      "https://reallyagritech.com/wp-content/uploads/2025/05/RAPL-BS-100-1-scaled.jpg",
+      "https://reallyagritech.com/wp-content/uploads/2025/05/IMG_2541.png",
+      "https://reallyagritech.com/wp-content/uploads/2025/05/IMG_2543.png"
     ],
     "specs": {
       "Tank Capacity": "100 Litre Heavy-Duty Chemical Tank",
@@ -11652,7 +11571,9 @@ export const PRODUCTS = [
       "GST Billed"
     ],
     "images": [
-      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-ea63-e61aa99e_39b9b1c0-0928-4f6c-a7d5-a1e25eff9b20.jpg?v=1795339982"
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-ea63-e61aa99e_39b9b1c0-0928-4f6c-a7d5-a1e25eff9b20.jpg?v=1795339982",
+      "https://bushraimpex.com/machines/X1-EA63 Earth Auger.png",
+      "https://bushraimpex.com/machines/X1-EA63%20Earth%20Auger.png"
     ],
     "specs": {
       "Engine": "63cc 2-Stroke Air-Cooled Petrol (3.0 HP)",
@@ -11716,7 +11637,9 @@ export const PRODUCTS = [
       "GST Billed"
     ],
     "images": [
-      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-wp30-a016bdbf_f2d9685e-8411-43b3-b1cc-835f41a71221.jpg?v=1795339967"
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-wp30-a016bdbf_f2d9685e-8411-43b3-b1cc-835f41a71221.jpg?v=1795339967",
+      "https://bushraimpex.com/machines/X1-WP30 Water Pump - Copy.png",
+      "https://bushraimpex.com/machines/X1-WP30%20Water%20Pump%20-%20Copy.png"
     ],
     "specs": {
       "Engine": "212cc 4-Stroke Petrol (7.5 HP) | Aluminum Volute",
@@ -11780,7 +11703,9 @@ export const PRODUCTS = [
       "GST Billed"
     ],
     "images": [
-      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-ps35n-254ca05b_894f0444-7593-4c50-b233-e34b6ce0a747.jpg?v=1795339943"
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-ps35n-254ca05b_894f0444-7593-4c50-b233-e34b6ce0a747.jpg?v=1795339943",
+      "https://bushraimpex.com/machines/X1-PS35N Portable Sprayer.png",
+      "https://bushraimpex.com/machines/X1-PS35N%20Portable%20Sprayer.png"
     ],
     "specs": {
       "Engine": "35.8cc 4-Stroke Petrol (1.5 HP) | 10W-30 Sump",
@@ -11812,7 +11737,10 @@ export const PRODUCTS = [
       "GST Billed"
     ],
     "images": [
-      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-mitsuyama-my-cc-0-6-a62fc5b6_8b81b1ec-e422-4988-8b62-39c82601b923.jpg?v=1795339931"
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-mitsuyama-my-cc-0-6-a62fc5b6_8b81b1ec-e422-4988-8b62-39c82601b923.jpg?v=1795339931",
+      "https://reallyagritech.com/wp-content/uploads/2026/05/04-scaled.jpg",
+      "https://reallyagritech.com/wp-content/uploads/2026/05/01-1-scaled.jpg",
+      "https://reallyagritech.com/wp-content/uploads/2026/05/03-1-scaled.jpg"
     ],
     "specs": {
       "Motor": "2 HP Copper-Winding Single-Phase Electric",
@@ -12164,7 +12092,10 @@ export const PRODUCTS = [
       "GST Billed"
     ],
     "images": [
-      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-mecstroke-eb-260-ebdbc680_da5477fe-3edd-493f-9660-ae946f97ed15.jpg?v=1795340017"
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-mecstroke-eb-260-ebdbc680_da5477fe-3edd-493f-9660-ae946f97ed15.jpg?v=1795340017",
+      "https://strokemachines.in/wp-content/uploads/2023/12/BLOWER-1-1.png",
+      "https://strokemachines.in/wp-content/uploads/2023/12/BLOWER-1-2.png",
+      "https://strokemachines.in/wp-content/uploads/2023/12/BLOWER-2.png"
     ],
     "specs": {
       "Engine": "25.4cc 2-Stroke Petrol (1.0 HP) | 25:1 Mix",
@@ -12196,7 +12127,10 @@ export const PRODUCTS = [
       "GST Billed"
     ],
     "images": [
-      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-mecstroke-eb-9900-b2365bca_675b56ef-d2a1-4d65-acab-18c94b19878c.jpg?v=1795340015"
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-mecstroke-eb-9900-b2365bca_675b56ef-d2a1-4d65-acab-18c94b19878c.jpg?v=1795340015",
+      "https://strokemachines.in/wp-content/uploads/2023/12/RedMax-EBZ8500_9-1.jpg",
+      "https://strokemachines.in/wp-content/uploads/2023/12/8500.png",
+      "https://strokemachines.in/wp-content/uploads/2023/12/RedMax-EBZ8500_9-1-1.jpg"
     ],
     "specs": {
       "Engine": "75.6cc 2-Stroke Petrol (4.2 HP) | 25:1 Mix",
@@ -12644,7 +12578,9 @@ export const PRODUCTS = [
       "GST Billed"
     ],
     "images": [
-      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-rm40-58ebbcf3_943536ae-ed65-4ef9-b161-d2ad35ebb9ce.jpg?v=1795339990"
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-rm40-58ebbcf3_943536ae-ed65-4ef9-b161-d2ad35ebb9ce.jpg?v=1795339990",
+      "https://bushraimpex.com/machines/X1 RM40 Rice Mill.png",
+      "https://bushraimpex.com/machines/X1%20RM40%20Rice%20Mill.png"
     ],
     "specs": {
       "Motor": "3.0 HP Copper Motor (220V Single-Phase)",
@@ -12804,7 +12740,9 @@ export const PRODUCTS = [
       "GST Billed"
     ],
     "images": [
-      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-pw-160-db50e61b_a2724162-266a-43e6-8dc2-f3b9b0ca2978.jpg?v=1795339931"
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-pw-160-db50e61b_a2724162-266a-43e6-8dc2-f3b9b0ca2978.jpg?v=1795339931",
+      "https://bushraimpex.com/machines/X1-PW-160 Pressure Washer.png",
+      "https://bushraimpex.com/machines/X1-PW-160%20Pressure%20Washer.png"
     ],
     "specs": {
       "Motor": "1600W (2.1 HP) Pure Copper Induction",
@@ -12996,7 +12934,9 @@ export const PRODUCTS = [
       "GST Billed"
     ],
     "images": [
-      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-wp15-5c528ade_3ee96164-f062-4431-b7d6-e4156c31350c.jpg?v=1795339965"
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-wp15-5c528ade_3ee96164-f062-4431-b7d6-e4156c31350c.jpg?v=1795339965",
+      "https://bushraimpex.com/machines/X1-WP15 Water Pump.png",
+      "https://bushraimpex.com/machines/X1-WP15%20Water%20Pump.png"
     ],
     "specs": {
       "Engine": "98cc 4-Stroke Petrol (2.5 HP)",
@@ -13028,7 +12968,9 @@ export const PRODUCTS = [
       "GST Billed"
     ],
     "images": [
-      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-wp10-1eddd48f_febdf4ba-fd92-471a-bb30-7f30a349d1fb.jpg?v=1795339961"
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-wp10-1eddd48f_febdf4ba-fd92-471a-bb30-7f30a349d1fb.jpg?v=1795339961",
+      "https://bushraimpex.com/machines/X1-WP10 Water Pump.png",
+      "https://bushraimpex.com/machines/X1-WP10%20Water%20Pump.png"
     ],
     "specs": {
       "Engine": "35cc 2-Stroke Petrol (1.5 HP)",
@@ -13060,7 +13002,9 @@ export const PRODUCTS = [
       "GST Billed"
     ],
     "images": [
-      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-st520-884e45db_2ca6beb4-0eff-429e-8229-97b45daab866.jpg?v=1795339919"
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-st520-884e45db_2ca6beb4-0eff-429e-8229-97b45daab866.jpg?v=1795339919",
+      "https://bushraimpex.com/machines/X1-ST520 Tiller.png",
+      "https://bushraimpex.com/machines/X1-ST520%20Tiller.png"
     ],
     "specs": {
       "Engine": "52cc 2-Stroke Petrol (2.2 HP)",
@@ -13092,7 +13036,9 @@ export const PRODUCTS = [
       "GST Billed"
     ],
     "images": [
-      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-pse22-554d73d4.jpg?v=1795272796"
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-pse22-554d73d4.jpg?v=1795272796",
+      "https://bushraimpex.com/machines/X1-PSE-22 Electric Sprayer - Copy.png",
+      "https://bushraimpex.com/machines/X1-PSE-22%20Electric%20Sprayer%20-%20Copy.png"
     ],
     "specs": {
       "Type": "Heavy Triple-Plunger 22mm HTP Pump",
@@ -13124,7 +13070,9 @@ export const PRODUCTS = [
       "GST Billed"
     ],
     "images": [
-      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-pse-30-f7d8a1a7.jpg?v=1795272804"
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-pse-30-f7d8a1a7.jpg?v=1795272804",
+      "https://bushraimpex.com/machines/X1-PSE-30 Electric Sprayer.png",
+      "https://bushraimpex.com/machines/X1-PSE-30%20Electric%20Sprayer.png"
     ],
     "specs": {
       "Type": "Heavy Triple-Plunger 30mm HTP Pump",
@@ -13156,7 +13104,9 @@ export const PRODUCTS = [
       "GST Billed"
     ],
     "images": [
-      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-psk22-a758ee7d.jpg?v=1795272781"
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-psk22-a758ee7d.jpg?v=1795272781",
+      "https://bushraimpex.com/machines/X1-PSK22 HTP Power Sprayer.png",
+      "https://bushraimpex.com/machines/X1-PSK22%20HTP%20Power%20Sprayer.png"
     ],
     "specs": {
       "Type": "Heavy Triple-Plunger 22mm HTP Pump",
@@ -13188,7 +13138,9 @@ export const PRODUCTS = [
       "GST Billed"
     ],
     "images": [
-      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-psk30-9952bef4.jpg?v=1795272788"
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-psk30-9952bef4.jpg?v=1795272788",
+      "https://bushraimpex.com/machines/X1-PSK30 HTP Power Sprayer.png",
+      "https://bushraimpex.com/machines/X1-PSK30%20HTP%20Power%20Sprayer.png"
     ],
     "specs": {
       "Type": "Heavy Triple-Plunger 30mm HTP Pump",
@@ -13220,7 +13172,9 @@ export const PRODUCTS = [
       "GST Billed"
     ],
     "images": [
-      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-ps35d-3a318bfa_f8ea1561-0a5e-4197-9cfd-d1a8017e8fd5.jpg?v=1795339937"
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-ps35d-3a318bfa_f8ea1561-0a5e-4197-9cfd-d1a8017e8fd5.jpg?v=1795339937",
+      "https://bushraimpex.com/machines/X1-PS35D Portable Sprayer.png",
+      "https://bushraimpex.com/machines/X1-PS35D%20Portable%20Sprayer.png"
     ],
     "specs": {
       "Engine": "35.8cc 4-Stroke Petrol (1.5 HP)",
@@ -13412,7 +13366,9 @@ export const PRODUCTS = [
       "GST Billed"
     ],
     "images": [
-      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-mitsuyama-myh-hpw-1550-50b44889_5875b1ea-8de0-4099-9293-b410f2bbcb21.jpg?v=1795339926"
+      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-mitsuyama-myh-hpw-1550-50b44889_5875b1ea-8de0-4099-9293-b410f2bbcb21.jpg?v=1795339926",
+      "https://reallyagritech.com/wp-content/uploads/2026/06/MY-HPW-1550-scaled.jpg",
+      "https://reallyagritech.com/wp-content/uploads/2026/06/MY-HPW-1550-1-scaled.jpg"
     ],
     "specs": {
       "Motor": "1550W (2.0 HP) Pure Copper Induction",
