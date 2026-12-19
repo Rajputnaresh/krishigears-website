@@ -1859,7 +1859,7 @@ export const PRODUCTS = [
       "Trenching Boom": "Single or double tungsten-alloy cutting chain",
       "Engine": "15 HP / 455cc Commercial 4-Stroke OHV Diesel (Electric Start)",
       "Excavation Speed": "1 to 3 Meters/Min (~60–100 Meters/Hour)",
-      "Trench Dimensions": "100mm–250mm Width x Up to 1200mm (4 Ft) Adjustable Depth",
+      "Trench Dimensions": "Single Chain: 150 mm × 900 mm (12–20 cm configurable) · Double Chain: 300 mm × 500–600 mm (25–30 cm configurable)",
       "Chain Teeth": "27 Tungsten Carbide Rock & Soil Cutters",
       "Drive System": "Self-Propelled Heavy-Duty Roller Chain Drive",
       "Applications": "Drip Irrigation, Optical Fiber & Electrical Conduits"
@@ -1879,7 +1879,7 @@ export const PRODUCTS = [
     ],
     "benefits": [
       "Reduces manual excavation labor by 90%",
-      "Clean 100–250mm trench profile up to 1200mm depth prevents pipe crushing and backfill waste",
+      "Clean 150–300mm trench profile (500–900mm depth depending on single or double chain) prevents pipe crushing and backfill waste",
       "Self-propelled operation allows single-operator deployment"
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears PAN-India spare parts support.",
@@ -9068,13 +9068,13 @@ export const PRODUCTS = [
       "Power": "4 KW",
       "Working Width": "38 cm / 15 inch",
       "Operation": "Hand Push",
-      "Handle": "Adjustable Up &amp; Down",
+      "Handle": "Adjustable Up & Down",
       "Weeding System": "7 Blades",
       "Blade Type": "Rotary Blades",
       "Wheel": "Double Wheel",
       "Starting System": "Easy Recoil Start",
       "Switch": "ON / OFF Switch",
-      "Free Attachments": "Ridger, 7 Blades &amp; Rotary Blades",
+      "Free Attachments": "Ridger, 7 Blades & Rotary Blades",
       "Additional Feature": "Wooden Box"
     },
     "features": [
@@ -9131,12 +9131,12 @@ export const PRODUCTS = [
       "Power": "4 KW",
       "Working Width": "26 cm / 10.25 inch",
       "Operation": "Hand Push",
-      "Handle": "Adjustable Up &amp; Down",
+      "Handle": "Adjustable Up & Down",
       "Weeding System": "7 Blades",
       "Wheel": "Double Wheel",
       "Starting System": "Easy Recoil Start",
       "Switch": "ON / OFF Switch",
-      "Attachments": "Ridger &amp; 7 Blades",
+      "Attachments": "Ridger & 7 Blades",
       "Additional Feature": "Wooden Box"
     },
     "features": [
@@ -9197,7 +9197,7 @@ export const PRODUCTS = [
       "Handle": "Adjustable Up/Down",
       "Wheel System": "Double Wheel",
       "Starting System": "Easy Recoil Start",
-      "Attachments": "Ridger &amp; 7-Blade Weeding Attachment",
+      "Attachments": "Ridger & 7-Blade Weeding Attachment",
       "Packing": "Wooden Box"
     },
     "features": [
@@ -9308,7 +9308,7 @@ export const PRODUCTS = [
       "Engine Model": "1E48F / 2 Stroke",
       "Engine Power": "63cc / 2.3 kW",
       "Fuel": "Oil Mix Petrol 1:25",
-      "Suitable For": "Tilling &amp; Weeding",
+      "Suitable For": "Tilling & Weeding",
       "Control": "Fingertip Accelerator",
       "Switch": "On-Off Switch",
       "Mobility": "Wheels for Easy Movement"
@@ -9589,7 +9589,7 @@ export const PRODUCTS = [
       "Starting System": "Recoil",
       "Transmission": "Gear",
       "Handle Bar System": "Up / Down / Left / Right",
-      "Tyre": "4.0 &#8211; 8",
+      "Tyre": "4.0 – 8",
       "Blades": "32 Pcs",
       "Packaging": "Wooden Box"
     },
@@ -9700,7 +9700,7 @@ export const PRODUCTS = [
     ],
     "specs": {
       "Model": "MY-750GH",
-      "Engine Model": "170F &#8211; Petrol",
+      "Engine Model": "170F – Petrol",
       "Engine Type": "4-Stroke",
       "Displacement": "212 CC",
       "Max Power / RPM": "4 KW / 3600 RPM",
@@ -9708,7 +9708,7 @@ export const PRODUCTS = [
       "Transmission": "Gear",
       "Gear": "R, 0, 1, 2",
       "Handle Bar System": "Up / Down / Left / Right",
-      "Tyre": "4.0 &#8211; 8",
+      "Tyre": "4.0 – 8",
       "Blades": "32 Pcs",
       "Blade Configuration": "32 Blades with Disc",
       "Packaging": "Wooden Box"
@@ -9825,9 +9825,9 @@ export const PRODUCTS = [
       "Transmission": "Gear",
       "Gear": "R, 0, 1, 2",
       "Handlebar System": "Up / Down / Left / Right",
-      "Tyre": "4.0 &#8211; 8 Tubeless",
+      "Tyre": "4.0 – 8 Tubeless",
       "Blades": "32 Pcs",
-      "Tilling Depth": "100 &#8211; 300 mm"
+      "Tilling Depth": "100 – 300 mm"
     },
     "features": [
       "Genuine KrishiGears branded product",
@@ -9991,7 +9991,7 @@ export const PRODUCTS = [
       "Transmission": "Gear",
       "Gear": "R, 0, 1, 2",
       "Handle Bar System": "Up / Down / Left / Right",
-      "Tyre": "5.0 &#8211; 12",
+      "Tyre": "5.0 – 12",
       "Blades (Dry Land)": "40 Pcs",
       "Special Feature": "Adjustable Ridger Attachment"
     },
@@ -10414,7 +10414,7 @@ export const PRODUCTS = [
       "Fuel Type": "Diesel",
       "Starting System": "Recoil Start",
       "Transmission": "Gear Drive",
-      "Handle Bar System": "Adjustable Up / Down &#038; Left / Right",
+      "Handle Bar System": "Adjustable Up / Down & Left / Right",
       "Blade Quantity": "32 Heavy-Duty Blades",
       "Tilling Width": "1050 mm",
       "Tilling Depth": "100–300 mm",
@@ -10474,7 +10474,7 @@ export const PRODUCTS = [
       "Maximum Power": "4 kW @ 3600 RPM",
       "Starting System": "Recoil Start",
       "Transmission": "Gear Drive",
-      "Gear Selection": "Reverse, Neutral, 1 &amp; 2 Forward Gears",
+      "Gear Selection": "Reverse, Neutral, 1 & 2 Forward Gears",
       "Handle Bar System": "Up / Down Adjustable",
       "Tyre Size": "4.0-8 Rubber Tyres",
       "Blade Quantity": "32 Heavy-Duty Blades",
@@ -10540,7 +10540,7 @@ export const PRODUCTS = [
       "Handle Seat Design": "Improved",
       "Handle Seat Cover": "Yes",
       "Starting System": "Improved Recoil Starter",
-      "Air Filter &#038; Muffler": "Improved",
+      "Air Filter & Muffler": "Improved",
       "Packing": "7 mm Wooden Box"
     },
     "features": [
@@ -10717,7 +10717,7 @@ export const PRODUCTS = [
       "Maximum Speed": "3600 RPM",
       "Starting System": "Recoil",
       "Transmission": "Gear Driven",
-      "Handlebar": "Up &amp; Down Adjustable",
+      "Handlebar": "Up & Down Adjustable",
       "Tyre Size": "4.00-8 Solid",
       "Blades": "32 PCS with Disc",
       "Packing": "Wooden Box"
@@ -10778,7 +10778,7 @@ export const PRODUCTS = [
       "Blade Quantity": "32 Blades",
       "Tyre Size": "4.0–8 Solid",
       "Handle": "Adjustable",
-      "Applications": "Rotary Tillage, Weeding, Trenching &amp; Ridging"
+      "Applications": "Rotary Tillage, Weeding, Trenching & Ridging"
     },
     "features": [
       "Genuine KrishiGears branded product",
@@ -10834,7 +10834,7 @@ export const PRODUCTS = [
       "Maximum Speed": "3600 RPM",
       "Starting System": "Recoil Starter",
       "Transmission": "Gear Driven",
-      "Handlebar": "Adjustable Up &amp; Down",
+      "Handlebar": "Adjustable Up & Down",
       "Tyre Size": "4.00-8 Solid Tyres",
       "Blades": "32 PCS Rotary Blades with Disc",
       "Packing": "Wooden Box"
