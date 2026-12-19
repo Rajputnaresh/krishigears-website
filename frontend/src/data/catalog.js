@@ -345,7 +345,7 @@ export const CATEGORIES = [
     icon: Drill,
     image: COVER.earthAuger,
     featured: false,
-    short: "Single-man & trolley earth augers (52cc–70cc) and 7 HP vertical deep-earthing bore rigs with tungsten carbide drill bits for plantation, fencing, and solar projects.",
+    short: "Single-man & trolley earth augers (52cc–70cc) and 7.5 HP vertical deep-earthing bore rigs with tungsten carbide drill bits for plantation, fencing, and solar projects.",
   },
 ];
 
@@ -375,7 +375,7 @@ export const PRODUCTS = [
     "slug": "kg-7500",
     "category": "power-weeders",
     "featured": true,
-    "name": "KrishiGears KG-7500 Self-Propelled 7 HP Petrol Power Weeder",
+    "name": "KrishiGears KG-7500 Self-Propelled 7.5 HP Petrol Power Weeder",
     "model": "KG-7500",
     "badges": [
       "First Branded Edition",
@@ -389,7 +389,7 @@ export const PRODUCTS = [
     ],
     "specs": {
       "Engine Model": "170F (212cc 4-Stroke OHV Petrol)",
-      "Prime Mover": "6.97 HP (7 HP) @ 3600 RPM",
+      "Prime Mover": "7.5 HP @ 3600 RPM",
       "Type": "Self-Propelled Walk-Behind",
       "Transmission": "Direct Gear (2F + 1R + N)",
       "Tilling Width": "24-42 in (600-1050 mm)",
@@ -401,7 +401,7 @@ export const PRODUCTS = [
     },
     "features": [
       "First official Krishi Gears serialized nameplate edition",
-      "170F 4-Stroke OHV petrol engine rated 6.97 HP (7 HP) @ 3600 RPM",
+      "170F 4-Stroke OHV petrol engine rated 7.5 HP @ 3600 RPM",
       "Self-propelled walk-behind drive with lugged agricultural traction tyres",
       "4-row hardened rotary tiller blades with crop-guard side discs",
       "Official GST Tax Invoice (HSN 8432 · 5% GST) & 24-48 hr pan-India spares"
@@ -424,7 +424,7 @@ export const PRODUCTS = [
     "brand": "KrishiGears",
     "slug": "kg-170f",
     "category": "power-weeders",
-    "name": "KrishiGears KG-170F Petrol Power Weeder (7 HP)",
+    "name": "KrishiGears KG-170F Petrol Power Weeder (7.5 HP)",
     "model": "KG-170F",
     "badges": [
       "Bestseller",
@@ -440,7 +440,7 @@ export const PRODUCTS = [
     ],
     "specs": {
       "Engine": "4 Stroke Petrol",
-      "Power": "7 HP / 212cc",
+      "Power": "7.5 HP / 212cc",
       "Start": "Recoil",
       "Blades": "32 Dryland",
       "PTO": "Yes"
@@ -571,7 +571,7 @@ export const PRODUCTS = [
     ],
     "specs": {
       "Engine": "Petrol",
-      "Power": "7 HP",
+      "Power": "7.5 HP",
       "Start": "Key / Electric Start",
       "Weight": "85 kg"
     },
@@ -614,7 +614,7 @@ export const PRODUCTS = [
     ],
     "specs": {
       "Engine": "Petrol",
-      "Power": "7 HP",
+      "Power": "7.5 HP",
       "Start": "Recoil",
       "Transmission": "Gear Drive"
     },
@@ -731,7 +731,7 @@ export const PRODUCTS = [
     "brand": "KrishiGears",
     "slug": "kg-crankshaft",
     "category": "power-weeder-spare-parts",
-    "name": "KrishiGears Crankshaft Assembly (7 HP / 9 HP)",
+    "name": "KrishiGears Crankshaft Assembly (7.5 HP / 9 HP)",
     "model": "KG-CRANK-WEEDER",
     "badges": [
       "Spare Part"
@@ -885,7 +885,7 @@ export const PRODUCTS = [
   {
     "slug": "bi-750-pto-kibao",
     "category": "power-weeders",
-    "name": "KrishiGears 750 PTO Kibao Series (7.0 HP max, Petrol / 4 Litre)",
+    "name": "KrishiGears 750 PTO Kibao Series (7.5 HP max, Petrol / 4 Litre)",
     "model": "750 PTO Kibao Series",
     "brand": "KrishiGears",
     "badges": [
@@ -903,7 +903,7 @@ export const PRODUCTS = [
       "RPM": "3600",
       "Transmission": "Gear Drive",
       "RPM Rotary": "800",
-      "Power": "7.0 HP max",
+      "Power": "7.5 HP max",
       "Driving Mode": "Gear",
       "Displacement": "212 cc",
       "Gear": "1, 0, 2, R",
@@ -998,7 +998,7 @@ export const PRODUCTS = [
   {
     "slug": "bi-750-pro-series-orange",
     "category": "power-weeders",
-    "name": "KrishiGears 750 Pro Series – Orange (7.0 HP max, Petrol / 4 Litre)",
+    "name": "KrishiGears 750 Pro Series – Orange (7.5 HP max, Petrol / 4 Litre)",
     "model": "750 Pro Series – Orange",
     "brand": "KrishiGears",
     "badges": [
@@ -1016,7 +1016,7 @@ export const PRODUCTS = [
       "RPM": "3600",
       "Transmission": "Gear Drive",
       "RPM Rotary": "800",
-      "Power": "7.0 HP max",
+      "Power": "7.5 HP max",
       "Driving Mode": "Gear",
       "Displacement": "212 cc",
       "Gear": "1, 0, 2, R",
@@ -1055,7 +1055,7 @@ export const PRODUCTS = [
   {
     "slug": "bi-750-pro-series-yellow",
     "category": "power-weeders",
-    "name": "KrishiGears 750 Pro Series – Yellow (7.0 HP max, Petrol / 4 Litre)",
+    "name": "KrishiGears 750 Pro Series – Yellow (7.5 HP max, Petrol / 4 Litre)",
     "model": "750 Pro Series – Yellow",
     "brand": "KrishiGears",
     "badges": [
@@ -1073,7 +1073,7 @@ export const PRODUCTS = [
       "RPM": "3600",
       "Transmission": "Gear Drive",
       "RPM Rotary": "800",
-      "Power": "7.0 HP max",
+      "Power": "7.5 HP max",
       "Driving Mode": "Gear",
       "Displacement": "212 cc",
       "Gear": "1, 0, 2, R",
@@ -1112,7 +1112,7 @@ export const PRODUCTS = [
   {
     "slug": "bi-850-series",
     "category": "power-weeders",
-    "name": "KrishiGears 850 Kibao Series (7.0 HP max, Petrol / 4 Litre)",
+    "name": "KrishiGears 850 Kibao Series (7.5 HP max, Petrol / 4 Litre)",
     "model": "850 Kibao Series",
     "brand": "KrishiGears",
     "badges": [
@@ -1131,7 +1131,7 @@ export const PRODUCTS = [
       "RPM": "3000",
       "Transmission": "Gear Drive",
       "RPM Rotary": "800",
-      "Power": "7.0 HP max",
+      "Power": "7.5 HP max",
       "Driving Mode": "Gear",
       "Displacement": "246 cc",
       "Gear": "1, 0, 2, R",
@@ -1170,7 +1170,7 @@ export const PRODUCTS = [
   {
     "slug": "bi-950-series",
     "category": "power-weeders",
-    "name": "KrishiGears 950 Kibao Series (7.0 HP max, Petrol / 4 Litre)",
+    "name": "KrishiGears 950 Kibao Series (7.5 HP max, Petrol / 4 Litre)",
     "model": "950 Kibao Series",
     "brand": "KrishiGears",
     "badges": [
@@ -1188,7 +1188,7 @@ export const PRODUCTS = [
       "RPM": "3600",
       "Transmission": "Gear Drive",
       "RPM Rotary": "800",
-      "Power": "7.0 HP max",
+      "Power": "7.5 HP max",
       "Driving Mode": "Gear",
       "Displacement": "212 cc",
       "Gear": "1, 0, 2, R",
@@ -1227,7 +1227,7 @@ export const PRODUCTS = [
   {
     "slug": "kg-1000d-kibao",
     "category": "power-weeders",
-    "name": "KrishiGears KG-1000D Kibao Series (7.0 HP max, Diesel)",
+    "name": "KrishiGears KG-1000D Kibao Series (7.5 HP max, Diesel)",
     "model": "KG-1000D Kibao Series",
     "brand": "KrishiGears",
     "badges": [
@@ -1248,7 +1248,7 @@ export const PRODUCTS = [
       "RPM": "3600",
       "Transmission": "Gear Drive",
       "RPM Rotary": "800",
-      "Power": "7.0 HP max",
+      "Power": "7.5 HP max",
       "Driving Mode": "Gear",
       "Displacement": "260 cc",
       "Gear": "1, 0, 2, R",
@@ -1287,7 +1287,7 @@ export const PRODUCTS = [
   {
     "slug": "bi-bi-1000",
     "category": "power-weeders",
-    "name": "KrishiGears Bi-1000 Diesel Series (7.0 HP max, Diesel)",
+    "name": "KrishiGears Bi-1000 Diesel Series (7.5 HP max, Diesel)",
     "model": "Bi-1000 Diesel Series",
     "brand": "KrishiGears",
     "badges": [
@@ -1308,7 +1308,7 @@ export const PRODUCTS = [
       "RPM": "3600",
       "Transmission": "Gear Drive",
       "RPM Rotary": "800",
-      "Power": "7.0 HP max",
+      "Power": "7.5 HP max",
       "Driving Mode": "Gear",
       "Displacement": "260 cc",
       "Gear": "1, 0, 2, R",
@@ -1347,7 +1347,7 @@ export const PRODUCTS = [
   {
     "slug": "kg-1050d-kibao",
     "category": "power-weeders",
-    "name": "KrishiGears KG-1050D Kibao Series (7.0 HP max, Diesel / 4 Litre)",
+    "name": "KrishiGears KG-1050D Kibao Series (7.5 HP max, Diesel / 4 Litre)",
     "model": "KG-1050D Kibao Series",
     "brand": "KrishiGears",
     "badges": [
@@ -1365,7 +1365,7 @@ export const PRODUCTS = [
       "RPM": "3600",
       "Transmission": "Gear Drive",
       "RPM Rotary": "800",
-      "Power": "7.0 HP max",
+      "Power": "7.5 HP max",
       "Driving Mode": "Gear",
       "Displacement": "296 cc",
       "Gear": "1, 0, 2, R",
@@ -1404,7 +1404,7 @@ export const PRODUCTS = [
   {
     "slug": "kg-1150d-manual",
     "category": "power-weeders",
-    "name": "KrishiGears KG-1150D Diesel (Manual Start) (7 HP, Diesel)",
+    "name": "KrishiGears KG-1150D Diesel (Manual Start) (7.5 HP, Diesel)",
     "model": "KG-1150D Diesel (Manual Start)",
     "brand": "KrishiGears",
     "badges": [
@@ -1463,7 +1463,7 @@ export const PRODUCTS = [
   {
     "slug": "kg-1150d-electric",
     "category": "power-weeders",
-    "name": "KrishiGears KG-1150D Diesel (Electric Start) (7 HP, Diesel)",
+    "name": "KrishiGears KG-1150D Diesel (Electric Start) (7.5 HP, Diesel)",
     "model": "KG-1150D Diesel (Electric Start)",
     "brand": "KrishiGears",
     "badges": [
@@ -1522,7 +1522,7 @@ export const PRODUCTS = [
   {
     "slug": "kg-188d-recoil",
     "category": "power-weeders",
-    "name": "KrishiGears KG-188D Diesel (Recoil) (7.0 HP max, Diesel / 5.5 Litre)",
+    "name": "KrishiGears KG-188D Diesel (Recoil) (7.5 HP max, Diesel / 5.5 Litre)",
     "model": "KG-188D Diesel (Recoil)",
     "brand": "KrishiGears",
     "badges": [
@@ -1542,7 +1542,7 @@ export const PRODUCTS = [
     "specs": {
       "Starting": "Recoil",
       "Transmission": "Gear Drive",
-      "Power": "7.0 HP max",
+      "Power": "7.5 HP max",
       "Displacement": "406 cc",
       "Fuel": "Diesel / 5.5 Litre",
       "Consumption": "650 ml / hour",
@@ -1582,7 +1582,7 @@ export const PRODUCTS = [
   {
     "slug": "kg-188d-electric",
     "category": "power-weeders",
-    "name": "KrishiGears KG-188D Diesel (Electric Start) (7.0 HP max, Diesel / 5.5 Litre)",
+    "name": "KrishiGears KG-188D Diesel (Electric Start) (7.5 HP max, Diesel / 5.5 Litre)",
     "model": "KG-188D Diesel (Electric Start)",
     "brand": "KrishiGears",
     "badges": [
@@ -1602,7 +1602,7 @@ export const PRODUCTS = [
     "specs": {
       "Starting": "Electric",
       "Transmission": "Gear Drive",
-      "Power": "7.0 HP max",
+      "Power": "7.5 HP max",
       "Displacement": "406 cc",
       "Fuel": "Diesel / 5.5 Litre",
       "Consumption": "650 ml / hour",
@@ -1642,7 +1642,7 @@ export const PRODUCTS = [
   {
     "slug": "bi-1250-pro",
     "category": "power-weeders",
-    "name": "KrishiGears 1250 PRO Series (7.0 HP max, Petrol)",
+    "name": "KrishiGears 1250 PRO Series (7.5 HP max, Petrol)",
     "model": "1250 PRO Series",
     "brand": "KrishiGears",
     "badges": [
@@ -1660,7 +1660,7 @@ export const PRODUCTS = [
       "RPM": "3600",
       "Transmission": "Gear Drive",
       "RPM Rotary": "800",
-      "Power": "7.0 HP max",
+      "Power": "7.5 HP max",
       "Driving Mode": "Gear",
       "Displacement": "270 cc",
       "Gear": "1, 0, 2, R",
@@ -1699,7 +1699,7 @@ export const PRODUCTS = [
   {
     "slug": "bi-1250",
     "category": "power-weeders",
-    "name": "KrishiGears 1250 Series (7.0 HP max, Petrol)",
+    "name": "KrishiGears 1250 Series (7.5 HP max, Petrol)",
     "model": "1250 Series",
     "brand": "KrishiGears",
     "badges": [
@@ -1717,7 +1717,7 @@ export const PRODUCTS = [
       "RPM": "3600",
       "Transmission": "Gear Drive",
       "RPM Rotary": "800",
-      "Power": "7.0 HP max",
+      "Power": "7.5 HP max",
       "Driving Mode": "Gear",
       "Displacement": "270 cc",
       "Gear": "1, 0, 2, R",
@@ -1756,7 +1756,7 @@ export const PRODUCTS = [
   {
     "slug": "kg-750p-diesel",
     "category": "power-weeders",
-    "name": "KrishiGears KG-750P Series (7.0 HP max, Diesel)",
+    "name": "KrishiGears KG-750P Series (7.5 HP max, Diesel)",
     "model": "KG-750P Series",
     "brand": "KrishiGears",
     "badges": [
@@ -1774,7 +1774,7 @@ export const PRODUCTS = [
       "RPM": "3600",
       "Transmission": "Gear Drive",
       "RPM Rotary": "800",
-      "Power": "7.0 HP max",
+      "Power": "7.5 HP max",
       "Driving Mode": "Gear",
       "Displacement": "540 cc",
       "Gear": "1, 0, 2, R",
@@ -1911,11 +1911,11 @@ export const PRODUCTS = [
   {
     "slug": "kg-eea700-earthing-auger",
     "category": "commercial-contractor-fleet",
-    "name": "KrishiGears KG-EEA700 7 HP Deep Earthing Vertical Earth Auger Rig (20 Ft Depth)",
+    "name": "KrishiGears KG-EEA700 7.5 HP Deep Earthing Vertical Earth Auger Rig (20 Ft Depth)",
     "model": "KG-EEA700",
     "brand": "KrishiGears",
     "badges": [
-      "7 HP Petrol",
+      "7.5 HP Petrol",
       "20-FT Depth Boring",
       "Heavy Trolley Rig",
       "Solar Earthing Specialist"
@@ -1926,7 +1926,7 @@ export const PRODUCTS = [
       "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/krishigears-kg-eea700-deep-earthing-auger_bd4e258d-7a81-4fd7-9aa4-42a959d60850.jpg?v=1795271982"
     ],
     "specs": {
-      "Engine": "7 HP / 212cc 4-Stroke Commercial OHV Petrol Engine",
+      "Engine": "7.5 HP / 212cc 4-Stroke Commercial OHV Petrol Engine",
       "Max Boring Depth": "20 Feet (6 Meters) with Modular 5-Ft Connecting Rods",
       "Drill Bit Included": "4-Inch (100mm) Heavy-Duty Spiral Auger Bit with Carbide Tip",
       "Rig Framework": "6-Foot Heavy-Gauge Welded Steel Upright Guide Columns",
@@ -2072,7 +2072,7 @@ export const PRODUCTS = [
       "RPM": "3000",
       "Transmission": "Gear Drive",
       "RPM Rotary": "800",
-      "Power": "7.0 HP max",
+      "Power": "7.5 HP max",
       "Driving Mode": "Gear",
       "Displacement": "460 cc",
       "Gear": "1, 0, 2, R",
@@ -2111,7 +2111,7 @@ export const PRODUCTS = [
   {
     "slug": "kg-1350-4wd",
     "category": "power-weeders",
-    "name": "KrishiGears KG-1350 4WD Series (7.0 HP max, Diesel)",
+    "name": "KrishiGears KG-1350 4WD Series (7.5 HP max, Diesel)",
     "model": "KG-1350 4WD Series",
     "brand": "KrishiGears",
     "badges": [
@@ -2129,7 +2129,7 @@ export const PRODUCTS = [
       "RPM": "3600",
       "Transmission": "Gear Drive",
       "RPM Rotary": "800",
-      "Power": "7.0 HP max",
+      "Power": "7.5 HP max",
       "Driving Mode": "Gear",
       "Displacement": "540 cc",
       "Gear": "1, 0, 2, R",
@@ -2168,7 +2168,7 @@ export const PRODUCTS = [
   {
     "slug": "bi-bi-600",
     "category": "power-weeders",
-    "name": "KrishiGears Bi-600 ATV Series (7 HP, Petrol)",
+    "name": "KrishiGears Bi-600 ATV Series (7.5 HP, Petrol)",
     "model": "Bi-600 ATV Series",
     "brand": "KrishiGears",
     "badges": [
@@ -2185,7 +2185,7 @@ export const PRODUCTS = [
       "Starting": "Recoil",
       "Transmission": "Gear Drive",
       "Gear": "1, 0, 2, R",
-      "Max Power": "7.0 HP",
+      "Max Power": "7.5 HP",
       "Fuel": "Petrol",
       "RPM": "3600",
       "Handle Bar": "Up/Down/Left/Right Adjustable",
@@ -2222,7 +2222,7 @@ export const PRODUCTS = [
   {
     "slug": "bi-bi-600p-h-l",
     "category": "power-weeders",
-    "name": "KrishiGears Bi-600P H/l Series (7 HP, Petrol)",
+    "name": "KrishiGears Bi-600P H/l Series (7.5 HP, Petrol)",
     "model": "Bi-600P H/L Series",
     "brand": "KrishiGears",
     "badges": [
@@ -2240,7 +2240,7 @@ export const PRODUCTS = [
       "Starting": "Manual",
       "Displacement": "212 cc",
       "Gear": "1, 0, 2, R",
-      "Max Power": "7.0 HP",
+      "Max Power": "7.5 HP",
       "Fuel": "Petrol",
       "RPM": "3600",
       "Handle Bar": "Up/Down/Left/Right Adjustable",
@@ -2277,7 +2277,7 @@ export const PRODUCTS = [
   {
     "slug": "kg-mw-70-mini",
     "category": "power-weeders",
-    "name": "KrishiGears KG-MW-70 Mini Weeder (7 HP, Petrol)",
+    "name": "KrishiGears KG-MW-70 Mini Weeder (7.5 HP, Petrol)",
     "model": "KG-MW-70 Mini Weeder",
     "brand": "KrishiGears",
     "badges": [
@@ -2380,7 +2380,7 @@ export const PRODUCTS = [
   {
     "slug": "leo-ba-021-2486",
     "category": "power-weeders",
-    "name": "KrishiGears Power Weeder 7hp Model No Ba-021 (7 Hp) - Petrol",
+    "name": "KrishiGears Power Weeder 7.5hp Model No Ba-021 (7.5 Hp) - Petrol",
     "model": "BA-021",
     "brand": "KrishiGears",
     "badges": [
@@ -2394,7 +2394,7 @@ export const PRODUCTS = [
       "/images/catalog/leo-ba-021-2486.webp"
     ],
     "specs": {
-      "Power": "7 Hp",
+      "Power": "7.5 Hp",
       "Engine Type": "Petrol",
       "Grade Type": "Manual",
       "Power Source": "Petrol",
@@ -2431,7 +2431,7 @@ export const PRODUCTS = [
   {
     "slug": "ri-kpe-1000-17-2343",
     "category": "power-weeders",
-    "name": "KrishiGears Model - Kpe- 1000 With Radial Tyre (7 Hp) - Petrol",
+    "name": "KrishiGears Model - Kpe- 1000 With Radial Tyre (7.5 Hp) - Petrol",
     "model": "KPE-1000 170F Gasoline Engine 4 Stroke",
     "brand": "KrishiGears",
     "badges": [
@@ -2445,7 +2445,7 @@ export const PRODUCTS = [
       "/images/catalog/ri-kpe-1000-17-2343.webp"
     ],
     "specs": {
-      "Power": "7 Hp",
+      "Power": "7.5 Hp",
       "Engine Type": "Petrol",
       "Grade Type": "Fully-Automatic",
       "Power Source": "Petrol",
@@ -2533,7 +2533,7 @@ export const PRODUCTS = [
   {
     "slug": "ri-kpe-1000-2342",
     "category": "power-weeders",
-    "name": "KrishiGears Power Weeder Model - Kpe - 1000 (7 Hp) - Diesel",
+    "name": "KrishiGears Power Weeder Model - Kpe - 1000 (7.5 Hp) - Diesel",
     "model": "KPE-1000",
     "brand": "KrishiGears",
     "badges": [
@@ -2547,7 +2547,7 @@ export const PRODUCTS = [
       "/images/catalog/ri-kpe-1000-2342.webp"
     ],
     "specs": {
-      "Power": "7 Hp",
+      "Power": "7.5 Hp",
       "Grade Type": "Semi-Automatic",
       "Power Source": "Diesel",
       "Brand": "KrishiGears",
@@ -2634,7 +2634,7 @@ export const PRODUCTS = [
   {
     "slug": "ri-kpd-1000-2347",
     "category": "power-weeders",
-    "name": "KrishiGears Power Weeder Model Kpd - 1000 (7 Hp) - Diesel",
+    "name": "KrishiGears Power Weeder Model Kpd - 1000 (7.5 Hp) - Diesel",
     "model": "KPD-1000",
     "brand": "KrishiGears",
     "badges": [
@@ -2648,7 +2648,7 @@ export const PRODUCTS = [
       "/images/catalog/ri-kpd-1000-2347.webp"
     ],
     "specs": {
-      "Power": "7 Hp",
+      "Power": "7.5 Hp",
       "Engine Type": "Diesel",
       "Grade Type": "Manual",
       "Power Source": "Diesel",
@@ -2685,7 +2685,7 @@ export const PRODUCTS = [
   {
     "slug": "ri-kpde-1000-2348",
     "category": "power-weeders",
-    "name": "KrishiGears Power Weeder Model Kpde - 1000 (7 Hp) - Diesel",
+    "name": "KrishiGears Power Weeder Model Kpde - 1000 (7.5 Hp) - Diesel",
     "model": "KPDE-1000",
     "brand": "KrishiGears",
     "badges": [
@@ -2699,7 +2699,7 @@ export const PRODUCTS = [
       "/images/catalog/ri-kpde-1000-2348.webp"
     ],
     "specs": {
-      "Power": "7 Hp",
+      "Power": "7.5 Hp",
       "Engine Type": "Diesel",
       "Grade Type": "Semi-Automatic",
       "Power Source": "Battery",
@@ -2888,7 +2888,7 @@ export const PRODUCTS = [
   {
     "slug": "ri-sc-820-6698",
     "category": "power-weeders",
-    "name": "KrishiGears Power Weeder 7 Hp Sc -820 - Petrol",
+    "name": "KrishiGears Power Weeder 7.5 Hp Sc -820 - Petrol",
     "model": "SC -820",
     "brand": "KrishiGears",
     "badges": [
@@ -2902,7 +2902,7 @@ export const PRODUCTS = [
       "/images/catalog/ri-sc-820-6698.webp"
     ],
     "specs": {
-      "Power": "7 Hp",
+      "Power": "7.5 Hp",
       "Engine Type": "Petrol",
       "Grade Type": "Manual",
       "Brand": "KrishiGears",
@@ -2938,7 +2938,7 @@ export const PRODUCTS = [
   {
     "slug": "ri-sc-55-6691",
     "category": "power-weeders",
-    "name": "KrishiGears Power Weeder Model Sc - 55 (7 Hp) - Petrol",
+    "name": "KrishiGears Power Weeder Model Sc - 55 (7.5 Hp) - Petrol",
     "model": "SC -55",
     "brand": "KrishiGears",
     "badges": [
@@ -2952,7 +2952,7 @@ export const PRODUCTS = [
       "/images/catalog/ri-sc-55-6691.webp"
     ],
     "specs": {
-      "Power": "7 Hp",
+      "Power": "7.5 Hp",
       "Engine Type": "Petrol",
       "Grade Type": "Manual",
       "Power Source": "Petrol",
@@ -2989,7 +2989,7 @@ export const PRODUCTS = [
   {
     "slug": "ri-model-no-kp-2341",
     "category": "power-weeders",
-    "name": "KrishiGears Power Weeder Model - Kp - 1000 (7 Hp) - Petrol",
+    "name": "KrishiGears Power Weeder Model - Kp - 1000 (7.5 Hp) - Petrol",
     "model": "Model No KP-1000",
     "brand": "KrishiGears",
     "badges": [
@@ -3003,7 +3003,7 @@ export const PRODUCTS = [
       "/images/catalog/ri-model-no-kp-2341.webp"
     ],
     "specs": {
-      "Power": "7 Hp",
+      "Power": "7.5 Hp",
       "Engine Type": "Petrol",
       "Grade Type": "Semi-Automatic",
       "Power Source": "Petrol",
@@ -3295,7 +3295,7 @@ export const PRODUCTS = [
   {
     "slug": "ri-sc-800-6692",
     "category": "power-weeders",
-    "name": "KrishiGears Power Weeder Model - Sc- 800 (7 Hp) - Petrol",
+    "name": "KrishiGears Power Weeder Model - Sc- 800 (7.5 Hp) - Petrol",
     "model": "SC -800",
     "brand": "KrishiGears",
     "badges": [
@@ -3309,7 +3309,7 @@ export const PRODUCTS = [
       "/images/catalog/ri-sc-800-6692.webp"
     ],
     "specs": {
-      "Power": "7 Hp",
+      "Power": "7.5 Hp",
       "Engine Type": "Petrol",
       "Grade Type": "Manual",
       "Power Source": "Petrol",
@@ -3397,7 +3397,7 @@ export const PRODUCTS = [
   {
     "slug": "ri-fj-600-ho-2081",
     "category": "power-weeders",
-    "name": "KrishiGears Power Weeder Model Fj - 600 Honda Powered (7 Hp)",
+    "name": "KrishiGears Power Weeder Model Fj - 600 Honda Powered (7.5 Hp)",
     "model": "Fj - 600 Honda Powered",
     "brand": "KrishiGears",
     "badges": [
@@ -3411,7 +3411,7 @@ export const PRODUCTS = [
       "/images/catalog/ri-fj-600-ho-2081.webp"
     ],
     "specs": {
-      "Power": "7 Hp",
+      "Power": "7.5 Hp",
       "Brand": "KrishiGears"
     },
     "features": [
@@ -3444,7 +3444,7 @@ export const PRODUCTS = [
   {
     "slug": "ri-254022073-2073",
     "category": "power-weeders",
-    "name": "KrishiGears Power Tiller Sc -90 7hp - 4 Stroke",
+    "name": "KrishiGears Power Tiller Sc -90 7.5hp - 4 Stroke",
     "model": "KG-PT-SC90",
     "brand": "KrishiGears",
     "badges": [
@@ -3495,7 +3495,7 @@ export const PRODUCTS = [
   {
     "slug": "ri-gx-160-2719",
     "category": "power-weeders",
-    "name": "KrishiGears Power Weeder 7 Hp Model Gx-160 - 4 Stroke",
+    "name": "KrishiGears Power Weeder 7.5 Hp Model Gx-160 - 4 Stroke",
     "model": "Gx-160",
     "brand": "KrishiGears",
     "badges": [
@@ -3509,7 +3509,7 @@ export const PRODUCTS = [
       "/images/catalog/ri-gx-160-2719.webp"
     ],
     "specs": {
-      "Engine Power": "7 HP",
+      "Engine Power": "7.5 HP",
       "Fuel": "Petrol",
       "Fuel Type": "Petrol",
       "Working Width": "7 feet",
@@ -3546,7 +3546,7 @@ export const PRODUCTS = [
   {
     "slug": "ri-sc-1000-8480",
     "category": "power-weeders",
-    "name": "KrishiGears Power Weeder Model - Sc-1000 (7 HP) - 4 Stroke OHV Petrol Engine",
+    "name": "KrishiGears Power Weeder Model - Sc-1000 (7.5 HP) - 4 Stroke OHV Petrol Engine",
     "model": "Sc-1000",
     "brand": "KrishiGears",
     "badges": [
@@ -3560,7 +3560,7 @@ export const PRODUCTS = [
       "/images/catalog/ri-sc-1000-8480.webp"
     ],
     "specs": {
-      "Engine Power": "7 HP",
+      "Engine Power": "7.5 HP",
       "Fuel": "Petrol",
       "Fuel Type": "Petrol",
       "Working Width": "4 feet",
@@ -3597,7 +3597,7 @@ export const PRODUCTS = [
   {
     "slug": "ri-sc-1000-s-7307",
     "category": "power-weeders",
-    "name": "KrishiGears Power Weeder Model - Sc 1000-S (7 HP) - 170F Gasoline Engine 4 Stroke OHV Petrol Engine",
+    "name": "KrishiGears Power Weeder Model - Sc 1000-S (7.5 HP) - 170F Gasoline Engine 4 Stroke OHV Petrol Engine",
     "model": "Sc 1000-S",
     "brand": "KrishiGears",
     "badges": [
@@ -3611,7 +3611,7 @@ export const PRODUCTS = [
       "/images/catalog/ri-sc-1000-s-7307.webp"
     ],
     "specs": {
-      "Engine Power": "7 HP",
+      "Engine Power": "7.5 HP",
       "Fuel": "Petrol",
       "Fuel Type": "Petrol",
       "Working Width": "7 feet",
@@ -3648,7 +3648,7 @@ export const PRODUCTS = [
   {
     "slug": "ri-kp-1250-8465",
     "category": "power-weeders",
-    "name": "KrishiGears Power Weeder Model-Kp 1250 (7 Hp) - Petrol",
+    "name": "KrishiGears Power Weeder Model-Kp 1250 (7.5 Hp) - Petrol",
     "model": "Kp 1250",
     "brand": "KrishiGears",
     "badges": [
@@ -3662,7 +3662,7 @@ export const PRODUCTS = [
       "/images/catalog/ri-kp-1250-8465.webp"
     ],
     "specs": {
-      "Power": "7 Hp",
+      "Power": "7.5 Hp",
       "Engine Type": "Petrol",
       "Grade Type": "Manual",
       "Power Source": "Petrol",
@@ -4117,7 +4117,7 @@ export const PRODUCTS = [
     ],
     "specs": {
       "Drill Diameter": "More Than 18 inch",
-      "Material": "7 HP 4 Stroke Air Cooled Petrol Engine",
+      "Material": "7.5 HP 4 Stroke Air Cooled Petrol Engine",
       "Color": "black/red",
       "Weight": "16kgs",
       "Digging Depth": "18kgs",
@@ -4252,7 +4252,7 @@ export const PRODUCTS = [
   {
     "slug": "leo-392-9514",
     "category": "lawn-mowers",
-    "name": "KrishiGears Rotary Lawn Mower Model 392 (7 HP) - Petrol",
+    "name": "KrishiGears Rotary Lawn Mower Model 392 (7.5 HP) - Petrol",
     "model": "392",
     "brand": "KrishiGears",
     "badges": [
@@ -4269,7 +4269,7 @@ export const PRODUCTS = [
       "Power Source": "Petrol",
       "Drive Type": "Push",
       "Cutting Width": "20 Inch",
-      "Engine Power": "7 HP",
+      "Engine Power": "7.5 HP",
       "Cutting Height": "50 mm",
       "Grass Collector": "With Collector"
     },
@@ -4303,7 +4303,7 @@ export const PRODUCTS = [
   {
     "slug": "leo-393-9876",
     "category": "lawn-mowers",
-    "name": "KrishiGears Rotary Lawn Mower Model 393 (7 HP) - Petrol",
+    "name": "KrishiGears Rotary Lawn Mower Model 393 (7.5 HP) - Petrol",
     "model": "393",
     "brand": "KrishiGears",
     "badges": [
@@ -4321,7 +4321,7 @@ export const PRODUCTS = [
       "Drive Type": "Self Propelled",
       "Cutting Width": "20 Inch",
       "Forward Speed": "Adjustable",
-      "Engine Power": "7 HP",
+      "Engine Power": "7.5 HP",
       "Cutting Height": "50 mm"
     },
     "features": [
@@ -5499,7 +5499,7 @@ export const PRODUCTS = [
   {
     "slug": "ri-332541464-1464",
     "category": "lawn-mowers",
-    "name": "KrishiGears Rotary Lawn Mower (7 HP) - Petrol",
+    "name": "KrishiGears Rotary Lawn Mower (7.5 HP) - Petrol",
     "model": "KG-LM-7HP-PETROL",
     "brand": "KrishiGears",
     "badges": [
@@ -5516,7 +5516,7 @@ export const PRODUCTS = [
       "Power Source": "Petrol",
       "Cutting Width": "600 mm",
       "Drive Type": "Push",
-      "Engine Power": "7 HP",
+      "Engine Power": "7.5 HP",
       "Cutting Height": "25-75 mm",
       "Grass Collector": "With Collector"
     },
@@ -6058,7 +6058,7 @@ export const PRODUCTS = [
   {
     "slug": "ri-392-7363",
     "category": "lawn-mowers",
-    "name": "KrishiGears Rotary Lawn Mower Model 392 (7 HP) - Petrol",
+    "name": "KrishiGears Rotary Lawn Mower Model 392 (7.5 HP) - Petrol",
     "model": "392",
     "brand": "KrishiGears",
     "badges": [
@@ -6075,7 +6075,7 @@ export const PRODUCTS = [
       "Power Source": "Petrol",
       "Cutting Width": "500 mm",
       "Drive Type": "Push",
-      "Engine Power": "7 HP",
+      "Engine Power": "7.5 HP",
       "Cutting Height": "20-60 mm",
       "Grass Collector": "With Collector"
     },
@@ -11456,7 +11456,7 @@ export const PRODUCTS = [
     "brand": "KrishiGears",
     "slug": "kg-cr120-crop-reaper",
     "category": "crop-reapers",
-    "name": "KrishiGears KG-CR120 7 HP 4-Foot Paddy & Wheat Crop Reaper",
+    "name": "KrishiGears KG-CR120 7.5 HP 4-Foot Paddy & Wheat Crop Reaper",
     "model": "KG-CR120",
     "badges": [
       "Commercial Duty",
@@ -11466,14 +11466,14 @@ export const PRODUCTS = [
       "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-reaper-2fp_65533e86-5278-4d77-b94b-38a7649febc1.jpg?v=1795340006"
     ],
     "specs": {
-      "Engine": "7 HP 212cc 4-Stroke OHV Petrol",
+      "Engine": "7.5 HP 212cc 4-Stroke OHV Petrol",
       "Cutting Width": "120 cm (4 Feet) Front Sickle Bar",
       "Speed": "1.0-1.5 Acres/Hr | Cut Height: 30-50 mm",
       "Spec 4": "Low Shatter Loss (<1%) | Independent Clutches"
     },
     "features": [
       "Verified KRISHIGEARS KG-CR120 specification build with GST Tax Invoice (HSN 8432)",
-      "Engine: 7 HP 212cc 4-Stroke OHV Petrol",
+      "Engine: 7.5 HP 212cc 4-Stroke OHV Petrol",
       "Cutting Width: 120 cm (4 Feet) Front Sickle Bar",
       "Speed: 1.0-1.5 Acres/Hr | Cut Height: 30-50 mm",
       "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
@@ -11680,7 +11680,7 @@ export const PRODUCTS = [
     "brand": "KrishiGears",
     "slug": "kg-wp30-water-pump",
     "category": "farm-machinery",
-    "name": "KrishiGears KG-WP30 7 HP 3-Inch Agricultural Water Pump",
+    "name": "KrishiGears KG-WP30 7.5 HP 3-Inch Agricultural Water Pump",
     "model": "KG-WP30",
     "badges": [
       "Commercial Duty",
@@ -11690,14 +11690,14 @@ export const PRODUCTS = [
       "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-wp30-a016bdbf_f2d9685e-8411-43b3-b1cc-835f41a71221.jpg?v=1795339967"
     ],
     "specs": {
-      "Engine": "212cc 4-Stroke Petrol (7 HP) | Aluminum Volute",
+      "Engine": "212cc 4-Stroke Petrol (7.5 HP) | Aluminum Volute",
       "Port Size": "3-Inch Suction & Outlet with Couplers",
       "Head / Lift": "7m Suction Lift | 22-28m Delivery Head",
       "Discharge": "30,000-60,000 LPH High-Flow Output"
     },
     "features": [
       "Verified KRISHIGEARS KG-WP30 specification build with GST Tax Invoice (HSN 8413)",
-      "Engine: 212cc 4-Stroke Petrol (7 HP) | Aluminum Volute",
+      "Engine: 212cc 4-Stroke Petrol (7.5 HP) | Aluminum Volute",
       "Port Size: 3-Inch Suction & Outlet with Couplers",
       "Head / Lift: 7m Suction Lift | 22-28m Delivery Head",
       "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
@@ -11872,7 +11872,7 @@ export const PRODUCTS = [
     "brand": "KrishiGears",
     "slug": "kg-4g120-crop-reaper",
     "category": "crop-reapers",
-    "name": "KrishiGears KG-4G120 7 HP Heavy-Duty Front-Mount Crop Reaper",
+    "name": "KrishiGears KG-4G120 7.5 HP Heavy-Duty Front-Mount Crop Reaper",
     "model": "KG-4G120",
     "badges": [
       "Commercial Duty",
@@ -11882,14 +11882,14 @@ export const PRODUCTS = [
       "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-riga-4g120-power-reaper_5a86f629-cb3e-47aa-93cb-58e069fb3bf1.jpg?v=1795340010"
     ],
     "specs": {
-      "Engine": "7 HP 212cc 4-Stroke OHV Petrol",
+      "Engine": "7.5 HP 212cc 4-Stroke OHV Petrol",
       "Cutting Width": "120 cm (4 Feet) Front Sickle Bar",
       "Speed": "1.0-1.5 Acres/Hr | Cut Height: 30-50 mm",
       "Spec 4": "Independent Cutter/Wheel Clutch | Lug Tyres"
     },
     "features": [
       "Verified KRISHIGEARS KG-4G120 specification build with GST Tax Invoice (HSN 8432)",
-      "Engine: 7 HP 212cc 4-Stroke OHV Petrol",
+      "Engine: 7.5 HP 212cc 4-Stroke OHV Petrol",
       "Cutting Width: 120 cm (4 Feet) Front Sickle Bar",
       "Speed: 1.0-1.5 Acres/Hr | Cut Height: 30-50 mm",
       "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
@@ -12224,7 +12224,7 @@ export const PRODUCTS = [
     "brand": "KrishiGears",
     "slug": "kg-7000p-power-weeder",
     "category": "power-weeders",
-    "name": "KrishiGears KG-7000P 7 HP Petrol Multi-Speed Power Weeder",
+    "name": "KrishiGears KG-7000P 7.5 HP Petrol Multi-Speed Power Weeder",
     "model": "KG-7000P",
     "badges": [
       "Commercial Duty",
@@ -12234,14 +12234,14 @@ export const PRODUCTS = [
       "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-mecstroke-ms-7000-b98de1e6_157bff0a-a293-4fb7-be89-9bb5730fe338.jpg?v=1795339914"
     ],
     "specs": {
-      "Engine": "212cc 4-Stroke OHV Petrol (7 HP @ 3600 RPM)",
+      "Engine": "212cc 4-Stroke OHV Petrol (7.5 HP @ 3600 RPM)",
       "Transmission": "Direct Gear Drive (2F + 1R + N)",
       "Cultivation": "24-42 in Width | 4-8 in Depth",
       "Spec 4": "Zero Belts | Recoil Start | GST Tax Invoice"
     },
     "features": [
       "Verified KRISHIGEARS KG-7000P specification build with GST Tax Invoice (HSN 8432)",
-      "Engine: 212cc 4-Stroke OHV Petrol (7 HP @ 3600 RPM)",
+      "Engine: 212cc 4-Stroke OHV Petrol (7.5 HP @ 3600 RPM)",
       "Transmission: Direct Gear Drive (2F + 1R + N)",
       "Cultivation: 24-42 in Width | 4-8 in Depth",
       "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
@@ -13541,7 +13541,7 @@ export const SEO_PAGES = [
   {
     "slug": "power-weeder-supplier-india",
     "title": "Power Weeder Dealer Network & Bulk Supply",
-    "description": "Authorized KrishiGears power weeder wholesale supply and dealership distribution across India. 7HP and 9HP models with GST billing and direct dispatch.",
+    "description": "Authorized KrishiGears power weeder wholesale supply and dealership distribution across India. 7.5HP and 9HP models with GST billing and direct dispatch.",
     "category": "power-weeders"
   },
   {
