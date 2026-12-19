@@ -201,9 +201,15 @@ export default function ProductDetail() {
                 ))}
               </div>
             )}
-            <div className="mt-4 inline-flex items-center gap-2 text-lime-500 font-bold">
-              <ShieldCheck className="h-4 w-4" /> Genuine {product.brand || "KrishiGears"} Product
-            </div>
+            {product.confirmBranding !== false ? (
+              <div className="mt-4 inline-flex items-center gap-2 text-lime-500 font-bold">
+                <ShieldCheck className="h-4 w-4" /> Genuine {product.brand || "KrishiGears"} Product
+              </div>
+            ) : (
+              <div className="mt-4 inline-flex items-center gap-2 text-xs text-amber-300 bg-amber-950/50 border border-amber-700/60 rounded-md px-3 py-1.5 font-medium">
+                {product.brandingNote || "OEM-supplied unit — confirm exact brand decal & nameplate on quotation."}
+              </div>
+            )}
             <p className="text-zinc-300 mt-5 leading-relaxed">Warranty terms, coverage and supporting documents require confirmation for the exact model.</p>
 
             {/* Smart Pricing & Transaction Transparency Box (Payment Gateway & B2B Compliance) */}

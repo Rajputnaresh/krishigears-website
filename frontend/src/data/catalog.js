@@ -425,7 +425,7 @@ export const PRODUCTS = [
     "slug": "kg-170f",
     "category": "power-weeders",
     "name": "KrishiGears KG-170F Petrol Power Weeder (7.5 HP)",
-    "model": "KG-170F",
+    "model": "KG-170F (KS 1000 / SC-1000)",
     "badges": [
       "Bestseller",
       "Commercial Duty"
@@ -954,7 +954,7 @@ export const PRODUCTS = [
     "price": 143990,
     "comparePrice": 165000,
     "images": [
-      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/x1_186_clean_1200.jpg?v=1795274824"
+      "/images/catalog/hero-verified/x1-186-back-rotary-rear-tine.webp"
     ],
     "specs": {
       "Engine": "10 HP Air-Cooled Direct Injection Diesel (186FA)",
@@ -1230,6 +1230,8 @@ export const PRODUCTS = [
     "name": "KrishiGears KG-1000D Kibao Series (7.5 HP max, Diesel)",
     "model": "KG-1000D Kibao Series",
     "brand": "KrishiGears",
+    "confirmBranding": false,
+    "brandingNote": "OEM-supplied unit (photo shows B-Impex decal) — confirm exact brand decal & nameplate on quotation.",
     "badges": [
       "Commercial Duty",
       "ISO 9001:2015",
@@ -1290,6 +1292,8 @@ export const PRODUCTS = [
     "name": "KrishiGears Bi-1000 Diesel Series (7.5 HP max, Diesel)",
     "model": "Bi-1000 Diesel Series",
     "brand": "KrishiGears",
+    "confirmBranding": false,
+    "brandingNote": "OEM-supplied unit (photo shows B-Impex decal) — confirm exact brand decal & nameplate on quotation.",
     "badges": [
       "Commercial Duty",
       "ISO 9001:2015",
@@ -1825,9 +1829,14 @@ export const PRODUCTS = [
     "price": 350000,
     "comparePrice": null,
     "images": [
-      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/krishigears-kg-tr15d-commercial-chain-trencher_4040a923-087f-4085-9c46-e2600abc0ff6.jpg?v=1795271962"
+      "/images/catalog/hero-verified/tr15d-wheeled-front.webp",
+      "/images/catalog/hero-verified/tr15d-wheeled-field.webp",
+      "/images/catalog/hero-verified/tr15d-wheeled-side.webp",
+      "/images/catalog/hero-verified/tr15d-wheeled-op.webp"
     ],
     "specs": {
+      "Drive": "Self-propelled on pneumatic rubber tires (not crawler tracks)",
+      "Trenching Boom": "Single or double tungsten-alloy cutting chain",
       "Engine": "15 HP / 455cc Commercial 4-Stroke OHV Diesel (Electric Start)",
       "Excavation Speed": "1 to 3 Meters/Min (~60–100 Meters/Hour)",
       "Trench Dimensions": "100mm–250mm Width x Up to 1200mm (4 Ft) Adjustable Depth",
@@ -1960,19 +1969,21 @@ export const PRODUCTS = [
   {
     "slug": "kg-fd16-dehydrator",
     "category": "commercial-contractor-fleet",
-    "name": "KrishiGears KG-FD16 16-Tray Stainless Steel Commercial Food Dehydrator",
-    "model": "KG-FD16",
+    "name": "KrishiGears Stainless Steel Commercial Food Dehydrator (12 / 24 / 48 Trays)",
+    "model": "KG-FD12 / FD24 / FD48",
     "brand": "KrishiGears",
     "badges": [
-      "16-Tray SUS304",
-      "1500W Dual Fan",
+      "12 / 24 / 48 Trays",
+      "SUS304 Food-Grade",
       "Digital PID Control",
-      "Agribusiness Grade"
+      "18% GST"
     ],
-    "price": 34900,
-    "comparePrice": null,
+    "price": 33340,
+    "comparePrice": 45000,
     "images": [
-      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/krishigears-kg-fd16-commercial-tray-dehydrator_34943ccf-a967-4ec8-9cf3-960be9b3e704.jpg?v=1795271992"
+      "/images/catalog/hero-verified/kg-fd12.webp",
+      "/images/catalog/hero-verified/kg-fd16-std.webp",
+      "/images/catalog/hero-verified/kg-fd48.webp"
     ],
     "specs": {
       "Tray Capacity": "16 Removable SUS304 Food-Grade Stainless Steel Trays (400 x 380 mm)",
@@ -2065,7 +2076,7 @@ export const PRODUCTS = [
     "price": 74900,
     "comparePrice": 89900,
     "images": [
-      "/images/catalog/kg-186-backrotary.webp"
+      "/images/catalog/hero-verified/x1-186-back-rotary-rear-tine.webp"
     ],
     "specs": {
       "Starting": "Manual",
@@ -13472,6 +13483,264 @@ export const PRODUCTS = [
     "warranty": "Manufacturer warranty per brand terms + KrishiGears PAN-India spare parts support.",
     "hsn": "8432",
     "gst": 5
+  },
+  {
+    "slug": "kg-fd05-dehydrator",
+    "category": "commercial-contractor-fleet",
+    "name": "KrishiGears KG-FD05 5-Tray Stainless Steel Electric Food Dehydrator",
+    "model": "KG-FD05",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Dehydrator"
+    ],
+    "price": 11340,
+    "comparePrice": 15000,
+    "images": [
+      "/images/catalog/hero-verified/kg-fd05-08.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Model": "KG-FD05",
+      "Trays": "5 SS Trays",
+      "Material": "Food-grade Stainless Steel",
+      "Power": "220V 50Hz Single Phase",
+      "HSN": "8419"
+    },
+    "features": [
+      "Uniform forced hot-air circulation for fruits, vegetables, spices & herbs",
+      "Digital temperature and timer control",
+      "Food-grade stainless steel cabinet and racks",
+      "18% GST invoice and Pan-India dispatch from KrishiGears"
+    ],
+    "applications": [
+      "Fruit, vegetable & spice dehydration",
+      "Moringa, herb & mushroom drying",
+      "FPO, SHG & PMFME food processing"
+    ],
+    "benefits": [
+      "Extends produce shelf life and unlocks higher value-added pricing",
+      "Hygienic enclosed drying vs open-sun contamination"
+    ],
+    "warranty": "12 months manufacturer warranty (confirm terms per exact model on quotation).",
+    "hsn": "8419",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fd08-dehydrator",
+    "category": "commercial-contractor-fleet",
+    "name": "KrishiGears KG-FD08 8-Tray Stainless Steel Electric Food Dehydrator",
+    "model": "KG-FD08",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Dehydrator"
+    ],
+    "price": 14670,
+    "comparePrice": 20000,
+    "images": [
+      "/images/catalog/hero-verified/kg-fd05-08.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Model": "KG-FD08",
+      "Trays": "8 SS Trays",
+      "Material": "Food-grade Stainless Steel",
+      "Power": "220V 50Hz Single Phase",
+      "HSN": "8419"
+    },
+    "features": [
+      "Uniform forced hot-air circulation for fruits, vegetables, spices & herbs",
+      "Digital temperature and timer control",
+      "Food-grade stainless steel cabinet and racks",
+      "18% GST invoice and Pan-India dispatch from KrishiGears"
+    ],
+    "applications": [
+      "Fruit, vegetable & spice dehydration",
+      "Moringa, herb & mushroom drying",
+      "FPO, SHG & PMFME food processing"
+    ],
+    "benefits": [
+      "Extends produce shelf life and unlocks higher value-added pricing",
+      "Hygienic enclosed drying vs open-sun contamination"
+    ],
+    "warranty": "12 months manufacturer warranty (confirm terms per exact model on quotation).",
+    "hsn": "8419",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fd10-dehydrator",
+    "category": "commercial-contractor-fleet",
+    "name": "KrishiGears KG-FD10 10-Tray Digital Stainless Steel Food Dehydrator",
+    "model": "KG-FD10",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Dehydrator"
+    ],
+    "price": 17070,
+    "comparePrice": 22500,
+    "images": [
+      "/images/catalog/hero-verified/kg-fd10.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Model": "KG-FD10",
+      "Trays": "10 SS Trays (30x28 cm, 800W)",
+      "Material": "Food-grade Stainless Steel",
+      "Power": "220V 50Hz Single Phase",
+      "HSN": "8419"
+    },
+    "features": [
+      "Uniform forced hot-air circulation for fruits, vegetables, spices & herbs",
+      "Digital temperature and timer control",
+      "Food-grade stainless steel cabinet and racks",
+      "18% GST invoice and Pan-India dispatch from KrishiGears"
+    ],
+    "applications": [
+      "Fruit, vegetable & spice dehydration",
+      "Moringa, herb & mushroom drying",
+      "FPO, SHG & PMFME food processing"
+    ],
+    "benefits": [
+      "Extends produce shelf life and unlocks higher value-added pricing",
+      "Hygienic enclosed drying vs open-sun contamination"
+    ],
+    "warranty": "12 months manufacturer warranty (confirm terms per exact model on quotation).",
+    "hsn": "8419",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fd16-std-dehydrator",
+    "category": "commercial-contractor-fleet",
+    "name": "KrishiGears KG-FD16 16-Tray Stainless Steel Electric Food Dehydrator",
+    "model": "KG-FD16",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Dehydrator"
+    ],
+    "price": 21340,
+    "comparePrice": 30000,
+    "images": [
+      "/images/catalog/hero-verified/kg-fd16-std.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Model": "KG-FD16",
+      "Trays": "16 SS Trays",
+      "Material": "Food-grade Stainless Steel",
+      "Power": "220V 50Hz Single Phase",
+      "HSN": "8419"
+    },
+    "features": [
+      "Uniform forced hot-air circulation for fruits, vegetables, spices & herbs",
+      "Digital temperature and timer control",
+      "Food-grade stainless steel cabinet and racks",
+      "18% GST invoice and Pan-India dispatch from KrishiGears"
+    ],
+    "applications": [
+      "Fruit, vegetable & spice dehydration",
+      "Moringa, herb & mushroom drying",
+      "FPO, SHG & PMFME food processing"
+    ],
+    "benefits": [
+      "Extends produce shelf life and unlocks higher value-added pricing",
+      "Hygienic enclosed drying vs open-sun contamination"
+    ],
+    "warranty": "12 months manufacturer warranty (confirm terms per exact model on quotation).",
+    "hsn": "8419",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fd80-dehydrator",
+    "category": "commercial-contractor-fleet",
+    "name": "KrishiGears KG-FD80 80-Tray Industrial Stainless Steel Food Dehydrator",
+    "model": "KG-FD80",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Dehydrator"
+    ],
+    "price": 176000,
+    "comparePrice": 230000,
+    "images": [
+      "/images/catalog/hero-verified/kg-fd80-116.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Model": "KG-FD80",
+      "Trays": "80 SS Trays (Multi-Door Industrial)",
+      "Material": "Food-grade Stainless Steel",
+      "Power": "220V 50Hz Single Phase",
+      "HSN": "8419"
+    },
+    "features": [
+      "Uniform forced hot-air circulation for fruits, vegetables, spices & herbs",
+      "Digital temperature and timer control",
+      "Food-grade stainless steel cabinet and racks",
+      "18% GST invoice and Pan-India dispatch from KrishiGears"
+    ],
+    "applications": [
+      "Fruit, vegetable & spice dehydration",
+      "Moringa, herb & mushroom drying",
+      "FPO, SHG & PMFME food processing"
+    ],
+    "benefits": [
+      "Extends produce shelf life and unlocks higher value-added pricing",
+      "Hygienic enclosed drying vs open-sun contamination"
+    ],
+    "warranty": "12 months manufacturer warranty (confirm terms per exact model on quotation).",
+    "hsn": "8419",
+    "gst": 18
+  },
+  {
+    "slug": "kg-fd116-dehydrator",
+    "category": "commercial-contractor-fleet",
+    "name": "KrishiGears KG-FD116 116-Tray Industrial Stainless Steel Food Dehydrator",
+    "model": "KG-FD116",
+    "brand": "KrishiGears",
+    "badges": [
+      "Commercial Duty",
+      "18% GST",
+      "Food Dehydrator"
+    ],
+    "price": 209340,
+    "comparePrice": 260000,
+    "images": [
+      "/images/catalog/hero-verified/kg-fd80-116.webp"
+    ],
+    "specs": {
+      "Brand": "KrishiGears",
+      "Model": "KG-FD116",
+      "Trays": "116 SS Trays (Multi-Door Industrial)",
+      "Material": "Food-grade Stainless Steel",
+      "Power": "220V 50Hz Single Phase",
+      "HSN": "8419"
+    },
+    "features": [
+      "Uniform forced hot-air circulation for fruits, vegetables, spices & herbs",
+      "Digital temperature and timer control",
+      "Food-grade stainless steel cabinet and racks",
+      "18% GST invoice and Pan-India dispatch from KrishiGears"
+    ],
+    "applications": [
+      "Fruit, vegetable & spice dehydration",
+      "Moringa, herb & mushroom drying",
+      "FPO, SHG & PMFME food processing"
+    ],
+    "benefits": [
+      "Extends produce shelf life and unlocks higher value-added pricing",
+      "Hygienic enclosed drying vs open-sun contamination"
+    ],
+    "warranty": "12 months manufacturer warranty (confirm terms per exact model on quotation).",
+    "hsn": "8419",
+    "gst": 18
   }
 ];
 

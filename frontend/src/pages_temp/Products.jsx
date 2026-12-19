@@ -6,7 +6,9 @@ import { ArrowRight, Search, X } from "lucide-react";
 import { CATEGORIES, PRODUCTS, FARMINGTOOLS_URL } from "@/data/catalog";
 
 const ALIAS_MAP = {
-  ks1000: "ks 1000",
+  ks1000: "kg-170f",
+  "sc-1000": "kg-170f",
+  sc1000: "kg-170f",
   kg186: "kg-186",
   kg186br: "kg-186",
   tr15d: "tr15d",
@@ -93,7 +95,8 @@ function ProductsInner() {
     () =>
       PRODUCTS.map((p) => {
         const blob = buildSearchBlob(p);
-        return { prod: p, blob, compactBlob: compact(blob), compactName: compact(p.name + " " + (p.model || "")) };
+        const identity = [p.name, p.model, p.slug, p.brand].filter(Boolean).join(" ");
+        return { prod: p, blob, compactBlob: compact(identity), compactName: compact(p.name + " " + (p.model || "")) };
       }),
     []
   );
