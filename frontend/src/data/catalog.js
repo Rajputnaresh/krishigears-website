@@ -432,11 +432,11 @@ export const PRODUCTS = [
     ],
     "price": 26000,
     "images": [
-      "/images/catalog/clicked/pw-riga-italy-ks1000-170f-hero.webp",
-      "/images/catalog/clicked/pw-riga-italy-ks1000-170f-side.webp",
-      "/images/catalog/clicked/pw-riga-italy-ks1000-170f-front.webp",
-      "/images/catalog/clicked/pw-riga-italy-ks1000-170f-rear.webp",
-      "/images/catalog/clicked/pw-riga-italy-ks1000-170f-nameplate.webp"
+      "/images/catalog/clicked-v2/pw-riga-italy-ks1000-170f-hero.webp",
+      "/images/catalog/clicked-v2/pw-riga-italy-ks1000-170f-side.webp",
+      "/images/catalog/clicked-v2/pw-riga-italy-ks1000-170f-front.webp",
+      "/images/catalog/clicked-v2/pw-riga-italy-ks1000-170f-rear.webp",
+      "/images/catalog/clicked-v2/pw-riga-italy-ks1000-170f-nameplate.webp"
     ],
     "specs": {
       "Engine": "4 Stroke Petrol",
@@ -695,10 +695,10 @@ export const PRODUCTS = [
     ],
     "price": 14500,
     "images": [
-      "/images/catalog/clicked/mini-weeder-4hp-82cc-hero.webp",
-      "/images/catalog/clicked/mini-weeder-4hp-82cc-front.webp",
-      "/images/catalog/clicked/mini-weeder-4hp-82cc-side.webp",
-      "/images/catalog/clicked/mini-weeder-4hp-82cc-rear.webp"
+      "/images/catalog/clicked-v2/mini-weeder-4hp-82cc-hero.webp",
+      "/images/catalog/clicked-v2/mini-weeder-4hp-82cc-front.webp",
+      "/images/catalog/clicked-v2/mini-weeder-4hp-82cc-side.webp",
+      "/images/catalog/clicked-v2/mini-weeder-4hp-82cc-rear.webp"
     ],
     "specs": {
       "Type": "Compact Baby Weeder",
@@ -1238,10 +1238,10 @@ export const PRODUCTS = [
     "price": 58000,
     "comparePrice": 68000,
     "images": [
-      "/images/catalog/clicked/pw-7hp-diesel-173f-b1000d-hero.webp",
-      "/images/catalog/clicked/pw-7hp-diesel-173f-b1000d-side.webp",
-      "/images/catalog/clicked/pw-7hp-diesel-173f-b1000d-front.webp",
-      "/images/catalog/clicked/pw-7hp-diesel-173f-b1000d-rear.webp"
+      "/images/catalog/clicked-v2/pw-7hp-diesel-173f-b1000d-hero.webp",
+      "/images/catalog/clicked-v2/pw-7hp-diesel-173f-b1000d-side.webp",
+      "/images/catalog/clicked-v2/pw-7hp-diesel-173f-b1000d-front.webp",
+      "/images/catalog/clicked-v2/pw-7hp-diesel-173f-b1000d-rear.webp"
     ],
     "specs": {
       "Starting": "Manual",
@@ -1298,10 +1298,10 @@ export const PRODUCTS = [
     "price": 58000,
     "comparePrice": 68000,
     "images": [
-      "/images/catalog/clicked/pw-7hp-diesel-173f-b1000d-hero.webp",
-      "/images/catalog/clicked/pw-7hp-diesel-173f-b1000d-side.webp",
-      "/images/catalog/clicked/pw-7hp-diesel-173f-b1000d-front.webp",
-      "/images/catalog/clicked/pw-7hp-diesel-173f-b1000d-rear.webp"
+      "/images/catalog/clicked-v2/pw-7hp-diesel-173f-b1000d-hero.webp",
+      "/images/catalog/clicked-v2/pw-7hp-diesel-173f-b1000d-side.webp",
+      "/images/catalog/clicked-v2/pw-7hp-diesel-173f-b1000d-front.webp",
+      "/images/catalog/clicked-v2/pw-7hp-diesel-173f-b1000d-rear.webp"
     ],
     "specs": {
       "Starting": "Manual",
@@ -1415,10 +1415,10 @@ export const PRODUCTS = [
     "price": 58000,
     "comparePrice": 68000,
     "images": [
-      "/images/catalog/clicked/pw-x1-1150e-186fa-diesel-hero.webp",
-      "/images/catalog/clicked/pw-x1-1150e-186fa-diesel-side.webp",
-      "/images/catalog/clicked/pw-x1-1150e-186fa-diesel-front.webp",
-      "/images/catalog/clicked/pw-x1-1150e-186fa-diesel-rear.webp"
+      "/images/catalog/clicked-v2/pw-x1-1150e-186fa-diesel-hero.webp",
+      "/images/catalog/clicked-v2/pw-x1-1150e-186fa-diesel-side.webp",
+      "/images/catalog/clicked-v2/pw-x1-1150e-186fa-diesel-front.webp",
+      "/images/catalog/clicked-v2/pw-x1-1150e-186fa-diesel-rear.webp"
     ],
     "specs": {
       "Starting": "Manual",
@@ -1474,10 +1474,10 @@ export const PRODUCTS = [
     "price": 68000,
     "comparePrice": 78000,
     "images": [
-      "/images/catalog/clicked/pw-x1-1150e-186fa-diesel-hero.webp",
-      "/images/catalog/clicked/pw-x1-1150e-186fa-diesel-side.webp",
-      "/images/catalog/clicked/pw-x1-1150e-186fa-diesel-front.webp",
-      "/images/catalog/clicked/pw-x1-1150e-186fa-diesel-rear.webp"
+      "/images/catalog/clicked-v2/pw-x1-1150e-186fa-diesel-hero.webp",
+      "/images/catalog/clicked-v2/pw-x1-1150e-186fa-diesel-side.webp",
+      "/images/catalog/clicked-v2/pw-x1-1150e-186fa-diesel-front.webp",
+      "/images/catalog/clicked-v2/pw-x1-1150e-186fa-diesel-rear.webp"
     ],
     "specs": {
       "Starting": "Electric",
@@ -1533,11 +1533,11 @@ export const PRODUCTS = [
     "price": 68000,
     "comparePrice": 78000,
     "images": [
-      "/images/catalog/clicked/pw-12hp-188fa-1200k-hero.webp",
-      "/images/catalog/clicked/pw-12hp-188fa-1200k-front.webp",
-      "/images/catalog/clicked/pw-12hp-188fa-1200k-side.webp",
-      "/images/catalog/clicked/pw-12hp-188fa-1200k-rear.webp",
-      "/images/catalog/clicked/pw-12hp-188fa-1200k-nameplate.webp"
+      "/images/catalog/clicked-v2/pw-12hp-188fa-1200k-hero.webp",
+      "/images/catalog/clicked-v2/pw-12hp-188fa-1200k-front.webp",
+      "/images/catalog/clicked-v2/pw-12hp-188fa-1200k-side.webp",
+      "/images/catalog/clicked-v2/pw-12hp-188fa-1200k-rear.webp",
+      "/images/catalog/clicked-v2/pw-12hp-188fa-1200k-nameplate.webp"
     ],
     "specs": {
       "Starting": "Recoil",
@@ -1593,11 +1593,11 @@ export const PRODUCTS = [
     "price": 68000,
     "comparePrice": 78000,
     "images": [
-      "/images/catalog/clicked/pw-12hp-188fa-1200k-hero.webp",
-      "/images/catalog/clicked/pw-12hp-188fa-1200k-front.webp",
-      "/images/catalog/clicked/pw-12hp-188fa-1200k-side.webp",
-      "/images/catalog/clicked/pw-12hp-188fa-1200k-rear.webp",
-      "/images/catalog/clicked/pw-12hp-188fa-1200k-nameplate.webp"
+      "/images/catalog/clicked-v2/pw-12hp-188fa-1200k-hero.webp",
+      "/images/catalog/clicked-v2/pw-12hp-188fa-1200k-front.webp",
+      "/images/catalog/clicked-v2/pw-12hp-188fa-1200k-side.webp",
+      "/images/catalog/clicked-v2/pw-12hp-188fa-1200k-rear.webp",
+      "/images/catalog/clicked-v2/pw-12hp-188fa-1200k-nameplate.webp"
     ],
     "specs": {
       "Starting": "Electric",
@@ -13445,11 +13445,11 @@ export const PRODUCTS = [
     "badges": ["Back Rotary", "Gear-Driven", "Real Unit Photos"],
     "price": 0,
     "images": [
-      "/images/catalog/clicked/double-wolf-950a-177f-hero.webp",
-      "/images/catalog/clicked/double-wolf-950a-177f-rear-tine.webp",
-      "/images/catalog/clicked/double-wolf-950a-177f-front34.webp",
-      "/images/catalog/clicked/double-wolf-950a-177f-front.webp",
-      "/images/catalog/clicked/double-wolf-950a-177f-nameplate.webp"
+      "/images/catalog/clicked-v2/double-wolf-950a-177f-hero.webp",
+      "/images/catalog/clicked-v2/double-wolf-950a-177f-rear-tine.webp",
+      "/images/catalog/clicked-v2/double-wolf-950a-177f-front34.webp",
+      "/images/catalog/clicked-v2/double-wolf-950a-177f-front.webp",
+      "/images/catalog/clicked-v2/double-wolf-950a-177f-nameplate.webp"
     ],
     "specs": {
       "Model": "950A (verified nameplate)",
