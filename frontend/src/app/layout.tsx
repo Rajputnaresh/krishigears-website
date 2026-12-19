@@ -134,7 +134,7 @@ const organizationJsonLd = {
       "inLanguage": ["en-IN", "hi-IN", "mr-IN"],
       "potentialAction": {
         "@type": "SearchAction",
-        "target": "https://krishigears.com/products?search={search_term_string}",
+        "target": "https://krishigears.com/products?q={search_term_string}",
         "query-input": "required name=search_term_string"
       }
     }
