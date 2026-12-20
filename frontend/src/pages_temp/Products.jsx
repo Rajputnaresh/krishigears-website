@@ -12,7 +12,6 @@ const ALIAS_MAP = {
   kg186: "kg-186",
   kg186br: "kg-186",
   tr15d: "tr15d",
-  tt200: "tt200",
   fd16: "fd16",
   eea700: "eea700",
   "188fa": "188d",

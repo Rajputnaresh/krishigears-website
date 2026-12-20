@@ -209,21 +209,7 @@ export const KG_REELS = [
     "cdn_url": "https://cdn.shopify.com/videos/c/vp/3c3db7c4c4d74f8f982d0afefbaef5bd/3c3db7c4c4d74f8f982d0afefbaef5bd.SD-480p-1.0Mbps-105527654.mp4",
     "thumb_url": "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-mitsuyama-my-cc-0-6-a62fc5b6_8b81b1ec-e422-4988-8b62-39c82601b923.jpg?v=1795339931"
   },
-  {
-    "stem": "17-kg-tt200-tractor-trencher",
-    "model": "KRISHIGEARS KG-TT200",
-    "subtitle": "120-180 HP Tractor-Mounted Chain Trencher",
-    "bullets": [
-      "Tractor: 120-180 HP PTO (540/1000 RPM) CAT-II/III",
-      "Trench: Up to 200 mm Width | 1500 mm (5 Ft) Depth",
-      "Cutter: Double Mining Alloy Chain + Carbide Picks",
-      "Safety: Slip Clutch & Shear-Bolt PTO Torque Guard"
-    ],
-    "shopify_handle": "krishigears-kg-tt200-tractor-chain-trencher",
-    "cdn_url": "https://cdn.shopify.com/videos/c/vp/06607a96616943198a8e72ebdfece8b3/06607a96616943198a8e72ebdfece8b3.SD-480p-1.2Mbps-105527755.mp4",
-    "thumb_url": "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/krishigears-kg-tt200-tractor-chain-trencher_801ae1ef-f140-4815-b271-3b36374a83de.jpg?v=1795271972"
-  },
-  {
+    {
     "stem": "18-kg-888k-power-weeder",
     "model": "KRISHIGEARS KG-888K",
     "subtitle": "7.5 HP Multi-Crop Petrol Power Weeder",

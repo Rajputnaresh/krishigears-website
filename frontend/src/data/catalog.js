@@ -118,8 +118,6 @@ const FARMINGTOOLS_PRODUCT_HANDLES = {
   "kg-750p-diesel": "stg-krishigears-kg-stg-x1-x1-750p",
   "kg-tr15d-trencher": "krishigears-kg-tr15d-commercial-chain-trencher",
   "krishigears-kg-tr15d-commercial-chain-trencher": "kg-tr15d-trencher",
-  "kg-tt200-tractor-trencher": "krishigears-kg-tt200-tractor-chain-trencher",
-  "krishigears-kg-tt200-tractor-chain-trencher": "kg-tt200-tractor-trencher",
   "kg-eea700-earthing-auger": "krishigears-kg-eea700-deep-earthing-auger",
   "krishigears-kg-eea700-deep-earthing-auger": "kg-eea700-earthing-auger",
   "kg-fd16-dehydrator": "krishigears-kg-fd16-commercial-food-dehydrator",
@@ -339,7 +337,7 @@ export const CATEGORIES = [
     icon: Drill,
     image: COVER.earthAuger,
     featured: true,
-    short: "15 HP self-propelled portable chain trenchers (KG-TR15D), PTO tractor trenchers (KG-TT200), 20-ft deep solar earthing rigs (KG-EEA700), and SUS304 commercial food dehydrators.",
+    short: "15 HP self-propelled portable chain trenchers (KG-TR15D), 20-ft deep solar earthing rigs (KG-EEA700), and SUS304 commercial food dehydrators.",
   },
   {
     slug: "earth-augers",
@@ -1884,56 +1882,6 @@ export const PRODUCTS = [
     ],
     "warranty": "12 months manufacturer warranty + KrishiGears PAN-India spare parts support.",
     "video": "https://cdn.shopify.com/videos/c/vp/c88fa597305747af88b62207d3882524/c88fa597305747af88b62207d3882524.SD-480p-1.2Mbps-105528577.mp4",
-    "hsn": "8432",
-    "gst": 18
-  },
-  {
-    "slug": "kg-tt200-tractor-trencher",
-    "category": "commercial-contractor-fleet",
-    "name": "KrishiGears KG-TT200 Heavy Commercial Tractor-Mounted Chain Trencher (120-180 HP PTO)",
-    "model": "KG-TT200",
-    "brand": "KrishiGears",
-    "badges": [
-      "120-180 HP PTO",
-      "2000mm Max Depth",
-      "Heavy Trenching",
-      "Civil & Canal Grade"
-    ],
-    "price": 400000,
-    "comparePrice": null,
-    "images": [
-      "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/krishigears-kg-tt200-tractor-chain-trencher_801ae1ef-f140-4815-b271-3b36374a83de.jpg?v=1795271972"
-    ],
-    "specs": {
-      "Tractor Power Required": "120 - 180 HP PTO with Creeper Gearbox",
-      "Excavation Depth": "Up to 2,000 mm (Adjustable Hydraulic Boom)",
-      "Excavation Width": "Up to 800 mm",
-      "Working Speed": "150 - 300 Meters / Hour",
-      "Digging Mechanism": "Dual-Drive Heavy-Duty Chain with Tungsten Carbide Bullet Teeth",
-      "Spoil Management": "Dual Integrated High-Pitch Screw Auger Dischargers",
-      "Mounting": "Category 3 Three-Point Hitch (Cat III 3PH)",
-      "Hydraulic Operation": "Auxiliary Dual-Circuit Hydraulic Control"
-    },
-    "features": [
-      "Genuine KrishiGears heavy contractor infrastructure implement",
-      "Digs trenches 20x faster than traditional backhoe excavators at 40% fuel cost",
-      "Dual continuous screw augers deposit spoil evenly on both trench shoulders",
-      "Tungsten carbide bullet teeth crush boulders, clay, weathered shale, and hardpan",
-      "12-month commercial warranty with full OEM wear-parts availability across India"
-    ],
-    "applications": [
-      "Canal lining, drainage channels, and flood management works",
-      "Large-scale agricultural underground sub-main pipeline networks",
-      "Cross-country high-voltage underground cabling (HV/MV power transmission)",
-      "Municipal water supply, sewer main laying, and fiber-optic networks"
-    ],
-    "benefits": [
-      "Eliminates heavy excavator hire rates and road-width access limitations",
-      "Uniform, clean, flat-bottom trench minimizes pipe sagging and stress cracks",
-      "Direct PTO drive delivers maximum torque transfer with minimal fuel loss"
-    ],
-    "warranty": "12 months manufacturer warranty + KrishiGears PAN-India on-site technical support.",
-    "video": "https://cdn.shopify.com/videos/c/vp/06607a96616943198a8e72ebdfece8b3/06607a96616943198a8e72ebdfece8b3.SD-480p-1.2Mbps-105527755.mp4",
     "hsn": "8432",
     "gst": 18
   },

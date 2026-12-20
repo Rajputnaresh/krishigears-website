@@ -615,62 +615,6 @@ export default function Home() {
               </div>
             </div>
 
-            {/* Card 3: 120-180 HP Tractor-Mounted Chain Trencher */}
-            <div className="kg-card kg-contractor-card rounded-2xl p-6 flex flex-col justify-between transition-all duration-200 hover:-translate-y-1 hover:shadow-[0_16px_32px_-8px_rgba(163,230,53,0.12)]">
-              <div>
-                <div className="relative h-48 bg-zinc-950/70 rounded-xl overflow-hidden mb-5 border border-zinc-800 flex items-center justify-center p-3 kg-contractor-img-box">
-                  <img
-                    src="https://cdn.shopify.com/s/files/1/0776/7028/5470/files/krishigears-kg-tt200-tractor-chain-trencher_801ae1ef-f140-4815-b271-3b36374a83de.jpg?v=1795271972"
-                    alt="KrishiGears Heavy Tractor-Mounted Chain Trencher"
-                    className="max-h-full max-w-full object-contain"
-                  />
-                  <span className="absolute top-3 left-3 bg-amber-500 text-zinc-950 text-[10px] font-black uppercase tracking-wider px-2.5 py-1 rounded-md shadow-sm">
-                    120-180 HP PTO &bull; 2000mm
-                  </span>
-                </div>
-                <h3 className="text-lg font-bold text-zinc-100 mb-1">KrishiGears KG-TT200 Tractor Chain Trencher</h3>
-                <p className="text-xs text-zinc-400 mb-4">Civil drainage, canals, high-voltage cabling &amp; water pipeline works</p>
-                <ul className="text-xs text-zinc-300 space-y-2.5 mb-6">
-                  <li className="flex items-center gap-2">
-                    <CheckCircle2 className="h-4 w-4 text-lime-400 shrink-0" />
-                    <span><strong>Tractor Drive:</strong> 120–180 HP PTO with Creeper Gearbox</span>
-                  </li>
-                  <li className="flex items-center gap-2">
-                    <CheckCircle2 className="h-4 w-4 text-lime-400 shrink-0" />
-                    <span><strong>Capacity:</strong> 2,000mm max depth &bull; up to 800mm trench width</span>
-                  </li>
-                  <li className="flex items-center gap-2">
-                    <CheckCircle2 className="h-4 w-4 text-lime-400 shrink-0" />
-                    <span><strong>Excavation:</strong> 150–300 meters/hr with dual screw spoil augers</span>
-                  </li>
-                </ul>
-              </div>
-              <div className="pt-4 border-t border-zinc-800 flex flex-col gap-3">
-                <div className="flex items-baseline justify-between">
-                  <span className="text-[11px] text-zinc-400 font-medium">Direct Retail / B2B Price</span>
-                  <span className="text-base font-black text-lime-400 font-mono tabular-nums">₹4,00,000 <span className="text-[10px] text-zinc-400 font-normal">incl. GST</span></span>
-                </div>
-                <div className="grid grid-cols-2 gap-2">
-                  <a
-                    href="https://farmingtools.in/products/krishigears-kg-tt200-tractor-chain-trencher"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="px-3 py-2 bg-lime-400 hover:bg-lime-300 text-zinc-950 text-xs font-bold rounded-lg transition min-h-[44px] inline-flex items-center justify-center text-center shadow-sm"
-                  >
-                    Buy Direct &rarr;
-                  </a>
-                  <a
-                    href="https://wa.me/916006078815?text=Hi%20KrishiGears%2C%20I%20need%20a%20tender/contractor%20quotation%20for%20the%20KG-TT200%20Tractor%20Chain%20Trencher."
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="px-3 py-2 border border-zinc-700 hover:border-lime-500/50 text-zinc-200 hover:text-white bg-zinc-800 hover:bg-zinc-700 text-xs font-semibold rounded-lg transition min-h-[44px] inline-flex items-center justify-center gap-1 text-center"
-                  >
-                    <WhatsAppIcon className="h-3.5 w-3.5 text-lime-400 shrink-0" /> Quote
-                  </a>
-                </div>
-              </div>
-            </div>
-
             {/* Card 4: 16-Tray Commercial Stainless Food Dehydrator */}
             <div className="kg-card kg-contractor-card rounded-2xl p-6 flex flex-col justify-between transition-all duration-200 hover:-translate-y-1 hover:shadow-[0_16px_32px_-8px_rgba(163,230,53,0.12)]">
               <div>

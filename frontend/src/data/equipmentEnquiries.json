@@ -50,8 +50,7 @@
       { "label": "Service and quotation", "detail": "Request the exact supplied brand and variant, availability, warranty, freight and dispatch terms." }
     ],
     "examples": [
-      { "name": "KrishiGears KG-TR15D — Portable Self-Propelled Chain Trencher (15 HP / 455cc OHV Diesel, Electric Start)", "attributes": "100–250mm width × up to 1200mm depth, tungsten-carbide chain (~60–100 m/hr). Retail benchmark: Single-Chain ₹3,50,000 / Double-Chain ₹3,90,000.", "source": "/products/kg-tr15d-trencher" },
-      { "name": "KrishiGears KG-TT200 — Tractor-Mounted PTO Chain Trencher (120–180 HP PTO)", "attributes": "Up to 800mm width × 2000mm depth for highway OFC, canal utilities, and municipal mainlines (₹4,00,000 retail benchmark).", "source": "/products/kg-tt200-tractor-trencher" }
+      { "name": "KrishiGears KG-TR15D — Portable Self-Propelled Chain Trencher (15 HP / 455cc OHV Diesel, Electric Start)", "attributes": "100–250mm width × up to 1200mm depth, tungsten-carbide chain (~60–100 m/hr). Retail benchmark: Single-Chain ₹3,50,000 / Double-Chain ₹3,90,000.", "source": "/products/kg-tr15d-trencher" }
     ],
     "exampleNote": "KrishiGears technical dimensions are provided for specification comparison. Request variant confirmation, commercial wholesale terms, service and dispatch before ordering.",
     "safetyTitle": "Underground utilities and jobsite safety",

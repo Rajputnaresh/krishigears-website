@@ -143,10 +143,6 @@ export const CATEGORY_FAQS = {
       answer: "The KrishiGears KG-TR15D 15 HP (455cc OHV Diesel, Electric Start) Self-Propelled Portable Chain Trencher is built for solar farm DC/AC cable trenching, optical fiber cable (OFC) laying, and HDPE drip irrigation mainlines up to 1200mm depth and 100–250mm width (single-chain ₹3,50,000; double-chain ₹3,90,000 retail benchmark)."
     },
     {
-      question: "When should contractors choose the KG-TT200 Tractor Trencher over KG-TR15D?",
-      answer: "Choose KG-TR15D for tight orchard rows, solar arrays, and plot utilities without a tractor. Choose KG-TT200 (120-180 HP PTO with creeper gearbox, ₹4,00,000 benchmark) for deep highway OFC conduits and canal infrastructure up to 2,000 mm depth."
-    },
-    {
       question: "How deep does the KrishiGears KG-EEA700 Solar Earthing Auger drill?",
       answer: "The KrishiGears KG-EEA700 7 HP Deep Earthing Vertical Bore Rig drills clean vertical 4-inch bores up to 20 feet deep using modular 5-ft connecting rods and an upright welded guide tower (₹48,500 retail benchmark), tailored for solar plant and substation earthing."
     },

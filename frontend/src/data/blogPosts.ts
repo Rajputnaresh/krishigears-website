@@ -3085,17 +3085,16 @@ A mechanized earth auger drills a uniform, deep post hole in under 45 seconds. K
     excerpt: "Compare the KrishiGears KG-TR15D 15 HP (455cc OHV Diesel) self-propelled portable chain trencher against tractor PTO trenchers and JCB backhoes for solar DC cables, OFC fiber, and HDPE drip lines.",
     cover_image: "/images/products/earth-auger.webp",
     created_at: "2026-12-01T10:00:00Z",
-    tags: ["Cable Trencher Machine", "KG-TR15D", "Solar EPC Trenching", "Drip Irrigation Trencher", "KG-TT200"],
+    tags: ["Cable Trencher Machine", "KG-TR15D", "Solar EPC Trenching", "Drip Irrigation Trencher"],
     meta_title: "Chain Trencher KG-TR15D India Guide (2026)",
-    meta_description: "Compare KrishiGears KG-TR15D 15 HP 455cc diesel portable chain trencher (100-250mm x 1200mm) vs KG-TT200 & JCB backhoes for solar cables, OFC & HDPE drip.",
+    meta_description: "Compare KrishiGears KG-TR15D 15 HP 455cc diesel portable chain trencher (100-250mm x 1200mm) & JCB backhoes for solar cables, OFC & HDPE drip.",
     content: `Solar EPC contractors, telecom OFC crews, and drip irrigation installers across India lose days of project time when excavating narrow 100mm to 250mm trenches with oversized JCB backhoes or slow manual labor. A JCB bucket disturbs excess soil, struggles between tight solar module rows, and multiplies backfilling labor.
 
-## 1. KG-TR15D vs KG-TT200 vs Backhoe Loader Comparison
+## 1. KG-TR15D vs Backhoe Loader Comparison
 
 | Machine / Method | Engine / Power | Trench Width & Depth | Best Application | Retail Benchmark (Incl. GST) |
 | :--- | :--- | :--- | :--- | :--- |
 | **KrishiGears KG-TR15D** | 15 HP (455cc OHV Diesel, Electric Start) | 100–250 mm width x up to 1,200 mm depth | Solar DC/AC cable alleys, OFC fiber, HDPE drip mainlines | Single Chain ₹3,50,000 / Double Chain ₹3,90,000 |
-| **KrishiGears KG-TT200** | Tractor PTO (120–180 HP Creeper) | Up to 800 mm width x 2,000 mm depth | Highway OFC ducts, canal utilities, deep municipal lines | ₹4,00,000 |
 | **JCB / Manual Crew** | 76 HP Backhoe / Manual | 450–600 mm+ excess spoil | Wide civil foundations only | High rental & restoration cost |
 
 ## 2. Step-by-Step Site Deployment Checklist
@@ -3655,7 +3654,7 @@ Explore all 94 catalog entries in [Food Processing Machinery on FarmingTools.in]
   "chain-trencher-trench-digger-machine-price-india-tr15d-guide": {
     slug: "chain-trencher-trench-digger-machine-price-india-tr15d-guide",
     title: "Chain Trencher & Trench Digger Machine Price in India (2026): Wheeled Single vs Double Chain (TR15D)",
-    excerpt: "Contractor guide to self-propelled wheeled chain trenchers (NOT crawler tracks) in India. Compare TR15D single chain (150×900 mm) vs double chain (300×500–600 mm) and tractor-mounted KG-TT200 pricing.",
+    excerpt: "Contractor guide to self-propelled wheeled chain trenchers (NOT crawler tracks) in India. Compare TR15D single chain (150×900 mm) vs double chain (300×500–600 mm).",
     cover_image: "/images/catalog/hero-verified/tr15d-wheeled-front.webp",
     created_at: "2026-12-19T18:30:00Z",
     tags: ["Chain Trencher", "Trench Digger", "TR15D", "Drip Irrigation", "Solar Cabling"],
@@ -3669,7 +3668,6 @@ Explore all 94 catalog entries in [Food Processing Machinery on FarmingTools.in]
 | :--- | :--- | :--- | :--- | :--- |
 | **KrishiGears KG-TR15D** | Single / Double Chain | 150×900 mm (SC) · 300×500–600 mm (DC) | 15 HP 455cc Diesel · Pneumatic Tires | **₹3,50,000–₹3,90,000** |
 | **Mecstroke TR15D** | Single / Double Chain | 150×900 mm (SC) · 300×500–600 mm (DC) | 15 HP 455cc Diesel · Self Start · Tires | **₹3,74,360–₹3,91,510** |
-| **KrishiGears KG-TT200** | Tractor-Mounted PTO | Up to 800 mm × 2,000 mm | 120–180 HP Tractor PTO Creeper | **₹4,00,000** |
 
 *Manufacturer spec note: Trench width and depth are inversely proportional on a 15 HP diesel frame—wider double-chain setups run shallower (\`500–600 mm\`) to protect the chain and gearbox from soil overload.*
 
