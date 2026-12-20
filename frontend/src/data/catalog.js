@@ -1000,7 +1000,7 @@ const CURATED_PRODUCTS = [
       "Independent rear PTO drive isolates rotary blades from driving wheels to prevent bucking and soil compaction",
       "10 HP high-torque diesel engine provides immense lugging power through unworked hardpan and sugarcane trash",
       "Reverse and neutral PTO safety lockouts prevent accidental reverse engagement while blades are spinning",
-      "Full manufacturer 1-year warranty with verified Pan-India dispatch through KrishiGears"
+      "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) with verified Pan-India dispatch through KrishiGears"
     ],
     "description": "The X1 Power X1-186BR is a premier 10 HP diesel back-rotary power weeder engineered specifically for commercial sugarcane farmers and agricultural contractors facing heavy clay or black cotton soils. Unlike standard front-tine tillers that buck and cause severe operator fatigue, the X1-186BR powers forward on heavy tractor-tread wheels while its rear-mounted rotary tines pulverize weeds and aerate soil at high RPM.",
     "whatsInTheBox": [

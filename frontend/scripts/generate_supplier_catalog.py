@@ -100,6 +100,7 @@ HSN_MAP = {
     "Rice Mills": ("8437", 18), "Combined Processing Machines": ("8437", 18),
     "Grinders & Crushers": ("8437", 18),
     "Oil Mills": ("8438", 18),
+    "Food Dehydrators": ("8419", 18), "Commercial Food Dehydrators": ("8419", 18),
     "Hose Pipes": ("3917", 18),
     "Torches & Lighting": ("8513", 18),
     "Spare Parts": ("8467", 18),
