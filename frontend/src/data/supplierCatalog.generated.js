@@ -35,8 +35,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "double-wolf-950a-back-rotary-power-weeder"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -72,8 +71,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8437",
 "gst": 18,
-"product_type": "Combined Processing Machines",
-"source_handle": "stg-sun-6n110-sb205-stone-type"
+"product_type": "Combined Processing Machines"
 },
 {
 "brand": "KrishiGears",
@@ -109,8 +107,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8437",
 "gst": 18,
-"product_type": "Combined Processing Machines",
-"source_handle": "stg-sun-6n40-destoner-type"
+"product_type": "Combined Processing Machines"
 },
 {
 "brand": "KrishiGears",
@@ -146,8 +143,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8437",
 "gst": 18,
-"product_type": "Combined Processing Machines",
-"source_handle": "stg-sun-sa-501-new"
+"product_type": "Combined Processing Machines"
 },
 {
 "brand": "KrishiGears",
@@ -182,8 +178,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-leo-cg-520-cg-530"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -220,8 +215,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
-"product_type": "Tea Harvesters",
-"source_handle": "stg-x1-power-x1-21v-12ah"
+"product_type": "Tea Harvesters"
 },
 {
 "brand": "KrishiGears",
@@ -258,8 +252,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
-"product_type": "Tea Harvesters",
-"source_handle": "stg-x1-power-x1-spec-21v-4a"
+"product_type": "Tea Harvesters"
 },
 {
 "brand": "KrishiGears",
@@ -296,8 +289,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8413",
 "gst": 18,
-"product_type": "Water Pumps",
-"source_handle": "stg-x1-power-x1-wp20-hd2"
+"product_type": "Water Pumps"
 },
 {
 "brand": "KrishiGears",
@@ -334,8 +326,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8413",
 "gst": 18,
-"product_type": "Water Pumps",
-"source_handle": "stg-x1-power-x1-wp20hd"
+"product_type": "Water Pumps"
 },
 {
 "brand": "KrishiGears",
@@ -374,8 +365,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-mitsuyama-my-673d"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -408,8 +398,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Seeders",
-"source_handle": "stg-mitsuyama-dx-spp-6300"
+"product_type": "Seeders"
 },
 {
 "brand": "KrishiGears",
@@ -442,8 +431,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Seeders",
-"source_handle": "stg-mitsuyama-ea-5200"
+"product_type": "Seeders"
 },
 {
 "brand": "KrishiGears",
@@ -479,8 +467,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-mitsuyama-my-685d-kama-engine"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -518,8 +505,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Chainsaws",
-"source_handle": "stg-mitsuyama-my-cs-6010-18"
+"product_type": "Chainsaws"
 },
 {
 "brand": "KrishiGears",
@@ -557,8 +543,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Chainsaws",
-"source_handle": "stg-mitsuyama-my-cs-6030-22"
+"product_type": "Chainsaws"
 },
 {
 "brand": "KrishiGears",
@@ -596,8 +581,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Pressure Washers",
-"source_handle": "stg-mitsuyama-my-hpw-2800"
+"product_type": "Pressure Washers"
 },
 {
 "brand": "KrishiGears",
@@ -635,8 +619,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Chainsaws",
-"source_handle": "stg-really-rapl-cs-5810-18"
+"product_type": "Chainsaws"
 },
 {
 "brand": "KrishiGears",
@@ -674,8 +657,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Chainsaws",
-"source_handle": "stg-really-rapl-cs-5830-22"
+"product_type": "Chainsaws"
 },
 {
 "brand": "KrishiGears",
@@ -709,8 +691,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Seeders",
-"source_handle": "stg-really-rapl-ea-2s-5210"
+"product_type": "Seeders"
 },
 {
 "brand": "KrishiGears",
@@ -745,8 +726,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Seeders",
-"source_handle": "stg-really-rapl-ea-2s-6310"
+"product_type": "Seeders"
 },
 {
 "brand": "KrishiGears",
@@ -781,8 +761,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
-"product_type": "Htp Sprayers",
-"source_handle": "stg-really-rapl-ps-41g"
+"product_type": "Htp Sprayers"
 },
 {
 "brand": "KrishiGears",
@@ -816,8 +795,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
-"product_type": "Sprayers",
-"source_handle": "stg-really-rapl-bs-1612dm-rapl-20dm-12v"
+"product_type": "Sprayers"
 },
 {
 "brand": "KrishiGears",
@@ -853,8 +831,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8413",
 "gst": 18,
-"product_type": "Water Pumps",
-"source_handle": "stg-really-rapl-wp-98g"
+"product_type": "Water Pumps"
 },
 {
 "brand": "KrishiGears",
@@ -889,8 +866,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8436",
 "gst": 5,
-"product_type": "Chaff Cutters",
-"source_handle": "stg-really-rapl-cc-92-1-0"
+"product_type": "Chaff Cutters"
 },
 {
 "brand": "KrishiGears",
@@ -923,8 +899,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8436",
 "gst": 5,
-"product_type": "Chaff Cutters",
-"source_handle": "stg-really-rapl-cc-92-2-0"
+"product_type": "Chaff Cutters"
 },
 {
 "brand": "KrishiGears",
@@ -959,8 +934,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8437",
 "gst": 18,
-"product_type": "Rice Mills",
-"source_handle": "stg-really-6n40-e"
+"product_type": "Rice Mills"
 },
 {
 "brand": "KrishiGears",
@@ -995,8 +969,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8437",
 "gst": 18,
-"product_type": "Rice Mills",
-"source_handle": "stg-really-rapl-rm-6n40-vs"
+"product_type": "Rice Mills"
 },
 {
 "brand": "KrishiGears",
@@ -1031,8 +1004,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8437",
 "gst": 18,
-"product_type": "Rice Mills",
-"source_handle": "stg-really-rapl-crm-6n40-9fc20-vs"
+"product_type": "Rice Mills"
 },
 {
 "brand": "KrishiGears",
@@ -1068,8 +1040,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8414",
 "gst": 18,
-"product_type": "Air Compressors",
-"source_handle": "stg-mitsuyama-my8pro-50l"
+"product_type": "Air Compressors"
 },
 {
 "brand": "KrishiGears",
@@ -1107,8 +1078,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
-"product_type": "Tea Harvesters",
-"source_handle": "stg-really-rapl-th-2105-b"
+"product_type": "Tea Harvesters"
 },
 {
 "brand": "KrishiGears",
@@ -1147,8 +1117,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Pressure Washers",
-"source_handle": "stg-mitsuyama-my-hpw-1450c"
+"product_type": "Pressure Washers"
 },
 {
 "brand": "KrishiGears",
@@ -1165,14 +1134,14 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-om-kisan-1.jpg"
 ],
 "specs": {
-"Model": "Wood King / Kisan Dost Cold Press",
+"Model": "KG-OM-KISAN",
 "Capacity": "10-15 kg/hr",
 "Motor": "3 HP Copper Induction Motor",
 "Extraction": "Traditional Cold-Press Kachhi Ghani Quality"
 },
 "features": [
 "KrishiGears KG-OM-KISAN — Kisan Dost - Oil Mills",
-"Model: Wood King / Kisan Dost Cold Press",
+"Model: KG-OM-KISAN",
 "Capacity: 10-15 kg/hr",
 "Motor: 3 HP Copper Induction Motor",
 "Extraction: Traditional Cold-Press Kachhi Ghani Quality",
@@ -1181,8 +1150,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8438",
 "gst": 18,
-"product_type": "Oil Mills",
-"source_handle": "stg-andavar-kisan-dost"
+"product_type": "Oil Mills"
 },
 {
 "brand": "KrishiGears",
@@ -1199,14 +1167,14 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-om-king-1.jpg"
 ],
 "specs": {
-"Model": "Wood King / Kisan Dost Cold Press",
+"Model": "KG-OM-KING",
 "Capacity": "10-15 kg/hr",
 "Motor": "3 HP Copper Induction Motor",
 "Extraction": "Traditional Cold-Press Kachhi Ghani Quality"
 },
 "features": [
 "KrishiGears KG-OM-KING — Wood King - Oil Mills",
-"Model: Wood King / Kisan Dost Cold Press",
+"Model: KG-OM-KING",
 "Capacity: 10-15 kg/hr",
 "Motor: 3 HP Copper Induction Motor",
 "Extraction: Traditional Cold-Press Kachhi Ghani Quality",
@@ -1215,8 +1183,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8438",
 "gst": 18,
-"product_type": "Oil Mills",
-"source_handle": "stg-andavar-wood-king"
+"product_type": "Oil Mills"
 },
 {
 "brand": "KrishiGears",
@@ -1249,8 +1216,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8437",
 "gst": 18,
-"product_type": "Grinders & Crushers",
-"source_handle": "stg-sun-sa-02a-b"
+"product_type": "Grinders & Crushers"
 },
 {
 "brand": "KrishiGears",
@@ -1286,8 +1252,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8437",
 "gst": 18,
-"product_type": "Combined Processing Machines",
-"source_handle": "stg-sun-6n130-rice-polisher"
+"product_type": "Combined Processing Machines"
 },
 {
 "brand": "KrishiGears",
@@ -1323,8 +1288,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8437",
 "gst": 18,
-"product_type": "Combined Processing Machines",
-"source_handle": "stg-sun-sa-501"
+"product_type": "Combined Processing Machines"
 },
 {
 "brand": "KrishiGears",
@@ -1360,8 +1324,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8437",
 "gst": 18,
-"product_type": "Combined Processing Machines",
-"source_handle": "stg-sun-6n100-4-in-1"
+"product_type": "Combined Processing Machines"
 },
 {
 "brand": "KrishiGears",
@@ -1397,8 +1360,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8437",
 "gst": 18,
-"product_type": "Combined Processing Machines",
-"source_handle": "stg-sun-6n100-110-9fc21"
+"product_type": "Combined Processing Machines"
 },
 {
 "brand": "KrishiGears",
@@ -1434,8 +1396,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8437",
 "gst": 18,
-"product_type": "Combined Processing Machines",
-"source_handle": "stg-sun-sb-205-6n80"
+"product_type": "Combined Processing Machines"
 },
 {
 "brand": "KrishiGears",
@@ -1471,8 +1432,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8437",
 "gst": 18,
-"product_type": "Rice Mills",
-"source_handle": "stg-sun-6n100-110-huller-type"
+"product_type": "Rice Mills"
 },
 {
 "brand": "KrishiGears",
@@ -1508,8 +1468,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8437",
 "gst": 18,
-"product_type": "Rice Mills",
-"source_handle": "stg-sun-sun-6n40"
+"product_type": "Rice Mills"
 },
 {
 "brand": "KrishiGears",
@@ -1544,8 +1503,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8436",
 "gst": 5,
-"product_type": "Chaff Cutters",
-"source_handle": "stg-x1-power-9z-2-0-chaff-cutter-silage-cutter"
+"product_type": "Chaff Cutters"
 },
 {
 "brand": "KrishiGears",
@@ -1587,8 +1545,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8436",
 "gst": 5,
-"product_type": "Chaff Cutters",
-"source_handle": "stg-x1-power-9z-1-5-chaff-cutter"
+"product_type": "Chaff Cutters"
 },
 {
 "brand": "KrishiGears",
@@ -1630,8 +1587,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8436",
 "gst": 5,
-"product_type": "Chaff Cutters",
-"source_handle": "stg-x1-power-9z-0-5-chaff-cutter"
+"product_type": "Chaff Cutters"
 },
 {
 "brand": "KrishiGears",
@@ -1666,8 +1622,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8436",
 "gst": 5,
-"product_type": "Chaff Cutters",
-"source_handle": "stg-x1-power-9z-0-5-conveyor-belt"
+"product_type": "Chaff Cutters"
 },
 {
 "brand": "KrishiGears",
@@ -1703,8 +1658,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8465",
 "gst": 18,
-"product_type": "Wood Chippers & Shredders",
-"source_handle": "stg-x1-power-sz15p-gasoline-170f"
+"product_type": "Wood Chippers & Shredders"
 },
 {
 "brand": "KrishiGears",
@@ -1740,8 +1694,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8465",
 "gst": 18,
-"product_type": "Wood Chippers & Shredders",
-"source_handle": "stg-x1-power-sz30p-gasoline-192f"
+"product_type": "Wood Chippers & Shredders"
 },
 {
 "brand": "KrishiGears",
@@ -1777,8 +1730,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-mitsuyama-my-685d-de-rt"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -1814,8 +1766,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8414",
 "gst": 18,
-"product_type": "Air Compressors",
-"source_handle": "stg-mitsuyama-my1100-30l"
+"product_type": "Air Compressors"
 },
 {
 "brand": "KrishiGears",
@@ -1851,8 +1802,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8414",
 "gst": 18,
-"product_type": "Air Compressors",
-"source_handle": "stg-mitsuyama-my1100-50l"
+"product_type": "Air Compressors"
 },
 {
 "brand": "KrishiGears",
@@ -1887,8 +1837,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "double-wolf-dw-888k-power-weeder"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -1921,8 +1870,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Brush Cutters",
-"source_handle": "double-wolf-dw-sp-brush-cutter"
+"product_type": "Brush Cutters"
 },
 {
 "brand": "KrishiGears",
@@ -1955,8 +1903,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8437",
 "gst": 18,
-"product_type": "Grinders & Crushers",
-"source_handle": "stg-sun-sa-03-5bedc6d5"
+"product_type": "Grinders & Crushers"
 },
 {
 "brand": "KrishiGears",
@@ -1989,8 +1936,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8437",
 "gst": 18,
-"product_type": "Grinders & Crushers",
-"source_handle": "stg-sun-sa-02a-61a40b99"
+"product_type": "Grinders & Crushers"
 },
 {
 "brand": "KrishiGears",
@@ -2026,8 +1972,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8437",
 "gst": 18,
-"product_type": "Rice Mills",
-"source_handle": "stg-sun-ctnm-15d-57b10afe"
+"product_type": "Rice Mills"
 },
 {
 "brand": "KrishiGears",
@@ -2063,8 +2008,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8437",
 "gst": 18,
-"product_type": "Combined Processing Machines",
-"source_handle": "stg-sun-jnf-20-40-ss-d0011fcc"
+"product_type": "Combined Processing Machines"
 },
 {
 "brand": "KrishiGears",
@@ -2100,8 +2044,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8437",
 "gst": 18,
-"product_type": "Combined Processing Machines",
-"source_handle": "stg-sun-jnf-20-40-be80b76c"
+"product_type": "Combined Processing Machines"
 },
 {
 "brand": "KrishiGears",
@@ -2137,8 +2080,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8437",
 "gst": 18,
-"product_type": "Combined Processing Machines",
-"source_handle": "stg-sun-6n100-sasfm3-66756afd"
+"product_type": "Combined Processing Machines"
 },
 {
 "brand": "KrishiGears",
@@ -2174,8 +2116,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-sun-sa-6000d-fd52640a"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -2211,8 +2152,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-sun-sa-9000-3f143c41"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -2249,8 +2189,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8437",
 "gst": 18,
-"product_type": "Rice Mills",
-"source_handle": "stg-x1-power-x1-rm40-58ebbcf3"
+"product_type": "Rice Mills"
 },
 {
 "brand": "KrishiGears",
@@ -2290,8 +2229,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
-"product_type": "Sprayers",
-"source_handle": "stg-x1-power-x1-ks34-0858cba2"
+"product_type": "Sprayers"
 },
 {
 "brand": "KrishiGears",
@@ -2331,8 +2269,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
-"product_type": "Sprayers",
-"source_handle": "stg-x1-power-x1-ks35-e8c1ad5b"
+"product_type": "Sprayers"
 },
 {
 "brand": "KrishiGears",
@@ -2369,8 +2306,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Chainsaws",
-"source_handle": "stg-x1-power-x1-6500-63fe480d"
+"product_type": "Chainsaws"
 },
 {
 "brand": "KrishiGears",
@@ -2407,8 +2343,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Chainsaws",
-"source_handle": "stg-x1-power-x1-6258-84d215c0"
+"product_type": "Chainsaws"
 },
 {
 "brand": "KrishiGears",
@@ -2445,8 +2380,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Chainsaws",
-"source_handle": "stg-x1-power-x1-7200-208d7675"
+"product_type": "Chainsaws"
 },
 {
 "brand": "KrishiGears",
@@ -2483,8 +2417,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Chainsaws",
-"source_handle": "stg-x1-power-x1-6200-3e3923a8"
+"product_type": "Chainsaws"
 },
 {
 "brand": "KrishiGears",
@@ -2521,8 +2454,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Chainsaws",
-"source_handle": "stg-x1-power-x1-5900-587b6f13"
+"product_type": "Chainsaws"
 },
 {
 "brand": "KrishiGears",
@@ -2562,8 +2494,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
-"product_type": "Lawn Mowers",
-"source_handle": "stg-x1-power-x1-lmp-212-9794abfa"
+"product_type": "Lawn Mowers"
 },
 {
 "brand": "KrishiGears",
@@ -2601,8 +2532,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Earth Augers",
-"source_handle": "stg-x1-power-x1-ea70-3de94fe1"
+"product_type": "Earth Augers"
 },
 {
 "brand": "KrishiGears",
@@ -2634,8 +2564,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-x1-power-x1-st520-884e45db"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -2671,8 +2600,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 18,
-"product_type": "Fogging Machines",
-"source_handle": "stg-really-r180-35d88dc2"
+"product_type": "Fogging Machines"
 },
 {
 "brand": "KrishiGears",
@@ -2710,8 +2638,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Pressure Washers",
-"source_handle": "stg-mitsuyama-myh-hpw-1550-50b44889"
+"product_type": "Pressure Washers"
 },
 {
 "brand": "KrishiGears",
@@ -2747,8 +2674,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "x1-power-x1-186br-back-rotary-diesel-weeder"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -2771,7 +2697,7 @@ export const SUPPLIER_PRODUCTS = [
 "KrishiGears 35cc Brush Cutter Backpack with Tiller": "Brush Cutters same brand water pump attachment family; confirm mount and outlet size",
 "KrishiGears 50cc Backpack Brush Cutter (Without Tiller)": "Brush Cutters same brand water pump attachment family; confirm mount and outlet size",
 "KrishiGears 50cc Backpack Brush Cutter with Chainsaw": "Brush Cutters same brand water pump attachment family; confirm mount and outlet size",
-"Model": "KrishiGears Water Pump Attachment for Brush Cutter",
+"Model": "KG-WPA-ATTACHMENT",
 "Engine type": "Supplier confirmation required",
 "Fuel / power source": "Supplier confirmation required",
 "Horsepower / power": "Supplier confirmation required",
@@ -2792,8 +2718,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8413",
 "gst": 18,
-"product_type": "Water Pump Accessories",
-"source_handle": "rbd-water-pump-attachment-for-brush-cutter"
+"product_type": "Water Pump Accessories"
 },
 {
 "brand": "KrishiGears",
@@ -2818,7 +2743,7 @@ export const SUPPLIER_PRODUCTS = [
 "KrishiGears 50cc Backpack Brush Cutter (Without Tiller)": "Brush Cutters same brand brush cutter attachment category; confirm shaft and coupler fitment",
 "KrishiGears 50cc Backpack Brush Cutter with Chainsaw": "Brush Cutters same brand brush cutter attachment category; confirm shaft and coupler fitment",
 "KrishiGears 35cc Brush Cutter with Chainsaw": "Brush Cutters same brand brush cutter attachment category; confirm shaft and coupler fitment",
-"Model": "RBC-4SPN Part-20",
+"Model": "KG-CSA-CHAIN",
 "Machine / part type": "Brush Cutter",
 "Engine or motor": "Supplier confirmation required",
 "Displacement / power": "Supplier confirmation required",
@@ -2838,8 +2763,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Chainsaw Accessories",
-"source_handle": "rbd-chain-saw-attachment-for-brush-cutter"
+"product_type": "Chainsaw Accessories"
 },
 {
 "brand": "KrishiGears",
@@ -2877,8 +2801,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8202",
 "gst": 18,
-"product_type": "Brush Cutter Blades",
-"source_handle": "rbd-blade-3t-brush-cutter-blade"
+"product_type": "Brush Cutter Blades"
 },
 {
 "brand": "KrishiGears",
@@ -2917,8 +2840,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Trimmer Heads & Lines",
-"source_handle": "rbd-tap-n-go-light-trimmer-head"
+"product_type": "Trimmer Heads & Lines"
 },
 {
 "brand": "KrishiGears",
@@ -2935,7 +2857,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-nb-icp-c170-classic-1.webp"
 ],
 "specs": {
-"Model": "NB-ICP-C170",
+"Model": "KG-NB-ICP-C170-CLASSIC",
 "Power": "3.9 KW",
 "Displacement": "212 CC",
 "Engine": "170F, 4-Stroke, Air Cooling",
@@ -2947,7 +2869,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-NB-ICP-C170-CLASSIC — Classic Petrol Power Weeder 7.5 HP — 32-Blade - 4-Stroke, 212 CC, 3.6 L - KrishiGears",
-"Model: NB-ICP-C170",
+"Model: KG-NB-ICP-C170-CLASSIC",
 "Power: 3.9 KW",
 "Displacement: 212 CC",
 "Engine: 170F, 4-Stroke, Air Cooling",
@@ -2957,8 +2879,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "royal-kissan-rk-icp-p177"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -2979,7 +2900,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-cs-62cc-pet-5.webp"
 ],
 "specs": {
-"Model": "KrishiGears-CS-62CC",
+"Model": "KG-CS-62CC-PET",
 "Engine": "2.6KW / 3.5HP",
 "Power": "2.6KW / 3.5HP",
 "Capacity": "22-Inch (Standard)",
@@ -2994,7 +2915,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-CS-62CC-PET — 62cc Petrol Chainsaw Wood Cutter",
-"Model: KrishiGears-CS-62CC",
+"Model: KG-CS-62CC-PET",
 "Engine: 2.6KW / 3.5HP",
 "Power: 2.6KW / 3.5HP",
 "Capacity: 22-Inch (Standard)",
@@ -3004,8 +2925,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Chainsaws",
-"source_handle": "rbd-62cc-petrol-chainsaw-wood-cutter"
+"product_type": "Chainsaws"
 },
 {
 "brand": "KrishiGears",
@@ -3027,7 +2947,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-cs-75cc-pet-6.webp"
 ],
 "specs": {
-"Model": "KrishiGears-CS-75CC",
+"Model": "KG-CS-75CC-PET",
 "Engine": "75cc petrol, 5.5 HP",
 "Power": "5.5 HP",
 "Capacity": "22-inch bar | Fuel Capacity: 0.9 liters (30 oz)",
@@ -3043,7 +2963,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-CS-75CC-PET — 75cc Petrol Chainsaw",
-"Model: KrishiGears-CS-75CC",
+"Model: KG-CS-75CC-PET",
 "Engine: 75cc petrol, 5.5 HP",
 "Power: 5.5 HP",
 "Capacity: 22-inch bar | Fuel Capacity: 0.9 liters (30 oz)",
@@ -3053,8 +2973,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Chainsaws",
-"source_handle": "rbd-75cc-petrol-chainsaw"
+"product_type": "Chainsaws"
 },
 {
 "brand": "KrishiGears",
@@ -3076,7 +2995,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-rt-transplanter-6.webp"
 ],
 "specs": {
-"Model": "KrishiGears-4TPM",
+"Model": "KG-RT-TRANSPLANTER",
 "Machine type": "Manual rice transplanter (2 row)",
 "Operation": "Manual — no fuel or electricity required",
 "Working width / row setup": "2 rows, 25 cm row distance",
@@ -3087,7 +3006,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-RT-TRANSPLANTER — Rice Transplanter Machine",
-"Model: KrishiGears-4TPM",
+"Model: KG-RT-TRANSPLANTER",
 "Machine type: Manual rice transplanter (2 row)",
 "Operation: Manual — no fuel or electricity required",
 "Working width / row setup: 2 rows, 25 cm row distance",
@@ -3097,8 +3016,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Rice Transplanters",
-"source_handle": "rbd-rice-transplanter"
+"product_type": "Rice Transplanters"
 },
 {
 "brand": "KrishiGears",
@@ -3119,7 +3037,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-pw-4hp-agricultural-5.webp"
 ],
 "specs": {
-"Model": "KrishiGears-PW-4S",
+"Model": "KG-PW-4HP-AGRICULTURAL",
 "Power": "4 HP",
 "Engine": "4 HP, 4-stroke petrol",
 "Fuel": "Unleaded gasoline",
@@ -3129,7 +3047,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-PW-4HP-AGRICULTURAL — 4HP Mini Power Weeder – Agricultural Tiller",
-"Model: KrishiGears-PW-4S",
+"Model: KG-PW-4HP-AGRICULTURAL",
 "Power: 4 HP",
 "Engine: 4 HP, 4-stroke petrol",
 "Fuel: Unleaded gasoline",
@@ -3139,8 +3057,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "rbd-4hp-mini-power-weeder-agricultural-tiller"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -3162,7 +3079,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-pw-3hp-6.webp"
 ],
 "specs": {
-"Model": "KrishiGears-MT-3HP",
+"Model": "KG-PW-3HP",
 "Power": "3 HP Petrol Engine",
 "Engine": "3 HP Petrol Engine",
 "Fuel": "Petrol (High Efficiency)",
@@ -3170,7 +3087,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-PW-3HP — Mini Power Weeder 3HP – Power Tiller",
-"Model: KrishiGears-MT-3HP",
+"Model: KG-PW-3HP",
 "Power: 3 HP Petrol Engine",
 "Engine: 3 HP Petrol Engine",
 "Fuel: Petrol (High Efficiency)",
@@ -3180,8 +3097,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "rbd-mini-power-weeder-3hp-power-tiller"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -3202,7 +3118,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-pr-5hp-pet-combine-5.webp"
 ],
 "specs": {
-"Model": "KrishiGears-PR-P",
+"Model": "KG-PR-5HP-PET-COMBINE",
 "Machine type": "Petrol power reaper",
 "Engine or motor": "Petrol engine",
 "Horsepower / power": "5 HP",
@@ -3210,7 +3126,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-PR-5HP-PET-COMBINE — Power Reaper Petrol 5HP – Mini Combine Harvester",
-"Model: KrishiGears-PR-P",
+"Model: KG-PR-5HP-PET-COMBINE",
 "Machine type: Petrol power reaper",
 "Engine or motor: Petrol engine",
 "Horsepower / power: 5 HP",
@@ -3220,8 +3136,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
-"product_type": "Power Reapers",
-"source_handle": "rbd-power-reaper-petrol-5hp-mini-combine-harvester"
+"product_type": "Power Reapers"
 },
 {
 "brand": "KrishiGears",
@@ -3242,7 +3157,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-pr-5hp-dsl-harvesting-5.webp"
 ],
 "specs": {
-"Model": "KrishiGears-PR-D",
+"Model": "KG-PR-5HP-DSL-HARVESTING",
 "Machine type": "Diesel power reaper",
 "Engine or motor": "Greaves Cotton diesel engine",
 "Horsepower / power": "5 HP",
@@ -3251,7 +3166,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-PR-5HP-DSL-HARVESTING — Power Reaper Diesel 5HP – Rice Harvesting Machine",
-"Model: KrishiGears-PR-D",
+"Model: KG-PR-5HP-DSL-HARVESTING",
 "Machine type: Diesel power reaper",
 "Engine or motor: Greaves Cotton diesel engine",
 "Horsepower / power: 5 HP",
@@ -3261,8 +3176,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
-"product_type": "Power Reapers",
-"source_handle": "rbd-power-reaper-diesel-5hp-rice-harvesting"
+"product_type": "Power Reapers"
 },
 {
 "brand": "KrishiGears",
@@ -3283,7 +3197,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-pr-5hp-seat-seat-5.webp"
 ],
 "specs": {
-"Model": "KrishiGears-PR-S",
+"Model": "KG-PR-5HP-SEAT-SEAT",
 "Machine type": "Power reaper with seat",
 "Engine or motor": "5 HP engine (petrol and diesel options offered by manufacturer)",
 "Horsepower / power": "5 HP",
@@ -3291,7 +3205,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-PR-5HP-SEAT-SEAT — Power Reaper 5HP with Seat – Paddy Cutting Machine",
-"Model: KrishiGears-PR-S",
+"Model: KG-PR-5HP-SEAT-SEAT",
 "Machine type: Power reaper with seat",
 "Engine or motor: 5 HP engine (petrol and diesel options offered by manufacturer)",
 "Horsepower / power: 5 HP",
@@ -3301,8 +3215,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
-"product_type": "Power Reapers",
-"source_handle": "rbd-power-reaper-5hp-with-seat-paddy-cutting"
+"product_type": "Power Reapers"
 },
 {
 "brand": "KrishiGears",
@@ -3324,7 +3237,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-pr-10hp-self-6.webp"
 ],
 "specs": {
-"Model": "KrishiGears-PRD10",
+"Model": "KG-PR-10HP-SELF",
 "Machine type": "Self-propelled power reaper",
 "Engine or motor": "10 HP diesel engine",
 "Horsepower / power": "10 HP",
@@ -3332,7 +3245,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-PR-10HP-SELF — Self-Propelled Power Reaper 10HP",
-"Model: KrishiGears-PRD10",
+"Model: KG-PR-10HP-SELF",
 "Machine type: Self-propelled power reaper",
 "Engine or motor: 10 HP diesel engine",
 "Horsepower / power: 10 HP",
@@ -3342,8 +3255,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
-"product_type": "Power Reapers",
-"source_handle": "rbd-self-propelled-power-reaper-10hp"
+"product_type": "Power Reapers"
 },
 {
 "brand": "KrishiGears",
@@ -3365,7 +3277,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-pr-6hp-self-6.webp"
 ],
 "specs": {
-"Model": "KrishiGears-PRD6",
+"Model": "KG-PR-6HP-SELF",
 "Machine type": "Self-propelled power reaper",
 "Horsepower / power": "6 HP",
 "Capacity": "Up to around 1 acre per hour (crop dependent)",
@@ -3374,7 +3286,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-PR-6HP-SELF — Self-Propelled Power Reaper 6HP",
-"Model: KrishiGears-PRD6",
+"Model: KG-PR-6HP-SELF",
 "Machine type: Self-propelled power reaper",
 "Horsepower / power: 6 HP",
 "Capacity: Up to around 1 acre per hour (crop dependent)",
@@ -3384,15 +3296,14 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
-"product_type": "Power Reapers",
-"source_handle": "rbd-self-propelled-power-reaper-6hp"
+"product_type": "Power Reapers"
 },
 {
 "brand": "KrishiGears",
 "slug": "kg-tw-2hp-motor-corn",
 "category": "farm-machinery",
 "featured": false,
-"name": "KrishiGears KG-TW-2HP-MOTOR-CORN Corn Thresher With Motor 2HP - KrishiGears-CT",
+"name": "KrishiGears KG-TW-2HP-MOTOR-CORN Corn Thresher With Motor 2HP",
 "model": "KG-TW-2HP-MOTOR-CORN",
 "badges": [
 "B2B Quote",
@@ -3405,7 +3316,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-tw-2hp-motor-corn-4.webp"
 ],
 "specs": {
-"Model": "KrishiGears-CT",
+"Model": "KG-TW-2HP-MOTOR-CORN",
 "Machine type": "Corn / maize thresher",
 "Engine or motor": "2HP electric motor",
 "Horsepower / power": "2 HP",
@@ -3415,8 +3326,8 @@ export const SUPPLIER_PRODUCTS = [
 "Operation": "Fully automatic"
 },
 "features": [
-"KrishiGears KG-TW-2HP-MOTOR-CORN — Corn Thresher With Motor 2HP - KrishiGears-CT",
-"Model: KrishiGears-CT",
+"KrishiGears KG-TW-2HP-MOTOR-CORN — Corn Thresher With Motor 2HP",
+"Model: KG-TW-2HP-MOTOR-CORN",
 "Machine type: Corn / maize thresher",
 "Engine or motor: 2HP electric motor",
 "Horsepower / power: 2 HP",
@@ -3426,8 +3337,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
-"product_type": "Threshers & Winnowers",
-"source_handle": "rbd-corn-thresher-2hp"
+"product_type": "Threshers & Winnowers"
 },
 {
 "brand": "KrishiGears",
@@ -3448,20 +3358,19 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-ht-trimmer-5.webp"
 ],
 "specs": {
-"Model": "KrishiGears-HT",
+"Model": "KG-HT-TRIMMER",
 "Machine / part type": "Hedge Trimmer"
 },
 "features": [
 "KrishiGears KG-HT-TRIMMER — Hedge Trimmer - Garden Cutter",
-"Model: KrishiGears-HT",
+"Model: KG-HT-TRIMMER",
 "Machine / part type: Hedge Trimmer",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Hedge Trimmers",
-"source_handle": "rbd-hedge-trimmer-garden-cutter"
+"product_type": "Hedge Trimmers"
 },
 {
 "brand": "KrishiGears",
@@ -3483,7 +3392,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-ea-72cc-free-6.webp"
 ],
 "specs": {
-"Model": "KrishiGears-EA-72CC",
+"Model": "KG-EA-72CC-FREE",
 "Engine": "72cc 2-stroke petrol engine",
 "Warranty": "2-year warranty (per manufacturer)",
 "Category": "Earth Augers",
@@ -3491,7 +3400,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-EA-72CC-FREE — Earth Auger 72cc With 2 Auger Bit Free",
-"Model: KrishiGears-EA-72CC",
+"Model: KG-EA-72CC-FREE",
 "Engine: 72cc 2-stroke petrol engine",
 "Warranty: 2-year warranty (per manufacturer)",
 "Category: Earth Augers",
@@ -3501,8 +3410,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Earth Augers",
-"source_handle": "rbd-earth-auger-72cc"
+"product_type": "Earth Augers"
 },
 {
 "brand": "KrishiGears",
@@ -3524,7 +3432,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-ea-72cc-trolley-6.webp"
 ],
 "specs": {
-"Model": "KrishiGears-TEA-72CC",
+"Model": "KG-EA-72CC-TROLLEY",
 "Engine": "High-torque 72cc 2-stroke gas engine",
 "Category": "Earth Augers",
 "Power or capacity": "72cc",
@@ -3532,7 +3440,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-EA-72CC-TROLLEY — 72cc Trolley Earth Auger – Professional Land Digging Machine",
-"Model: KrishiGears-TEA-72CC",
+"Model: KG-EA-72CC-TROLLEY",
 "Engine: High-torque 72cc 2-stroke gas engine",
 "Category: Earth Augers",
 "Power or capacity: 72cc",
@@ -3542,8 +3450,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Earth Augers",
-"source_handle": "rbd-72cc-trolley-earth-auger-post-hole-digger"
+"product_type": "Earth Augers"
 },
 {
 "brand": "KrishiGears",
@@ -3565,7 +3472,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-tr-chokidar-6.webp"
 ],
 "specs": {
-"Model": "KrishiGears-CT-1",
+"Model": "KG-TR-CHOKIDAR",
 "Category": "Torches & Lighting",
 "Power or capacity": "3000mAh Li-ion (3.7V) rechargeable battery",
 "Weight": "150 g",
@@ -3573,7 +3480,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-TR-CHOKIDAR — Chokidar 1.0 Rechargeable LED Torch",
-"Model: KrishiGears-CT-1",
+"Model: KG-TR-CHOKIDAR",
 "Category: Torches & Lighting",
 "Power or capacity: 3000mAh Li-ion (3.7V) rechargeable battery",
 "Weight: 150 g",
@@ -3583,8 +3490,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8513",
 "gst": 18,
-"product_type": "Torches & Lighting",
-"source_handle": "rbd-chokidar-1-0-rechargeable-led-torch"
+"product_type": "Torches & Lighting"
 },
 {
 "brand": "KrishiGears",
@@ -3606,14 +3512,14 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-4000mah-6.webp"
 ],
 "specs": {
-"Model": "KrishiGears-CT-2",
+"Model": "KG-4000MAH",
 "Category": "Torches & Lighting",
 "Power or capacity": "3W front LED / 2x2.5W rear LED, 4000mAh Li-ion battery",
 "Warranty": "5-year warranty against defects (per manufacturer)"
 },
 "features": [
 "KrishiGears KG-4000MAH — Chokidar 2.0 Rechargeable LED Torch - 3W",
-"Model: KrishiGears-CT-2",
+"Model: KG-4000MAH",
 "Category: Torches & Lighting",
 "Power or capacity: 3W front LED / 2x2.5W rear LED, 4000mAh Li-ion battery",
 "Warranty: 5-year warranty against defects (per manufacturer)",
@@ -3622,8 +3528,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8513",
 "gst": 18,
-"product_type": "Torches & Lighting",
-"source_handle": "rbd-chokidar-2-0-rechargeable-led-torch-4000mah-3w"
+"product_type": "Torches & Lighting"
 },
 {
 "brand": "KrishiGears",
@@ -3647,7 +3552,7 @@ export const SUPPLIER_PRODUCTS = [
 "KrishiGears Blade 3T Brush Cutter Blade": "Brush Cutter Blades same brand brush cutter blade category; confirm arbor and guard fitment",
 "KrishiGears Chain Saw Attachment for Brush Cutter": "Chainsaw Accessories same brand brush cutter attachment category; confirm shaft and coupler fitment",
 "KrishiGears Water Pump Attachment for Brush Cutter": "Water Pump Accessories same brand water pump attachment family; confirm mount and outlet size",
-"Model": "KrishiGears-SP-50CC-CS"
+"Model": "KG-BC-50CC-SP-CS"
 },
 "features": [
 "KrishiGears KG-BC-50CC-SP-CS — 50cc Side Pack Brush Cutter with Chainsaw",
@@ -3655,14 +3560,13 @@ export const SUPPLIER_PRODUCTS = [
 "KrishiGears Blade 3T Brush Cutter Blade: Brush Cutter Blades same brand brush cutter blade category; confirm arbor and guard fitment",
 "KrishiGears Chain Saw Attachment for Brush Cutter: Chainsaw Accessories same brand brush cutter attachment category; confirm shaft and coupler fitment",
 "KrishiGears Water Pump Attachment for Brush Cutter: Water Pump Accessories same brand water pump attachment family; confirm mount and outlet size",
-"Model: KrishiGears-SP-50CC-CS",
+"Model: KG-BC-50CC-SP-CS",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Brush Cutters",
-"source_handle": "rbd-50cc-side-pack-brush-cutter-with-chainsaw"
+"product_type": "Brush Cutters"
 },
 {
 "brand": "KrishiGears",
@@ -3688,7 +3592,7 @@ export const SUPPLIER_PRODUCTS = [
 "KrishiGears Blade 3T Brush Cutter Blade": "Brush Cutter Blades same brand brush cutter blade category; confirm arbor and guard fitment",
 "KrishiGears Chain Saw Attachment for Brush Cutter": "Chainsaw Accessories same brand brush cutter attachment category; confirm shaft and coupler fitment",
 "KrishiGears Water Pump Attachment for Brush Cutter": "Water Pump Accessories same brand water pump attachment family; confirm mount and outlet size",
-"Model": "KrishiGears-EBC"
+"Model": "KG-BC-ELEC-CUTTING"
 },
 "features": [
 "KrishiGears KG-BC-ELEC-CUTTING — Electric Brush Cutter 1400W - 420mm Cutting Disc",
@@ -3696,14 +3600,13 @@ export const SUPPLIER_PRODUCTS = [
 "KrishiGears Blade 3T Brush Cutter Blade: Brush Cutter Blades same brand brush cutter blade category; confirm arbor and guard fitment",
 "KrishiGears Chain Saw Attachment for Brush Cutter: Chainsaw Accessories same brand brush cutter attachment category; confirm shaft and coupler fitment",
 "KrishiGears Water Pump Attachment for Brush Cutter: Water Pump Accessories same brand water pump attachment family; confirm mount and outlet size",
-"Model: KrishiGears-EBC",
+"Model: KG-BC-ELEC-CUTTING",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Brush Cutters",
-"source_handle": "rbd-electric-brush-cutter-1400w-420mm-cutting-disc"
+"product_type": "Brush Cutters"
 },
 {
 "brand": "KrishiGears",
@@ -3729,7 +3632,7 @@ export const SUPPLIER_PRODUCTS = [
 "KrishiGears Blade 3T Brush Cutter Blade": "Brush Cutter Blades same brand brush cutter blade category; confirm arbor and guard fitment",
 "KrishiGears Chain Saw Attachment for Brush Cutter": "Chainsaw Accessories same brand brush cutter attachment category; confirm shaft and coupler fitment",
 "KrishiGears Water Pump Attachment for Brush Cutter": "Water Pump Accessories same brand water pump attachment family; confirm mount and outlet size",
-"Model": "KrishiGears-BP-35CC-CS",
+"Model": "KG-BC-35CC-CS",
 "Engine": "35cc petrol",
 "Included attachment": "Chainsaw"
 },
@@ -3739,14 +3642,13 @@ export const SUPPLIER_PRODUCTS = [
 "KrishiGears Blade 3T Brush Cutter Blade: Brush Cutter Blades same brand brush cutter blade category; confirm arbor and guard fitment",
 "KrishiGears Chain Saw Attachment for Brush Cutter: Chainsaw Accessories same brand brush cutter attachment category; confirm shaft and coupler fitment",
 "KrishiGears Water Pump Attachment for Brush Cutter: Water Pump Accessories same brand water pump attachment family; confirm mount and outlet size",
-"Model: KrishiGears-BP-35CC-CS",
+"Model: KG-BC-35CC-CS",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Brush Cutters",
-"source_handle": "rbd-35cc-brush-cutter-with-chainsaw"
+"product_type": "Brush Cutters"
 },
 {
 "brand": "KrishiGears",
@@ -3772,7 +3674,7 @@ export const SUPPLIER_PRODUCTS = [
 "KrishiGears Blade 3T Brush Cutter Blade": "Brush Cutter Blades same brand brush cutter blade category; confirm arbor and guard fitment",
 "KrishiGears Chain Saw Attachment for Brush Cutter": "Chainsaw Accessories same brand brush cutter attachment category; confirm shaft and coupler fitment",
 "KrishiGears Water Pump Attachment for Brush Cutter": "Water Pump Accessories same brand water pump attachment family; confirm mount and outlet size",
-"Model": "KrishiGears-35CC",
+"Model": "KG-BC-35CC-BP-ATTACHMENTS",
 "Engine": "35cc petrol",
 "Carry style": "Backpack",
 "Configuration": "Supplied with all attachments"
@@ -3783,14 +3685,13 @@ export const SUPPLIER_PRODUCTS = [
 "KrishiGears Blade 3T Brush Cutter Blade: Brush Cutter Blades same brand brush cutter blade category; confirm arbor and guard fitment",
 "KrishiGears Chain Saw Attachment for Brush Cutter: Chainsaw Accessories same brand brush cutter attachment category; confirm shaft and coupler fitment",
 "KrishiGears Water Pump Attachment for Brush Cutter: Water Pump Accessories same brand water pump attachment family; confirm mount and outlet size",
-"Model: KrishiGears-35CC",
+"Model: KG-BC-35CC-BP-ATTACHMENTS",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Brush Cutters",
-"source_handle": "rbd-35cc-backpack-brush-cutter-with-all-attachments"
+"product_type": "Brush Cutters"
 },
 {
 "brand": "KrishiGears",
@@ -3814,7 +3715,7 @@ export const SUPPLIER_PRODUCTS = [
 "KrishiGears Blade 3T Brush Cutter Blade": "Brush Cutter Blades same brand brush cutter blade category; confirm arbor and guard fitment",
 "KrishiGears Chain Saw Attachment for Brush Cutter": "Chainsaw Accessories same brand brush cutter attachment category; confirm shaft and coupler fitment",
 "KrishiGears Water Pump Attachment for Brush Cutter": "Water Pump Accessories same brand water pump attachment family; confirm mount and outlet size",
-"Model": "KrishiGears-BP-50CC-C",
+"Model": "KG-BC-50CC-BP-CS",
 "Engine": "50cc Petrol, Air-cooled 2-stroke",
 "Starting system": "Manual Recoil Start",
 "Usage": "Grass, weeds, bushes, small trees"
@@ -3825,14 +3726,13 @@ export const SUPPLIER_PRODUCTS = [
 "KrishiGears Blade 3T Brush Cutter Blade: Brush Cutter Blades same brand brush cutter blade category; confirm arbor and guard fitment",
 "KrishiGears Chain Saw Attachment for Brush Cutter: Chainsaw Accessories same brand brush cutter attachment category; confirm shaft and coupler fitment",
 "KrishiGears Water Pump Attachment for Brush Cutter: Water Pump Accessories same brand water pump attachment family; confirm mount and outlet size",
-"Model: KrishiGears-BP-50CC-C",
+"Model: KG-BC-50CC-BP-CS",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Brush Cutters",
-"source_handle": "rbd-50cc-backpack-brush-cutter-with-chainsaw"
+"product_type": "Brush Cutters"
 },
 {
 "brand": "KrishiGears",
@@ -3857,7 +3757,7 @@ export const SUPPLIER_PRODUCTS = [
 "KrishiGears Blade 3T Brush Cutter Blade": "Brush Cutter Blades same brand brush cutter blade category; confirm arbor and guard fitment",
 "KrishiGears Chain Saw Attachment for Brush Cutter": "Chainsaw Accessories same brand brush cutter attachment category; confirm shaft and coupler fitment",
 "KrishiGears Water Pump Attachment for Brush Cutter": "Water Pump Accessories same brand water pump attachment family; confirm mount and outlet size",
-"Model": "KrishiGears-50CC-BPW",
+"Model": "KG-BC-50CC-BP",
 "Engine": "50cc 4-Stroke Petrol, Air-Cooled",
 "Power": "1.5 kW at 7000 RPM",
 "Fuel capacity": "0.8 Liters",
@@ -3871,14 +3771,13 @@ export const SUPPLIER_PRODUCTS = [
 "KrishiGears Blade 3T Brush Cutter Blade: Brush Cutter Blades same brand brush cutter blade category; confirm arbor and guard fitment",
 "KrishiGears Chain Saw Attachment for Brush Cutter: Chainsaw Accessories same brand brush cutter attachment category; confirm shaft and coupler fitment",
 "KrishiGears Water Pump Attachment for Brush Cutter: Water Pump Accessories same brand water pump attachment family; confirm mount and outlet size",
-"Model: KrishiGears-50CC-BPW",
+"Model: KG-BC-50CC-BP",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Brush Cutters",
-"source_handle": "rbd-50cc-backpack-brush-cutter-without-tiller"
+"product_type": "Brush Cutters"
 },
 {
 "brand": "KrishiGears",
@@ -3918,8 +3817,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Brush Cutters",
-"source_handle": "rbd-35cc-brush-cutter-backpack-with-tiller"
+"product_type": "Brush Cutters"
 },
 {
 "brand": "KrishiGears",
@@ -3945,7 +3843,7 @@ export const SUPPLIER_PRODUCTS = [
 "KrishiGears Blade 3T Brush Cutter Blade": "Brush Cutter Blades same brand brush cutter blade category; confirm arbor and guard fitment",
 "KrishiGears Chain Saw Attachment for Brush Cutter": "Chainsaw Accessories same brand brush cutter attachment category; confirm shaft and coupler fitment",
 "KrishiGears Water Pump Attachment for Brush Cutter": "Water Pump Accessories same brand water pump attachment family; confirm mount and outlet size",
-"Model": "KrishiGears-BP-50CC-A",
+"Model": "KG-BC-50CC-BP-ATTACHMENTS",
 "Engine": "4-Stroke, Air-Cooled Petrol Engine",
 "Power": "Approx. 2.2 HP",
 "Fuel tank": "1.2 Litres",
@@ -3958,14 +3856,13 @@ export const SUPPLIER_PRODUCTS = [
 "KrishiGears Blade 3T Brush Cutter Blade: Brush Cutter Blades same brand brush cutter blade category; confirm arbor and guard fitment",
 "KrishiGears Chain Saw Attachment for Brush Cutter: Chainsaw Accessories same brand brush cutter attachment category; confirm shaft and coupler fitment",
 "KrishiGears Water Pump Attachment for Brush Cutter: Water Pump Accessories same brand water pump attachment family; confirm mount and outlet size",
-"Model: KrishiGears-BP-50CC-A",
+"Model: KG-BC-50CC-BP-ATTACHMENTS",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Brush Cutters",
-"source_handle": "rbd-50cc-backpack-brush-cutter-with-all-attachments"
+"product_type": "Brush Cutters"
 },
 {
 "brand": "KrishiGears",
@@ -3990,7 +3887,7 @@ export const SUPPLIER_PRODUCTS = [
 "KrishiGears Blade 3T Brush Cutter Blade": "Brush Cutter Blades same brand brush cutter blade category; confirm arbor and guard fitment",
 "KrishiGears Chain Saw Attachment for Brush Cutter": "Chainsaw Accessories same brand brush cutter attachment category; confirm shaft and coupler fitment",
 "KrishiGears Water Pump Attachment for Brush Cutter": "Water Pump Accessories same brand water pump attachment family; confirm mount and outlet size",
-"Model": "KrishiGears-50CC-BPT",
+"Model": "KG-BC-50CC-BP-TL",
 "Engine": "4-stroke 50cc petrol",
 "Power": "1.5 kW at 7000 RPM",
 "Fuel tank": "0.8 L",
@@ -4002,14 +3899,13 @@ export const SUPPLIER_PRODUCTS = [
 "KrishiGears Blade 3T Brush Cutter Blade: Brush Cutter Blades same brand brush cutter blade category; confirm arbor and guard fitment",
 "KrishiGears Chain Saw Attachment for Brush Cutter: Chainsaw Accessories same brand brush cutter attachment category; confirm shaft and coupler fitment",
 "KrishiGears Water Pump Attachment for Brush Cutter: Water Pump Accessories same brand water pump attachment family; confirm mount and outlet size",
-"Model: KrishiGears-50CC-BPT",
+"Model: KG-BC-50CC-BP-TL",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Brush Cutters",
-"source_handle": "rbd-50cc-backpack-brush-cutter-with-tiller-2-in-1"
+"product_type": "Brush Cutters"
 },
 {
 "brand": "KrishiGears",
@@ -4034,7 +3930,7 @@ export const SUPPLIER_PRODUCTS = [
 "KrishiGears Blade 3T Brush Cutter Blade": "Brush Cutter Blades same brand brush cutter blade category; confirm arbor and guard fitment",
 "KrishiGears Chain Saw Attachment for Brush Cutter": "Chainsaw Accessories same brand brush cutter attachment category; confirm shaft and coupler fitment",
 "KrishiGears Water Pump Attachment for Brush Cutter": "Water Pump Accessories same brand water pump attachment family; confirm mount and outlet size",
-"Model": "KrishiGears-35CCSP",
+"Model": "KG-BC-35CC-SP-SIDEPACK",
 "Engine": "2-Stroke Petrol",
 "Capacity": "1.2 Litres",
 "Weight": "8.5 kg",
@@ -4046,14 +3942,13 @@ export const SUPPLIER_PRODUCTS = [
 "KrishiGears Blade 3T Brush Cutter Blade: Brush Cutter Blades same brand brush cutter blade category; confirm arbor and guard fitment",
 "KrishiGears Chain Saw Attachment for Brush Cutter: Chainsaw Accessories same brand brush cutter attachment category; confirm shaft and coupler fitment",
 "KrishiGears Water Pump Attachment for Brush Cutter: Water Pump Accessories same brand water pump attachment family; confirm mount and outlet size",
-"Model: KrishiGears-35CCSP",
+"Model: KG-BC-35CC-SP-SIDEPACK",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Brush Cutters",
-"source_handle": "rbd-35cc-sidepack-brush-cutter-without-tiller"
+"product_type": "Brush Cutters"
 },
 {
 "brand": "KrishiGears",
@@ -4079,7 +3974,7 @@ export const SUPPLIER_PRODUCTS = [
 "KrishiGears Blade 3T Brush Cutter Blade": "Brush Cutter Blades same brand brush cutter blade category; confirm arbor and guard fitment",
 "KrishiGears Chain Saw Attachment for Brush Cutter": "Chainsaw Accessories same brand brush cutter attachment category; confirm shaft and coupler fitment",
 "KrishiGears Water Pump Attachment for Brush Cutter": "Water Pump Accessories same brand water pump attachment family; confirm mount and outlet size",
-"Model": "KrishiGears-35CC-BP",
+"Model": "KG-BC-35CC-ATTACHMENTS",
 "Engine": "35cc petrol",
 "Configuration": "Base brush cutter, supplied without additional attachments"
 },
@@ -4089,14 +3984,13 @@ export const SUPPLIER_PRODUCTS = [
 "KrishiGears Blade 3T Brush Cutter Blade: Brush Cutter Blades same brand brush cutter blade category; confirm arbor and guard fitment",
 "KrishiGears Chain Saw Attachment for Brush Cutter: Chainsaw Accessories same brand brush cutter attachment category; confirm shaft and coupler fitment",
 "KrishiGears Water Pump Attachment for Brush Cutter: Water Pump Accessories same brand water pump attachment family; confirm mount and outlet size",
-"Model: KrishiGears-35CC-BP",
+"Model: KG-BC-35CC-ATTACHMENTS",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Brush Cutters",
-"source_handle": "rbd-35cc-brush-cutter-without-attachments"
+"product_type": "Brush Cutters"
 },
 {
 "brand": "KrishiGears",
@@ -4118,7 +4012,7 @@ export const SUPPLIER_PRODUCTS = [
 ],
 "specs": {
 "KrishiGears Water Pump Attachment for Brush Cutter": "Water Pump Accessories same brand water pump attachment family; confirm mount and outlet size",
-"Model": "KrishiGears-WP-2-2",
+"Model": "KG-WP-TRANSFER",
 "Engine": "Gas-powered / Diesel option (specify as per model)",
 "Engine type": "Gas-powered / Diesel option (specify as per model)",
 "Fuel / power source": "Petrol / Diesel (as per model)",
@@ -4130,7 +4024,7 @@ export const SUPPLIER_PRODUCTS = [
 "features": [
 "KrishiGears KG-WP-TRANSFER — 2x2 Water Pump – Water Transfer Pump for Farm & Home",
 "KrishiGears Water Pump Attachment for Brush Cutter: Water Pump Accessories same brand water pump attachment family; confirm mount and outlet size",
-"Model: KrishiGears-WP-2-2",
+"Model: KG-WP-TRANSFER",
 "Engine: Gas-powered / Diesel option (specify as per model)",
 "Engine type: Gas-powered / Diesel option (specify as per model)",
 "Fuel / power source: Petrol / Diesel (as per model)",
@@ -4139,8 +4033,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8413",
 "gst": 18,
-"product_type": "Water Pumps",
-"source_handle": "rbd-2x2-water-pump-water-transfer-pump"
+"product_type": "Water Pumps"
 },
 {
 "brand": "KrishiGears",
@@ -4162,7 +4055,7 @@ export const SUPPLIER_PRODUCTS = [
 ],
 "specs": {
 "KrishiGears Water Pump Attachment for Brush Cutter": "Water Pump Accessories same brand water pump attachment family; confirm mount and outlet size",
-"Model": "KrishiGears-WP-3",
+"Model": "KG-WP-PET-INCH",
 "Power": "Diesel / Gasoline / Electric (based on model)",
 "Fuel / power source": "Petrol (diesel and electric variants available from manufacturer)",
 "Suction size": "3 inches (76 mm)",
@@ -4173,7 +4066,7 @@ export const SUPPLIER_PRODUCTS = [
 "features": [
 "KrishiGears KG-WP-PET-INCH — 3x3 Water Pump – 3-Inch Petrol Pump for Agriculture",
 "KrishiGears Water Pump Attachment for Brush Cutter: Water Pump Accessories same brand water pump attachment family; confirm mount and outlet size",
-"Model: KrishiGears-WP-3",
+"Model: KG-WP-PET-INCH",
 "Power: Diesel / Gasoline / Electric (based on model)",
 "Fuel / power source: Petrol (diesel and electric variants available from manufacturer)",
 "Suction size: 3 inches (76 mm)",
@@ -4182,8 +4075,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8413",
 "gst": 18,
-"product_type": "Water Pumps",
-"source_handle": "rbd-3x3-water-pump-3-inch-petrol-pump"
+"product_type": "Water Pumps"
 },
 {
 "brand": "KrishiGears",
@@ -4204,7 +4096,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-cc-nomotor-gear-5.jpg"
 ],
 "specs": {
-"Model": "KrishiGears-CC",
+"Model": "KG-CC-NOMOTOR-GEAR",
 "Weight": "Approx. 80 kg",
 "Machine type": "Gear-driven chaff cutter (motor not included)",
 "Engine or motor": "Supports user-installed 3 HP electric motor (220V recommended)",
@@ -4214,7 +4106,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-CC-NOMOTOR-GEAR — Chaff Cutter Gear Model (Without Motor) – Cattle Feed Chopper",
-"Model: KrishiGears-CC",
+"Model: KG-CC-NOMOTOR-GEAR",
 "Weight: Approx. 80 kg",
 "Machine type: Gear-driven chaff cutter (motor not included)",
 "Engine or motor: Supports user-installed 3 HP electric motor (220V recommended)",
@@ -4224,8 +4116,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8436",
 "gst": 5,
-"product_type": "Chaff Cutters",
-"source_handle": "rbd-chaff-cutter-without-motor"
+"product_type": "Chaff Cutters"
 },
 {
 "brand": "KrishiGears",
@@ -4246,7 +4137,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-cc-3hp-5.jpg"
 ],
 "specs": {
-"Model": "CC-3hp",
+"Model": "KG-CC-3HP",
 "Weight": "80 kg (Compact & Easy to Handle)",
 "Machine type": "Gear-driven chaff cutter with electric motor",
 "Engine or motor": "3 HP electric motor (2800 RPM)",
@@ -4257,7 +4148,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-CC-3HP — Chaff Cutter Machine 3HP – New Model",
-"Model: CC-3hp",
+"Model: KG-CC-3HP",
 "Weight: 80 kg (Compact & Easy to Handle)",
 "Machine type: Gear-driven chaff cutter with electric motor",
 "Engine or motor: 3 HP electric motor (2800 RPM)",
@@ -4267,8 +4158,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8436",
 "gst": 5,
-"product_type": "Chaff Cutters",
-"source_handle": "rbd-3hp-chaff-cutter-new-model"
+"product_type": "Chaff Cutters"
 },
 {
 "brand": "KrishiGears",
@@ -4290,7 +4180,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-cc-nomotor-chakki-aata-6.jpg"
 ],
 "specs": {
-"Model": "KrishiGears-W-AC",
+"Model": "KG-CC-NOMOTOR-CHAKKI-AATA",
 "Power": "Requires 3 HP (2880 RPM) motor or 5 HP+ engine (not included)",
 "Weight": "Approx. 110 kg",
 "Warranty": "2 years (body and welding)",
@@ -4300,7 +4190,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-CC-NOMOTOR-CHAKKI-AATA — Chaff Cutter with Aata Chakki (Without Motor)",
-"Model: KrishiGears-W-AC",
+"Model: KG-CC-NOMOTOR-CHAKKI-AATA",
 "Power: Requires 3 HP (2880 RPM) motor or 5 HP+ engine (not included)",
 "Weight: Approx. 110 kg",
 "Warranty: 2 years (body and welding)",
@@ -4310,8 +4200,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8436",
 "gst": 5,
-"product_type": "Chaff Cutters",
-"source_handle": "rbd-chaff-cutter-aata-chakki-without-motor"
+"product_type": "Chaff Cutters"
 },
 {
 "brand": "KrishiGears",
@@ -4333,7 +4222,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-cc-3hp-chakki-aata-6.webp"
 ],
 "specs": {
-"Model": "KrishiGears-AC",
+"Model": "KG-CC-3HP-CHAKKI-AATA",
 "Warranty": "2 Years + Support",
 "Machine type": "Electric motor (2-in-1 chaff cutter and atta chakki)",
 "Engine or motor": "3 HP Single-Phase (220V)",
@@ -4346,7 +4235,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-CC-3HP-CHAKKI-AATA — Chaff Cutter with Aata Chakki – 3HP Motor",
-"Model: KrishiGears-AC",
+"Model: KG-CC-3HP-CHAKKI-AATA",
 "Warranty: 2 Years + Support",
 "Machine type: Electric motor (2-in-1 chaff cutter and atta chakki)",
 "Engine or motor: 3 HP Single-Phase (220V)",
@@ -4356,8 +4245,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8436",
 "gst": 5,
-"product_type": "Chaff Cutters",
-"source_handle": "rbd-chaff-cutter-aata-chakki-3hp-motor"
+"product_type": "Chaff Cutters"
 },
 {
 "brand": "KrishiGears",
@@ -4378,7 +4266,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-cc-3hp-motor-5.webp"
 ],
 "specs": {
-"Model": "CC-3HP",
+"Model": "KG-CC-3HP-MOTOR",
 "Power": "3 HP",
 "Weight": "80 kg (Compact & Easy to Handle)",
 "Warranty": "Manufacturer warranty included; after-sales repair and service support from KrishiGears.",
@@ -4392,7 +4280,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-CC-3HP-MOTOR — Chaff Cutter with 3HP Motor – Chara Cutting Machine",
-"Model: CC-3HP",
+"Model: KG-CC-3HP-MOTOR",
 "Power: 3 HP",
 "Weight: 80 kg (Compact & Easy to Handle)",
 "Warranty: Manufacturer warranty included; after-sales repair and service support from KrishiGears.",
@@ -4402,8 +4290,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8436",
 "gst": 5,
-"product_type": "Chaff Cutters",
-"source_handle": "rbd-chaff-cutter-with-3hp-motor-chara-cutting"
+"product_type": "Chaff Cutters"
 },
 {
 "brand": "KrishiGears",
@@ -4424,7 +4311,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-12-teeth-5.webp"
 ],
 "specs": {
-"Model": "KrishiGears-MS12",
+"Model": "KG-12-TEETH",
 "Machine type": "Manual Hand Push Seeder",
 "Teeth": "12 Adjustable Teeth",
 "Weight": "Approx. 10–12 kg",
@@ -4437,7 +4324,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-12-TEETH — Manual Seeder – Hand-Push Seed Sowing Machine",
-"Model: KrishiGears-MS12",
+"Model: KG-12-TEETH",
 "Machine type: Manual Hand Push Seeder",
 "Teeth: 12 Adjustable Teeth",
 "Weight: Approx. 10–12 kg",
@@ -4447,8 +4334,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Seeders",
-"source_handle": "rbd-12-teeth-manual-seeder"
+"product_type": "Seeders"
 },
 {
 "brand": "KrishiGears",
@@ -4469,7 +4355,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-sp-20l-bp-bat-5.webp"
 ],
 "specs": {
-"Model": "KrishiGears-20L2IN1-BS",
+"Model": "KG-SP-20L-BP-BAT",
 "Tank capacity": "20 Liters",
 "Spray range": "3–5 meters",
 "Battery": "12V 8AH (Rechargeable)",
@@ -4480,7 +4366,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-SP-20L-BP-BAT — 20L Backpack Battery Sprayer – 12V 8Ah 2-in-1",
-"Model: KrishiGears-20L2IN1-BS",
+"Model: KG-SP-20L-BP-BAT",
 "Tank capacity: 20 Liters",
 "Spray range: 3–5 meters",
 "Battery: 12V 8AH (Rechargeable)",
@@ -4490,8 +4376,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
-"product_type": "Sprayers",
-"source_handle": "rbd-20l-backpack-battery-sprayer-2-in-1"
+"product_type": "Sprayers"
 },
 {
 "brand": "KrishiGears",
@@ -4513,20 +4398,19 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-sp-man-agriculture-6.webp"
 ],
 "specs": {
-"Model": "KrishiGears-MS",
+"Model": "KG-SP-MAN-AGRICULTURE",
 "Fuel": "Manual"
 },
 "features": [
 "KrishiGears KG-SP-MAN-AGRICULTURE — Manual Sprayer – Agriculture Spray Pump",
-"Model: KrishiGears-MS",
+"Model: KG-SP-MAN-AGRICULTURE",
 "Fuel: Manual",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
 ],
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
-"product_type": "Sprayers",
-"source_handle": "rbd-manual-sprayer-spray-pump"
+"product_type": "Sprayers"
 },
 {
 "brand": "KrishiGears",
@@ -4573,8 +4457,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
-"product_type": "Lawn Mowers",
-"source_handle": "rbd-18-inch-petrol-lawn-mower-with-6hp-4-stroke-engine"
+"product_type": "Lawn Mowers"
 },
 {
 "brand": "KrishiGears",
@@ -4621,8 +4504,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
-"product_type": "Lawn Mowers",
-"source_handle": "rbd-20-inch-self-propelled-petrol-lawn-mower"
+"product_type": "Lawn Mowers"
 },
 {
 "brand": "KrishiGears",
@@ -4669,8 +4551,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
-"product_type": "Lawn Mowers",
-"source_handle": "rbd-18-inch-1800w-electric-lawn-mower"
+"product_type": "Lawn Mowers"
 },
 {
 "brand": "KrishiGears",
@@ -4717,8 +4598,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
-"product_type": "Lawn Mowers",
-"source_handle": "rbd-16-inch-electric-lawn-mower"
+"product_type": "Lawn Mowers"
 },
 {
 "brand": "KrishiGears",
@@ -4747,8 +4627,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
-"product_type": "Power Reapers",
-"source_handle": "vardhman-2fpc-compact-multi-crop-reaper"
+"product_type": "Power Reapers"
 },
 {
 "brand": "KrishiGears",
@@ -4777,8 +4656,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
-"product_type": "Power Reapers",
-"source_handle": "vardhman-3fd-diesel-heavy-duty-reaper"
+"product_type": "Power Reapers"
 },
 {
 "brand": "KrishiGears",
@@ -4807,8 +4685,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
-"product_type": "Power Reapers",
-"source_handle": "vardhman-2fd-diesel-crop-reaper"
+"product_type": "Power Reapers"
 },
 {
 "brand": "KrishiGears",
@@ -4837,8 +4714,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
-"product_type": "Power Reapers",
-"source_handle": "vardhman-2fp-petrol-crop-reaper"
+"product_type": "Power Reapers"
 },
 {
 "brand": "KrishiGears",
@@ -4868,8 +4744,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Pressure Washers",
-"source_handle": "stg-mitsuyama-my-hpw-1600-e8a7a3fc"
+"product_type": "Pressure Washers"
 },
 {
 "brand": "KrishiGears",
@@ -4900,8 +4775,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
-"product_type": "Sprayers",
-"source_handle": "stg-really-rapl-bs-100-2546f2dc"
+"product_type": "Sprayers"
 },
 {
 "brand": "KrishiGears",
@@ -4932,8 +4806,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8436",
 "gst": 5,
-"product_type": "Chaff Cutters",
-"source_handle": "stg-mitsuyama-my-cc-0-6-a62fc5b6"
+"product_type": "Chaff Cutters"
 },
 {
 "brand": "KrishiGears",
@@ -4962,8 +4835,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Brush Cutters",
-"source_handle": "stg-x1-power-x1-gx35lt-d69636d2"
+"product_type": "Brush Cutters"
 },
 {
 "brand": "KrishiGears",
@@ -4992,8 +4864,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Brush Cutters",
-"source_handle": "stg-x1-power-bch-520-81113749"
+"product_type": "Brush Cutters"
 },
 {
 "brand": "KrishiGears",
@@ -5022,8 +4893,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Brush Cutters",
-"source_handle": "stg-x1-power-bch-430-96924feb"
+"product_type": "Brush Cutters"
 },
 {
 "brand": "KrishiGears",
@@ -5052,8 +4922,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Brush Cutters",
-"source_handle": "stg-x1-power-x1-gx50lt-1e1c9186"
+"product_type": "Brush Cutters"
 },
 {
 "brand": "KrishiGears",
@@ -5082,8 +4951,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Brush Cutters",
-"source_handle": "stg-x1-power-x1-jx35-0640a7fd"
+"product_type": "Brush Cutters"
 },
 {
 "brand": "KrishiGears",
@@ -5112,8 +4980,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
-"product_type": "Sprayers",
-"source_handle": "stg-x1-power-x1-ps35d-3a318bfa"
+"product_type": "Sprayers"
 },
 {
 "brand": "KrishiGears",
@@ -5142,8 +5009,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
-"product_type": "Sprayers",
-"source_handle": "stg-x1-power-x1-ps34f-28954558"
+"product_type": "Sprayers"
 },
 {
 "brand": "KrishiGears",
@@ -5172,8 +5038,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
-"product_type": "Sprayers",
-"source_handle": "stg-x1-power-x1-ps35n-254ca05b"
+"product_type": "Sprayers"
 },
 {
 "brand": "KrishiGears",
@@ -5202,8 +5067,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
-"product_type": "Htp Sprayers",
-"source_handle": "stg-x1-power-x1-psk22-a758ee7d"
+"product_type": "Htp Sprayers"
 },
 {
 "brand": "KrishiGears",
@@ -5232,8 +5096,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
-"product_type": "Htp Sprayers",
-"source_handle": "stg-x1-power-x1-psk30-9952bef4"
+"product_type": "Htp Sprayers"
 },
 {
 "brand": "KrishiGears",
@@ -5263,8 +5126,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
-"product_type": "Htp Sprayers",
-"source_handle": "stg-x1-power-x1-pse-30-f7d8a1a7"
+"product_type": "Htp Sprayers"
 },
 {
 "brand": "KrishiGears",
@@ -5293,8 +5155,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8413",
 "gst": 18,
-"product_type": "Water Pumps",
-"source_handle": "stg-x1-power-x1-wp30-a016bdbf"
+"product_type": "Water Pumps"
 },
 {
 "brand": "KrishiGears",
@@ -5324,8 +5185,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
-"product_type": "Htp Sprayers",
-"source_handle": "stg-x1-power-x1-pse22-554d73d4"
+"product_type": "Htp Sprayers"
 },
 {
 "brand": "KrishiGears",
@@ -5354,8 +5214,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8413",
 "gst": 18,
-"product_type": "Water Pumps",
-"source_handle": "stg-x1-power-x1-wp15-5c528ade"
+"product_type": "Water Pumps"
 },
 {
 "brand": "KrishiGears",
@@ -5384,8 +5243,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8413",
 "gst": 18,
-"product_type": "Water Pumps",
-"source_handle": "stg-x1-power-x1-wp10-1eddd48f"
+"product_type": "Water Pumps"
 },
 {
 "brand": "KrishiGears",
@@ -5414,8 +5272,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Earth Augers",
-"source_handle": "stg-x1-power-x1-ea63-e61aa99e"
+"product_type": "Earth Augers"
 },
 {
 "brand": "KrishiGears",
@@ -5444,8 +5301,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Pressure Washers",
-"source_handle": "stg-x1-power-x1-pw-180-ee69014e"
+"product_type": "Pressure Washers"
 },
 {
 "brand": "KrishiGears",
@@ -5474,8 +5330,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Pressure Washers",
-"source_handle": "stg-x1-power-x1-pw-160-db50e61b"
+"product_type": "Pressure Washers"
 },
 {
 "brand": "KrishiGears",
@@ -5504,8 +5359,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Pressure Washers",
-"source_handle": "stg-x1-power-x1-pw-280-79df9fa6"
+"product_type": "Pressure Washers"
 },
 {
 "brand": "KrishiGears",
@@ -5541,8 +5395,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8437",
 "gst": 18,
-"product_type": "Combined Processing Machines",
-"source_handle": "stg-sun-sa-6ln5000-42b61188"
+"product_type": "Combined Processing Machines"
 },
 {
 "brand": "KrishiGears",
@@ -5571,8 +5424,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-x1-power-x1-mw-70-035bf2fc"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -5601,8 +5453,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-mecstroke-ms-9000-c8496988"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -5631,8 +5482,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Hedge Trimmers",
-"source_handle": "stg-mecstroke-sm-ht23-d53be687"
+"product_type": "Hedge Trimmers"
 },
 {
 "brand": "KrishiGears",
@@ -5661,8 +5511,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-mecstroke-sm-rc78144f-442f726e"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -5691,8 +5540,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
-"product_type": "Lawn Mowers",
-"source_handle": "stg-mecstroke-sm196sp-bc833399"
+"product_type": "Lawn Mowers"
 },
 {
 "brand": "KrishiGears",
@@ -5721,8 +5569,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
-"product_type": "Lawn Mowers",
-"source_handle": "stg-mecstroke-sm196lm-4581c71d"
+"product_type": "Lawn Mowers"
 },
 {
 "brand": "KrishiGears",
@@ -5751,8 +5598,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-mecstroke-ms-7000-b98de1e6"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -5782,8 +5628,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Leaf Blowers",
-"source_handle": "stg-mecstroke-eb-9900-b2365bca"
+"product_type": "Leaf Blowers"
 },
 {
 "brand": "KrishiGears",
@@ -5812,8 +5657,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8413",
 "gst": 18,
-"product_type": "Water Pumps",
-"source_handle": "stg-mecstroke-mswp35-8170ff2d"
+"product_type": "Water Pumps"
 },
 {
 "brand": "KrishiGears",
@@ -5844,8 +5688,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Leaf Blowers",
-"source_handle": "stg-mecstroke-eb-260-ebdbc680"
+"product_type": "Leaf Blowers"
 },
 {
 "brand": "KrishiGears",
@@ -5874,8 +5717,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8413",
 "gst": 18,
-"product_type": "Water Pumps",
-"source_handle": "stg-mecstroke-mswp52-27bff501"
+"product_type": "Water Pumps"
 },
 {
 "brand": "KrishiGears",
@@ -5906,8 +5748,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "3917",
 "gst": 18,
-"product_type": "Hose Pipes",
-"source_handle": "stg-mecstroke-sm126nr-0d068899"
+"product_type": "Hose Pipes"
 },
 {
 "brand": "KrishiGears",
@@ -5936,8 +5777,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Trimmer Heads & Lines",
-"source_handle": "stg-mecstroke-ms-tl-square-4f26efe0"
+"product_type": "Trimmer Heads & Lines"
 },
 {
 "brand": "KrishiGears",
@@ -5968,8 +5808,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "3917",
 "gst": 18,
-"product_type": "Hose Pipes",
-"source_handle": "stg-mecstroke-sm125nr-c956bd6f"
+"product_type": "Hose Pipes"
 },
 {
 "brand": "KrishiGears",
@@ -5998,8 +5837,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Brush Cutters",
-"source_handle": "stg-mecstroke-sm-68hp-18fab2c0"
+"product_type": "Brush Cutters"
 },
 {
 "brand": "KrishiGears",
@@ -6028,8 +5866,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Earth Auger Bits",
-"source_handle": "stg-mecstroke-sm-bit150-5fa1b608"
+"product_type": "Earth Auger Bits"
 },
 {
 "brand": "KrishiGears",
@@ -6064,8 +5901,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "leo-ba-021-petrol-power-weeder"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -6084,7 +5920,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-my-573d-upgraded-3.jpg"
 ],
 "specs": {
-"Model": "MY-573D (Upgraded)",
+"Model": "KG-MY-573D-UPGRADED",
 "Engine": "173F 4 Stroke Diesel",
 "Displacement": "247 cc",
 "Maximum Power": "3.6 kW",
@@ -6098,7 +5934,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-MY-573D-UPGRADED — (Upgraded)",
-"Model: MY-573D (Upgraded)",
+"Model: KG-MY-573D-UPGRADED",
 "Engine: 173F 4 Stroke Diesel",
 "Displacement: 247 cc",
 "Maximum Power: 3.6 kW",
@@ -6108,8 +5944,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-mitsuyama-my-573d-upgraded"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -6126,7 +5961,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-4g120-1.jpg"
 ],
 "specs": {
-"Model": "4G-120",
+"Model": "KG-4G120",
 "Cutting Width": "1200 mm (4 Feet)",
 "Engine": "7.5 HP 4-Stroke Petrol / 170F",
 "Conveyor": "Twin Conveyor Belt with Star Wheels",
@@ -6134,7 +5969,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-4G120 — Power Reapers — 1200 mm (4 Feet) · 7.5 HP 4-Stroke Petrol / 170F",
-"Model: 4G-120",
+"Model: KG-4G120",
 "Cutting Width: 1200 mm (4 Feet)",
 "Engine: 7.5 HP 4-Stroke Petrol / 170F",
 "Conveyor: Twin Conveyor Belt with Star Wheels",
@@ -6144,8 +5979,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
-"product_type": "Power Reapers",
-"source_handle": "riga-italy-4g120-power-reaper"
+"product_type": "Power Reapers"
 },
 {
 "brand": "KrishiGears",
@@ -6174,8 +6008,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8413",
 "gst": 18,
-"product_type": "Water Pumps",
-"source_handle": "stg-really-ra-wp-35g"
+"product_type": "Water Pumps"
 },
 {
 "brand": "KrishiGears",
@@ -6194,7 +6027,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-my-470g-hl-upgraded-3.jpg"
 ],
 "specs": {
-"Model": "MY-470G-HL Upgraded",
+"Model": "KG-MY-470G-HL-UPGRADED",
 "Engine": "170F 4-Stroke Petrol",
 "Displacement": "212 CC",
 "Maximum Power": "4 KW",
@@ -6208,7 +6041,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-MY-470G-HL-UPGRADED — Upgraded",
-"Model: MY-470G-HL Upgraded",
+"Model: KG-MY-470G-HL-UPGRADED",
 "Engine: 170F 4-Stroke Petrol",
 "Displacement: 212 CC",
 "Maximum Power: 4 KW",
@@ -6218,8 +6051,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-mitsuyama-my-470g-hl-upgraded"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -6238,7 +6070,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-my-550g-upgraded-3.jpg"
 ],
 "specs": {
-"Model": "MY-550G Upgraded",
+"Model": "KG-MY-550G-UPGRADED",
 "Engine": "170F 4-Stroke Petrol",
 "Displacement": "212 CC",
 "Maximum Power": "4 KW",
@@ -6253,7 +6085,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-MY-550G-UPGRADED — Upgraded",
-"Model: MY-550G Upgraded",
+"Model: KG-MY-550G-UPGRADED",
 "Engine: 170F 4-Stroke Petrol",
 "Displacement: 212 CC",
 "Maximum Power: 4 KW",
@@ -6263,8 +6095,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-mitsuyama-my-550g-upgraded"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -6283,7 +6114,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-my-473d-upgraded-3.jpg"
 ],
 "specs": {
-"Model": "MY-473D Upgraded",
+"Model": "KG-MY-473D-UPGRADED",
 "Engine Model": "173F",
 "Engine Type": "4 Stroke Diesel",
 "Displacement": "247 CC",
@@ -6298,7 +6129,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-MY-473D-UPGRADED — Upgraded",
-"Model: MY-473D Upgraded",
+"Model: KG-MY-473D-UPGRADED",
 "Engine Model: 173F",
 "Engine Type: 4 Stroke Diesel",
 "Displacement: 247 CC",
@@ -6308,8 +6139,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-mitsuyama-my-473d-upgraded"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -6330,7 +6160,7 @@ export const SUPPLIER_PRODUCTS = [
 ],
 "specs": {
 "Brand": "KrishiGears",
-"Model": "MY-380G",
+"Model": "KG-MY-380G",
 "Product Type": "Petrol Power Weeder",
 "Engine Type": "170F 4-Stroke Petrol Engine",
 "Engine Capacity": "212 CC",
@@ -6347,7 +6177,7 @@ export const SUPPLIER_PRODUCTS = [
 "features": [
 "KrishiGears KG-MY-380G — Power Weeders — Petrol Power Weeder · 170F 4-Stroke Petrol Engine",
 "Brand: KrishiGears",
-"Model: MY-380G",
+"Model: KG-MY-380G",
 "Product Type: Petrol Power Weeder",
 "Engine Type: 170F 4-Stroke Petrol Engine",
 "Engine Capacity: 212 CC",
@@ -6356,8 +6186,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-mitsuyama-my-380g"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -6392,8 +6221,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8413",
 "gst": 18,
-"product_type": "Water Pumps",
-"source_handle": "stg-really-rapl-wp15jx"
+"product_type": "Water Pumps"
 },
 {
 "brand": "KrishiGears",
@@ -6411,7 +6239,7 @@ export const SUPPLIER_PRODUCTS = [
 ],
 "specs": {
 "Brand": "KrishiGears",
-"Model": "MY-360G",
+"Model": "KG-MY-360G",
 "Product Type": "Petrol Power Weeder",
 "Engine Type": "170F, 4-Stroke Petrol Engine",
 "Engine Capacity": "212 CC",
@@ -6427,7 +6255,7 @@ export const SUPPLIER_PRODUCTS = [
 "features": [
 "KrishiGears KG-MY-360G — Power Weeders — Petrol Power Weeder · 170F, 4-Stroke Petrol Engine",
 "Brand: KrishiGears",
-"Model: MY-360G",
+"Model: KG-MY-360G",
 "Product Type: Petrol Power Weeder",
 "Engine Type: 170F, 4-Stroke Petrol Engine",
 "Engine Capacity: 212 CC",
@@ -6436,8 +6264,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-mitsuyama-my-360g"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -6478,8 +6305,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
-"product_type": "Grass & Stubble Mowers",
-"source_handle": "stg-really-rapl-sm-g50"
+"product_type": "Grass & Stubble Mowers"
 },
 {
 "brand": "KrishiGears",
@@ -6518,8 +6344,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
-"product_type": "Grass & Stubble Mowers",
-"source_handle": "stg-really-rapl-sm-g90"
+"product_type": "Grass & Stubble Mowers"
 },
 {
 "brand": "KrishiGears",
@@ -6556,8 +6381,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
-"product_type": "Tea Harvesters",
-"source_handle": "stg-really-rapl-th-2412"
+"product_type": "Tea Harvesters"
 },
 {
 "brand": "KrishiGears",
@@ -6600,8 +6424,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-really-rapl-apw-6000g"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -6644,8 +6467,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-really-rapl-apw-7000d"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -6688,8 +6510,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-really-rapl-apw-5000g"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -6708,7 +6529,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-my-370g-3.jpg"
 ],
 "specs": {
-"Model": "MY-370G",
+"Model": "KG-MY-370G",
 "Engine Model": "170F Petrol",
 "Engine Type": "4-Stroke",
 "Displacement": "212cc",
@@ -6722,7 +6543,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-MY-370G — Power Weeders — 170F Petrol · 4-Stroke",
-"Model: MY-370G",
+"Model: KG-MY-370G",
 "Engine Model: 170F Petrol",
 "Engine Type: 4-Stroke",
 "Displacement: 212cc",
@@ -6732,8 +6553,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-mitsuyama-my-370g"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -6752,7 +6572,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-my-373d-3.jpg"
 ],
 "specs": {
-"Model": "MY-373D",
+"Model": "KG-MY-373D",
 "Engine Model": "173F Diesel",
 "Engine Type": "4-Stroke",
 "Displacement": "247cc",
@@ -6766,7 +6586,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-MY-373D — Power Weeders — 173F Diesel · 4-Stroke",
-"Model: MY-373D",
+"Model: KG-MY-373D",
 "Engine Model: 173F Diesel",
 "Engine Type: 4-Stroke",
 "Displacement: 247cc",
@@ -6776,8 +6596,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-mitsuyama-my-373d"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -6795,7 +6614,7 @@ export const SUPPLIER_PRODUCTS = [
 ],
 "specs": {
 "Brand": "KrishiGears",
-"Model": "MY550-50L",
+"Model": "KG-MY550-50L",
 "Product Type": "Oil-Free Air Compressor",
 "Power": "550W",
 "Speed": "1440 RPM",
@@ -6812,7 +6631,7 @@ export const SUPPLIER_PRODUCTS = [
 "features": [
 "KrishiGears KG-MY550-50L — Air Compressors — Oil-Free Air Compressor · 550W",
 "Brand: KrishiGears",
-"Model: MY550-50L",
+"Model: KG-MY550-50L",
 "Product Type: Oil-Free Air Compressor",
 "Power: 550W",
 "Speed: 1440 RPM",
@@ -6821,8 +6640,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8414",
 "gst": 18,
-"product_type": "Air Compressors",
-"source_handle": "stg-mitsuyama-my550-50l"
+"product_type": "Air Compressors"
 },
 {
 "brand": "KrishiGears",
@@ -6852,8 +6670,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8413",
 "gst": 18,
-"product_type": "Water Pumps",
-"source_handle": "stg-really-ra-wp-52g"
+"product_type": "Water Pumps"
 },
 {
 "brand": "KrishiGears",
@@ -6871,7 +6688,7 @@ export const SUPPLIER_PRODUCTS = [
 ],
 "specs": {
 "Brand": "KrishiGears",
-"Model": "MY550-30L",
+"Model": "KG-MY550-30L",
 "Product Type": "Oil-Free Air Compressor",
 "Power": "550W",
 "Speed": "1440 RPM",
@@ -6888,7 +6705,7 @@ export const SUPPLIER_PRODUCTS = [
 "features": [
 "KrishiGears KG-MY550-30L — Air Compressors — Oil-Free Air Compressor · 550W",
 "Brand: KrishiGears",
-"Model: MY550-30L",
+"Model: KG-MY550-30L",
 "Product Type: Oil-Free Air Compressor",
 "Power: 550W",
 "Speed: 1440 RPM",
@@ -6897,8 +6714,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8414",
 "gst": 18,
-"product_type": "Air Compressors",
-"source_handle": "stg-mitsuyama-my550-30l"
+"product_type": "Air Compressors"
 },
 {
 "brand": "KrishiGears",
@@ -6941,8 +6757,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Cultivators",
-"source_handle": "stg-really-rapl-mc-170g"
+"product_type": "Cultivators"
 },
 {
 "brand": "KrishiGears",
@@ -6986,8 +6801,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Cultivators",
-"source_handle": "stg-really-rapl-mc-173d"
+"product_type": "Cultivators"
 },
 {
 "brand": "KrishiGears",
@@ -7031,8 +6845,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-x1-power-750-pto-kibao"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -7075,8 +6888,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-x1-power-850-series"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -7120,8 +6932,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-x1-power-x1-750-pro"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -7164,8 +6975,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-x1-power-950-series"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -7212,8 +7022,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-x1-power-x1-1000d"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -7256,8 +7065,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-x1-power-bi-1000"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -7303,8 +7111,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-x1-power-x1-1150-diesel"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -7347,8 +7154,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-x1-power-x1p-1050d"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -7395,8 +7201,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-x1-power-x1-188d-diesel"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -7439,8 +7244,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-x1-power-1250"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -7483,8 +7287,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-x1-power-1250-pro"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -7527,8 +7330,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-x1-power-x1-750p"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -7572,8 +7374,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-x1-power-x1-1350-4wd"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -7613,8 +7414,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-x1-power-bi-600"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -7656,8 +7456,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-x1-power-bi-600p-h-l"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -7694,8 +7493,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Brush Cutters",
-"source_handle": "stg-x1-power-gx-35lt"
+"product_type": "Brush Cutters"
 },
 {
 "brand": "KrishiGears",
@@ -7731,8 +7529,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Brush Cutters",
-"source_handle": "stg-x1-power-x1-630"
+"product_type": "Brush Cutters"
 },
 {
 "brand": "KrishiGears",
@@ -7761,8 +7558,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-riga-italy-kpd-1350-e"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -7791,8 +7587,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-riga-italy-kpde-1000"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -7821,8 +7616,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-riga-italy-kpd-1000"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -7851,8 +7645,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-riga-italy-kpd-1350"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -7881,8 +7674,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-riga-italy-sc-820"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -7911,8 +7703,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-riga-italy-kp-1000"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -7941,8 +7732,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-riga-italy-sc-55"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -7971,8 +7761,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-riga-italy-fj-600"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -8001,8 +7790,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-riga-italy-sc-800"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -8031,8 +7819,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
-"product_type": "Lawn Mowers",
-"source_handle": "stg-leo-397"
+"product_type": "Lawn Mowers"
 },
 {
 "brand": "KrishiGears",
@@ -8061,8 +7848,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
-"product_type": "Lawn Mowers",
-"source_handle": "stg-leo-395"
+"product_type": "Lawn Mowers"
 },
 {
 "brand": "KrishiGears",
@@ -8091,8 +7877,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
-"product_type": "Lawn Mowers",
-"source_handle": "stg-leo-391"
+"product_type": "Lawn Mowers"
 },
 {
 "brand": "KrishiGears",
@@ -8121,8 +7906,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
-"product_type": "Lawn Mowers",
-"source_handle": "stg-leo-390"
+"product_type": "Lawn Mowers"
 },
 {
 "brand": "KrishiGears",
@@ -8151,8 +7935,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
-"product_type": "Lawn Mowers",
-"source_handle": "stg-leo-zf-6123"
+"product_type": "Lawn Mowers"
 },
 {
 "brand": "KrishiGears",
@@ -8181,8 +7964,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Brush Cutters",
-"source_handle": "stg-leo-leo-gx50-bc"
+"product_type": "Brush Cutters"
 },
 {
 "brand": "KrishiGears",
@@ -8211,8 +7993,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Brush Cutters",
-"source_handle": "stg-leo-re-1400"
+"product_type": "Brush Cutters"
 },
 {
 "brand": "KrishiGears",
@@ -8241,8 +8022,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Earth Augers",
-"source_handle": "stg-double-wolf-dw268easm"
+"product_type": "Earth Augers"
 },
 {
 "brand": "KrishiGears",
@@ -8271,8 +8051,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-double-wolf-dw778bg"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -8301,8 +8080,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
-"product_type": "Htp Sprayers",
-"source_handle": "stg-double-wolf-dw-900-2"
+"product_type": "Htp Sprayers"
 },
 {
 "brand": "KrishiGears",
@@ -8347,8 +8125,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-mecstroke-ms-7000br"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -8377,8 +8154,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
-"product_type": "Htp Sprayers",
-"source_handle": "stg-double-wolf-dw-900-3"
+"product_type": "Htp Sprayers"
 },
 {
 "brand": "KrishiGears",
@@ -8418,8 +8194,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-mecstroke-sm-ms52btm"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -8464,8 +8239,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-mecstroke-ms-7000hl"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -8510,8 +8284,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Earth Augers",
-"source_handle": "stg-mecstroke-sm-ea224"
+"product_type": "Earth Augers"
 },
 {
 "brand": "KrishiGears",
@@ -8556,8 +8329,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Earth Augers",
-"source_handle": "stg-mecstroke-sm-ea68"
+"product_type": "Earth Augers"
 },
 {
 "brand": "KrishiGears",
@@ -8598,8 +8370,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Chainsaws",
-"source_handle": "stg-mecstroke-mec-ms-cs58"
+"product_type": "Chainsaws"
 },
 {
 "brand": "KrishiGears",
@@ -8639,8 +8410,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-mecstroke-sm-ms52top"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -8685,8 +8455,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Earth Augers",
-"source_handle": "stg-mecstroke-sm-ea52"
+"product_type": "Earth Augers"
 },
 {
 "brand": "KrishiGears",
@@ -8728,8 +8497,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
-"product_type": "Sprayers",
-"source_handle": "stg-mecstroke-msps31"
+"product_type": "Sprayers"
 },
 {
 "brand": "KrishiGears",
@@ -8772,8 +8540,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8407",
 "gst": 18,
-"product_type": "Engines & Motors",
-"source_handle": "stg-mecstroke-jx200"
+"product_type": "Engines & Motors"
 },
 {
 "brand": "KrishiGears",
@@ -8808,8 +8575,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Earth Auger Bits",
-"source_handle": "stg-mecstroke-mec-sm-bit-w2"
+"product_type": "Earth Auger Bits"
 },
 {
 "brand": "KrishiGears",
@@ -8844,8 +8610,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
-"product_type": "Htp Sprayers",
-"source_handle": "stg-mecstroke-sm-htp-30"
+"product_type": "Htp Sprayers"
 },
 {
 "brand": "KrishiGears",
@@ -8890,8 +8655,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Brush Cutters",
-"source_handle": "stg-mecstroke-sm-52bp"
+"product_type": "Brush Cutters"
 },
 {
 "brand": "KrishiGears",
@@ -8936,8 +8700,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Brush Cutters",
-"source_handle": "stg-mecstroke-sm-52sp"
+"product_type": "Brush Cutters"
 },
 {
 "brand": "KrishiGears",
@@ -8982,8 +8745,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Brush Cutters",
-"source_handle": "stg-mecstroke-sm-jx50"
+"product_type": "Brush Cutters"
 },
 {
 "brand": "KrishiGears",
@@ -9028,8 +8790,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Earth Augers",
-"source_handle": "stg-mecstroke-sm-ea82st"
+"product_type": "Earth Augers"
 },
 {
 "brand": "KrishiGears",
@@ -9074,8 +8835,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Earth Augers",
-"source_handle": "stg-mecstroke-sm-ea82"
+"product_type": "Earth Augers"
 },
 {
 "brand": "KrishiGears",
@@ -9115,8 +8875,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Brush Cutters",
-"source_handle": "stg-mecstroke-sm-jx35bp"
+"product_type": "Brush Cutters"
 },
 {
 "brand": "KrishiGears",
@@ -9150,8 +8909,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Seeders",
-"source_handle": "stg-mitsuyama-my-hps-12t"
+"product_type": "Seeders"
 },
 {
 "brand": "KrishiGears",
@@ -9196,8 +8954,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Earth Augers",
-"source_handle": "stg-mecstroke-sm-ea196"
+"product_type": "Earth Augers"
 },
 {
 "brand": "KrishiGears",
@@ -9216,7 +8973,7 @@ export const SUPPLIER_PRODUCTS = [
 ],
 "specs": {
 "Product Name": "KrishiGears MY-HPW-1700C High Pressure Washer",
-"Model": "MY-HPW-1700C",
+"Model": "KG-MY-HPW-1700C",
 "Working Pressure": "Up to 130 Bar",
 "Power": "1.5 kW",
 "Voltage": "220V",
@@ -9229,7 +8986,7 @@ export const SUPPLIER_PRODUCTS = [
 "features": [
 "KrishiGears KG-MY-HPW-1700C — Pressure Washers — Up to 130 Bar · 1.5 kW",
 "Product Name: KrishiGears MY-HPW-1700C High Pressure Washer",
-"Model: MY-HPW-1700C",
+"Model: KG-MY-HPW-1700C",
 "Working Pressure: Up to 130 Bar",
 "Power: 1.5 kW",
 "Voltage: 220V",
@@ -9238,8 +8995,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Pressure Washers",
-"source_handle": "stg-mitsuyama-my-hpw-1700c"
+"product_type": "Pressure Washers"
 },
 {
 "brand": "KrishiGears",
@@ -9270,8 +9026,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Tiller Attachments",
-"source_handle": "stg-mitsuyama-my-rha-1000"
+"product_type": "Tiller Attachments"
 },
 {
 "brand": "KrishiGears",
@@ -9309,8 +9064,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Pressure Washers",
-"source_handle": "stg-mitsuyama-my-hpw-1500"
+"product_type": "Pressure Washers"
 },
 {
 "brand": "KrishiGears",
@@ -9341,8 +9095,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Tiller Attachments",
-"source_handle": "stg-mitsuyama-my-rha-800"
+"product_type": "Tiller Attachments"
 },
 {
 "brand": "KrishiGears",
@@ -9379,8 +9132,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
-"product_type": "Tea Harvesters",
-"source_handle": "stg-really-rapl-th-2105"
+"product_type": "Tea Harvesters"
 },
 {
 "brand": "KrishiGears",
@@ -9417,8 +9169,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
-"product_type": "Tea Harvesters",
-"source_handle": "stg-really-rapl-th-2410"
+"product_type": "Tea Harvesters"
 },
 {
 "brand": "KrishiGears",
@@ -9437,7 +9188,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-my-cc-0-4-3.jpg"
 ],
 "specs": {
-"Model": "MY-CC-0.4",
+"Model": "KG-MY-CC-0-4",
 "Product Type": "With Motor Chaff Cutter",
 "Motor Power": "2.2 KW",
 "Motor Phase": "Single Phase",
@@ -9453,7 +9204,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-MY-CC-0-4 — Chaff Cutters — With Motor Chaff Cutter · 2.2 KW",
-"Model: MY-CC-0.4",
+"Model: KG-MY-CC-0-4",
 "Product Type: With Motor Chaff Cutter",
 "Motor Power: 2.2 KW",
 "Motor Phase: Single Phase",
@@ -9463,8 +9214,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8436",
 "gst": 5,
-"product_type": "Chaff Cutters",
-"source_handle": "stg-mitsuyama-my-cc-0-4"
+"product_type": "Chaff Cutters"
 },
 {
 "brand": "KrishiGears",
@@ -9505,8 +9255,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
-"product_type": "Power Reapers",
-"source_handle": "stg-mitsuyama-my-spr-1200g"
+"product_type": "Power Reapers"
 },
 {
 "brand": "KrishiGears",
@@ -9542,8 +9291,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8407",
 "gst": 18,
-"product_type": "Engines & Motors",
-"source_handle": "stg-really-r170"
+"product_type": "Engines & Motors"
 },
 {
 "brand": "KrishiGears",
@@ -9574,8 +9322,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8407",
 "gst": 18,
-"product_type": "Engines & Motors",
-"source_handle": "stg-really-rapl-ge-ra80"
+"product_type": "Engines & Motors"
 },
 {
 "brand": "KrishiGears",
@@ -9606,8 +9353,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8407",
 "gst": 18,
-"product_type": "Engines & Motors",
-"source_handle": "stg-really-rapl-ge-168f"
+"product_type": "Engines & Motors"
 },
 {
 "brand": "KrishiGears",
@@ -9645,8 +9391,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Rice Transplanters",
-"source_handle": "stg-really-rapl-mt-cbt4tpm"
+"product_type": "Rice Transplanters"
 },
 {
 "brand": "KrishiGears",
@@ -9677,8 +9422,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Pressure Washers",
-"source_handle": "stg-really-rapl-fw-ms"
+"product_type": "Pressure Washers"
 },
 {
 "brand": "KrishiGears",
@@ -9709,8 +9453,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Pressure Washers",
-"source_handle": "stg-really-rapl-fw-ss"
+"product_type": "Pressure Washers"
 },
 {
 "brand": "KrishiGears",
@@ -9728,7 +9471,7 @@ export const SUPPLIER_PRODUCTS = [
 ],
 "specs": {
 "Brand": "KrishiGears",
-"Model": "MY12PRO-50L",
+"Model": "KG-MY12PRO-50L",
 "Product Type": "Air Compressor",
 "Power": "2.5 HP",
 "Speed": "2850 RPM",
@@ -9744,7 +9487,7 @@ export const SUPPLIER_PRODUCTS = [
 "features": [
 "KrishiGears KG-MY12PRO-50L — Air Compressors — Air Compressor · 2.5 HP",
 "Brand: KrishiGears",
-"Model: MY12PRO-50L",
+"Model: KG-MY12PRO-50L",
 "Product Type: Air Compressor",
 "Power: 2.5 HP",
 "Speed: 2850 RPM",
@@ -9753,8 +9496,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8414",
 "gst": 18,
-"product_type": "Air Compressors",
-"source_handle": "stg-mitsuyama-my12pro-50l"
+"product_type": "Air Compressors"
 },
 {
 "brand": "KrishiGears",
@@ -9771,7 +9513,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-my8pro-30l-1.jpg"
 ],
 "specs": {
-"Model": "MY8PRO-30L",
+"Model": "KG-MY8PRO-30L",
 "Product Type": "Air Compressor",
 "Voltage": "220V",
 "Frequency": "50 Hz",
@@ -9784,7 +9526,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-MY8PRO-30L — Air Compressors — Air Compressor · 220V",
-"Model: MY8PRO-30L",
+"Model: KG-MY8PRO-30L",
 "Product Type: Air Compressor",
 "Voltage: 220V",
 "Frequency: 50 Hz",
@@ -9794,8 +9536,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8414",
 "gst": 18,
-"product_type": "Air Compressors",
-"source_handle": "stg-mitsuyama-my8pro-30l"
+"product_type": "Air Compressors"
 },
 {
 "brand": "KrishiGears",
@@ -9813,7 +9554,7 @@ export const SUPPLIER_PRODUCTS = [
 ],
 "specs": {
 "Brand": "KrishiGears",
-"Model": "MY12PRO-30L",
+"Model": "KG-MY12PRO-30L",
 "Product Type": "Air Compressor",
 "Power": "2.5 HP",
 "Speed": "2850 RPM",
@@ -9828,7 +9569,7 @@ export const SUPPLIER_PRODUCTS = [
 "features": [
 "KrishiGears KG-MY12PRO-30L — Air Compressors — Air Compressor · 2.5 HP",
 "Brand: KrishiGears",
-"Model: MY12PRO-30L",
+"Model: KG-MY12PRO-30L",
 "Product Type: Air Compressor",
 "Power: 2.5 HP",
 "Speed: 2850 RPM",
@@ -9837,8 +9578,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8414",
 "gst": 18,
-"product_type": "Air Compressors",
-"source_handle": "stg-mitsuyama-my12pro-30l"
+"product_type": "Air Compressors"
 },
 {
 "brand": "KrishiGears",
@@ -9873,8 +9613,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8437",
 "gst": 18,
-"product_type": "Rice Mills",
-"source_handle": "stg-really-rapl-rm-6n70"
+"product_type": "Rice Mills"
 },
 {
 "brand": "KrishiGears",
@@ -9910,8 +9649,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
-"product_type": "Threshers & Winnowers",
-"source_handle": "stg-really-rapl-ct-0-8"
+"product_type": "Threshers & Winnowers"
 },
 {
 "brand": "KrishiGears",
@@ -9948,8 +9686,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8437",
 "gst": 18,
-"product_type": "Rice Mills",
-"source_handle": "stg-really-rapl-crm-6n40-9fc20"
+"product_type": "Rice Mills"
 },
 {
 "brand": "KrishiGears",
@@ -9984,8 +9721,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8437",
 "gst": 18,
-"product_type": "Rice Mills",
-"source_handle": "stg-really-rapl-rm-6n80"
+"product_type": "Rice Mills"
 },
 {
 "brand": "KrishiGears",
@@ -10020,8 +9756,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8437",
 "gst": 18,
-"product_type": "Rice Mills",
-"source_handle": "stg-really-rapl-rm-6n100"
+"product_type": "Rice Mills"
 },
 {
 "brand": "KrishiGears",
@@ -10059,8 +9794,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8465",
 "gst": 18,
-"product_type": "Wood Chippers & Shredders",
-"source_handle": "stg-really-rapl-wc-192g-es"
+"product_type": "Wood Chippers & Shredders"
 },
 {
 "brand": "KrishiGears",
@@ -10097,8 +9831,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8413",
 "gst": 18,
-"product_type": "Water Pumps",
-"source_handle": "stg-really-rapl-wp30r"
+"product_type": "Water Pumps"
 },
 {
 "brand": "KrishiGears",
@@ -10134,8 +9867,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8465",
 "gst": 18,
-"product_type": "Wood Chippers & Shredders",
-"source_handle": "stg-really-rapl-wc-192g"
+"product_type": "Wood Chippers & Shredders"
 },
 {
 "brand": "KrishiGears",
@@ -10172,8 +9904,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8413",
 "gst": 18,
-"product_type": "Water Pumps",
-"source_handle": "stg-really-rapl-wp20r"
+"product_type": "Water Pumps"
 },
 {
 "brand": "KrishiGears",
@@ -10206,8 +9937,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Seeders",
-"source_handle": "stg-really-rapl-ms-12t"
+"product_type": "Seeders"
 },
 {
 "brand": "KrishiGears",
@@ -10240,8 +9970,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Seeders",
-"source_handle": "stg-really-rapl-ms-14t"
+"product_type": "Seeders"
 },
 {
 "brand": "KrishiGears",
@@ -10273,8 +10002,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Seeders",
-"source_handle": "stg-really-rapl-ms-2d"
+"product_type": "Seeders"
 },
 {
 "brand": "KrishiGears",
@@ -10307,8 +10035,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Seeders",
-"source_handle": "stg-really-rapl-ms-14t-multi"
+"product_type": "Seeders"
 },
 {
 "brand": "KrishiGears",
@@ -10340,8 +10067,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Seeders",
-"source_handle": "stg-really-rapl-ms-1s"
+"product_type": "Seeders"
 },
 {
 "brand": "KrishiGears",
@@ -10372,8 +10098,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "3917",
 "gst": 18,
-"product_type": "Hose Pipes",
-"source_handle": "stg-really-rapl-hp-8-5-100"
+"product_type": "Hose Pipes"
 },
 {
 "brand": "KrishiGears",
@@ -10404,8 +10129,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "3917",
 "gst": 18,
-"product_type": "Hose Pipes",
-"source_handle": "stg-really-rapl-hp-10-100"
+"product_type": "Hose Pipes"
 },
 {
 "brand": "KrishiGears",
@@ -10436,8 +10160,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "3917",
 "gst": 18,
-"product_type": "Hose Pipes",
-"source_handle": "stg-really-rapl-hp-8-5-50"
+"product_type": "Hose Pipes"
 },
 {
 "brand": "KrishiGears",
@@ -10475,8 +10198,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
-"product_type": "Sprayers",
-"source_handle": "stg-really-rapl-ks-4131"
+"product_type": "Sprayers"
 },
 {
 "brand": "KrishiGears",
@@ -10514,8 +10236,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
-"product_type": "Sprayers",
-"source_handle": "stg-really-rapl-ks-3935"
+"product_type": "Sprayers"
 },
 {
 "brand": "KrishiGears",
@@ -10555,8 +10276,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
-"product_type": "Sprayers",
-"source_handle": "stg-really-rapl-ks-3120"
+"product_type": "Sprayers"
 },
 {
 "brand": "KrishiGears",
@@ -10595,8 +10315,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
-"product_type": "Sprayers",
-"source_handle": "stg-really-rapl-ks-3520"
+"product_type": "Sprayers"
 },
 {
 "brand": "KrishiGears",
@@ -10636,8 +10355,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
-"product_type": "Sprayers",
-"source_handle": "stg-really-rapl-ks-2520"
+"product_type": "Sprayers"
 },
 {
 "brand": "KrishiGears",
@@ -10673,8 +10391,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
-"product_type": "Sprayers",
-"source_handle": "stg-really-rapl-bs-1212dm"
+"product_type": "Sprayers"
 },
 {
 "brand": "KrishiGears",
@@ -10714,8 +10431,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
-"product_type": "Sprayers",
-"source_handle": "stg-really-rapl-ks-2620"
+"product_type": "Sprayers"
 },
 {
 "brand": "KrishiGears",
@@ -10751,8 +10467,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
-"product_type": "Sprayers",
-"source_handle": "stg-really-rapl-bs-1212d"
+"product_type": "Sprayers"
 },
 {
 "brand": "KrishiGears",
@@ -10788,8 +10503,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
-"product_type": "Sprayers",
-"source_handle": "stg-really-rapl-bs-1212s"
+"product_type": "Sprayers"
 },
 {
 "brand": "KrishiGears",
@@ -10824,8 +10538,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
-"product_type": "Sprayers",
-"source_handle": "stg-really-rapl-bs-812s"
+"product_type": "Sprayers"
 },
 {
 "brand": "KrishiGears",
@@ -10861,8 +10574,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
-"product_type": "Sprayers",
-"source_handle": "stg-really-rapl-bs-812d"
+"product_type": "Sprayers"
 },
 {
 "brand": "KrishiGears",
@@ -10893,8 +10605,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
-"product_type": "Htp Sprayers",
-"source_handle": "stg-really-rapl-ps-168f-50b3"
+"product_type": "Htp Sprayers"
 },
 {
 "brand": "KrishiGears",
@@ -10925,8 +10636,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
-"product_type": "Htp Sprayers",
-"source_handle": "stg-really-rapl-ps-26a"
+"product_type": "Htp Sprayers"
 },
 {
 "brand": "KrishiGears",
@@ -10957,8 +10667,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
-"product_type": "Htp Sprayers",
-"source_handle": "stg-really-rapl-ps-168f-22b"
+"product_type": "Htp Sprayers"
 },
 {
 "brand": "KrishiGears",
@@ -10989,8 +10698,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
-"product_type": "Sprayers",
-"source_handle": "stg-really-rapl-pps-50g"
+"product_type": "Sprayers"
 },
 {
 "brand": "KrishiGears",
@@ -11023,8 +10731,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
-"product_type": "Htp Sprayers",
-"source_handle": "stg-really-rapl-pops-35g"
+"product_type": "Htp Sprayers"
 },
 {
 "brand": "KrishiGears",
@@ -11057,8 +10764,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
-"product_type": "Htp Sprayers",
-"source_handle": "stg-really-rapl-pps-35-k"
+"product_type": "Htp Sprayers"
 },
 {
 "brand": "KrishiGears",
@@ -11087,8 +10793,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
-"product_type": "Htp Sprayers",
-"source_handle": "stg-really-rapl-ps-a80"
+"product_type": "Htp Sprayers"
 },
 {
 "brand": "KrishiGears",
@@ -11121,8 +10826,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
-"product_type": "Htp Sprayers",
-"source_handle": "stg-really-rapl-pops-139g"
+"product_type": "Htp Sprayers"
 },
 {
 "brand": "KrishiGears",
@@ -11151,8 +10855,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
-"product_type": "Htp Sprayers",
-"source_handle": "stg-really-rapl-ps-a65"
+"product_type": "Htp Sprayers"
 },
 {
 "brand": "KrishiGears",
@@ -11181,8 +10884,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
-"product_type": "Htp Sprayers",
-"source_handle": "stg-really-a-30"
+"product_type": "Htp Sprayers"
 },
 {
 "brand": "KrishiGears",
@@ -11211,8 +10913,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
-"product_type": "Htp Sprayers",
-"source_handle": "stg-really-b-50"
+"product_type": "Htp Sprayers"
 },
 {
 "brand": "KrishiGears",
@@ -11241,8 +10942,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
-"product_type": "Htp Sprayers",
-"source_handle": "stg-really-a-22"
+"product_type": "Htp Sprayers"
 },
 {
 "brand": "KrishiGears",
@@ -11278,8 +10978,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Chainsaws",
-"source_handle": "stg-really-rapl-cs-5810-22"
+"product_type": "Chainsaws"
 },
 {
 "brand": "KrishiGears",
@@ -11317,8 +11016,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Chainsaws",
-"source_handle": "stg-really-rapl-cs-5820-22"
+"product_type": "Chainsaws"
 },
 {
 "brand": "KrishiGears",
@@ -11336,7 +11034,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-rapl-rh-700g-2.jpg"
 ],
 "specs": {
-"Model": "RAPL-RH-700G",
+"Model": "KG-RAPL-RH-700G",
 "Engine": "170 Engine, 4 Stroke",
 "Displacement": "212 CC",
 "Maximum Power": "4 kW",
@@ -11349,7 +11047,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-RAPL-RH-700G — Power Weeders — 170 Engine, 4 Stroke · 212 CC",
-"Model: RAPL-RH-700G",
+"Model: KG-RAPL-RH-700G",
 "Engine: 170 Engine, 4 Stroke",
 "Displacement: 212 CC",
 "Maximum Power: 4 kW",
@@ -11359,8 +11057,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-really-rapl-rh-700g"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -11377,7 +11074,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-rapl-rh-773d-1.jpg"
 ],
 "specs": {
-"Model": "RAPL-RH-773D Premium",
+"Model": "KG-RAPL-RH-773D",
 "Engine Model": "173F Engine",
 "Displacement / Fuel": "247 CC / Diesel",
 "Max Power / RPM": "4 KW / 3600 RPM",
@@ -11392,7 +11089,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-RAPL-RH-773D — Power Weeders — 173F Engine · 247 CC / Diesel",
-"Model: RAPL-RH-773D Premium",
+"Model: KG-RAPL-RH-773D",
 "Engine Model: 173F Engine",
 "Displacement / Fuel: 247 CC / Diesel",
 "Max Power / RPM: 4 KW / 3600 RPM",
@@ -11402,8 +11099,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-really-rapl-rh-773d-premium"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -11423,7 +11119,7 @@ export const SUPPLIER_PRODUCTS = [
 ],
 "specs": {
 "Brand": "KrishiGears",
-"Model": "RH-3800D-SP",
+"Model": "KG-RH-3800D-SP",
 "Product Type": "Front Rotary Mini Tiller",
 "Drive Type": "Self Propelled",
 "Engine Power": "247 CC / 3.6 kW",
@@ -11439,7 +11135,7 @@ export const SUPPLIER_PRODUCTS = [
 "features": [
 "KrishiGears KG-RH-3800D-SP — Power Weeders — Front Rotary Mini Tiller · Self Propelled",
 "Brand: KrishiGears",
-"Model: RH-3800D-SP",
+"Model: KG-RH-3800D-SP",
 "Product Type: Front Rotary Mini Tiller",
 "Drive Type: Self Propelled",
 "Engine Power: 247 CC / 3.6 kW",
@@ -11448,8 +11144,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-really-rh-3800d-sp"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -11469,7 +11164,7 @@ export const SUPPLIER_PRODUCTS = [
 ],
 "specs": {
 "Brand": "KrishiGears",
-"Model": "RH-3800G-SP",
+"Model": "KG-RH-3800G-SP",
 "Product Type": "Front Rotary Mini Tiller",
 "Drive Type": "Self Propelled",
 "Engine Power": "212 CC / 4 kW",
@@ -11485,7 +11180,7 @@ export const SUPPLIER_PRODUCTS = [
 "features": [
 "KrishiGears KG-RH-3800G-SP — Power Weeders — Front Rotary Mini Tiller · Self Propelled",
 "Brand: KrishiGears",
-"Model: RH-3800G-SP",
+"Model: KG-RH-3800G-SP",
 "Product Type: Front Rotary Mini Tiller",
 "Drive Type: Self Propelled",
 "Engine Power: 212 CC / 4 kW",
@@ -11494,8 +11189,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-really-rh-3800g-sp"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -11516,7 +11210,7 @@ export const SUPPLIER_PRODUCTS = [
 ],
 "specs": {
 "Brand": "KrishiGears",
-"Model": "RH-3800D",
+"Model": "KG-RH-3800D",
 "Product Type": "Front Rotary Mini Tiller",
 "Operation": "Hand Push",
 "Engine Power": "247 CC / 3.6 kW",
@@ -11532,7 +11226,7 @@ export const SUPPLIER_PRODUCTS = [
 "features": [
 "KrishiGears KG-RH-3800D — Power Weeders — Front Rotary Mini Tiller · Hand Push",
 "Brand: KrishiGears",
-"Model: RH-3800D",
+"Model: KG-RH-3800D",
 "Product Type: Front Rotary Mini Tiller",
 "Operation: Hand Push",
 "Engine Power: 247 CC / 3.6 kW",
@@ -11541,8 +11235,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-really-rh-3800d"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -11561,7 +11254,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-rh-2600-3.jpg"
 ],
 "specs": {
-"Model": "RH-2600",
+"Model": "KG-RH-2600",
 "Product Type": "Front Rotary Mini Tiller",
 "Engine": "170F, 4 Stroke",
 "Engine Capacity": "212 CC",
@@ -11578,7 +11271,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-RH-2600 — Power Weeders — Front Rotary Mini Tiller · 170F, 4 Stroke",
-"Model: RH-2600",
+"Model: KG-RH-2600",
 "Product Type: Front Rotary Mini Tiller",
 "Engine: 170F, 4 Stroke",
 "Engine Capacity: 212 CC",
@@ -11588,8 +11281,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-really-rh-2600"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -11609,7 +11301,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-rh-3800g-4.jpg"
 ],
 "specs": {
-"Model": "RH-3800G",
+"Model": "KG-RH-3800G",
 "Product Type": "Front Rotary Mini Tiller",
 "Engine": "170F, 4 Stroke",
 "Engine Capacity": "212 CC",
@@ -11626,7 +11318,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-RH-3800G — Power Weeders — Front Rotary Mini Tiller · 170F, 4 Stroke",
-"Model: RH-3800G",
+"Model: KG-RH-3800G",
 "Product Type: Front Rotary Mini Tiller",
 "Engine: 170F, 4 Stroke",
 "Engine Capacity: 212 CC",
@@ -11636,8 +11328,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-really-rh-3800g"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -11657,7 +11348,7 @@ export const SUPPLIER_PRODUCTS = [
 ],
 "specs": {
 "Brand": "KrishiGears",
-"Model": "RH-2000",
+"Model": "KG-RH-2000",
 "Machine Type": "Front Rotary Mini Tiller",
 "Engine": "170F / 4 Stroke",
 "Engine Power": "212cc / 4 kW",
@@ -11673,7 +11364,7 @@ export const SUPPLIER_PRODUCTS = [
 "features": [
 "KrishiGears KG-RH-2000 — Power Weeders — Front Rotary Mini Tiller · 170F / 4 Stroke",
 "Brand: KrishiGears",
-"Model: RH-2000",
+"Model: KG-RH-2000",
 "Machine Type: Front Rotary Mini Tiller",
 "Engine: 170F / 4 Stroke",
 "Engine Power: 212cc / 4 kW",
@@ -11682,8 +11373,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-really-rh-2000"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -11703,7 +11393,7 @@ export const SUPPLIER_PRODUCTS = [
 ],
 "specs": {
 "Brand": "KrishiGears",
-"Model": "RAPL-TB-52",
+"Model": "KG-RAPL-TB-52",
 "Product Type": "Wheel Type Baffle Crop Reaper",
 "Engine Model": "144F",
 "Engine Type": "2-Stroke",
@@ -11720,7 +11410,7 @@ export const SUPPLIER_PRODUCTS = [
 "features": [
 "KrishiGears KG-RAPL-TB-52 — Power Reapers — Wheel Type Baffle Crop Reaper · 144F",
 "Brand: KrishiGears",
-"Model: RAPL-TB-52",
+"Model: KG-RAPL-TB-52",
 "Product Type: Wheel Type Baffle Crop Reaper",
 "Engine Model: 144F",
 "Engine Type: 2-Stroke",
@@ -11729,8 +11419,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
-"product_type": "Power Reapers",
-"source_handle": "stg-really-rapl-tb-52"
+"product_type": "Power Reapers"
 },
 {
 "brand": "KrishiGears",
@@ -11750,7 +11439,7 @@ export const SUPPLIER_PRODUCTS = [
 ],
 "specs": {
 "Product Name": "KrishiGears Mini Weeder",
-"Model": "RAP-L-RH-6301",
+"Model": "KG-RAP-L-RH-6301",
 "Engine Model": "1E48F / 2 Stroke",
 "Engine Power": "63cc / 2.2 kW",
 "Fuel": "Oil Mix Petrol 1:25",
@@ -11761,7 +11450,7 @@ export const SUPPLIER_PRODUCTS = [
 "features": [
 "KrishiGears KG-RAP-L-RH-6301 — Power Weeders — 1E48F / 2 Stroke · 63cc / 2.2 kW",
 "Product Name: KrishiGears Mini Weeder",
-"Model: RAP-L-RH-6301",
+"Model: KG-RAP-L-RH-6301",
 "Engine Model: 1E48F / 2 Stroke",
 "Engine Power: 63cc / 2.2 kW",
 "Fuel: Oil Mix Petrol 1:25",
@@ -11770,8 +11459,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-really-rap-l-rh-6301"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -11791,7 +11479,7 @@ export const SUPPLIER_PRODUCTS = [
 ],
 "specs": {
 "Brand": "KrishiGears",
-"Model": "CR-R50-S",
+"Model": "KG-CR-R50-S",
 "Product Type": "Baffle Crop Reaper",
 "Engine Model": "J50",
 "Engine Type": "4-Stroke",
@@ -11805,7 +11493,7 @@ export const SUPPLIER_PRODUCTS = [
 "features": [
 "KrishiGears KG-CR-R50-S — Power Reapers — Baffle Crop Reaper · J50",
 "Brand: KrishiGears",
-"Model: CR-R50-S",
+"Model: KG-CR-R50-S",
 "Product Type: Baffle Crop Reaper",
 "Engine Model: J50",
 "Engine Type: 4-Stroke",
@@ -11814,8 +11502,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
-"product_type": "Power Reapers",
-"source_handle": "stg-really-cr-r50-s"
+"product_type": "Power Reapers"
 },
 {
 "brand": "KrishiGears",
@@ -11857,8 +11544,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
-"product_type": "Power Reapers",
-"source_handle": "stg-really-cr-r35-s"
+"product_type": "Power Reapers"
 },
 {
 "brand": "KrishiGears",
@@ -11902,8 +11588,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
-"product_type": "Power Reapers",
-"source_handle": "stg-really-cr-r43w-s"
+"product_type": "Power Reapers"
 },
 {
 "brand": "KrishiGears",
@@ -11922,7 +11607,7 @@ export const SUPPLIER_PRODUCTS = [
 "specs": {
 "Feature / Parameter": "Specification",
 "Brand": "KrishiGears",
-"Model": "CR-R52-S",
+"Model": "KG-CR-R52-S",
 "Product Type": "Baffle Crop Reaper / Heavy-Duty Brush Cutter",
 "Approval": "SMAM Portal Check Recommended",
 "Engine Model": "1E44F / 2-Stroke",
@@ -11936,7 +11621,7 @@ export const SUPPLIER_PRODUCTS = [
 "KrishiGears KG-CR-R52-S — Power Reapers — Specification · Baffle Crop Reaper / Heavy-Duty Brush Cutter",
 "Feature / Parameter: Specification",
 "Brand: KrishiGears",
-"Model: CR-R52-S",
+"Model: KG-CR-R52-S",
 "Product Type: Baffle Crop Reaper / Heavy-Duty Brush Cutter",
 "Approval: SMAM Portal Check Recommended",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
@@ -11944,8 +11629,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
-"product_type": "Power Reapers",
-"source_handle": "stg-really-cr-r52-s"
+"product_type": "Power Reapers"
 },
 {
 "brand": "KrishiGears",
@@ -11966,7 +11650,7 @@ export const SUPPLIER_PRODUCTS = [
 "specs": {
 "Feature / Parameter": "Specification",
 "Brand": "KrishiGears",
-"Model": "CR-R35-B",
+"Model": "KG-CR-R35-B",
 "Product Type": "Baffle Crop Reaper / Brush Cutter",
 "Approval": "SMAM Portal Check Recommended",
 "Engine Model": "JX35 / 4-Stroke",
@@ -11980,7 +11664,7 @@ export const SUPPLIER_PRODUCTS = [
 "KrishiGears KG-CR-R35-B — Power Reapers — Specification · Baffle Crop Reaper / Brush Cutter",
 "Feature / Parameter: Specification",
 "Brand: KrishiGears",
-"Model: CR-R35-B",
+"Model: KG-CR-R35-B",
 "Product Type: Baffle Crop Reaper / Brush Cutter",
 "Approval: SMAM Portal Check Recommended",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
@@ -11988,8 +11672,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
-"product_type": "Power Reapers",
-"source_handle": "stg-really-cr-r35-b"
+"product_type": "Power Reapers"
 },
 {
 "brand": "KrishiGears",
@@ -12008,7 +11691,7 @@ export const SUPPLIER_PRODUCTS = [
 "specs": {
 "Feature / Parameter": "Specification",
 "Brand": "KrishiGears",
-"Model": "CR-R52-B",
+"Model": "KG-CR-R52-B",
 "Product Type": "Baffle Crop Reaper / Backpack Brush Cutter",
 "Approval": "SMAM Portal Check Recommended",
 "Engine Model": "1E44F / 2-Stroke",
@@ -12022,7 +11705,7 @@ export const SUPPLIER_PRODUCTS = [
 "KrishiGears KG-CR-R52-B — Power Reapers — Specification · Baffle Crop Reaper / Backpack Brush Cutter",
 "Feature / Parameter: Specification",
 "Brand: KrishiGears",
-"Model: CR-R52-B",
+"Model: KG-CR-R52-B",
 "Product Type: Baffle Crop Reaper / Backpack Brush Cutter",
 "Approval: SMAM Portal Check Recommended",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
@@ -12030,8 +11713,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
-"product_type": "Power Reapers",
-"source_handle": "stg-really-cr-r52-b"
+"product_type": "Power Reapers"
 },
 {
 "brand": "KrishiGears",
@@ -12051,7 +11733,7 @@ export const SUPPLIER_PRODUCTS = [
 ],
 "specs": {
 "Product Name": "KrishiGears MY-HPW-2500 High Pressure Washer",
-"Model": "MY-HPW-2500",
+"Model": "KG-MY-HPW-2500",
 "Working Pressure": "250 Bar",
 "Power": "5 HP",
 "Voltage": "220V",
@@ -12063,7 +11745,7 @@ export const SUPPLIER_PRODUCTS = [
 "features": [
 "KrishiGears KG-MY-HPW-2500 — Pressure Washers — 250 Bar · 5 HP",
 "Product Name: KrishiGears MY-HPW-2500 High Pressure Washer",
-"Model: MY-HPW-2500",
+"Model: KG-MY-HPW-2500",
 "Working Pressure: 250 Bar",
 "Power: 5 HP",
 "Voltage: 220V",
@@ -12072,8 +11754,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Pressure Washers",
-"source_handle": "stg-mitsuyama-my-hpw-2500"
+"product_type": "Pressure Washers"
 },
 {
 "brand": "KrishiGears",
@@ -12092,7 +11773,7 @@ export const SUPPLIER_PRODUCTS = [
 "specs": {
 "Feature / Parameter": "Specification",
 "Brand": "KrishiGears",
-"Model": "CR-R50-B",
+"Model": "KG-CR-R50-B",
 "Product Type": "Baffle Crop Reaper / Brush Cutter",
 "Engine Model": "JX50 / 4-Stroke",
 "Engine Power / Displacement": "50 cc / 1.5 kW",
@@ -12105,7 +11786,7 @@ export const SUPPLIER_PRODUCTS = [
 "KrishiGears KG-CR-R50-B — Power Reapers — Specification · Baffle Crop Reaper / Brush Cutter",
 "Feature / Parameter: Specification",
 "Brand: KrishiGears",
-"Model: CR-R50-B",
+"Model: KG-CR-R50-B",
 "Product Type: Baffle Crop Reaper / Brush Cutter",
 "Engine Model: JX50 / 4-Stroke",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
@@ -12113,8 +11794,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
-"product_type": "Power Reapers",
-"source_handle": "stg-really-cr-r50-b"
+"product_type": "Power Reapers"
 },
 {
 "brand": "KrishiGears",
@@ -12154,8 +11834,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Pressure Washers",
-"source_handle": "stg-mitsuyama-my-hpw-380a"
+"product_type": "Pressure Washers"
 },
 {
 "brand": "KrishiGears",
@@ -12175,7 +11854,7 @@ export const SUPPLIER_PRODUCTS = [
 ],
 "specs": {
 "Product Name": "KrishiGears MY-HPW-1800 High Pressure Washer",
-"Model": "MY-HPW-1800",
+"Model": "KG-MY-HPW-1800",
 "Working Pressure": "180 Bar",
 "Power": "3 HP",
 "Voltage": "220V",
@@ -12187,7 +11866,7 @@ export const SUPPLIER_PRODUCTS = [
 "features": [
 "KrishiGears KG-MY-HPW-1800 — Pressure Washers — 180 Bar · 3 HP",
 "Product Name: KrishiGears MY-HPW-1800 High Pressure Washer",
-"Model: MY-HPW-1800",
+"Model: KG-MY-HPW-1800",
 "Working Pressure: 180 Bar",
 "Power: 3 HP",
 "Voltage: 220V",
@@ -12196,8 +11875,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Pressure Washers",
-"source_handle": "stg-mitsuyama-my-hpw-1800"
+"product_type": "Pressure Washers"
 },
 {
 "brand": "KrishiGears",
@@ -12216,7 +11894,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-my-300g-3.jpg"
 ],
 "specs": {
-"Model": "MY-300G",
+"Model": "KG-MY-300G",
 "Product Type": "Mini Power Tiller",
 "Brand": "KrishiGears",
 "Engine Model": "1E48F / 2 Stroke",
@@ -12229,7 +11907,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-MY-300G — Power Weeders — Mini Power Tiller · 1E48F / 2 Stroke",
-"Model: MY-300G",
+"Model: KG-MY-300G",
 "Product Type: Mini Power Tiller",
 "Brand: KrishiGears",
 "Engine Model: 1E48F / 2 Stroke",
@@ -12239,8 +11917,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-mitsuyama-my-300g"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -12278,8 +11955,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Chainsaws",
-"source_handle": "stg-mitsuyama-my-cs-6020-22"
+"product_type": "Chainsaws"
 },
 {
 "brand": "KrishiGears",
@@ -12310,8 +11986,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8413",
 "gst": 18,
-"product_type": "Water Pumps",
-"source_handle": "stg-mitsuyama-my-wa30"
+"product_type": "Water Pumps"
 },
 {
 "brand": "KrishiGears",
@@ -12328,7 +12003,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-m-52-1.jpg"
 ],
 "specs": {
-"Model": "M-52",
+"Model": "KG-M-52",
 "Product Type": "Baffle Crop Reaper",
 "Displacement": "52 CC",
 "Engine Type": "2 Stroke",
@@ -12342,7 +12017,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-M-52 — Power Reapers — Baffle Crop Reaper · 52 CC",
-"Model: M-52",
+"Model: KG-M-52",
 "Product Type: Baffle Crop Reaper",
 "Displacement: 52 CC",
 "Engine Type: 2 Stroke",
@@ -12352,8 +12027,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
-"product_type": "Power Reapers",
-"source_handle": "stg-mitsuyama-m-52"
+"product_type": "Power Reapers"
 },
 {
 "brand": "KrishiGears",
@@ -12384,8 +12058,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
-"product_type": "Power Reapers",
-"source_handle": "stg-mitsuyama-m-35b"
+"product_type": "Power Reapers"
 },
 {
 "brand": "KrishiGears",
@@ -12402,7 +12075,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-m-35s-1.jpg"
 ],
 "specs": {
-"Model": "M-35S",
+"Model": "KG-M-35S",
 "Product Type": "Baffle Crop Reaper",
 "Displacement": "35 CC",
 "Engine Type": "4 Stroke",
@@ -12419,7 +12092,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-M-35S — Power Reapers — Baffle Crop Reaper · 35 CC",
-"Model: M-35S",
+"Model: KG-M-35S",
 "Product Type: Baffle Crop Reaper",
 "Displacement: 35 CC",
 "Engine Type: 4 Stroke",
@@ -12429,8 +12102,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
-"product_type": "Power Reapers",
-"source_handle": "stg-mitsuyama-m-35s"
+"product_type": "Power Reapers"
 },
 {
 "brand": "KrishiGears",
@@ -12447,7 +12119,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-my-800gh-1.jpg"
 ],
 "specs": {
-"Model": "MY-800GH",
+"Model": "KG-MY-800GH",
 "Engine Model": "170F",
 "Fuel Type": "Petrol",
 "Engine Type": "4 Stroke",
@@ -12462,7 +12134,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-MY-800GH — Power Weeders — 170F · Petrol",
-"Model: MY-800GH",
+"Model: KG-MY-800GH",
 "Engine Model: 170F",
 "Fuel Type: Petrol",
 "Engine Type: 4 Stroke",
@@ -12472,8 +12144,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-mitsuyama-my-800gh"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -12490,7 +12161,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-my-685d-de-kama-1.jpg"
 ],
 "specs": {
-"Model": "MY-685D-DE KAMA Engine",
+"Model": "KG-MY-685D-DE-KAMA",
 "Engine Model": "186F Engine",
 "Engine Type": "Diesel",
 "Displacement": "406 CC",
@@ -12505,7 +12176,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-MY-685D-DE-KAMA — KAMA Engine",
-"Model: MY-685D-DE KAMA Engine",
+"Model: KG-MY-685D-DE-KAMA",
 "Engine Model: 186F Engine",
 "Engine Type: Diesel",
 "Displacement: 406 CC",
@@ -12515,8 +12186,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-mitsuyama-my-685d-de-kama-engine"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -12533,7 +12203,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-my-750gh-1.jpg"
 ],
 "specs": {
-"Model": "MY-750GH",
+"Model": "KG-MY-750GH",
 "Engine Model": "170F – Petrol",
 "Engine Type": "4-Stroke",
 "Displacement": "212 CC",
@@ -12549,7 +12219,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-MY-750GH — Power Weeders — 170F – Petrol · 4-Stroke",
-"Model: MY-750GH",
+"Model: KG-MY-750GH",
 "Engine Model: 170F – Petrol",
 "Engine Type: 4-Stroke",
 "Displacement: 212 CC",
@@ -12559,8 +12229,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-mitsuyama-my-750gh"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -12577,7 +12246,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-my-600g-1.jpg"
 ],
 "specs": {
-"Model": "MY-600G",
+"Model": "KG-MY-600G",
 "Engine Model": "170F Engine",
 "Fuel / Displacement": "Petrol / 212 CC",
 "Maximum Power / RPM": "4.2 kW / 3600 RPM",
@@ -12591,7 +12260,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-MY-600G — Power Weeders — 170F Engine · Petrol / 212 CC",
-"Model: MY-600G",
+"Model: KG-MY-600G",
 "Engine Model: 170F Engine",
 "Fuel / Displacement: Petrol / 212 CC",
 "Maximum Power / RPM: 4.2 kW / 3600 RPM",
@@ -12601,8 +12270,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-mitsuyama-my-600g"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -12621,7 +12289,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-my-673d-kama-3.jpg"
 ],
 "specs": {
-"Model": "MY-673D KAMA Engine",
+"Model": "KG-MY-673D-KAMA",
 "Engine Model": "173F Engine",
 "Displacement / Fuel": "247 CC / Diesel",
 "Maximum Power / RPM": "4 kW / 3600 RPM",
@@ -12634,7 +12302,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-MY-673D-KAMA — KAMA Engine",
-"Model: MY-673D KAMA Engine",
+"Model: KG-MY-673D-KAMA",
 "Engine Model: 173F Engine",
 "Displacement / Fuel: 247 CC / Diesel",
 "Maximum Power / RPM: 4 kW / 3600 RPM",
@@ -12644,8 +12312,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-mitsuyama-my-673d-kama-engine"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -12665,7 +12332,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-my-573d-1-4.jpg"
 ],
 "specs": {
-"Model": "KrishiGears MY-573D",
+"Model": "KG-MY-573D-1",
 "Machine Type": "Diesel Power Weeder",
 "Engine Model": "173F Engine",
 "Fuel": "Diesel",
@@ -12682,7 +12349,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-MY-573D-1 — Power Weeders — Diesel Power Weeder · 173F Engine",
-"Model: KrishiGears MY-573D",
+"Model: KG-MY-573D-1",
 "Machine Type: Diesel Power Weeder",
 "Engine Model: 173F Engine",
 "Fuel: Diesel",
@@ -12692,8 +12359,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-mitsuyama-mitsuyama-my-573d"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -12713,7 +12379,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-my-550g-4.jpg"
 ],
 "specs": {
-"Model": "MY-550G",
+"Model": "KG-MY-550G",
 "Engine Model": "170F Engine",
 "Fuel Type": "Petrol",
 "Displacement": "212 CC",
@@ -12729,7 +12395,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-MY-550G — Power Weeders — 170F Engine · Petrol",
-"Model: MY-550G",
+"Model: KG-MY-550G",
 "Engine Model: 170F Engine",
 "Fuel Type: Petrol",
 "Displacement: 212 CC",
@@ -12739,8 +12405,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-mitsuyama-my-550g"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -12759,7 +12424,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-my-570g-3.jpg"
 ],
 "specs": {
-"Model": "MY-570G",
+"Model": "KG-MY-570G",
 "Engine Model": "170F Engine",
 "Fuel Type": "Petrol",
 "Displacement": "212 CC",
@@ -12775,7 +12440,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-MY-570G — Power Weeders — 170F Engine · Petrol",
-"Model: MY-570G",
+"Model: KG-MY-570G",
 "Engine Model: 170F Engine",
 "Fuel Type: Petrol",
 "Displacement: 212 CC",
@@ -12785,8 +12450,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-mitsuyama-my-570g"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -12806,7 +12470,7 @@ export const SUPPLIER_PRODUCTS = [
 ],
 "specs": {
 "Brand": "KrishiGears",
-"Model": "MY-480G",
+"Model": "KG-MY-480G",
 "Product Type": "Petrol Power Weeder",
 "Engine Model": "170F / 4 Stroke",
 "Engine Displacement": "212 CC",
@@ -12822,7 +12486,7 @@ export const SUPPLIER_PRODUCTS = [
 "features": [
 "KrishiGears KG-MY-480G — Power Weeders — Petrol Power Weeder · 170F / 4 Stroke",
 "Brand: KrishiGears",
-"Model: MY-480G",
+"Model: KG-MY-480G",
 "Product Type: Petrol Power Weeder",
 "Engine Model: 170F / 4 Stroke",
 "Engine Displacement: 212 CC",
@@ -12831,8 +12495,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-mitsuyama-my-480g"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -12853,7 +12516,7 @@ export const SUPPLIER_PRODUCTS = [
 ],
 "specs": {
 "Brand": "KrishiGears",
-"Model": "MY-473D",
+"Model": "KG-MY-473D",
 "Product Type": "Diesel Power Weeder",
 "Engine Model": "173F Diesel Engine",
 "Engine Capacity": "247 CC",
@@ -12870,7 +12533,7 @@ export const SUPPLIER_PRODUCTS = [
 "features": [
 "KrishiGears KG-MY-473D — Power Weeders — Diesel Power Weeder · 173F Diesel Engine",
 "Brand: KrishiGears",
-"Model: MY-473D",
+"Model: KG-MY-473D",
 "Product Type: Diesel Power Weeder",
 "Engine Model: 173F Diesel Engine",
 "Engine Capacity: 247 CC",
@@ -12879,8 +12542,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-mitsuyama-my-473d"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -12900,7 +12562,7 @@ export const SUPPLIER_PRODUCTS = [
 ],
 "specs": {
 "Brand": "KrishiGears",
-"Model": "MY-478D",
+"Model": "KG-MY-478D",
 "Product Type": "Diesel Power Weeder",
 "Engine Model": "178F, 4-Stroke Diesel Engine",
 "Engine Capacity": "296 CC",
@@ -12917,7 +12579,7 @@ export const SUPPLIER_PRODUCTS = [
 "features": [
 "KrishiGears KG-MY-478D — Power Weeders — Diesel Power Weeder · 178F, 4-Stroke Diesel Engine",
 "Brand: KrishiGears",
-"Model: MY-478D",
+"Model: KG-MY-478D",
 "Product Type: Diesel Power Weeder",
 "Engine Model: 178F, 4-Stroke Diesel Engine",
 "Engine Capacity: 296 CC",
@@ -12926,8 +12588,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-mitsuyama-my-478d"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -12948,7 +12609,7 @@ export const SUPPLIER_PRODUCTS = [
 ],
 "specs": {
 "Brand": "KrishiGears",
-"Model": "MY-470G-HL",
+"Model": "KG-MY-470G-HL",
 "Product Type": "Petrol Power Weeder",
 "Engine Quality": "Premium",
 "Fuel Tank Capacity": "5 Litres",
@@ -12965,7 +12626,7 @@ export const SUPPLIER_PRODUCTS = [
 "features": [
 "KrishiGears KG-MY-470G-HL — Power Weeders — Petrol Power Weeder · Premium",
 "Brand: KrishiGears",
-"Model: MY-470G-HL",
+"Model: KG-MY-470G-HL",
 "Product Type: Petrol Power Weeder",
 "Engine Quality: Premium",
 "Fuel Tank Capacity: 5 Litres",
@@ -12974,8 +12635,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-mitsuyama-my-470g-hl"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -12995,7 +12655,7 @@ export const SUPPLIER_PRODUCTS = [
 ],
 "specs": {
 "Brand": "KrishiGears",
-"Model": "MY-450G",
+"Model": "KG-MY-450G",
 "Product Type": "Petrol Power Weeder",
 "Engine Model": "170F, 4-Stroke Petrol Engine",
 "Engine Capacity": "212 CC",
@@ -13012,7 +12672,7 @@ export const SUPPLIER_PRODUCTS = [
 "features": [
 "KrishiGears KG-MY-450G — Power Weeders — Petrol Power Weeder · 170F, 4-Stroke Petrol Engine",
 "Brand: KrishiGears",
-"Model: MY-450G",
+"Model: KG-MY-450G",
 "Product Type: Petrol Power Weeder",
 "Engine Model: 170F, 4-Stroke Petrol Engine",
 "Engine Capacity: 212 CC",
@@ -13021,8 +12681,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-mitsuyama-my-450g"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -13043,7 +12702,7 @@ export const SUPPLIER_PRODUCTS = [
 ],
 "specs": {
 "Brand": "KrishiGears",
-"Model": "MY-470G",
+"Model": "KG-MY-470G",
 "Product Type": "Petrol Power Weeder",
 "Engine Quality": "Premium",
 "Fuel Tank Capacity": "5 Litres",
@@ -13060,7 +12719,7 @@ export const SUPPLIER_PRODUCTS = [
 "features": [
 "KrishiGears KG-MY-470G — Power Weeders — Petrol Power Weeder · Premium",
 "Brand: KrishiGears",
-"Model: MY-470G",
+"Model: KG-MY-470G",
 "Product Type: Petrol Power Weeder",
 "Engine Quality: Premium",
 "Fuel Tank Capacity: 5 Litres",
@@ -13069,8 +12728,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-mitsuyama-my-470g"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -13113,8 +12771,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-mitsuyama-my-550g-es"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -13154,8 +12811,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-mitsuyama-my-685d-de"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -13191,8 +12847,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-mitsuyama-my-685d"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -13234,8 +12889,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-mitsuyama-my-573d"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -13277,8 +12931,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-mitsuyama-my-470-gh"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -13320,8 +12973,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-mitsuyama-my-585d"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -13360,8 +13012,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-mitsuyama-my-578d"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -13402,8 +13053,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-mitsuyama-my-585-de"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -13439,8 +13089,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
-"product_type": "Htp Sprayers",
-"source_handle": "stg-x1-power-htp-30"
+"product_type": "Htp Sprayers"
 },
 {
 "brand": "KrishiGears",
@@ -13477,8 +13126,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8413",
 "gst": 18,
-"product_type": "Water Pumps",
-"source_handle": "stg-x1-power-x1-wp20"
+"product_type": "Water Pumps"
 },
 {
 "brand": "KrishiGears",
@@ -13514,8 +13162,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
-"product_type": "Htp Sprayers",
-"source_handle": "stg-x1-power-htp-22"
+"product_type": "Htp Sprayers"
 },
 {
 "brand": "KrishiGears",
@@ -13544,8 +13191,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-riga-italy-sc-1150"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -13574,8 +13220,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-riga-italy-kp-1050-ae"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -13604,8 +13249,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-riga-italy-sc-1000-d"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -13634,8 +13278,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-riga-italy-fj-1200"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -13664,8 +13307,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-riga-italy-kp-500"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -13694,8 +13336,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-riga-italy-sc-90"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -13724,8 +13365,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-riga-italy-sc-1000"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -13754,8 +13394,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-riga-italy-gx-160"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -13784,8 +13423,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-riga-italy-kp-1250"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -13819,8 +13457,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-riga-italy-sc-1000-s"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -13849,8 +13486,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-riga-italy-sc-1000-z"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -13879,8 +13515,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-riga-italy-sc-1000-z-e"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -13909,8 +13544,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-riga-italy-kp-850a"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -13939,8 +13573,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-riga-italy-cg-600"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -13969,8 +13602,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Brush Cutters",
-"source_handle": "stg-riga-italy-cg-400"
+"product_type": "Brush Cutters"
 },
 {
 "brand": "KrishiGears",
@@ -13999,8 +13631,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-riga-italy-cg-380"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -14029,8 +13660,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
-"product_type": "Lawn Mowers",
-"source_handle": "stg-riga-italy-376"
+"product_type": "Lawn Mowers"
 },
 {
 "brand": "KrishiGears",
@@ -14059,8 +13689,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
-"product_type": "Lawn Mowers",
-"source_handle": "stg-riga-italy-386"
+"product_type": "Lawn Mowers"
 },
 {
 "brand": "KrishiGears",
@@ -14089,8 +13718,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
-"product_type": "Lawn Mowers",
-"source_handle": "stg-riga-italy-392"
+"product_type": "Lawn Mowers"
 },
 {
 "brand": "KrishiGears",
@@ -14119,8 +13747,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
-"product_type": "Power Reapers",
-"source_handle": "stg-riga-italy-4g-120"
+"product_type": "Power Reapers"
 },
 {
 "brand": "KrishiGears",
@@ -14149,8 +13776,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
-"product_type": "Sprayers",
-"source_handle": "stg-riga-italy-jx-35"
+"product_type": "Sprayers"
 },
 {
 "brand": "KrishiGears",
@@ -14179,8 +13805,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
-"product_type": "Lawn Mowers",
-"source_handle": "stg-leo-386"
+"product_type": "Lawn Mowers"
 },
 {
 "brand": "KrishiGears",
@@ -14209,8 +13834,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-leo-ba-021"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -14239,8 +13863,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
-"product_type": "Lawn Mowers",
-"source_handle": "stg-leo-382"
+"product_type": "Lawn Mowers"
 },
 {
 "brand": "KrishiGears",
@@ -14269,8 +13892,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
-"product_type": "Lawn Mowers",
-"source_handle": "stg-leo-376"
+"product_type": "Lawn Mowers"
 },
 {
 "brand": "KrishiGears",
@@ -14299,8 +13921,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
-"product_type": "Lawn Mowers",
-"source_handle": "stg-leo-0382"
+"product_type": "Lawn Mowers"
 },
 {
 "brand": "KrishiGears",
@@ -14329,8 +13950,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
-"product_type": "Lawn Mowers",
-"source_handle": "stg-leo-394"
+"product_type": "Lawn Mowers"
 },
 {
 "brand": "KrishiGears",
@@ -14359,8 +13979,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
-"product_type": "Lawn Mowers",
-"source_handle": "stg-leo-zf-6124"
+"product_type": "Lawn Mowers"
 },
 {
 "brand": "KrishiGears",
@@ -14389,8 +14008,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
-"product_type": "Lawn Mowers",
-"source_handle": "stg-leo-385"
+"product_type": "Lawn Mowers"
 },
 {
 "brand": "KrishiGears",
@@ -14419,8 +14037,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
-"product_type": "Lawn Mowers",
-"source_handle": "stg-leo-0385"
+"product_type": "Lawn Mowers"
 },
 {
 "brand": "KrishiGears",
@@ -14449,8 +14066,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
-"product_type": "Lawn Mowers",
-"source_handle": "stg-leo-392"
+"product_type": "Lawn Mowers"
 },
 {
 "brand": "KrishiGears",
@@ -14479,8 +14095,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
-"product_type": "Lawn Mowers",
-"source_handle": "stg-leo-0378"
+"product_type": "Lawn Mowers"
 },
 {
 "brand": "KrishiGears",
@@ -14509,8 +14124,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
-"product_type": "Lawn Mowers",
-"source_handle": "stg-leo-393"
+"product_type": "Lawn Mowers"
 },
 {
 "brand": "KrishiGears",
@@ -14539,8 +14153,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Brush Cutters",
-"source_handle": "stg-leo-cg-530"
+"product_type": "Brush Cutters"
 },
 {
 "brand": "KrishiGears",
@@ -14569,8 +14182,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Brush Cutters",
-"source_handle": "stg-leo-re-2200"
+"product_type": "Brush Cutters"
 },
 {
 "brand": "KrishiGears",
@@ -14599,8 +14211,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 18,
-"product_type": "Fogging Machines",
-"source_handle": "stg-leo-th-130"
+"product_type": "Fogging Machines"
 },
 {
 "brand": "KrishiGears",
@@ -14629,8 +14240,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 18,
-"product_type": "Fogging Machines",
-"source_handle": "stg-leo-80w"
+"product_type": "Fogging Machines"
 },
 {
 "brand": "KrishiGears",
@@ -14659,8 +14269,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 18,
-"product_type": "Fogging Machines",
-"source_handle": "stg-leo-120k"
+"product_type": "Fogging Machines"
 },
 {
 "brand": "KrishiGears",
@@ -14689,8 +14298,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 18,
-"product_type": "Fogging Machines",
-"source_handle": "stg-leo-bf-150"
+"product_type": "Fogging Machines"
 },
 {
 "brand": "KrishiGears",
@@ -14719,8 +14327,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 18,
-"product_type": "Fogging Machines",
-"source_handle": "stg-leo-ts-35a"
+"product_type": "Fogging Machines"
 },
 {
 "brand": "KrishiGears",
@@ -14749,8 +14356,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 18,
-"product_type": "Fogging Machines",
-"source_handle": "stg-leo-180k"
+"product_type": "Fogging Machines"
 },
 {
 "brand": "KrishiGears",
@@ -14779,8 +14385,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Hedge Trimmers",
-"source_handle": "stg-leo-ht-230"
+"product_type": "Hedge Trimmers"
 },
 {
 "brand": "KrishiGears",
@@ -14809,8 +14414,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 18,
-"product_type": "Fogging Machines",
-"source_handle": "stg-leo-80p"
+"product_type": "Fogging Machines"
 },
 {
 "brand": "KrishiGears",
@@ -14839,8 +14443,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8465",
 "gst": 18,
-"product_type": "Wood Chippers & Shredders",
-"source_handle": "stg-leo-jre-1006"
+"product_type": "Wood Chippers & Shredders"
 },
 {
 "brand": "KrishiGears",
@@ -14869,8 +14472,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Hedge Trimmers",
-"source_handle": "stg-leo-yeht-0508"
+"product_type": "Hedge Trimmers"
 },
 {
 "brand": "KrishiGears",
@@ -14899,8 +14501,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8465",
 "gst": 18,
-"product_type": "Wood Chippers & Shredders",
-"source_handle": "stg-leo-jre-1005"
+"product_type": "Wood Chippers & Shredders"
 },
 {
 "brand": "KrishiGears",
@@ -14929,8 +14530,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8465",
 "gst": 18,
-"product_type": "Wood Chippers & Shredders",
-"source_handle": "stg-leo-jre-1002"
+"product_type": "Wood Chippers & Shredders"
 },
 {
 "brand": "KrishiGears",
@@ -14959,8 +14559,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8465",
 "gst": 18,
-"product_type": "Wood Chippers & Shredders",
-"source_handle": "stg-leo-jre-1009"
+"product_type": "Wood Chippers & Shredders"
 },
 {
 "brand": "KrishiGears",
@@ -14989,8 +14588,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
-"product_type": "Htp Sprayers",
-"source_handle": "stg-leo-50"
+"product_type": "Htp Sprayers"
 },
 {
 "brand": "KrishiGears",
@@ -15019,8 +14617,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
-"product_type": "Htp Sprayers",
-"source_handle": "stg-leo-22-30"
+"product_type": "Htp Sprayers"
 },
 {
 "brand": "KrishiGears",
@@ -15049,8 +14646,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
-"product_type": "Htp Sprayers",
-"source_handle": "stg-leo-22"
+"product_type": "Htp Sprayers"
 },
 {
 "brand": "KrishiGears",
@@ -15079,8 +14675,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
-"product_type": "Grass & Stubble Mowers",
-"source_handle": "stg-leo-388"
+"product_type": "Grass & Stubble Mowers"
 },
 {
 "brand": "KrishiGears",
@@ -15109,8 +14704,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
-"product_type": "Grass & Stubble Mowers",
-"source_handle": "stg-leo-1001"
+"product_type": "Grass & Stubble Mowers"
 },
 {
 "brand": "KrishiGears",
@@ -15139,8 +14733,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Leaf Blowers",
-"source_handle": "stg-leo-eb-9900"
+"product_type": "Leaf Blowers"
 },
 {
 "brand": "KrishiGears",
@@ -15169,8 +14762,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Leaf Blowers",
-"source_handle": "stg-leo-eb-650"
+"product_type": "Leaf Blowers"
 },
 {
 "brand": "KrishiGears",
@@ -15199,8 +14791,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Leaf Blowers",
-"source_handle": "stg-leo-ebv-260"
+"product_type": "Leaf Blowers"
 },
 {
 "brand": "KrishiGears",
@@ -15229,8 +14820,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Leaf Blowers",
-"source_handle": "stg-leo-eb-260"
+"product_type": "Leaf Blowers"
 },
 {
 "brand": "KrishiGears",
@@ -15259,8 +14849,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8413",
 "gst": 18,
-"product_type": "Water Pumps",
-"source_handle": "stg-leo-wp-10"
+"product_type": "Water Pumps"
 },
 {
 "brand": "KrishiGears",
@@ -15289,8 +14878,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8413",
 "gst": 18,
-"product_type": "Water Pumps",
-"source_handle": "stg-leo-wp-20"
+"product_type": "Water Pumps"
 },
 {
 "brand": "KrishiGears",
@@ -15319,8 +14907,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8413",
 "gst": 18,
-"product_type": "Water Pumps",
-"source_handle": "stg-leo-wp-15"
+"product_type": "Water Pumps"
 },
 {
 "brand": "KrishiGears",
@@ -15349,8 +14936,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8413",
 "gst": 18,
-"product_type": "Water Pumps",
-"source_handle": "stg-leo-wp-40"
+"product_type": "Water Pumps"
 },
 {
 "brand": "KrishiGears",
@@ -15379,8 +14965,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-leo-cg-680"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -15425,8 +15010,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Earth Augers",
-"source_handle": "stg-mecstroke-sm-ea68hp"
+"product_type": "Earth Augers"
 },
 {
 "brand": "KrishiGears",
@@ -15455,8 +15039,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
-"product_type": "Tea Harvesters",
-"source_handle": "stg-leo-21v-4a"
+"product_type": "Tea Harvesters"
 },
 {
 "brand": "KrishiGears",
@@ -15489,8 +15072,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Trimmer Heads & Lines",
-"source_handle": "stg-mecstroke-ms-t1001"
+"product_type": "Trimmer Heads & Lines"
 },
 {
 "brand": "KrishiGears",
@@ -15530,8 +15112,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "stg-mecstroke-sm-mt68"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -15576,8 +15157,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Brush Cutters",
-"source_handle": "stg-mecstroke-sm-jx35"
+"product_type": "Brush Cutters"
 },
 {
 "brand": "KrishiGears",
@@ -15601,7 +15181,7 @@ export const SUPPLIER_PRODUCTS = [
 "KrishiGears RK-HTP-80A HTP Sprayer 80 L/min": "HTP Sprayers same brand spraying accessory family; confirm pressure rating and connector",
 "KrishiGears RK-HTP-50A HTP Sprayer 66 L/min": "HTP Sprayers same brand spraying accessory family; confirm pressure rating and connector",
 "KrishiGears MI-SSP-C22 Power Sprayer 5.5 HP": "Sprayers same brand spraying accessory family; confirm pressure rating and connector",
-"Model": "50 m 5-Layer Agricultural Hose Pipe (280 kg/cm²)",
+"Model": "KG-50M",
 "Length": "50 m",
 "Construction": "5-Layer",
 "Pressure": "280KG/CM SQ"
@@ -15618,8 +15198,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "3917",
 "gst": 18,
-"product_type": "Hose Pipes",
-"source_handle": "royal-kissan-50-meter-hose-8-5mm-10mm-1-2-1-4"
+"product_type": "Hose Pipes"
 },
 {
 "brand": "KrishiGears",
@@ -15640,7 +15219,7 @@ export const SUPPLIER_PRODUCTS = [
 "KrishiGears RK-HTP-30A HTP Sprayer 45 L/min": "HTP Sprayers same brand spraying accessory family; confirm pressure rating and connector",
 "KrishiGears RK-HTP-80A HTP Sprayer 80 L/min": "HTP Sprayers same brand spraying accessory family; confirm pressure rating and connector",
 "KrishiGears MI-SSP-C22 Power Sprayer 5.5 HP": "Sprayers same brand spraying accessory family; confirm pressure rating and connector",
-"Model": "100 m 5-Layer Agricultural Hose Pipe (280 kg/cm²)",
+"Model": "KG-100M",
 "Length": "100 m",
 "Construction": "5-Layer",
 "Pressure": "280KG/CM SQ"
@@ -15651,14 +15230,13 @@ export const SUPPLIER_PRODUCTS = [
 "KrishiGears RK-HTP-30A HTP Sprayer 45 L/min: HTP Sprayers same brand spraying accessory family; confirm pressure rating and connector",
 "KrishiGears RK-HTP-80A HTP Sprayer 80 L/min: HTP Sprayers same brand spraying accessory family; confirm pressure rating and connector",
 "KrishiGears MI-SSP-C22 Power Sprayer 5.5 HP: Sprayers same brand spraying accessory family; confirm pressure rating and connector",
-"Model: 100 m 5-Layer Agricultural Hose Pipe (280 kg/cm²)",
+"Model: KG-100M",
 "GST tax invoice (HSN 3917 · 18% GST) with pan-India dispatch"
 ],
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "3917",
 "gst": 18,
-"product_type": "Hose Pipes",
-"source_handle": "royal-kissan-100-meter-hose"
+"product_type": "Hose Pipes"
 },
 {
 "brand": "KrishiGears",
@@ -15675,7 +15253,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-rk-mi-ks02-1.webp"
 ],
 "specs": {
-"Model": "RK-MI-KS02",
+"Model": "KG-RK-MI-KS02",
 "Power": "3KW",
 "Displacement": "150CC",
 "Engine": "NP165, 4-STROKE, AIR COOLING",
@@ -15684,7 +15262,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-RK-MI-KS02 — Inter Cultivator 5HP",
-"Model: RK-MI-KS02",
+"Model: KG-RK-MI-KS02",
 "Power: 3KW",
 "Displacement: 150CC",
 "Engine: NP165, 4-STROKE, AIR COOLING",
@@ -15694,8 +15272,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Cultivators",
-"source_handle": "royal-kissan-rk-mi-ks02"
+"product_type": "Cultivators"
 },
 {
 "brand": "KrishiGears",
@@ -15712,7 +15289,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-rk-cc-3-2-1.webp"
 ],
 "specs": {
-"Model": "RK-CC-3.2",
+"Model": "KG-RK-CC-3-2",
 "Power": "3KW",
 "Voltage": "220V",
 "Warranty": "As per product and brand warranty terms",
@@ -15723,7 +15300,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-RK-CC-3-2 — Chaff Cutter 3HP",
-"Model: RK-CC-3.2",
+"Model: KG-RK-CC-3-2",
 "Power: 3KW",
 "Voltage: 220V",
 "Warranty: As per product and brand warranty terms",
@@ -15733,8 +15310,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8436",
 "gst": 5,
-"product_type": "Chaff Cutters",
-"source_handle": "royal-kissan-rk-cc-3-2"
+"product_type": "Chaff Cutters"
 },
 {
 "brand": "KrishiGears",
@@ -15751,7 +15327,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-rk-cc-2-0-1.webp"
 ],
 "specs": {
-"Model": "RK-CC-2.0",
+"Model": "KG-RK-CC-2-0",
 "Power": "2.2KW (3HP) SINGLE PHASE",
 "Voltage": "220V",
 "Warranty": "As per product and brand warranty terms",
@@ -15762,7 +15338,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-RK-CC-2-0 — Chaff Cutter 3HP",
-"Model: RK-CC-2.0",
+"Model: KG-RK-CC-2-0",
 "Power: 2.2KW (3HP) SINGLE PHASE",
 "Voltage: 220V",
 "Warranty: As per product and brand warranty terms",
@@ -15772,8 +15348,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8436",
 "gst": 5,
-"product_type": "Chaff Cutters",
-"source_handle": "royal-kissan-rk-cc-2-0"
+"product_type": "Chaff Cutters"
 },
 {
 "brand": "KrishiGears",
@@ -15790,7 +15365,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-rk-cc-2-8-1.webp"
 ],
 "specs": {
-"Model": "RK-CC-2-8",
+"Model": "KG-RK-CC-2-8",
 "Power": "2.2KW (3HP) SINGLE PHASE",
 "Voltage": "220V",
 "Warranty": "As per product and brand warranty terms",
@@ -15802,7 +15377,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-RK-CC-2-8 — Chaff Cutter 3HP with Automatic Conveyor",
-"Model: RK-CC-2-8",
+"Model: KG-RK-CC-2-8",
 "Power: 2.2KW (3HP) SINGLE PHASE",
 "Voltage: 220V",
 "Warranty: As per product and brand warranty terms",
@@ -15812,8 +15387,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8436",
 "gst": 5,
-"product_type": "Chaff Cutters",
-"source_handle": "royal-kissan-rk-cc-2-8"
+"product_type": "Chaff Cutters"
 },
 {
 "brand": "KrishiGears",
@@ -15830,13 +15404,13 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-nsm-bc-c43-1.webp"
 ],
 "specs": {
-"Model": "NSM-BC-C43-SP",
+"Model": "KG-NSM-BC-C43",
 "Engine": "2-STROKE, AIR COOLED",
 "Power": "1.25KW"
 },
 "features": [
 "KrishiGears KG-NSM-BC-C43 — SP/BP Brush Cutter 1.75HP 43CC",
-"Model: NSM-BC-C43-SP",
+"Model: KG-NSM-BC-C43",
 "Engine: 2-STROKE, AIR COOLED",
 "Power: 1.25KW",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
@@ -15844,8 +15418,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Brush Cutters",
-"source_handle": "royal-kissan-nsm-bc-c43-sp-bp"
+"product_type": "Brush Cutters"
 },
 {
 "brand": "KrishiGears",
@@ -15862,13 +15435,13 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-nsm-bc-c52-1.webp"
 ],
 "specs": {
-"Model": "NSM-BC-C52-SP",
+"Model": "KG-NSM-BC-C52",
 "Engine": "2-STROKE, AIR COOLED",
 "Power": "1.47 KW"
 },
 "features": [
 "KrishiGears KG-NSM-BC-C52 — SP/BP Brush Cutter 2.5HP",
-"Model: NSM-BC-C52-SP",
+"Model: KG-NSM-BC-C52",
 "Engine: 2-STROKE, AIR COOLED",
 "Power: 1.47 KW",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
@@ -15876,8 +15449,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Brush Cutters",
-"source_handle": "royal-kissan-nsm-bc-c52-sp-bp"
+"product_type": "Brush Cutters"
 },
 {
 "brand": "KrishiGears",
@@ -15894,13 +15466,13 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-nsm-bc-c35-1.webp"
 ],
 "specs": {
-"Model": "NSM-BC-C35-SP",
+"Model": "KG-NSM-BC-C35",
 "Engine": "4-STROKE, AIR COOLED, OHV",
 "Power": "1.2KW"
 },
 "features": [
 "KrishiGears KG-NSM-BC-C35 — SP/BP Brush Cutter 1.75HP 35CC",
-"Model: NSM-BC-C35-SP",
+"Model: KG-NSM-BC-C35",
 "Engine: 4-STROKE, AIR COOLED, OHV",
 "Power: 1.2KW",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
@@ -15908,8 +15480,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Brush Cutters",
-"source_handle": "royal-kissan-nsm-bc-c35-sp-bp"
+"product_type": "Brush Cutters"
 },
 {
 "brand": "KrishiGears",
@@ -15926,13 +15497,13 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-rk-bc-p50-sp-1.webp"
 ],
 "specs": {
-"Model": "RK-BC-P50-SP",
+"Model": "KG-RK-BC-P50-SP",
 "Engine": "4-STROKE, AIR COOLED",
 "Power": "1.3KW"
 },
 "features": [
 "KrishiGears KG-RK-BC-P50-SP — Brush Cutter 3HP 50CC",
-"Model: RK-BC-P50-SP",
+"Model: KG-RK-BC-P50-SP",
 "Engine: 4-STROKE, AIR COOLED",
 "Power: 1.3KW",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
@@ -15940,8 +15511,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Brush Cutters",
-"source_handle": "royal-kissan-rk-bc-p50-sp"
+"product_type": "Brush Cutters"
 },
 {
 "brand": "KrishiGears",
@@ -15959,13 +15529,13 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-rk-bc-up35-2.png"
 ],
 "specs": {
-"Model": "RK-BC-UP35-BP/SP",
+"Model": "KG-RK-BC-UP35",
 "Engine": "4-STROKE, AIR COOLED, OHC",
 "Power": "1.2KW"
 },
 "features": [
 "KrishiGears KG-RK-BC-UP35 — BP/SP Brush Cutter 1.6HP 35.8CC",
-"Model: RK-BC-UP35-BP/SP",
+"Model: KG-RK-BC-UP35",
 "Engine: 4-STROKE, AIR COOLED, OHC",
 "Power: 1.2KW",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
@@ -15973,8 +15543,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Brush Cutters",
-"source_handle": "royal-kissan-rk-bc-up35-bp-sp"
+"product_type": "Brush Cutters"
 },
 {
 "brand": "KrishiGears",
@@ -15992,13 +15561,13 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-rk-bc-up52-2.png"
 ],
 "specs": {
-"Model": "RK-BC-UP52-SP",
+"Model": "KG-RK-BC-UP52",
 "Engine": "2-STROKE, AIR COOLED",
 "Power": "1.5KW"
 },
 "features": [
 "KrishiGears KG-RK-BC-UP52 — SP/BP Brush Cutter 2.5HP",
-"Model: RK-BC-UP52-SP",
+"Model: KG-RK-BC-UP52",
 "Engine: 2-STROKE, AIR COOLED",
 "Power: 1.5KW",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
@@ -16006,8 +15575,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Brush Cutters",
-"source_handle": "royal-kissan-rk-bc-up52-sp-bp"
+"product_type": "Brush Cutters"
 },
 {
 "brand": "KrishiGears",
@@ -16024,13 +15592,13 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-rk-bc-up43-sp-1.webp"
 ],
 "specs": {
-"Model": "RK-BC-UP43-SP",
+"Model": "KG-RK-BC-UP43-SP",
 "Engine": "2 STROKE AIR-COOLED",
 "Power": "1.25KW"
 },
 "features": [
 "KrishiGears KG-RK-BC-UP43-SP — Brush Cutter 1.75HP",
-"Model: RK-BC-UP43-SP",
+"Model: KG-RK-BC-UP43-SP",
 "Engine: 2 STROKE AIR-COOLED",
 "Power: 1.25KW",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
@@ -16038,8 +15606,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Brush Cutters",
-"source_handle": "royal-kissan-rk-bc-up43-sp"
+"product_type": "Brush Cutters"
 },
 {
 "brand": "KrishiGears",
@@ -16056,7 +15623,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-4g120a-1.webp"
 ],
 "specs": {
-"Model": "4G120A",
+"Model": "KG-4G120A",
 "Machine type": "Power reaper",
 "Engine or motor": "Petrol Engine",
 "Horsepower / power": "3.64KW (4.9 HP)",
@@ -16066,7 +15633,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-4G120A — Power Reaper 4.9 HP",
-"Model: 4G120A",
+"Model: KG-4G120A",
 "Machine type: Power reaper",
 "Engine or motor: Petrol Engine",
 "Horsepower / power: 3.64KW (4.9 HP)",
@@ -16076,8 +15643,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
-"product_type": "Power Reapers",
-"source_handle": "royal-kissan-4g120a"
+"product_type": "Power Reapers"
 },
 {
 "brand": "KrishiGears",
@@ -16094,7 +15660,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-rk-wp-p1-5-1.webp"
 ],
 "specs": {
-"Model": "RK-WP-P1.5",
+"Model": "KG-RK-WP-P1-5",
 "Engine": "4 STROKE AIR COOLED",
 "Power": "2.5HP",
 "Engine type": "4 STROKE AIR COOLED",
@@ -16107,7 +15673,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-RK-WP-P1-5 — Water Pump 2.5HP 98cc",
-"Model: RK-WP-P1.5",
+"Model: KG-RK-WP-P1-5",
 "Engine: 4 STROKE AIR COOLED",
 "Power: 2.5HP",
 "Engine type: 4 STROKE AIR COOLED",
@@ -16117,8 +15683,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8413",
 "gst": 18,
-"product_type": "Water Pumps",
-"source_handle": "royal-kissan-rk-wp-p1-5"
+"product_type": "Water Pumps"
 },
 {
 "brand": "KrishiGears",
@@ -16135,7 +15700,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-rk-wp-p03-1.webp"
 ],
 "specs": {
-"Model": "RK-WP-P03",
+"Model": "KG-RK-WP-P03",
 "Engine": "4 STROKE AIR COOLED",
 "Power": "5.1HP",
 "Engine type": "4 STROKE AIR COOLED",
@@ -16148,7 +15713,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-RK-WP-P03 — Water Pump 5.1HP 212CC",
-"Model: RK-WP-P03",
+"Model: KG-RK-WP-P03",
 "Engine: 4 STROKE AIR COOLED",
 "Power: 5.1HP",
 "Engine type: 4 STROKE AIR COOLED",
@@ -16158,8 +15723,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8413",
 "gst": 18,
-"product_type": "Water Pumps",
-"source_handle": "royal-kissan-rk-wp-p03"
+"product_type": "Water Pumps"
 },
 {
 "brand": "KrishiGears",
@@ -16176,7 +15740,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-rk-wp-p02-1.webp"
 ],
 "specs": {
-"Model": "RK-WP-P02",
+"Model": "KG-RK-WP-P02",
 "Engine": "4 STROKE AIR COOLED",
 "Power": "5.1HP",
 "Engine type": "4 STROKE AIR COOLED",
@@ -16189,7 +15753,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-RK-WP-P02 — Water Pump 5.1HP 212cc",
-"Model: RK-WP-P02",
+"Model: KG-RK-WP-P02",
 "Engine: 4 STROKE AIR COOLED",
 "Power: 5.1HP",
 "Engine type: 4 STROKE AIR COOLED",
@@ -16199,8 +15763,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8413",
 "gst": 18,
-"product_type": "Water Pumps",
-"source_handle": "royal-kissan-rk-wp-p02"
+"product_type": "Water Pumps"
 },
 {
 "brand": "KrishiGears",
@@ -16217,7 +15780,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-wqd15-10-1-1fa-1.webp"
 ],
 "specs": {
-"Model": "WQD15-10-1.1FA",
+"Model": "KG-WQD15-10-1-1FA",
 "Power": "1.1KW",
 "Voltage": "220V",
 "Weight": "24KG",
@@ -16228,7 +15791,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-WQD15-10-1-1FA — Sewage Pump 1.5HP",
-"Model: WQD15-10-1.1FA",
+"Model: KG-WQD15-10-1-1FA",
 "Power: 1.1KW",
 "Voltage: 220V",
 "Weight: 24KG",
@@ -16238,8 +15801,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8413",
 "gst": 18,
-"product_type": "Water Pumps",
-"source_handle": "royal-kissan-wqd15-10-1-1fa"
+"product_type": "Water Pumps"
 },
 {
 "brand": "KrishiGears",
@@ -16256,7 +15818,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-wqd15-15-1-5fa-1.webp"
 ],
 "specs": {
-"Model": "WQD15-15-1.5FA",
+"Model": "KG-WQD15-15-1-5FA",
 "Power": "1.5KW",
 "Voltage": "220V",
 "Weight": "27KG",
@@ -16267,7 +15829,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-WQD15-15-1-5FA — Sewage Pump 1.5kW",
-"Model: WQD15-15-1.5FA",
+"Model: KG-WQD15-15-1-5FA",
 "Power: 1.5KW",
 "Voltage: 220V",
 "Weight: 27KG",
@@ -16277,8 +15839,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8413",
 "gst": 18,
-"product_type": "Water Pumps",
-"source_handle": "royal-kissan-wqd15-15-1-5fa"
+"product_type": "Water Pumps"
 },
 {
 "brand": "KrishiGears",
@@ -16295,7 +15856,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-wqd10-11-0-75a-1.webp"
 ],
 "specs": {
-"Model": "WQD10-11-0.75A",
+"Model": "KG-WQD10-11-0-75A",
 "Power": "0.75KW",
 "Voltage": "220V",
 "Weight": "18.5KG",
@@ -16306,7 +15867,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-WQD10-11-0-75A — Submersible Sewage Water Pump 1HP",
-"Model: WQD10-11-0.75A",
+"Model: KG-WQD10-11-0-75A",
 "Power: 0.75KW",
 "Voltage: 220V",
 "Weight: 18.5KG",
@@ -16316,8 +15877,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8413",
 "gst": 18,
-"product_type": "Water Pumps",
-"source_handle": "royal-kissan-wqd10-11-0-75a"
+"product_type": "Water Pumps"
 },
 {
 "brand": "KrishiGears",
@@ -16334,7 +15894,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-rk-wp-up3-1.webp"
 ],
 "specs": {
-"Model": "RK-WP-UP3",
+"Model": "KG-RK-WP-UP3",
 "Engine": "4 STROKE, AIR COOLED",
 "Power": "5.1HP",
 "Engine type": "4 STROKE, AIR COOLED",
@@ -16347,7 +15907,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-RK-WP-UP3 — Water Pump 5.1HP 212CC",
-"Model: RK-WP-UP3",
+"Model: KG-RK-WP-UP3",
 "Engine: 4 STROKE, AIR COOLED",
 "Power: 5.1HP",
 "Engine type: 4 STROKE, AIR COOLED",
@@ -16357,8 +15917,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8413",
 "gst": 18,
-"product_type": "Water Pumps",
-"source_handle": "royal-kissan-rk-wp-up3"
+"product_type": "Water Pumps"
 },
 {
 "brand": "KrishiGears",
@@ -16384,7 +15943,7 @@ export const SUPPLIER_PRODUCTS = [
 "KrishiGears RK-BC-UP43-SP Brush Cutter 1.75HP": "Brush Cutters same brand water pump attachment family; confirm mount and outlet size",
 "KrishiGears RK-BC-UP52 SP/BP Brush Cutter 2.5HP": "Brush Cutters same brand water pump attachment family; confirm mount and outlet size",
 "KrishiGears RK-BC-P50-SP Brush Cutter 3HP 50CC": "Brush Cutters same brand water pump attachment family; confirm mount and outlet size",
-"Model": "RK-PW-WP-P80",
+"Model": "KG-RK-PW-WP-P80",
 "Type": "Water pump attachment for power tillers & weeders",
 "Suction size": "7M",
 "Delivery size": "3 INCH / 80MM",
@@ -16402,8 +15961,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8413",
 "gst": 18,
-"product_type": "Water Pump Accessories",
-"source_handle": "royal-kissan-rk-pw-wp-p80"
+"product_type": "Water Pump Accessories"
 },
 {
 "brand": "KrishiGears",
@@ -16429,7 +15987,7 @@ export const SUPPLIER_PRODUCTS = [
 "KrishiGears RK-BC-UP43-SP Brush Cutter 1.75HP": "Brush Cutters same brand water pump attachment family; confirm mount and outlet size",
 "KrishiGears RK-BC-UP52 SP/BP Brush Cutter 2.5HP": "Brush Cutters same brand water pump attachment family; confirm mount and outlet size",
 "KrishiGears RK-BC-P50-SP Brush Cutter 3HP 50CC": "Brush Cutters same brand water pump attachment family; confirm mount and outlet size",
-"Model": "RK-PW-WP-D80",
+"Model": "KG-RK-PW-WP-D80",
 "Type": "Gear-drive water pump attachment (diesel models)",
 "Suction size": "7M",
 "Delivery size": "3 INCH / 80MM",
@@ -16447,8 +16005,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8413",
 "gst": 18,
-"product_type": "Water Pump Accessories",
-"source_handle": "royal-kissan-rk-pw-wp-d80"
+"product_type": "Water Pump Accessories"
 },
 {
 "brand": "KrishiGears",
@@ -16467,7 +16024,7 @@ export const SUPPLIER_PRODUCTS = [
 "specs": {
 "KrishiGears RK-WP-UP3 Water Pump 5.1HP 212CC": "Water Pumps same brand water pump attachment family; confirm mount and outlet size",
 "KrishiGears RK-WP-P02 Water Pump 5.1HP 212cc": "Water Pumps same brand water pump attachment family; confirm mount and outlet size",
-"Model": "RK-SU80",
+"Model": "KG-RK-SU80",
 "Type": "Belt-drive water pump attachment",
 "Suction size": "7M",
 "Delivery size": "3 INCH / 80MM",
@@ -16477,7 +16034,7 @@ export const SUPPLIER_PRODUCTS = [
 "KrishiGears KG-RK-SU80 — Water Pump Attachment 3 Inch",
 "KrishiGears RK-WP-UP3 Water Pump 5.1HP 212CC: Water Pumps same brand water pump attachment family; confirm mount and outlet size",
 "KrishiGears RK-WP-P02 Water Pump 5.1HP 212cc: Water Pumps same brand water pump attachment family; confirm mount and outlet size",
-"Model: RK-SU80",
+"Model: KG-RK-SU80",
 "Type: Belt-drive water pump attachment",
 "Suction size: 7M",
 "GST tax invoice (HSN 8413 · 18% GST) with pan-India dispatch"
@@ -16485,8 +16042,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8413",
 "gst": 18,
-"product_type": "Water Pump Accessories",
-"source_handle": "royal-kissan-rk-su80"
+"product_type": "Water Pump Accessories"
 },
 {
 "brand": "KrishiGears",
@@ -16503,7 +16059,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-rk-bw-p63-1.webp"
 ],
 "specs": {
-"Model": "RK-BW-P63",
+"Model": "KG-RK-BW-P63",
 "Power": "2.4KW",
 "Displacement": "63CC",
 "Engine": "2 STROKE",
@@ -16513,7 +16069,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-RK-BW-P63 — 63cc Mini Power Weeder (3.2 HP)",
-"Model: RK-BW-P63",
+"Model: KG-RK-BW-P63",
 "Power: 2.4KW",
 "Displacement: 63CC",
 "Engine: 2 STROKE",
@@ -16523,8 +16079,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "royal-kissan-rk-bw-p63"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -16541,7 +16096,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-rk-bw-p52-1.webp"
 ],
 "specs": {
-"Model": "RK-BW-P52",
+"Model": "KG-RK-BW-P52",
 "Power": "1.45KW",
 "Displacement": "52CC",
 "Engine": "2 STROKE",
@@ -16551,7 +16106,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-RK-BW-P52 — 52cc Mini Power Weeder (1.9 HP)",
-"Model: RK-BW-P52",
+"Model: KG-RK-BW-P52",
 "Power: 1.45KW",
 "Displacement: 52CC",
 "Engine: 2 STROKE",
@@ -16561,8 +16116,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "royal-kissan-rk-bw-p52"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -16580,20 +16134,19 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-sp-rubber-2.webp"
 ],
 "specs": {
-"Model": "Rubber Track for Combine Harvester (Heavy Duty, 2000H)",
+"Model": "KG-SP-RUBBER",
 "Warranty": "As per product and brand warranty terms"
 },
 "features": [
 "KrishiGears KG-SP-RUBBER — Heavy-Duty Rubber Track for Combine Harvester",
-"Model: Rubber Track for Combine Harvester (Heavy Duty, 2000H)",
+"Model: KG-SP-RUBBER",
 "Warranty: As per product and brand warranty terms",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Spare Parts",
-"source_handle": "royal-kissan-rubber-track-for-combine-harvester-heavy-duty-long-life-soil-protec"
+"product_type": "Spare Parts"
 },
 {
 "brand": "KrishiGears",
@@ -16610,7 +16163,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-en-212cc-5-2hp-3-6l-pet-1.webp"
 ],
 "specs": {
-"Model": "RK-EP-KT",
+"Model": "KG-EN-212CC-5-2HP-3-6L-PET",
 "Engine": "Forced Air Cooled, 4-Stroke, OHV",
 "Power": "3.9 kW",
 "Capacity": "3.6L",
@@ -16619,7 +16172,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-EN-212CC-5-2HP-3-6L-PET — EP-KT Petrol Engine 5.2 HP 212CC 3.6L",
-"Model: RK-EP-KT",
+"Model: KG-EN-212CC-5-2HP-3-6L-PET",
 "Engine: Forced Air Cooled, 4-Stroke, OHV",
 "Power: 3.9 kW",
 "Capacity: 3.6L",
@@ -16629,8 +16182,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8407",
 "gst": 18,
-"product_type": "Engines & Motors",
-"source_handle": "royal-kissan-rk-ep-kt"
+"product_type": "Engines & Motors"
 },
 {
 "brand": "KrishiGears",
@@ -16647,7 +16199,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-4-stroke-shaft-1.webp"
 ],
 "specs": {
-"Model": "RK-EP-ST",
+"Model": "KG-4-STROKE-SHAFT",
 "Engine": "Forced Air Cooled, 4-Stroke, OHV",
 "Power": "3.9 kW",
 "Capacity": "3.6L",
@@ -16656,7 +16208,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-4-STROKE-SHAFT — EP-ST Shaft Engine 5.2 HP 212CC",
-"Model: RK-EP-ST",
+"Model: KG-4-STROKE-SHAFT",
 "Engine: Forced Air Cooled, 4-Stroke, OHV",
 "Power: 3.9 kW",
 "Capacity: 3.6L",
@@ -16666,8 +16218,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8407",
 "gst": 18,
-"product_type": "Engines & Motors",
-"source_handle": "royal-kissan-rk-ep-st"
+"product_type": "Engines & Motors"
 },
 {
 "brand": "KrishiGears",
@@ -16684,7 +16235,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-nsm-ea-p68-1.webp"
 ],
 "specs": {
-"Model": "NSM-EA-P68",
+"Model": "KG-NSM-EA-P68",
 "Engine": "Single Cylinder, 2-Stroke",
 "Power": "3.5 HP",
 "Capacity": "1L",
@@ -16694,7 +16245,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-NSM-EA-P68 — Earth Auger 3.5 HP 68CC 1L",
-"Model: NSM-EA-P68",
+"Model: KG-NSM-EA-P68",
 "Engine: Single Cylinder, 2-Stroke",
 "Power: 3.5 HP",
 "Capacity: 1L",
@@ -16704,8 +16255,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Earth Augers",
-"source_handle": "royal-kissan-nsm-ea-p68"
+"product_type": "Earth Augers"
 },
 {
 "brand": "KrishiGears",
@@ -16722,7 +16272,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-rk-ea-p68-1.webp"
 ],
 "specs": {
-"Model": "RK-EA-P68",
+"Model": "KG-RK-EA-P68",
 "Engine": "Single Cylinder, 2-Stroke",
 "Power": "3.5 HP",
 "Capacity": "1L",
@@ -16732,7 +16282,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-RK-EA-P68 — Premium Earth Auger 3.5 HP 68CC",
-"Model: RK-EA-P68",
+"Model: KG-RK-EA-P68",
 "Engine: Single Cylinder, 2-Stroke",
 "Power: 3.5 HP",
 "Capacity: 1L",
@@ -16742,8 +16292,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Earth Augers",
-"source_handle": "royal-kissan-rk-ea-p68"
+"product_type": "Earth Augers"
 },
 {
 "brand": "KrishiGears",
@@ -16760,7 +16309,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-nsm-ea-p55-1.webp"
 ],
 "specs": {
-"Model": "NSM-EA-P55",
+"Model": "KG-NSM-EA-P55",
 "Engine": "Single Cylinder, 4-Stroke",
 "Power": "3HP",
 "Capacity": "2L",
@@ -16770,7 +16319,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-NSM-EA-P55 — Earth Auger 3HP 55CC 2L",
-"Model: NSM-EA-P55",
+"Model: KG-NSM-EA-P55",
 "Engine: Single Cylinder, 4-Stroke",
 "Power: 3HP",
 "Capacity: 2L",
@@ -16780,8 +16329,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Earth Augers",
-"source_handle": "royal-kissan-nsm-ea-p55"
+"product_type": "Earth Augers"
 },
 {
 "brand": "KrishiGears",
@@ -16798,7 +16346,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-nsm-ea-p52-1.webp"
 ],
 "specs": {
-"Model": "NSM-EA-P52",
+"Model": "KG-NSM-EA-P52",
 "Engine": "Single Cylinder, 2-Stroke",
 "Power": "2.5 HP",
 "Capacity": "1L",
@@ -16807,7 +16355,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-NSM-EA-P52 — Earth Auger 2.5 HP",
-"Model: NSM-EA-P52",
+"Model: KG-NSM-EA-P52",
 "Engine: Single Cylinder, 2-Stroke",
 "Power: 2.5 HP",
 "Capacity: 1L",
@@ -16817,8 +16365,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Earth Augers",
-"source_handle": "royal-kissan-nsm-ea-p52"
+"product_type": "Earth Augers"
 },
 {
 "brand": "KrishiGears",
@@ -16835,7 +16382,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-rk-ea-p52-1.webp"
 ],
 "specs": {
-"Model": "RK-EA-P52",
+"Model": "KG-RK-EA-P52",
 "Engine": "Single Cylinder, 2-Stroke",
 "Power": "2.5 HP",
 "Capacity": "1L",
@@ -16844,7 +16391,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-RK-EA-P52 — Earth Auger 2.5 HP 52CC 1L",
-"Model: RK-EA-P52",
+"Model: KG-RK-EA-P52",
 "Engine: Single Cylinder, 2-Stroke",
 "Power: 2.5 HP",
 "Capacity: 1L",
@@ -16854,8 +16401,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Earth Augers",
-"source_handle": "royal-kissan-rk-ea-p52"
+"product_type": "Earth Augers"
 },
 {
 "brand": "KrishiGears",
@@ -16872,7 +16418,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-tw-2-0hp-maize-1.webp"
 ],
 "specs": {
-"Model": "Maize Thresher 1",
+"Model": "KG-TW-2-0HP-MAIZE",
 "Machine type": "Maize thresher",
 "Motor power": "1.5 kW (2.0 HP)",
 "Operating speed": "2000 RPM",
@@ -16880,7 +16426,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-TW-2-0HP-MAIZE — Maize Thresher 2.0 HP",
-"Model: Maize Thresher 1",
+"Model: KG-TW-2-0HP-MAIZE",
 "Machine type: Maize thresher",
 "Motor power: 1.5 kW (2.0 HP)",
 "Operating speed: 2000 RPM",
@@ -16890,8 +16436,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
-"product_type": "Threshers & Winnowers",
-"source_handle": "royal-kissan-maize-thresher-1"
+"product_type": "Threshers & Winnowers"
 },
 {
 "brand": "KrishiGears",
@@ -16908,7 +16453,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-tw-1-0hp-maize-1-1.webp"
 ],
 "specs": {
-"Model": "Maize Thresher 2",
+"Model": "KG-TW-1-0HP-MAIZE-1",
 "Machine type": "Maize thresher",
 "Motor power": "0.75 kW (1.0 HP)",
 "Operating speed": "2000 RPM",
@@ -16916,7 +16461,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-TW-1-0HP-MAIZE-1 — Maize Thresher 1.0 HP 1500 kg/hr",
-"Model: Maize Thresher 2",
+"Model: KG-TW-1-0HP-MAIZE-1",
 "Machine type: Maize thresher",
 "Motor power: 0.75 kW (1.0 HP)",
 "Operating speed: 2000 RPM",
@@ -16926,8 +16471,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
-"product_type": "Threshers & Winnowers",
-"source_handle": "royal-kissan-maize-thresher-2"
+"product_type": "Threshers & Winnowers"
 },
 {
 "brand": "KrishiGears",
@@ -16944,7 +16488,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-tw-1-0hp-maize-2-1.webp"
 ],
 "specs": {
-"Model": "Maize Thresher 3",
+"Model": "KG-TW-1-0HP-MAIZE-2",
 "Machine type": "Semi-automatic maize thresher",
 "Motor power": "0.75 kW (1.0 HP)",
 "Cutting speed": "1600 RPM",
@@ -16955,7 +16499,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-TW-1-0HP-MAIZE-2 — Maize Thresher 1.0 HP 2000 kg/hr",
-"Model: Maize Thresher 3",
+"Model: KG-TW-1-0HP-MAIZE-2",
 "Machine type: Semi-automatic maize thresher",
 "Motor power: 0.75 kW (1.0 HP)",
 "Cutting speed: 1600 RPM",
@@ -16965,8 +16509,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
-"product_type": "Threshers & Winnowers",
-"source_handle": "royal-kissan-maize-thresher-3"
+"product_type": "Threshers & Winnowers"
 },
 {
 "brand": "KrishiGears",
@@ -16983,14 +16526,14 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-nsm-gsm-038-1.webp"
 ],
 "specs": {
-"Model": "NSM-GSM-038",
+"Model": "KG-NSM-GSM-038",
 "Category": "Grass & Stubble Mowers",
 "Power or capacity": "212CC",
 "Warranty": "As per product and brand warranty terms"
 },
 "features": [
 "KrishiGears KG-NSM-GSM-038 — Grass Stubble Mower 212CC",
-"Model: NSM-GSM-038",
+"Model: KG-NSM-GSM-038",
 "Category: Grass & Stubble Mowers",
 "Power or capacity: 212CC",
 "Warranty: As per product and brand warranty terms",
@@ -16999,8 +16542,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
-"product_type": "Grass & Stubble Mowers",
-"source_handle": "royal-kissan-nsm-gsm-038"
+"product_type": "Grass & Stubble Mowers"
 },
 {
 "brand": "KrishiGears",
@@ -17017,14 +16559,14 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-nsm-gsm-048-1.webp"
 ],
 "specs": {
-"Model": "NSM-GSM-048",
+"Model": "KG-NSM-GSM-048",
 "Category": "Grass & Stubble Mowers",
 "Power or capacity": "212CC",
 "Warranty": "As per product and brand warranty terms"
 },
 "features": [
 "KrishiGears KG-NSM-GSM-048 — Grass Stubble Mower 212CC",
-"Model: NSM-GSM-048",
+"Model: KG-NSM-GSM-048",
 "Category: Grass & Stubble Mowers",
 "Power or capacity: 212CC",
 "Warranty: As per product and brand warranty terms",
@@ -17033,8 +16575,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
-"product_type": "Grass & Stubble Mowers",
-"source_handle": "royal-kissan-nsm-gsm-048"
+"product_type": "Grass & Stubble Mowers"
 },
 {
 "brand": "KrishiGears",
@@ -17051,14 +16592,14 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-nsm-gsm-020-1.webp"
 ],
 "specs": {
-"Model": "NSM-GSM-020",
+"Model": "KG-NSM-GSM-020",
 "Category": "Grass & Stubble Mowers",
 "Power or capacity": "212CC",
 "Warranty": "As per product and brand warranty terms"
 },
 "features": [
 "KrishiGears KG-NSM-GSM-020 — Grass & Stubble Mowers",
-"Model: NSM-GSM-020",
+"Model: KG-NSM-GSM-020",
 "Category: Grass & Stubble Mowers",
 "Power or capacity: 212CC",
 "Warranty: As per product and brand warranty terms",
@@ -17067,8 +16608,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
-"product_type": "Grass & Stubble Mowers",
-"source_handle": "royal-kissan-nsm-gsm-020"
+"product_type": "Grass & Stubble Mowers"
 },
 {
 "brand": "KrishiGears",
@@ -17085,14 +16625,14 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-nsm-gsm-028-1.webp"
 ],
 "specs": {
-"Model": "NSM-GSM-028",
+"Model": "KG-NSM-GSM-028",
 "Category": "Grass & Stubble Mowers",
 "Power or capacity": "212CC",
 "Warranty": "As per product and brand warranty terms"
 },
 "features": [
 "KrishiGears KG-NSM-GSM-028 — Grass Stubble Mower 212CC",
-"Model: NSM-GSM-028",
+"Model: KG-NSM-GSM-028",
 "Category: Grass & Stubble Mowers",
 "Power or capacity: 212CC",
 "Warranty: As per product and brand warranty terms",
@@ -17101,8 +16641,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
-"product_type": "Grass & Stubble Mowers",
-"source_handle": "royal-kissan-nsm-gsm-028"
+"product_type": "Grass & Stubble Mowers"
 },
 {
 "brand": "KrishiGears",
@@ -17119,7 +16658,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-rk-csp-up63-1.webp"
 ],
 "specs": {
-"Model": "RK-CSP-UP63-18",
+"Model": "KG-RK-CSP-UP63",
 "Engine": "2 STROKE, AIR COOLED",
 "Power": "2.8KW",
 "Capacity": "560ML",
@@ -17132,7 +16671,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-RK-CSP-UP63 — 18/22 Inch Chainsaw 3.5HP",
-"Model: RK-CSP-UP63-18",
+"Model: KG-RK-CSP-UP63",
 "Engine: 2 STROKE, AIR COOLED",
 "Power: 2.8KW",
 "Capacity: 560ML",
@@ -17142,8 +16681,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Chainsaws",
-"source_handle": "royal-kissan-rk-csp-up63-18-22"
+"product_type": "Chainsaws"
 },
 {
 "brand": "KrishiGears",
@@ -17160,7 +16698,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-rk-csp-up58-1.webp"
 ],
 "specs": {
-"Model": "RK-CSP-UP58-18",
+"Model": "KG-RK-CSP-UP58",
 "Engine": "2 STROKE, AIR COOLED",
 "Power": "2.3KW / 10000RPM",
 "Capacity": "560ML",
@@ -17173,7 +16711,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-RK-CSP-UP58 — Ultra Premium Chainsaw 3.2 HP 58cc (18/22 inch)",
-"Model: RK-CSP-UP58-18",
+"Model: KG-RK-CSP-UP58",
 "Engine: 2 STROKE, AIR COOLED",
 "Power: 2.3KW / 10000RPM",
 "Capacity: 560ML",
@@ -17183,8 +16721,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Chainsaws",
-"source_handle": "royal-kissan-rk-csp-up58-18-22"
+"product_type": "Chainsaws"
 },
 {
 "brand": "KrishiGears",
@@ -17201,7 +16738,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-nsm-csp-c58-1.webp"
 ],
 "specs": {
-"Model": "NSM-CSP-C58-18",
+"Model": "KG-NSM-CSP-C58",
 "Engine": "2 STROKE, AIR COOLED",
 "Power": "2.3KW / 10000RPM",
 "Capacity": "560ML",
@@ -17213,7 +16750,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-NSM-CSP-C58 — 18/22 Inch Chainsaw 3.2HP",
-"Model: NSM-CSP-C58-18",
+"Model: KG-NSM-CSP-C58",
 "Engine: 2 STROKE, AIR COOLED",
 "Power: 2.3KW / 10000RPM",
 "Capacity: 560ML",
@@ -17223,8 +16760,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Chainsaws",
-"source_handle": "royal-kissan-nsm-csp-c58-18-22"
+"product_type": "Chainsaws"
 },
 {
 "brand": "KrishiGears",
@@ -17241,7 +16777,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-np-icp-c177-1.webp"
 ],
 "specs": {
-"Model": "NP-ICP-C177",
+"Model": "KG-NP-ICP-C177",
 "Power": "5.22KW",
 "Displacement": "270CC",
 "Engine": "177F, 4 Stroke, Air Cooling",
@@ -17252,7 +16788,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-NP-ICP-C177 — 7.5HP Petrol Power Weeder",
-"Model: NP-ICP-C177",
+"Model: KG-NP-ICP-C177",
 "Power: 5.22KW",
 "Displacement: 270CC",
 "Engine: 177F, 4 Stroke, Air Cooling",
@@ -17262,8 +16798,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "royal-kissan-np-icp-c177"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -17280,7 +16815,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-nb-icp-c170-lsf-ldf-1.webp"
 ],
 "specs": {
-"Model": "NB-ICP-C170-LSF",
+"Model": "KG-NB-ICP-C170-LSF-LDF",
 "Power": "3.9KW",
 "Displacement": "212CC",
 "Engine": "170F, 4-Stroke, Air Cooling",
@@ -17292,7 +16827,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-NB-ICP-C170-LSF-LDF — 5.5HP Petrol Power Weeder",
-"Model: NB-ICP-C170-LSF",
+"Model: KG-NB-ICP-C170-LSF-LDF",
 "Power: 3.9KW",
 "Displacement: 212CC",
 "Engine: 170F, 4-Stroke, Air Cooling",
@@ -17302,8 +16837,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "royal-kissan-nb-icp-c170-lsf-ldf"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -17320,7 +16854,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-nb-icp-c170-1.webp"
 ],
 "specs": {
-"Model": "NB-ICP-C170",
+"Model": "KG-NB-ICP-C170",
 "Power": "3.9KW",
 "Displacement": "212 CC",
 "Engine": "170F, 4 STROKE, AIR COOLING",
@@ -17331,7 +16865,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-NB-ICP-C170 — 5.5HP Petrol Power Weeder (212cc)",
-"Model: NB-ICP-C170",
+"Model: KG-NB-ICP-C170",
 "Power: 3.9KW",
 "Displacement: 212 CC",
 "Engine: 170F, 4 STROKE, AIR COOLING",
@@ -17341,8 +16875,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "royal-kissan-nb-icp-c170"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -17359,7 +16892,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-rk-icp-p177-lde-1.webp"
 ],
 "specs": {
-"Model": "RK-ICP-P177-LDE",
+"Model": "KG-RK-ICP-P177-LDE",
 "Power": "5.22KW",
 "Displacement": "270CC",
 "Engine": "177F, 4 STROKE, AIR COOLING",
@@ -17370,7 +16903,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-RK-ICP-P177-LDE — 7.5HP Petrol Power Weeder (270cc)",
-"Model: RK-ICP-P177-LDE",
+"Model: KG-RK-ICP-P177-LDE",
 "Power: 5.22KW",
 "Displacement: 270CC",
 "Engine: 177F, 4 STROKE, AIR COOLING",
@@ -17380,8 +16913,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "royal-kissan-rk-icp-p177-lde"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -17398,7 +16930,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-rk-177f-wolf-1.webp"
 ],
 "specs": {
-"Model": "RK-177F-WOLF",
+"Model": "KG-RK-177F-WOLF",
 "Power": "5.5KW",
 "Displacement": "270CC",
 "Engine": "177F, BELT DRIVE MODEL, 4 STROKE",
@@ -17409,7 +16941,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-RK-177F-WOLF — 5.5HP Petrol Power Weeder (270cc)",
-"Model: RK-177F-WOLF",
+"Model: KG-RK-177F-WOLF",
 "Power: 5.5KW",
 "Displacement: 270CC",
 "Engine: 177F, BELT DRIVE MODEL, 4 STROKE",
@@ -17419,8 +16951,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "royal-kissan-rk-170f"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -17437,7 +16968,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-rk-icp-p170-lde-1.webp"
 ],
 "specs": {
-"Model": "RK-ICP-P170-LDE",
+"Model": "KG-RK-ICP-P170-LDE",
 "Power": "4KW",
 "Displacement": "212CC",
 "Engine": "170F, 4 Stroke, Air Cooling",
@@ -17448,7 +16979,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-RK-ICP-P170-LDE — 5.5HP Petrol Power Weeder",
-"Model: RK-ICP-P170-LDE",
+"Model: KG-RK-ICP-P170-LDE",
 "Power: 4KW",
 "Displacement: 212CC",
 "Engine: 170F, 4 Stroke, Air Cooling",
@@ -17458,8 +16989,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "royal-kissan-rk-icp-p170-lde"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -17476,7 +17006,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-rk-icp-up170-sh-1.webp"
 ],
 "specs": {
-"Model": "RK-ICP-UP170-SH",
+"Model": "KG-RK-ICP-UP170-SH",
 "Power": "4KW ENGINE",
 "Displacement": "212CC",
 "Engine": "170F, 4-STROKE, AIR COOLING",
@@ -17488,7 +17018,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-RK-ICP-UP170-SH — 5.2HP Petrol Power Weeder",
-"Model: RK-ICP-UP170-SH",
+"Model: KG-RK-ICP-UP170-SH",
 "Power: 4KW ENGINE",
 "Displacement: 212CC",
 "Engine: 170F, 4-STROKE, AIR COOLING",
@@ -17498,8 +17028,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "royal-kissan-rk-icp-up170-sh-ultra-premium"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -17516,7 +17045,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-rk-170f-1.webp"
 ],
 "specs": {
-"Model": "RK-170F",
+"Model": "KG-RK-170F",
 "Power": "3.9KW",
 "Displacement": "212CC",
 "Engine": "170F, 4-STROKE, AIR COOLING",
@@ -17528,7 +17057,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-RK-170F — 5.5HP Petrol Power Weeder",
-"Model: RK-170F",
+"Model: KG-RK-170F",
 "Power: 3.9KW",
 "Displacement: 212CC",
 "Engine: 170F, 4-STROKE, AIR COOLING",
@@ -17538,8 +17067,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "royal-kissan-nb-icp-c170-lce"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -17556,7 +17084,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-rk-icd-up186-sh-1.webp"
 ],
 "specs": {
-"Model": "RK-ICD-UP186-SH",
+"Model": "KG-RK-ICD-UP186-SH",
 "Power": "6.1KW",
 "Displacement": "418CC",
 "Engine": "186F, 4 STROKE, AIR COOLING",
@@ -17567,7 +17095,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-RK-ICD-UP186-SH — 8HP Diesel Power Weeder",
-"Model: RK-ICD-UP186-SH",
+"Model: KG-RK-ICD-UP186-SH",
 "Power: 6.1KW",
 "Displacement: 418CC",
 "Engine: 186F, 4 STROKE, AIR COOLING",
@@ -17577,8 +17105,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "royal-kissan-rk-icd-up186-sh"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -17595,7 +17122,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-nb-icd-c173-lsf-ldf-1.webp"
 ],
 "specs": {
-"Model": "NB-ICD-C173-LSF",
+"Model": "KG-NB-ICD-C173-LSF-LDF",
 "Power": "4 kW",
 "Displacement": "247 CC",
 "Engine": "173F, 4-Stroke, Air Cooling",
@@ -17607,7 +17134,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-NB-ICD-C173-LSF-LDF — 5.5HP Diesel Power Weeder (247cc)",
-"Model: NB-ICD-C173-LSF",
+"Model: KG-NB-ICD-C173-LSF-LDF",
 "Power: 4 kW",
 "Displacement: 247 CC",
 "Engine: 173F, 4-Stroke, Air Cooling",
@@ -17617,8 +17144,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "royal-kissan-nb-icd-c173-lsf-ldf"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -17636,7 +17162,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-nb-icd-c178-2.webp"
 ],
 "specs": {
-"Model": "NB-ICD-C178",
+"Model": "KG-NB-ICD-C178",
 "Power": "4.3 kW",
 "Displacement": "296 CC",
 "Engine": "178F, 4-Stroke, Air Cooling",
@@ -17648,7 +17174,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-NB-ICD-C178 — 7.5HP Diesel Power Weeder (4-Stroke)",
-"Model: NB-ICD-C178",
+"Model: KG-NB-ICD-C178",
 "Power: 4.3 kW",
 "Displacement: 296 CC",
 "Engine: 178F, 4-Stroke, Air Cooling",
@@ -17658,8 +17184,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "royal-kissan-nb-icd-c178"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -17676,7 +17201,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-rk-173f-1.webp"
 ],
 "specs": {
-"Model": "RK-173F",
+"Model": "KG-RK-173F",
 "Power": "4KW",
 "Displacement": "247CC",
 "Engine": "173F, 4-STROKE, AIR COOLING",
@@ -17688,7 +17213,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-RK-173F — 7.5HP Diesel Power Weeder (247cc)",
-"Model: RK-173F",
+"Model: KG-RK-173F",
 "Power: 4KW",
 "Displacement: 247CC",
 "Engine: 173F, 4-STROKE, AIR COOLING",
@@ -17698,8 +17223,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "royal-kissan-rk-173f"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -17716,7 +17240,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-nb-icd-c186-lce-1.webp"
 ],
 "specs": {
-"Model": "NB-ICD-C186-LCE",
+"Model": "KG-NB-ICD-C186-LCE",
 "Power": "6.1 kW",
 "Displacement": "418 CC",
 "Engine": "186F, 4-Stroke, Air Cooling",
@@ -17728,7 +17252,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-NB-ICD-C186-LCE — 8.5HP Diesel Power Weeder (418cc)",
-"Model: NB-ICD-C186-LCE",
+"Model: KG-NB-ICD-C186-LCE",
 "Power: 6.1 kW",
 "Displacement: 418 CC",
 "Engine: 186F, 4-Stroke, Air Cooling",
@@ -17738,8 +17262,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "royal-kissan-nb-icd-c186-lc"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -17756,7 +17279,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-nb-icd-c173-sf-df-1.webp"
 ],
 "specs": {
-"Model": "NB-ICD-C173-SF",
+"Model": "KG-NB-ICD-C173-SF-DF",
 "Power": "4 kW",
 "Displacement": "247 CC",
 "Engine": "173F, 4-Stroke, Air Cooling",
@@ -17768,7 +17291,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-NB-ICD-C173-SF-DF — 5.5HP Diesel Power Weeder (247cc)",
-"Model: NB-ICD-C173-SF",
+"Model: KG-NB-ICD-C173-SF-DF",
 "Power: 4 kW",
 "Displacement: 247 CC",
 "Engine: 173F, 4-Stroke, Air Cooling",
@@ -17778,8 +17301,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "royal-kissan-nb-icd-c173-sf-df"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -17796,7 +17318,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-nb-icd-c186-1.webp"
 ],
 "specs": {
-"Model": "NB-ICD-C186",
+"Model": "KG-NB-ICD-C186",
 "Power": "6.1 kW",
 "Displacement": "418 CC",
 "Engine": "186F, 4-Stroke, Air Cooling",
@@ -17808,7 +17330,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-NB-ICD-C186 — 8.5HP Diesel Power Weeder (418cc)",
-"Model: NB-ICD-C186",
+"Model: KG-NB-ICD-C186",
 "Power: 6.1 kW",
 "Displacement: 418 CC",
 "Engine: 186F, 4-Stroke, Air Cooling",
@@ -17818,8 +17340,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "royal-kissan-nb-icd-c186"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -17836,7 +17357,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-nb-icd-c178-e-1.webp"
 ],
 "specs": {
-"Model": "NB-ICD-C178-E",
+"Model": "KG-NB-ICD-C178-E",
 "Power": "4.3 kW",
 "Displacement": "296 CC",
 "Engine": "178F, 4-Stroke, Air Cooling",
@@ -17847,7 +17368,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-NB-ICD-C178-E — 7.5HP Diesel Power Weeder (296cc)",
-"Model: NB-ICD-C178-E",
+"Model: KG-NB-ICD-C178-E",
 "Power: 4.3 kW",
 "Displacement: 296 CC",
 "Engine: 178F, 4-Stroke, Air Cooling",
@@ -17857,8 +17378,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "royal-kissan-nb-icd-c178-e-classic"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -17875,7 +17395,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-rk-ms-hp02-1.webp"
 ],
 "specs": {
-"Model": "RK-MS-HP02",
+"Model": "KG-RK-MS-HP02",
 "Machine type": "Manual seeder",
 "Mouth size (length)": "9 cm",
 "Spacing": "13–25 cm",
@@ -17889,7 +17409,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-RK-MS-HP02 — Manual Seeder 9 cm Wide Mouth",
-"Model: RK-MS-HP02",
+"Model: KG-RK-MS-HP02",
 "Machine type: Manual seeder",
 "Mouth size (length): 9 cm",
 "Spacing: 13–25 cm",
@@ -17899,8 +17419,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Seeders",
-"source_handle": "royal-kissan-rk-ms-hp02"
+"product_type": "Seeders"
 },
 {
 "brand": "KrishiGears",
@@ -17917,7 +17436,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-rk-sf-hp01-1.webp"
 ],
 "specs": {
-"Model": "RK-SF-HP01",
+"Model": "KG-RK-SF-HP01",
 "Machine type": "Dual seed & fertilizer manual seeder",
 "Mouth size (length)": "9 cm",
 "Spacing": "26–29 cm",
@@ -17931,7 +17450,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-RK-SF-HP01 — Dual Seed & Fertilizer Manual Seeder",
-"Model: RK-SF-HP01",
+"Model: KG-RK-SF-HP01",
 "Machine type: Dual seed & fertilizer manual seeder",
 "Mouth size (length): 9 cm",
 "Spacing: 26–29 cm",
@@ -17941,8 +17460,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Seeders",
-"source_handle": "royal-kissan-rk-sf-hp01"
+"product_type": "Seeders"
 },
 {
 "brand": "KrishiGears",
@@ -17959,14 +17477,14 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-rk-ms-hh01-1.webp"
 ],
 "specs": {
-"Model": "RK-MS-HH01",
+"Model": "KG-RK-MS-HH01",
 "Machine type": "Manual single-barrel seeder",
 "Hole seeding rate": "1–3 seeds",
 "Seeding capacity": "5000–6000 seeds/day"
 },
 "features": [
 "KrishiGears KG-RK-MS-HH01 — Manual Single-Barrel Seeder",
-"Model: RK-MS-HH01",
+"Model: KG-RK-MS-HH01",
 "Machine type: Manual single-barrel seeder",
 "Hole seeding rate: 1–3 seeds",
 "Seeding capacity: 5000–6000 seeds/day",
@@ -17975,8 +17493,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Seeders",
-"source_handle": "royal-kissan-rk-ms-hh01"
+"product_type": "Seeders"
 },
 {
 "brand": "KrishiGears",
@@ -17993,7 +17510,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-rk-ms-hp01-1.webp"
 ],
 "specs": {
-"Model": "RK-MS-HP01",
+"Model": "KG-RK-MS-HP01",
 "Machine type": "Manual seeder",
 "Mouth size (length)": "6.5 cm",
 "Spacing": "13–25 cm",
@@ -18006,7 +17523,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-RK-MS-HP01 — Seeders — Manual seeder · 6.5 cm",
-"Model: RK-MS-HP01",
+"Model: KG-RK-MS-HP01",
 "Machine type: Manual seeder",
 "Mouth size (length): 6.5 cm",
 "Spacing: 13–25 cm",
@@ -18016,8 +17533,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Seeders",
-"source_handle": "royal-kissan-rk-ms-hp01"
+"product_type": "Seeders"
 },
 {
 "brand": "KrishiGears",
@@ -18036,7 +17552,7 @@ export const SUPPLIER_PRODUCTS = [
 "specs": {
 "KrishiGears 100m Agricultural Hose Pipe": "Hose Pipes same brand spraying accessory family; confirm pressure rating and connector",
 "KrishiGears 50m Agricultural Hose Pipe": "Hose Pipes same brand spraying accessory family; confirm pressure rating and connector",
-"Model": "RK-KSC-769/1E34F",
+"Model": "KG-RK-KSC-769-1E34F",
 "Tank capacity": "15L",
 "Pressure": "7.1L/MIN",
 "Pump": "COPPER",
@@ -18049,7 +17565,7 @@ export const SUPPLIER_PRODUCTS = [
 "KrishiGears KG-RK-KSC-769-1E34F — Knapsack Sprayer 1.2 HP 5L Copper Head",
 "KrishiGears 100m Agricultural Hose Pipe: Hose Pipes same brand spraying accessory family; confirm pressure rating and connector",
 "KrishiGears 50m Agricultural Hose Pipe: Hose Pipes same brand spraying accessory family; confirm pressure rating and connector",
-"Model: RK-KSC-769/1E34F",
+"Model: KG-RK-KSC-769-1E34F",
 "Tank capacity: 15L",
 "Pressure: 7.1L/MIN",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
@@ -18057,8 +17573,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
-"product_type": "Sprayers",
-"source_handle": "royal-kissan-rk-ksc-769-1e34f"
+"product_type": "Sprayers"
 },
 {
 "brand": "KrishiGears",
@@ -18077,7 +17592,7 @@ export const SUPPLIER_PRODUCTS = [
 "specs": {
 "KrishiGears 100m Agricultural Hose Pipe": "Hose Pipes same brand spraying accessory family; confirm pressure rating and connector",
 "KrishiGears 50m Agricultural Hose Pipe": "Hose Pipes same brand spraying accessory family; confirm pressure rating and connector",
-"Model": "MI-SSPU-C22",
+"Model": "KG-MI-SSPU-C22",
 "Pressure": "10–40 KG/CM²",
 "Motor/Engine": "4 Stroke, Single Cylinder, Air Cooled",
 "Power": "5.5 HP",
@@ -18088,7 +17603,7 @@ export const SUPPLIER_PRODUCTS = [
 "KrishiGears KG-MI-SSPU-C22 — U-Frame Power Sprayer Pump 5.5 HP 22 L/min",
 "KrishiGears 100m Agricultural Hose Pipe: Hose Pipes same brand spraying accessory family; confirm pressure rating and connector",
 "KrishiGears 50m Agricultural Hose Pipe: Hose Pipes same brand spraying accessory family; confirm pressure rating and connector",
-"Model: MI-SSPU-C22",
+"Model: KG-MI-SSPU-C22",
 "Pressure: 10–40 KG/CM²",
 "Motor/Engine: 4 Stroke, Single Cylinder, Air Cooled",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
@@ -18096,8 +17611,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
-"product_type": "Sprayers",
-"source_handle": "royal-kissan-mi-sspu-c22"
+"product_type": "Sprayers"
 },
 {
 "brand": "KrishiGears",
@@ -18116,7 +17630,7 @@ export const SUPPLIER_PRODUCTS = [
 "specs": {
 "KrishiGears 100m Agricultural Hose Pipe": "Hose Pipes same brand spraying accessory family; confirm pressure rating and connector",
 "KrishiGears 50m Agricultural Hose Pipe": "Hose Pipes same brand spraying accessory family; confirm pressure rating and connector",
-"Model": "MI-SSP-C30",
+"Model": "KG-MI-SSP-C30",
 "Pressure": "20–35 KG/CM²",
 "Motor/Engine": "4 Stroke, Single Cylinder, Air Cooled",
 "Power": "6.5 HP",
@@ -18127,7 +17641,7 @@ export const SUPPLIER_PRODUCTS = [
 "KrishiGears KG-MI-SSP-C30 — Heavy-Duty Power Sprayer 6.5 HP 40 L/min",
 "KrishiGears 100m Agricultural Hose Pipe: Hose Pipes same brand spraying accessory family; confirm pressure rating and connector",
 "KrishiGears 50m Agricultural Hose Pipe: Hose Pipes same brand spraying accessory family; confirm pressure rating and connector",
-"Model: MI-SSP-C30",
+"Model: KG-MI-SSP-C30",
 "Pressure: 20–35 KG/CM²",
 "Motor/Engine: 4 Stroke, Single Cylinder, Air Cooled",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
@@ -18135,8 +17649,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
-"product_type": "Sprayers",
-"source_handle": "royal-kissan-mi-ssp-c30"
+"product_type": "Sprayers"
 },
 {
 "brand": "KrishiGears",
@@ -18155,7 +17668,7 @@ export const SUPPLIER_PRODUCTS = [
 "specs": {
 "KrishiGears 100m Agricultural Hose Pipe": "Hose Pipes same brand spraying accessory family; confirm pressure rating and connector",
 "KrishiGears 50m Agricultural Hose Pipe": "Hose Pipes same brand spraying accessory family; confirm pressure rating and connector",
-"Model": "MI-SSP-C22",
+"Model": "KG-MI-SSP-C22",
 "Pressure": "10–40 KG/CM²",
 "Motor/Engine": "4 Stroke, Single Cylinder, Air Cooled",
 "Power": "5.5 HP",
@@ -18166,7 +17679,7 @@ export const SUPPLIER_PRODUCTS = [
 "KrishiGears KG-MI-SSP-C22 — U-Frame Power Sprayer 5.5 HP 4-Stroke",
 "KrishiGears 100m Agricultural Hose Pipe: Hose Pipes same brand spraying accessory family; confirm pressure rating and connector",
 "KrishiGears 50m Agricultural Hose Pipe: Hose Pipes same brand spraying accessory family; confirm pressure rating and connector",
-"Model: MI-SSP-C22",
+"Model: KG-MI-SSP-C22",
 "Pressure: 10–40 KG/CM²",
 "Motor/Engine: 4 Stroke, Single Cylinder, Air Cooled",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
@@ -18174,8 +17687,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
-"product_type": "Sprayers",
-"source_handle": "royal-kissan-mi-ssp-c22"
+"product_type": "Sprayers"
 },
 {
 "brand": "KrishiGears",
@@ -18194,7 +17706,7 @@ export const SUPPLIER_PRODUCTS = [
 "specs": {
 "KrishiGears 100m Agricultural Hose Pipe": "Hose Pipes same brand spraying accessory family; confirm pressure rating and connector",
 "KrishiGears 50m Agricultural Hose Pipe": "Hose Pipes same brand spraying accessory family; confirm pressure rating and connector",
-"Model": "RK-KSA-767/139F",
+"Model": "KG-RK-KSA-767-139F",
 "Tank capacity": "20L / 25L",
 "Pressure": "20KG/CM²",
 "Pump": "ALUMINIUM",
@@ -18207,7 +17719,7 @@ export const SUPPLIER_PRODUCTS = [
 "KrishiGears KG-RK-KSA-767-139F — Knapsack Sprayer 1.0 HP 20-25L Aluminium Head",
 "KrishiGears 100m Agricultural Hose Pipe: Hose Pipes same brand spraying accessory family; confirm pressure rating and connector",
 "KrishiGears 50m Agricultural Hose Pipe: Hose Pipes same brand spraying accessory family; confirm pressure rating and connector",
-"Model: RK-KSA-767/139F",
+"Model: KG-RK-KSA-767-139F",
 "Tank capacity: 20L / 25L",
 "Pressure: 20KG/CM²",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
@@ -18215,8 +17727,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
-"product_type": "Sprayers",
-"source_handle": "royal-kissan-rk-ksa-767-139f"
+"product_type": "Sprayers"
 },
 {
 "brand": "KrishiGears",
@@ -18235,7 +17746,7 @@ export const SUPPLIER_PRODUCTS = [
 "specs": {
 "KrishiGears 100m Agricultural Hose Pipe": "Hose Pipes same brand spraying accessory family; confirm pressure rating and connector",
 "KrishiGears 50m Agricultural Hose Pipe": "Hose Pipes same brand spraying accessory family; confirm pressure rating and connector",
-"Model": "RK-KSA-708/350",
+"Model": "KG-RK-KSA-708-350",
 "Tank capacity": "20L",
 "Pressure": "20KG/CM²",
 "Pump": "ALUMINIUM",
@@ -18248,7 +17759,7 @@ export const SUPPLIER_PRODUCTS = [
 "KrishiGears KG-RK-KSA-708-350 — Knapsack Sprayer 1.2 HP 20L Aluminium Head",
 "KrishiGears 100m Agricultural Hose Pipe: Hose Pipes same brand spraying accessory family; confirm pressure rating and connector",
 "KrishiGears 50m Agricultural Hose Pipe: Hose Pipes same brand spraying accessory family; confirm pressure rating and connector",
-"Model: RK-KSA-708/350",
+"Model: KG-RK-KSA-708-350",
 "Tank capacity: 20L",
 "Pressure: 20KG/CM²",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
@@ -18256,8 +17767,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
-"product_type": "Sprayers",
-"source_handle": "royal-kissan-rk-ksa-708-350"
+"product_type": "Sprayers"
 },
 {
 "brand": "KrishiGears",
@@ -18276,7 +17786,7 @@ export const SUPPLIER_PRODUCTS = [
 "specs": {
 "KrishiGears 100m Agricultural Hose Pipe": "Hose Pipes same brand spraying accessory family; confirm pressure rating and connector",
 "KrishiGears 50m Agricultural Hose Pipe": "Hose Pipes same brand spraying accessory family; confirm pressure rating and connector",
-"Model": "RK-KSC-708/350",
+"Model": "KG-RK-KSC-708-350",
 "Tank capacity": "20L",
 "Pressure": "20KG/CM²",
 "Pump": "COPPER",
@@ -18289,7 +17799,7 @@ export const SUPPLIER_PRODUCTS = [
 "KrishiGears KG-RK-KSC-708-350 — Knapsack Sprayer 1.2 HP 20L",
 "KrishiGears 100m Agricultural Hose Pipe: Hose Pipes same brand spraying accessory family; confirm pressure rating and connector",
 "KrishiGears 50m Agricultural Hose Pipe: Hose Pipes same brand spraying accessory family; confirm pressure rating and connector",
-"Model: RK-KSC-708/350",
+"Model: KG-RK-KSC-708-350",
 "Tank capacity: 20L",
 "Pressure: 20KG/CM²",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
@@ -18297,8 +17807,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
-"product_type": "Sprayers",
-"source_handle": "royal-kissan-rk-ksc-708-350"
+"product_type": "Sprayers"
 },
 {
 "brand": "KrishiGears",
@@ -18318,7 +17827,7 @@ export const SUPPLIER_PRODUCTS = [
 "specs": {
 "KrishiGears 100m Agricultural Hose Pipe": "Hose Pipes same brand spraying accessory family; confirm pressure rating and connector",
 "KrishiGears 50m Agricultural Hose Pipe": "Hose Pipes same brand spraying accessory family; confirm pressure rating and connector",
-"Model": "RK-HTP-50A",
+"Model": "KG-RK-HTP-50A",
 "Pressure": "1–5 KG/CM²",
 "Motor/Engine": "5–6.5 HP",
 "Power": "5–6.5 HP",
@@ -18328,7 +17837,7 @@ export const SUPPLIER_PRODUCTS = [
 "KrishiGears KG-RK-HTP-50A — Heavy-Duty HTP Sprayer 66 L/min 3-Piston Pump",
 "KrishiGears 100m Agricultural Hose Pipe: Hose Pipes same brand spraying accessory family; confirm pressure rating and connector",
 "KrishiGears 50m Agricultural Hose Pipe: Hose Pipes same brand spraying accessory family; confirm pressure rating and connector",
-"Model: RK-HTP-50A",
+"Model: KG-RK-HTP-50A",
 "Pressure: 1–5 KG/CM²",
 "Motor/Engine: 5–6.5 HP",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
@@ -18336,8 +17845,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
-"product_type": "HTP Sprayers",
-"source_handle": "royal-kissan-rk-htp-50a"
+"product_type": "HTP Sprayers"
 },
 {
 "brand": "KrishiGears",
@@ -18357,7 +17865,7 @@ export const SUPPLIER_PRODUCTS = [
 "specs": {
 "KrishiGears 100m Agricultural Hose Pipe": "Hose Pipes same brand spraying accessory family; confirm pressure rating and connector",
 "KrishiGears 50m Agricultural Hose Pipe": "Hose Pipes same brand spraying accessory family; confirm pressure rating and connector",
-"Model": "RK-HTP-80A",
+"Model": "KG-RK-HTP-80A",
 "Pressure": "1–5 KG/CM²",
 "Motor/Engine": "3–7.5 HP",
 "Power": "3–7.5 HP",
@@ -18367,7 +17875,7 @@ export const SUPPLIER_PRODUCTS = [
 "KrishiGears KG-RK-HTP-80A — Heavy-Duty HTP Sprayer 80 L/min 3-Piston Pump",
 "KrishiGears 100m Agricultural Hose Pipe: Hose Pipes same brand spraying accessory family; confirm pressure rating and connector",
 "KrishiGears 50m Agricultural Hose Pipe: Hose Pipes same brand spraying accessory family; confirm pressure rating and connector",
-"Model: RK-HTP-80A",
+"Model: KG-RK-HTP-80A",
 "Pressure: 1–5 KG/CM²",
 "Motor/Engine: 3–7.5 HP",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
@@ -18375,8 +17883,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
-"product_type": "HTP Sprayers",
-"source_handle": "royal-kissan-rk-htp-80a"
+"product_type": "HTP Sprayers"
 },
 {
 "brand": "KrishiGears",
@@ -18395,7 +17902,7 @@ export const SUPPLIER_PRODUCTS = [
 "specs": {
 "KrishiGears 100m Agricultural Hose Pipe": "Hose Pipes same brand spraying accessory family; confirm pressure rating and connector",
 "KrishiGears 50m Agricultural Hose Pipe": "Hose Pipes same brand spraying accessory family; confirm pressure rating and connector",
-"Model": "RK-HTP-22A",
+"Model": "KG-RK-HTP-22A",
 "Pressure": "0–40 KG/CM²",
 "Motor/Engine": "1–2 HP",
 "Power": "1–2 HP",
@@ -18405,7 +17912,7 @@ export const SUPPLIER_PRODUCTS = [
 "KrishiGears KG-RK-HTP-22A — Compact Power Sprayer 30 L/min 3-Piston Pump",
 "KrishiGears 100m Agricultural Hose Pipe: Hose Pipes same brand spraying accessory family; confirm pressure rating and connector",
 "KrishiGears 50m Agricultural Hose Pipe: Hose Pipes same brand spraying accessory family; confirm pressure rating and connector",
-"Model: RK-HTP-22A",
+"Model: KG-RK-HTP-22A",
 "Pressure: 0–40 KG/CM²",
 "Motor/Engine: 1–2 HP",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
@@ -18413,8 +17920,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
-"product_type": "HTP Sprayers",
-"source_handle": "royal-kissan-rk-htp-22a"
+"product_type": "HTP Sprayers"
 },
 {
 "brand": "KrishiGears",
@@ -18433,7 +17939,7 @@ export const SUPPLIER_PRODUCTS = [
 "specs": {
 "KrishiGears 100m Agricultural Hose Pipe": "Hose Pipes same brand spraying accessory family; confirm pressure rating and connector",
 "KrishiGears 50m Agricultural Hose Pipe": "Hose Pipes same brand spraying accessory family; confirm pressure rating and connector",
-"Model": "RK-HTP-30A",
+"Model": "KG-RK-HTP-30A",
 "Pressure": "0–40 KG/CM²",
 "Motor/Engine": "3–5.5 HP",
 "Power": "3–5.5 HP",
@@ -18443,7 +17949,7 @@ export const SUPPLIER_PRODUCTS = [
 "KrishiGears KG-RK-HTP-30A — HTP Sprayer 45 L/min 3-Piston Pump",
 "KrishiGears 100m Agricultural Hose Pipe: Hose Pipes same brand spraying accessory family; confirm pressure rating and connector",
 "KrishiGears 50m Agricultural Hose Pipe: Hose Pipes same brand spraying accessory family; confirm pressure rating and connector",
-"Model: RK-HTP-30A",
+"Model: KG-RK-HTP-30A",
 "Pressure: 0–40 KG/CM²",
 "Motor/Engine: 3–5.5 HP",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
@@ -18451,8 +17957,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
-"product_type": "HTP Sprayers",
-"source_handle": "royal-kissan-rk-htp-30a"
+"product_type": "HTP Sprayers"
 },
 {
 "brand": "KrishiGears",
@@ -18471,7 +17976,7 @@ export const SUPPLIER_PRODUCTS = [
 "specs": {
 "KrishiGears 100m Agricultural Hose Pipe": "Hose Pipes same brand spraying accessory family; confirm pressure rating and connector",
 "KrishiGears 50m Agricultural Hose Pipe": "Hose Pipes same brand spraying accessory family; confirm pressure rating and connector",
-"Model": "RK-KSA-769",
+"Model": "KG-RK-KSA-769-1E34F",
 "Tank capacity": "15L",
 "Pressure": "7.1L/MIN",
 "Pump": "ALUMINIUM",
@@ -18484,7 +17989,7 @@ export const SUPPLIER_PRODUCTS = [
 "KrishiGears KG-RK-KSA-769-1E34F — Knapsack Sprayer 1.2 HP 15L Aluminium Head",
 "KrishiGears 100m Agricultural Hose Pipe: Hose Pipes same brand spraying accessory family; confirm pressure rating and connector",
 "KrishiGears 50m Agricultural Hose Pipe: Hose Pipes same brand spraying accessory family; confirm pressure rating and connector",
-"Model: RK-KSA-769",
+"Model: KG-RK-KSA-769-1E34F",
 "Tank capacity: 15L",
 "Pressure: 7.1L/MIN",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
@@ -18492,8 +17997,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
-"product_type": "Sprayers",
-"source_handle": "royal-kissan-rk-ksa-769-1e34f"
+"product_type": "Sprayers"
 },
 {
 "brand": "KrishiGears",
@@ -18512,7 +18016,7 @@ export const SUPPLIER_PRODUCTS = [
 "specs": {
 "KrishiGears 100m Agricultural Hose Pipe": "Hose Pipes same brand spraying accessory family; confirm pressure rating and connector",
 "KrishiGears 50m Agricultural Hose Pipe": "Hose Pipes same brand spraying accessory family; confirm pressure rating and connector",
-"Model": "RK-PSA-768/350",
+"Model": "KG-RK-PSA-768-350",
 "Pressure": "20 kg/cm²",
 "Pump": "Aluminium",
 "Motor/Engine": "4 Stroke, GX35",
@@ -18523,7 +18027,7 @@ export const SUPPLIER_PRODUCTS = [
 "KrishiGears KG-RK-PSA-768-350 — Portable Sprayer 1.2 HP 20L Aluminium Head",
 "KrishiGears 100m Agricultural Hose Pipe: Hose Pipes same brand spraying accessory family; confirm pressure rating and connector",
 "KrishiGears 50m Agricultural Hose Pipe: Hose Pipes same brand spraying accessory family; confirm pressure rating and connector",
-"Model: RK-PSA-768/350",
+"Model: KG-RK-PSA-768-350",
 "Pressure: 20 kg/cm²",
 "Pump: Aluminium",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
@@ -18531,8 +18035,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
-"product_type": "Sprayers",
-"source_handle": "royal-kissan-rk-psa-768-350"
+"product_type": "Sprayers"
 },
 {
 "brand": "KrishiGears",
@@ -18551,7 +18054,7 @@ export const SUPPLIER_PRODUCTS = [
 "specs": {
 "KrishiGears 100m Agricultural Hose Pipe": "Hose Pipes same brand spraying accessory family; confirm pressure rating and connector",
 "KrishiGears 50m Agricultural Hose Pipe": "Hose Pipes same brand spraying accessory family; confirm pressure rating and connector",
-"Model": "RK-KSC-767/139F",
+"Model": "KG-RK-KSC-767-139F",
 "Tank capacity": "20L / 25L",
 "Pressure": "20KG/CM²",
 "Pump": "COPPER",
@@ -18564,7 +18067,7 @@ export const SUPPLIER_PRODUCTS = [
 "KrishiGears KG-RK-KSC-767-139F — Knapsack Sprayer 1.0 HP 20-25L Copper Head",
 "KrishiGears 100m Agricultural Hose Pipe: Hose Pipes same brand spraying accessory family; confirm pressure rating and connector",
 "KrishiGears 50m Agricultural Hose Pipe: Hose Pipes same brand spraying accessory family; confirm pressure rating and connector",
-"Model: RK-KSC-767/139F",
+"Model: KG-RK-KSC-767-139F",
 "Tank capacity: 20L / 25L",
 "Pressure: 20KG/CM²",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
@@ -18572,8 +18075,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
-"product_type": "Sprayers",
-"source_handle": "royal-kissan-rk-ksc-767-139f"
+"product_type": "Sprayers"
 },
 {
 "brand": "KrishiGears",
@@ -18592,22 +18094,21 @@ export const SUPPLIER_PRODUCTS = [
 "specs": {
 "KrishiGears 100m Agricultural Hose Pipe": "Hose Pipes same brand spraying accessory family; confirm pressure rating and connector",
 "KrishiGears 50m Agricultural Hose Pipe": "Hose Pipes same brand spraying accessory family; confirm pressure rating and connector",
-"Model": "RK-PSC-768/350",
+"Model": "KG-RK-PSC-768-350",
 "Power": "1.2HP"
 },
 "features": [
 "KrishiGears KG-RK-PSC-768-350 — Portable Sprayer 1.2 HP 20L Copper Head",
 "KrishiGears 100m Agricultural Hose Pipe: Hose Pipes same brand spraying accessory family; confirm pressure rating and connector",
 "KrishiGears 50m Agricultural Hose Pipe: Hose Pipes same brand spraying accessory family; confirm pressure rating and connector",
-"Model: RK-PSC-768/350",
+"Model: KG-RK-PSC-768-350",
 "Power: 1.2HP",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
 ],
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
-"product_type": "Sprayers",
-"source_handle": "royal-kissan-rk-psc-768-350"
+"product_type": "Sprayers"
 },
 {
 "brand": "KrishiGears",
@@ -18629,7 +18130,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-ea-63cc-free-6.webp"
 ],
 "specs": {
-"Model": "KrishiGears-EA-63CC",
+"Model": "KG-EA-63CC-FREE",
 "Engine": "63cc 2-stroke gasoline (mix ratio 25:1)",
 "Warranty": "2-year limited manufacturer warranty",
 "Category": "Earth Augers",
@@ -18638,7 +18139,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-EA-63CC-FREE — Earth Auger 63cc With 2 Auger Bit Free",
-"Model: KrishiGears-EA-63CC",
+"Model: KG-EA-63CC-FREE",
 "Engine: 63cc 2-stroke gasoline (mix ratio 25:1)",
 "Warranty: 2-year limited manufacturer warranty",
 "Category: Earth Augers",
@@ -18648,8 +18149,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Earth Augers",
-"source_handle": "rbd-earth-auger-63cc"
+"product_type": "Earth Augers"
 },
 {
 "brand": "KrishiGears",
@@ -18673,7 +18173,7 @@ export const SUPPLIER_PRODUCTS = [
 "KrishiGears Blade 3T Brush Cutter Blade": "Brush Cutter Blades same brand brush cutter blade category; confirm arbor and guard fitment",
 "KrishiGears Chain Saw Attachment for Brush Cutter": "Chainsaw Accessories same brand brush cutter attachment category; confirm shaft and coupler fitment",
 "KrishiGears Water Pump Attachment for Brush Cutter": "Water Pump Accessories same brand water pump attachment family; confirm mount and outlet size",
-"Model": "KrishiGears-SP-50CC-A",
+"Model": "KG-BC-50CC-SP-ATTACHMENTS-ALL",
 "Engine": "50cc 2-Stroke Petrol Engine",
 "Power": "Ideal for heavy farming and commercial use"
 },
@@ -18683,14 +18183,13 @@ export const SUPPLIER_PRODUCTS = [
 "KrishiGears Blade 3T Brush Cutter Blade: Brush Cutter Blades same brand brush cutter blade category; confirm arbor and guard fitment",
 "KrishiGears Chain Saw Attachment for Brush Cutter: Chainsaw Accessories same brand brush cutter attachment category; confirm shaft and coupler fitment",
 "KrishiGears Water Pump Attachment for Brush Cutter: Water Pump Accessories same brand water pump attachment family; confirm mount and outlet size",
-"Model: KrishiGears-SP-50CC-A",
+"Model: KG-BC-50CC-SP-ATTACHMENTS-ALL",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Brush Cutters",
-"source_handle": "rbd-50cc-side-pack-brush-cutter-with-all-attachments"
+"product_type": "Brush Cutters"
 },
 {
 "brand": "KrishiGears",
@@ -18716,7 +18215,7 @@ export const SUPPLIER_PRODUCTS = [
 "KrishiGears Blade 3T Brush Cutter Blade": "Brush Cutter Blades same brand brush cutter blade category; confirm arbor and guard fitment",
 "KrishiGears Chain Saw Attachment for Brush Cutter": "Chainsaw Accessories same brand brush cutter attachment category; confirm shaft and coupler fitment",
 "KrishiGears Water Pump Attachment for Brush Cutter": "Water Pump Accessories same brand water pump attachment family; confirm mount and outlet size",
-"Model": "KrishiGears-SP-50CC-T",
+"Model": "KG-BC-50CC-SP-TL",
 "Engine": "50cc petrol",
 "Carry style": "Side pack",
 "Included attachment": "Tiller"
@@ -18727,14 +18226,13 @@ export const SUPPLIER_PRODUCTS = [
 "KrishiGears Blade 3T Brush Cutter Blade: Brush Cutter Blades same brand brush cutter blade category; confirm arbor and guard fitment",
 "KrishiGears Chain Saw Attachment for Brush Cutter: Chainsaw Accessories same brand brush cutter attachment category; confirm shaft and coupler fitment",
 "KrishiGears Water Pump Attachment for Brush Cutter: Water Pump Accessories same brand water pump attachment family; confirm mount and outlet size",
-"Model: KrishiGears-SP-50CC-T",
+"Model: KG-BC-50CC-SP-TL",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Brush Cutters",
-"source_handle": "rbd-50cc-side-pack-brush-cutter-with-tiller"
+"product_type": "Brush Cutters"
 },
 {
 "brand": "KrishiGears",
@@ -18755,7 +18253,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-rm-1-5.webp"
 ],
 "specs": {
-"Model": "KrishiGears-RMG",
+"Model": "KG-RM-1",
 "Machine type": "Combined rice mill (multi-grain processor)",
 "Engine or motor": "Electric motor",
 "Horsepower / power": "3 HP",
@@ -18766,7 +18264,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-RM-1 — Rice Mills — Combined rice mill (multi-grain processor) · Electric motor",
-"Model: KrishiGears-RMG",
+"Model: KG-RM-1",
 "Machine type: Combined rice mill (multi-grain processor)",
 "Engine or motor: Electric motor",
 "Horsepower / power: 3 HP",
@@ -18776,8 +18274,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8437",
 "gst": 18,
-"product_type": "Rice Mills",
-"source_handle": "rbd-combined-rice-mill"
+"product_type": "Rice Mills"
 },
 {
 "brand": "KrishiGears",
@@ -18798,7 +18295,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-rm-2-5.webp"
 ],
 "specs": {
-"Model": "KrishiGears-RM",
+"Model": "KG-RM-2",
 "Machine type": "Mini rice mill (paddy milling)",
 "Engine or motor": "Electric motor",
 "Horsepower / power": "3 HP",
@@ -18809,7 +18306,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-RM-2 — Rice Mills — Mini rice mill (paddy milling) · Electric motor",
-"Model: KrishiGears-RM",
+"Model: KG-RM-2",
 "Machine type: Mini rice mill (paddy milling)",
 "Engine or motor: Electric motor",
 "Horsepower / power: 3 HP",
@@ -18819,8 +18316,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8437",
 "gst": 18,
-"product_type": "Rice Mills",
-"source_handle": "rbd-rice-mill"
+"product_type": "Rice Mills"
 },
 {
 "brand": "KrishiGears",
@@ -18841,7 +18337,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-sp-20l-bat-agricultural-5.webp"
 ],
 "specs": {
-"Model": "KrishiGears-20L-BSD",
+"Model": "KG-SP-20L-BAT-AGRICULTURAL",
 "Tank capacity": "20 Liters",
 "Power": "Dual motor delivers superior pressure",
 "Fuel": "Battery",
@@ -18851,7 +18347,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-SP-20L-BAT-AGRICULTURAL — 20L Agricultural Battery Sprayer – 12V Dual Motor",
-"Model: KrishiGears-20L-BSD",
+"Model: KG-SP-20L-BAT-AGRICULTURAL",
 "Tank capacity: 20 Liters",
 "Power: Dual motor delivers superior pressure",
 "Fuel: Battery",
@@ -18861,8 +18357,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
-"product_type": "Sprayers",
-"source_handle": "rbd-20l-dual-motor-battery-sprayer"
+"product_type": "Sprayers"
 },
 {
 "brand": "KrishiGears",
@@ -18884,7 +18379,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-sp-18l-bp-bat-6.webp"
 ],
 "specs": {
-"Model": "KrishiGears-18L-BS",
+"Model": "KG-SP-18L-BP-BAT",
 "Tank capacity": "18 liters",
 "Fuel": "Battery",
 "Weight": "5.5 kg",
@@ -18894,7 +18389,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-SP-18L-BP-BAT — 18L Backpack Battery Sprayer – 12V 8Ah",
-"Model: KrishiGears-18L-BS",
+"Model: KG-SP-18L-BP-BAT",
 "Tank capacity: 18 liters",
 "Fuel: Battery",
 "Weight: 5.5 kg",
@@ -18904,8 +18399,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
-"product_type": "Sprayers",
-"source_handle": "rbd-18l-backpack-battery-sprayer"
+"product_type": "Sprayers"
 },
 {
 "brand": "KrishiGears",
@@ -18931,7 +18425,7 @@ export const SUPPLIER_PRODUCTS = [
 "KrishiGears Blade 3T Brush Cutter Blade": "Brush Cutter Blades same brand brush cutter blade category; confirm arbor and guard fitment",
 "KrishiGears Chain Saw Attachment for Brush Cutter": "Chainsaw Accessories same brand brush cutter attachment category; confirm shaft and coupler fitment",
 "KrishiGears Water Pump Attachment for Brush Cutter": "Water Pump Accessories same brand water pump attachment family; confirm mount and outlet size",
-"Model": "KrishiGears-SP-50CC",
+"Model": "KG-BC-50CC-SP-ATTACHMENTS",
 "Power": "50 cc petrol engine"
 },
 "features": [
@@ -18940,14 +18434,13 @@ export const SUPPLIER_PRODUCTS = [
 "KrishiGears Blade 3T Brush Cutter Blade: Brush Cutter Blades same brand brush cutter blade category; confirm arbor and guard fitment",
 "KrishiGears Chain Saw Attachment for Brush Cutter: Chainsaw Accessories same brand brush cutter attachment category; confirm shaft and coupler fitment",
 "KrishiGears Water Pump Attachment for Brush Cutter: Water Pump Accessories same brand water pump attachment family; confirm mount and outlet size",
-"Model: KrishiGears-SP-50CC",
+"Model: KG-BC-50CC-SP-ATTACHMENTS",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
-"product_type": "Brush Cutters",
-"source_handle": "rbd-50cc-side-pack-brush-cutter-without-attachments"
+"product_type": "Brush Cutters"
 },
 {
 "brand": "KrishiGears",
@@ -18969,14 +18462,14 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-ea-52cc-free-6.webp"
 ],
 "specs": {
-"Model": "KrishiGears-EA-52CC",
+"Model": "KG-EA-52CC-FREE",
 "Category": "Earth Augers",
 "Power or capacity": "52cc",
 "Warranty": "Confirm current warranty before dispatch"
 },
 "features": [
 "KrishiGears KG-EA-52CC-FREE — Earth Auger 52cc With 2 Auger Bit Free",
-"Model: KrishiGears-EA-52CC",
+"Model: KG-EA-52CC-FREE",
 "Category: Earth Augers",
 "Power or capacity: 52cc",
 "Warranty: Confirm current warranty before dispatch",
@@ -18985,15 +18478,14 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Earth Augers",
-"source_handle": "rbd-earth-auger-52cc"
+"product_type": "Earth Augers"
 },
 {
 "brand": "KrishiGears",
 "slug": "kg-pr-6hp-seat-start",
 "category": "crop-reapers",
 "featured": false,
-"name": "KrishiGears KG-PR-6HP-SEAT-START 6HP Self-Start Power Reaper with Seat — KrishiGears-SPR-S",
+"name": "KrishiGears KG-PR-6HP-SEAT-START 6HP Self-Start Power Reaper with Seat",
 "model": "KG-PR-6HP-SEAT-START",
 "badges": [
 "B2B Quote",
@@ -19007,7 +18499,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-pr-6hp-seat-start-5.webp"
 ],
 "specs": {
-"Model": "KrishiGears-SPR-S",
+"Model": "KG-PR-6HP-SEAT-START",
 "Machine type": "Power Reaper",
 "Engine or motor": "Diesel engine",
 "Horsepower / power": "6 HP",
@@ -19016,8 +18508,8 @@ export const SUPPLIER_PRODUCTS = [
 "Warranty": "As per product and brand warranty terms"
 },
 "features": [
-"KrishiGears KG-PR-6HP-SEAT-START — 6HP Self-Start Power Reaper with Seat — KrishiGears-SPR-S",
-"Model: KrishiGears-SPR-S",
+"KrishiGears KG-PR-6HP-SEAT-START — 6HP Self-Start Power Reaper with Seat",
+"Model: KG-PR-6HP-SEAT-START",
 "Machine type: Power Reaper",
 "Engine or motor: Diesel engine",
 "Horsepower / power: 6 HP",
@@ -19027,8 +18519,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
-"product_type": "Power Reapers",
-"source_handle": "rbd-6hp-self-start-power-reaper-with-seat"
+"product_type": "Power Reapers"
 },
 {
 "brand": "KrishiGears",
@@ -19064,8 +18555,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
-"product_type": "Power Reapers",
-"source_handle": "rbd-self-start-steering-power-reaper-10hp-with-seat"
+"product_type": "Power Reapers"
 },
 {
 "brand": "KrishiGears",
@@ -19087,13 +18577,13 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-pr-10hp-seat-start-6.jpg"
 ],
 "specs": {
-"Model": "SPRS2025",
+"Model": "KG-PR-10HP-SEAT-START",
 "Machine type": "Power Reaper",
 "Warranty": "As per product and brand warranty terms"
 },
 "features": [
 "KrishiGears KG-PR-10HP-SEAT-START — 10HP Self-Start Power Reaper with Seat (Paddy & Wheat Harvester)",
-"Model: SPRS2025",
+"Model: KG-PR-10HP-SEAT-START",
 "Machine type: Power Reaper",
 "Warranty: As per product and brand warranty terms",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
@@ -19101,8 +18591,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
-"product_type": "Power Reapers",
-"source_handle": "rbd-self-start-power-reaper-10hp-with-seat"
+"product_type": "Power Reapers"
 },
 {
 "brand": "KrishiGears",
@@ -19124,20 +18613,19 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-pt-7hp-6.webp"
 ],
 "specs": {
-"Model": "KrishiGears-PT-7HP",
+"Model": "KG-PT-7HP",
 "Warranty": "As per product and brand warranty terms"
 },
 "features": [
 "KrishiGears KG-PT-7HP — 7.5HP Power Weeder 4-Stroke Petrol",
-"Model: KrishiGears-PT-7HP",
+"Model: KG-PT-7HP",
 "Warranty: As per product and brand warranty terms",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "rbd-7hp-power-weeder"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -19159,7 +18647,7 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-pw-6hp-dsl-6.webp"
 ],
 "specs": {
-"Model": "KrishiGears-600D",
+"Model": "KG-PW-6HP-DSL",
 "Power": "6HP",
 "Engine": "6 HP Diesel (4.2 kW @ 3600 RPM)",
 "Fuel": "Diesel",
@@ -19171,7 +18659,7 @@ export const SUPPLIER_PRODUCTS = [
 },
 "features": [
 "KrishiGears KG-PW-6HP-DSL — 6HP Diesel Power Weeder Heavy Duty",
-"Model: KrishiGears-600D",
+"Model: KG-PW-6HP-DSL",
 "Power: 6HP",
 "Engine: 6 HP Diesel (4.2 kW @ 3600 RPM)",
 "Fuel: Diesel",
@@ -19181,8 +18669,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "rbd-6hp-power-weeder-diesel"
+"product_type": "Power Weeders"
 },
 {
 "brand": "KrishiGears",
@@ -19216,8 +18703,7 @@ export const SUPPLIER_PRODUCTS = [
 "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
-"product_type": "Power Weeders",
-"source_handle": "rbd-7hp-self-start-power-weeder"
+"product_type": "Power Weeders"
 }
 ];
 

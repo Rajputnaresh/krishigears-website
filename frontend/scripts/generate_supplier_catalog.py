@@ -165,7 +165,7 @@ ALIAS_TOKENS = {
     "Riga Italy": {"riga", "italy", "ri"},
     "Royal Kissan": {"royal", "kissan", "rk"},
     "MITSUYAMA": {"mitsuyama", "my", "mi"},
-    "REALLY": {"really", "rapl", "ri", "ra"},
+    "REALLY": {"really", "rapl", "ra"},
     "LEO": {"leo"},
     "Mecstroke": {"mecstroke", "sm", "ms"},
     "RBD": {"rbd"},
@@ -403,6 +403,7 @@ def build_entries(snapshot: list[dict]) -> tuple[list[dict], dict[str, str]]:
         descriptor = norm_ws(re.sub(r"\s*[-–:]\s*[-–:]\s*", " — ", descriptor))
         descriptor = re.sub(r"\s+([,.;])", r"\1", descriptor).strip(" -–|:")
         descriptor = scrub_vendor_text(descriptor, vendor)
+        descriptor = re.sub(r"\s*[-–—]\s*KrishiGears-[A-Z0-9-]+\b", "", descriptor).strip(" -–—|:")
         # drop any leftover bare vendor alias at the start of the descriptor (X1, RBD, SM...)
         alias_tokens = set(ALIAS_TOKENS.get(vendor, set()))
         while descriptor:
@@ -423,7 +424,8 @@ def build_entries(snapshot: list[dict]) -> tuple[list[dict], dict[str, str]]:
                 specs[kk] = vv
         if not specs:
             specs = {"Machine Type": ptype or "Agricultural Machinery"}
-        specs.setdefault("Model", model)
+        # Always show the authoritative KG model code rather than a scrubbed supplier token (e.g. KrishiGears-CT)
+        specs["Model"] = model
 
         # Bland/generic descriptors ("Power Weeders", "Brush Cutters") get spec flavour
         if len(descriptor.split()) <= 3 and all(
@@ -478,7 +480,6 @@ def build_entries(snapshot: list[dict]) -> tuple[list[dict], dict[str, str]]:
             "hsn": hsn,
             "gst": gst,
             "product_type": ptype,
-            "source_handle": p.get("handle", ""),
         })
     if skipped:
         print(f"skipped {len(skipped)} supplier products already covered by curated KrishiGears models:")
