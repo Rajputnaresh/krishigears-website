@@ -75,14 +75,46 @@ function buildSearchBlob(prod) {
     .toLowerCase();
 }
 
+const INTENT_RULES = [
+  { qRe: /\b(auger|earthing|post\s*hole|gadda|bore\s*machine)\b/i, allowRe: /auger|earthing|eea700|ea\d/i },
+  { qRe: /\b(trencher|trench\s*digger|ditcher)\b/i, allowRe: /trench|ditch|tr15d/i },
+  { qRe: /\b(dehydrator|food\s*dryer|freeze\s*dryer)\b/i, allowRe: /dehydrat|kg-fd|kg-sd|kg-dfd/i },
+  { qRe: /\b(chainsaw|chain\s*saw|wood\s*cutter)\b/i, allowRe: /chainsaw|chain\s*saw|cs-?\d|st520/i },
+  { qRe: /\b(chaff|kadba|chara|fodder|kutti)\b/i, allowRe: /chaff|fodder|kutti|9z-|cc-?0/i },
+  { qRe: /\b(brush\s*cutter|grass\s*cutter|trimmer)\b/i, allowRe: /brush|grass|trimmer|hedge|bch-|gx35|gx50/i },
+  { qRe: /\b(reaper|harvester)\b/i, allowRe: /reaper|harvester|4g120|2fp|2fd|3fd|cr120/i },
+  { qRe: /\b(pallet\s*truck|stacker|drum\s*(?:lifter|trolley|carrier|tipper)|scissor\s*lift|platform\s*trolley|material\s*handling)\b/i, allowRe: /pallet|stacker|drum|scissor|platform\s*trolley|material\s*handling/i },
+  { qRe: /\b(pulverizer|chakki|atta|flour\s*mill|masala|oil\s*expeller|dough|vegetable\s*cutter|gravy|khoya|mawa|namkeen|deoiler)\b/i, allowRe: /pulveriz|chakki|atta|flour|masala|spice|oil\s*expell|dough|vegetable|gravy|khoya|mawa|namkeen|deoiler|mixer\s*grinder|food\s*process/i },
+  { qRe: /\b(power\s*weeder|back\s*rotary|rear\s*rotary|rotavator|tiller|weeder)\b/i, allowRe: /weeder|tiller|rotary|rotavator|170f|177f|186|188d|950a/i },
+  { qRe: /\b(water\s*pump|irrigation\s*pump)\b/i, allowRe: /water\s*pump|wp-?\d|mswp/i },
+  { qRe: /\b(sprayer|htp)\b/i, allowRe: /spray|htp|knapsack|psk/i },
+  { qRe: /\b(lawn\s*mower|mower)\b/i, allowRe: /lawn\s*mower|mower|lmp-|lm-?\d/i },
+];
+
+function detectFuel(prod) {
+  const txt = `${prod.name || ""} ${(prod.specs && (prod.specs.Fuel || prod.specs["Fuel Type"] || prod.specs.Engine)) || ""}`.toLowerCase();
+  if (/diesel/.test(txt)) return "Diesel";
+  if (/battery|cordless|lithium/.test(txt)) return "Battery";
+  if (/electric|220v|400w|watt/.test(txt) && !/petrol|diesel/.test(txt)) return "Electric";
+  if (/petrol|gasoline|2-?stroke|4-?stroke|ohv/.test(txt)) return "Petrol";
+  if (/manual|hand\s*pallet/.test(txt)) return "Manual";
+  return "";
+}
+
 function ProductsInner() {
   const router = useRouter();
   const searchParams = useSearchParams();
   const initialQ = searchParams.get("q") || searchParams.get("search") || "";
   const initialCat = searchParams.get("cat") || "all";
+  const initialBrand = searchParams.get("brand") || "all";
+  const initialFuel = searchParams.get("fuel") || "all";
+  const initialSort = searchParams.get("sort") || "relevance";
 
   const [query, setQuery] = useState(initialQ);
   const [activeCat, setActiveCat] = useState(initialCat);
+  const [activeBrand, setActiveBrand] = useState(initialBrand);
+  const [activeFuel, setActiveFuel] = useState(initialFuel);
+  const [sortBy, setSortBy] = useState(initialSort);
 
   useEffect(() => {
     const urlQ = searchParams.get("q") || searchParams.get("search") || "";
@@ -94,73 +126,142 @@ function ProductsInner() {
     () =>
       PRODUCTS.map((p) => {
         const blob = buildSearchBlob(p);
-        const identity = [p.name, p.model, p.slug, p.brand].filter(Boolean).join(" ");
-        return { prod: p, blob, compactBlob: compact(identity), compactName: compact(p.name + " " + (p.model || "")) };
+        const identity = [p.name, p.model, p.slug, p.brand, (p.category || "").replace(/-/g, " ")].filter(Boolean).join(" ");
+        return {
+          prod: p,
+          blob,
+          identityLc: identity.toLowerCase(),
+          fuel: detectFuel(p),
+          compactBlob: compact(identity),
+          compactName: compact(p.name + " " + (p.model || "")),
+        };
       }),
     []
   );
 
   const normalizedQ = useMemo(() => normalizeQuery(query), [query]);
 
-  const filtered = useMemo(() => {
-    const base = activeCat === "all" ? indexed : indexed.filter((x) => x.prod.category === activeCat);
-    if (!normalizedQ) return base.map((x) => x.prod);
+  /* Base intent-filtered matches BEFORE category/brand/fuel facets so facet counts stay dynamic */
+  const queryMatches = useMemo(() => {
+    if (!normalizedQ) return indexed;
+    const rule = INTENT_RULES.find((r) => r.qRe.test(normalizedQ));
     const tokens = normalizedQ.split(/\s+/).filter(Boolean);
     const cq = compact(normalizedQ);
-    return base
+    const scored = indexed
       .map((item) => {
+        if (rule && !rule.allowRe.test(item.identityLc)) return null;
         let score = 0;
         if (cq && item.compactName.includes(cq)) score += 100;
-        else if (cq && item.compactBlob.includes(cq)) score += 50;
+        else if (cq && item.compactBlob.includes(cq)) score += 70;
         let matched = 0;
         for (const t of tokens) {
           const ct = compact(t);
-          if (item.blob.includes(t) || (ct.length >= 2 && item.compactBlob.includes(ct))) {
+          if (item.identityLc.includes(t) || (ct.length >= 2 && item.compactBlob.includes(ct))) {
             matched += 1;
-            if ((item.prod.name || "").toLowerCase().includes(t)) score += 15;
-            if ((item.prod.model || "").toLowerCase().includes(t)) score += 20;
-            else score += 5;
+            if ((item.prod.name || "").toLowerCase().includes(t)) score += 25;
+            if ((item.prod.model || "").toLowerCase().includes(t)) score += 25;
+            else score += 12;
+          } else if (!rule && item.blob.includes(t)) {
+            matched += 1;
+            score += 3;
           }
         }
-        if (matched < tokens.length && score < 50) return null;
-        if (String(item.prod.brand || "").toLowerCase() === "krishigears") score += 2;
-        return { prod: item.prod, score };
+        if (matched < tokens.length && score < 70) return null;
+        if (String(item.prod.brand || "").toLowerCase() === "krishigears") score += 1;
+        return { item, score };
       })
       .filter(Boolean)
       .sort((a, b) => b.score - a.score)
-      .map((x) => x.prod);
-  }, [indexed, normalizedQ, activeCat]);
+      .map((x) => x.item);
+    return scored;
+  }, [indexed, normalizedQ]);
 
-  const syncUrl = (nextQ, nextCat) => {
+  const facetOptions = useMemo(() => {
+    const cats = new Map();
+    const brands = new Map();
+    const fuels = new Map();
+    for (const x of queryMatches) {
+      if (x.prod.category) cats.set(x.prod.category, (cats.get(x.prod.category) || 0) + 1);
+      if (x.prod.brand) brands.set(x.prod.brand, (brands.get(x.prod.brand) || 0) + 1);
+      if (x.fuel) fuels.set(x.fuel, (fuels.get(x.fuel) || 0) + 1);
+    }
+    return {
+      cats: [...cats.entries()].sort((a, b) => b[1] - a[1]),
+      brands: [...brands.entries()].sort((a, b) => b[1] - a[1]).slice(0, 12),
+      fuels: [...fuels.entries()].sort((a, b) => b[1] - a[1]),
+    };
+  }, [queryMatches]);
+
+  const filtered = useMemo(() => {
+    let list = queryMatches.filter((x) => {
+      if (activeCat !== "all" && x.prod.category !== activeCat) return false;
+      if (activeBrand !== "all" && x.prod.brand !== activeBrand) return false;
+      if (activeFuel !== "all" && x.fuel !== activeFuel) return false;
+      return true;
+    }).map((x) => x.prod);
+    if (sortBy === "price-asc") list = [...list].sort((a, b) => (a.price || 1e12) - (b.price || 1e12));
+    else if (sortBy === "price-desc") list = [...list].sort((a, b) => (b.price || 0) - (a.price || 0));
+    else if (sortBy === "name-asc") list = [...list].sort((a, b) => String(a.name || "").localeCompare(String(b.name || "")));
+    return list;
+  }, [queryMatches, activeCat, activeBrand, activeFuel, sortBy]);
+
+  const syncUrl = (nextQ, nextCat, nextBrand = activeBrand, nextFuel = activeFuel, nextSort = sortBy) => {
     const params = new URLSearchParams();
     if (nextQ.trim()) params.set("q", nextQ.trim());
     if (nextCat && nextCat !== "all") params.set("cat", nextCat);
+    if (nextBrand && nextBrand !== "all") params.set("brand", nextBrand);
+    if (nextFuel && nextFuel !== "all") params.set("fuel", nextFuel);
+    if (nextSort && nextSort !== "relevance") params.set("sort", nextSort);
     const qs = params.toString();
     router.replace(qs ? `/products?${qs}` : "/products", { scroll: false });
   };
 
-  const quickChips = ["7.5HP Power Weeder", "Back Rotary", "188FA Diesel", "TR15D Trencher", "Food Dehydrator", "Earth Auger", "950A", "Chaff Cutter"];
+  const resetAll = () => {
+    setQuery("");
+    setActiveCat("all");
+    setActiveBrand("all");
+    setActiveFuel("all");
+    setSortBy("relevance");
+    syncUrl("", "all", "all", "all", "relevance");
+  };
+
+  const quickChips = ["7.5HP Power Weeder", "Back Rotary", "TR15D Trencher", "Food Dehydrator", "Earth Auger", "Hand Pallet Truck", "Masala Grinder", "Brush Cutter"];
+  const isSearching = Boolean(query.trim());
+  const hasFilters = activeCat !== "all" || activeBrand !== "all" || activeFuel !== "all" || sortBy !== "relevance";
 
   return (
     <div data-testid="products-page" className="kg-section bg-background text-zinc-100">
       <div className="max-w-[1400px] mx-auto">
-        <div className="kg-eyebrow">Products We Supply</div>
-        <h1 className="kg-h1 mt-4 max-w-3xl text-white">
-          Certified Commercial Farm Machinery & Genuine Spares for <span className="text-lime-500">dealers, bulk buyers, FPOs, contractors, institutions and OEM distribution.</span>
-        </h1>
-        <p className="text-zinc-300 mt-6 max-w-2xl leading-relaxed">
-          Explore KrishiGears catalogue models for dealers, bulk buyers, FPOs, contractors, institutions and OEM distribution. Confirm supplied brand, availability and wholesale pricing by quotation. Retail buyers can browse separate listings on FarmingTools.in.
-        </p>
+        {!isSearching ? (
+          <>
+            <div className="kg-eyebrow">Products We Supply</div>
+            <h1 className="kg-h1 mt-4 max-w-3xl text-white">
+              Certified Commercial Farm Machinery & Genuine Spares for <span className="text-lime-500">dealers, bulk buyers, FPOs, contractors, institutions and OEM distribution.</span>
+            </h1>
+            <p className="text-zinc-300 mt-4 max-w-2xl leading-relaxed text-sm">
+              Explore KrishiGears catalogue models for dealers, bulk buyers, FPOs, contractors, institutions and OEM distribution. Retail buyers can browse separate listings on FarmingTools.in.
+            </p>
+          </>
+        ) : (
+          <div className="flex flex-wrap items-baseline justify-between gap-2 mb-2">
+            <h1 className="text-xl md:text-2xl font-display font-bold text-white">
+              Results for &ldquo;{query}&rdquo; <span className="text-lime-400 text-base font-mono tabular-nums">({filtered.length})</span>
+            </h1>
+            <button type="button" onClick={resetAll} className="text-xs text-lime-400 hover:underline font-semibold">
+              Clear search &amp; filters
+            </button>
+          </div>
+        )}
 
-        {/* Smart Catalog Search */}
-        <div className="mt-8 p-4 md:p-5 rounded-xl border border-zinc-800 bg-zinc-950/80 space-y-3">
+        {/* Compact Smart Catalog Search + Post-Search Filters */}
+        <div className={`${isSearching ? "mt-2" : "mt-6"} p-3.5 md:p-4 rounded-xl border border-zinc-800 bg-zinc-950/85 space-y-2.5`}>
           <form
             role="search"
             onSubmit={(e) => {
               e.preventDefault();
               syncUrl(query, activeCat);
             }}
-            className="flex flex-col sm:flex-row gap-2.5"
+            className="flex flex-col sm:flex-row gap-2"
           >
             <div className="relative flex-1">
               <Search className="absolute left-3.5 top-1/2 -translate-y-1/2 h-4 w-4 text-zinc-400" aria-hidden="true" />
@@ -170,21 +271,21 @@ function ProductsInner() {
                 onChange={(e) => {
                   const val = e.target.value;
                   setQuery(val);
-                  syncUrl(val, activeCat);
+                  setActiveCat("all");
+                  setActiveBrand("all");
+                  setActiveFuel("all");
+                  syncUrl(val, "all", "all", "all", sortBy);
                 }}
-                placeholder="Search by model (KG-186, 950A, 188FA, KS 1000), HP, crop, or Hinglish (rotavator, kadba kutti)…"
+                placeholder="Search by model (KG-186, 950A, TR15D), machine type, or Hinglish…"
                 aria-label="Search KrishiGears catalog"
-                className="w-full min-h-12 pl-10 pr-10 rounded-lg bg-zinc-900 border border-zinc-700 text-white placeholder:text-zinc-400 focus:outline-none focus:border-lime-500 text-sm"
+                className="w-full min-h-11 pl-10 pr-10 rounded-lg bg-zinc-900 border border-zinc-700 text-white placeholder:text-zinc-400 focus:outline-none focus:border-lime-500 text-sm"
               />
               {query && (
                 <button
                   type="button"
-                  onClick={() => {
-                    setQuery("");
-                    syncUrl("", activeCat);
-                  }}
+                  onClick={resetAll}
                   aria-label="Clear search"
-                  className="absolute right-2.5 top-1/2 -translate-y-1/2 h-8 w-8 inline-flex items-center justify-center rounded-md text-zinc-400 hover:text-white hover:bg-zinc-800"
+                  className="absolute right-2 top-1/2 -translate-y-1/2 h-8 w-8 inline-flex items-center justify-center rounded-md text-zinc-400 hover:text-white hover:bg-zinc-800"
                 >
                   <X className="h-4 w-4" />
                 </button>
@@ -192,50 +293,114 @@ function ProductsInner() {
             </div>
             <button
               type="submit"
-              className="min-h-12 px-6 rounded-lg bg-lime-500 hover:bg-lime-400 text-black font-bold text-sm transition"
+              className="min-h-11 px-5 rounded-lg bg-lime-500 hover:bg-lime-400 text-black font-bold text-sm transition"
             >
               Search
             </button>
+            <select
+              aria-label="Sort results"
+              value={sortBy}
+              onChange={(e) => {
+                setSortBy(e.target.value);
+                syncUrl(query, activeCat, activeBrand, activeFuel, e.target.value);
+              }}
+              className="min-h-11 px-3 rounded-lg bg-zinc-900 border border-zinc-700 text-zinc-200 text-xs font-semibold focus:outline-none focus:border-lime-500"
+            >
+              <option value="relevance">Sort: Relevance</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="name-asc">Name: A to Z</option>
+            </select>
           </form>
 
-          <div className="flex flex-wrap items-center gap-2">
-            <span className="text-[11px] font-bold uppercase tracking-wider text-zinc-400 mr-1">Popular:</span>
-            {quickChips.map((chip) => (
-              <button
-                key={chip}
-                type="button"
-                onClick={() => {
-                  setQuery(chip);
-                  setActiveCat("all");
-                  syncUrl(chip, "all");
-                }}
-                className="px-3 py-1.5 rounded-full text-xs font-semibold border border-zinc-700 bg-zinc-900 text-zinc-200 hover:border-lime-500 hover:text-lime-400 transition"
-              >
-                {chip}
-              </button>
-            ))}
-          </div>
+          {!isSearching && (
+            <div className="flex flex-wrap items-center gap-1.5">
+              <span className="text-[11px] font-bold uppercase tracking-wider text-zinc-400 mr-1">Popular:</span>
+              {quickChips.map((chip) => (
+                <button
+                  key={chip}
+                  type="button"
+                  onClick={() => {
+                    setQuery(chip);
+                    setActiveCat("all");
+                    setActiveBrand("all");
+                    setActiveFuel("all");
+                    syncUrl(chip, "all", "all", "all", sortBy);
+                  }}
+                  className="px-2.5 py-1 rounded-full text-xs font-semibold border border-zinc-700 bg-zinc-900 text-zinc-200 hover:border-lime-500 hover:text-lime-400 transition"
+                >
+                  {chip}
+                </button>
+              ))}
+            </div>
+          )}
 
-          {(query || activeCat !== "all") && (
-            <div className="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-zinc-800/80 text-xs text-zinc-300">
-              <span>
-                Showing <b className="text-lime-400 tabular-nums">{filtered.length}</b> of {PRODUCTS.length} models
-                {query ? <> for &ldquo;<b className="text-white">{query}</b>&rdquo;</> : null}
-                {normalizedQ && normalizedQ !== query.trim().toLowerCase() ? (
-                  <span className="text-zinc-400"> (matched via &ldquo;{normalizedQ}&rdquo;)</span>
-                ) : null}
-              </span>
-              <button
-                type="button"
-                onClick={() => {
-                  setQuery("");
-                  setActiveCat("all");
-                  syncUrl("", "all");
-                }}
-                className="text-lime-400 hover:underline font-semibold"
-              >
-                Reset search &amp; filters
-              </button>
+          {/* Post-Search Facet Filters */}
+          {(facetOptions.cats.length > 1 || facetOptions.brands.length > 1 || facetOptions.fuels.length > 1 || hasFilters) && (
+            <div className="pt-2 border-t border-zinc-800/80 space-y-2 text-xs">
+              {facetOptions.cats.length > 1 && (
+                <div className="flex flex-wrap items-center gap-1.5">
+                  <span className="text-[10px] font-bold uppercase tracking-wider text-zinc-400 w-16">Category</span>
+                  {facetOptions.cats.map(([cat, cnt]) => (
+                    <button
+                      key={cat}
+                      type="button"
+                      onClick={() => {
+                        const next = activeCat === cat ? "all" : cat;
+                        setActiveCat(next);
+                        syncUrl(query, next, activeBrand, activeFuel, sortBy);
+                      }}
+                      className={`px-2.5 py-1 rounded-full border font-semibold transition ${
+                        activeCat === cat ? "bg-lime-500/20 border-lime-500 text-lime-300" : "bg-zinc-900 border-zinc-700 text-zinc-300 hover:border-lime-500"
+                      }`}
+                    >
+                      {cat.replace(/-/g, " ")} <span className="opacity-70">{cnt}</span>
+                    </button>
+                  ))}
+                </div>
+              )}
+              {facetOptions.fuels.length > 1 && (
+                <div className="flex flex-wrap items-center gap-1.5">
+                  <span className="text-[10px] font-bold uppercase tracking-wider text-zinc-400 w-16">Fuel</span>
+                  {facetOptions.fuels.map(([fuel, cnt]) => (
+                    <button
+                      key={fuel}
+                      type="button"
+                      onClick={() => {
+                        const next = activeFuel === fuel ? "all" : fuel;
+                        setActiveFuel(next);
+                        syncUrl(query, activeCat, activeBrand, next, sortBy);
+                      }}
+                      className={`px-2.5 py-1 rounded-full border font-semibold transition ${
+                        activeFuel === fuel ? "bg-lime-500/20 border-lime-500 text-lime-300" : "bg-zinc-900 border-zinc-700 text-zinc-300 hover:border-lime-500"
+                      }`}
+                    >
+                      {fuel} <span className="opacity-70">{cnt}</span>
+                    </button>
+                  ))}
+                </div>
+              )}
+              {facetOptions.brands.length > 1 && (
+                <div className="flex flex-wrap items-center gap-1.5">
+                  <span className="text-[10px] font-bold uppercase tracking-wider text-zinc-400 w-16">Brand</span>
+                  {facetOptions.brands.map(([brand, cnt]) => (
+                    <button
+                      key={brand}
+                      type="button"
+                      onClick={() => {
+                        const next = activeBrand === brand ? "all" : brand;
+                        setActiveBrand(next);
+                        syncUrl(query, activeCat, next, activeFuel, sortBy);
+                      }}
+                      className={`px-2.5 py-1 rounded-full border font-semibold transition ${
+                        activeBrand === brand ? "bg-lime-500/20 border-lime-500 text-lime-300" : "bg-zinc-900 border-zinc-700 text-zinc-300 hover:border-lime-500"
+                      }`}
+                    >
+                      {brand} <span className="opacity-70">{cnt}</span>
+                    </button>
+                  ))}
+                </div>
+              )}
             </div>
           )}
         </div>
