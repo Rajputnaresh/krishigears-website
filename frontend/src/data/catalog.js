@@ -385,7 +385,7 @@ const warrantyStd = "12 months manufacturer warranty + KrishiGears after-sales s
 const warranty6 = "6 months manufacturer warranty + KrishiGears after-sales service network.";
 
 // ----------- PRODUCT CATALOG -----------
-export const PRODUCTS = [
+const ALL_PRODUCTS = [
   {
     "brand": "KrishiGears",
     "slug": "kg-7500",
@@ -486,6 +486,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "brand": "KrishiGears",
     "slug": "kg-173f-diesel",
     "category": "power-weeders",
@@ -529,6 +530,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "brand": "KrishiGears",
     "slug": "kg-177f-wolf",
     "category": "power-weeders",
@@ -572,6 +574,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "brand": "KrishiGears",
     "slug": "kg-icp-p170-lde",
     "category": "power-weeders",
@@ -616,6 +619,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "brand": "KrishiGears",
     "slug": "kg-icp-up170-sh",
     "category": "power-weeders",
@@ -659,6 +663,7 @@ export const PRODUCTS = [
     "video": "https://www.youtube.com/watch?v=MB_yQ1EkmUo"
   },
   {
+    "provisional": true,
     "brand": "KrishiGears",
     "slug": "kg-icd-up186-sh",
     "category": "power-weeders",
@@ -746,6 +751,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "brand": "KrishiGears",
     "slug": "kg-crankshaft",
     "category": "power-weeder-spare-parts",
@@ -785,6 +791,7 @@ export const PRODUCTS = [
     "gst": 18
   },
   {
+    "provisional": true,
     "brand": "KrishiGears",
     "slug": "kg-piston-ring",
     "category": "power-weeder-spare-parts",
@@ -824,6 +831,7 @@ export const PRODUCTS = [
     "gst": 18
   },
   {
+    "provisional": true,
     "brand": "KrishiGears",
     "slug": "kg-recoil-starter",
     "category": "power-weeder-spare-parts",
@@ -862,6 +870,7 @@ export const PRODUCTS = [
     "gst": 18
   },
   {
+    "provisional": true,
     "brand": "KrishiGears",
     "slug": "kg-rotary-blades",
     "category": "power-weeder-spare-parts",
@@ -901,6 +910,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "bi-750-pto-kibao",
     "category": "power-weeders",
     "name": "KrishiGears 750 PTO Kibao Series (7.5 HP max, Petrol / 4 Litre)",
@@ -1014,6 +1024,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "bi-750-pro-series-orange",
     "category": "power-weeders",
     "name": "KrishiGears 750 Pro Series – Orange (7.5 HP max, Petrol / 4 Litre)",
@@ -1071,6 +1082,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "bi-750-pro-series-yellow",
     "category": "power-weeders",
     "name": "KrishiGears 750 Pro Series – Yellow (7.5 HP max, Petrol / 4 Litre)",
@@ -1128,6 +1140,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "bi-850-series",
     "category": "power-weeders",
     "name": "KrishiGears 850 Kibao Series (7.5 HP max, Petrol / 4 Litre)",
@@ -1186,6 +1199,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "bi-950-series",
     "category": "power-weeders",
     "name": "KrishiGears 950 Kibao Series (7.5 HP max, Petrol / 4 Litre)",
@@ -1243,6 +1257,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "kg-1000d-kibao",
     "category": "power-weeders",
     "name": "KrishiGears KG-1000D Kibao Series (7.5 HP max, Diesel)",
@@ -1305,6 +1320,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "bi-bi-1000",
     "category": "power-weeders",
     "name": "KrishiGears Bi-1000 Diesel Series (7.5 HP max, Diesel)",
@@ -1367,6 +1383,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "kg-1050d-kibao",
     "category": "power-weeders",
     "name": "KrishiGears KG-1050D Kibao Series (7.5 HP max, Diesel / 4 Litre)",
@@ -1424,6 +1441,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "kg-1150d-manual",
     "category": "power-weeders",
     "name": "KrishiGears KG-1150D Diesel (Manual Start) (7.5 HP, Diesel)",
@@ -1483,6 +1501,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "kg-1150d-electric",
     "category": "power-weeders",
     "name": "KrishiGears KG-1150D Diesel (Electric Start) (7.5 HP, Diesel)",
@@ -1542,6 +1561,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "kg-188d-recoil",
     "category": "power-weeders",
     "name": "KrishiGears KG-188D Diesel (Recoil) (7.5 HP max, Diesel / 5.5 Litre)",
@@ -1602,6 +1622,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "kg-188d-electric",
     "category": "power-weeders",
     "name": "KrishiGears KG-188D Diesel (Electric Start) (7.5 HP max, Diesel / 5.5 Litre)",
@@ -1662,6 +1683,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "bi-1250-pro",
     "category": "power-weeders",
     "name": "KrishiGears 1250 PRO Series (7.5 HP max, Petrol)",
@@ -1719,6 +1741,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "bi-1250",
     "category": "power-weeders",
     "name": "KrishiGears 1250 Series (7.5 HP max, Petrol)",
@@ -1776,6 +1799,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "kg-750p-diesel",
     "category": "power-weeders",
     "name": "KrishiGears KG-750P Series (7.5 HP max, Diesel)",
@@ -1986,6 +2010,7 @@ export const PRODUCTS = [
     "gst": 18
   },
   {
+    "provisional": true,
     "slug": "kg-ea70",
     "category": "earth-augers",
     "name": "KrishiGears KG-EA70 3.5 HP (70cc) Commercial Earth Auger with Drill Bit",
@@ -2088,6 +2113,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "kg-1350-4wd",
     "category": "power-weeders",
     "name": "KrishiGears KG-1350 4WD Series (7.5 HP max, Diesel)",
@@ -2145,6 +2171,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "bi-bi-600",
     "category": "power-weeders",
     "name": "KrishiGears Bi-600 ATV Series (7.5 HP, Petrol)",
@@ -2201,6 +2228,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "bi-bi-600p-h-l",
     "category": "power-weeders",
     "name": "KrishiGears Bi-600P H/l Series (7.5 HP, Petrol)",
@@ -2257,6 +2285,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "kg-mw-70-mini",
     "category": "power-weeders",
     "name": "KrishiGears KG-MW-70 Mini Weeder (7.5 HP, Petrol)",
@@ -2310,6 +2339,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "ri-gr-8002-7762",
     "category": "power-weeders",
     "name": "KrishiGears Power Weeder 9 Hp Model-GR 8002 - Petrol",
@@ -2360,6 +2390,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "leo-ba-021-2486",
     "category": "power-weeders",
     "name": "KrishiGears Power Weeder 7.5hp Model No Ba-021 (7.5 Hp) - Petrol",
@@ -2410,6 +2441,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "ri-kpe-1000-17-2343",
     "category": "power-weeders",
     "name": "KrishiGears Model - Kpe- 1000 With Radial Tyre (7.5 Hp) - Petrol",
@@ -2460,6 +2492,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "ri-no-kpd-1350-2352",
     "category": "power-weeders",
     "name": "KrishiGears Power Weeder 10 Hp Model No Kpd-1350 E - Diesel",
@@ -2510,6 +2543,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "ri-kpe-1000-2342",
     "category": "power-weeders",
     "name": "KrishiGears Power Weeder Model - Kpe - 1000 (7.5 Hp) - Diesel",
@@ -2559,6 +2593,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "ri-kp-750-2344",
     "category": "power-weeders",
     "name": "KrishiGears Power Weeder Model Kp-750 (5 Hp) - Petrol",
@@ -2609,6 +2644,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "ri-kpd-1000-2347",
     "category": "power-weeders",
     "name": "KrishiGears Power Weeder Model Kpd - 1000 (7.5 Hp) - Diesel",
@@ -2659,6 +2695,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "ri-kpde-1000-2348",
     "category": "power-weeders",
     "name": "KrishiGears Power Weeder Model Kpde - 1000 (7.5 Hp) - Diesel",
@@ -2709,6 +2746,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "ri-kpd-1350-2349",
     "category": "power-weeders",
     "name": "KrishiGears Power Weeder Model Kpd- 1350 (10 hp) - Diesel",
@@ -2759,6 +2797,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "ri-kp-1050-ae-2350",
     "category": "power-weeders",
     "name": "KrishiGears Power Weeder Model KP-1050 AE (9 HP) - Petrol",
@@ -2809,6 +2848,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "ri-kpe-1050-a-2351",
     "category": "power-weeders",
     "name": "KrishiGears Power Weeder 10hp Model No Kpe-1050 A (10 Hp) - Diesel",
@@ -2858,6 +2898,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "ri-sc-820-6698",
     "category": "power-weeders",
     "name": "KrishiGears Power Weeder 7.5 Hp Sc -820 - Petrol",
@@ -2907,6 +2948,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "ri-sc-55-6691",
     "category": "power-weeders",
     "name": "KrishiGears Power Weeder Model Sc - 55 (7.5 Hp) - Petrol",
@@ -2957,6 +2999,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "ri-model-no-kp-2341",
     "category": "power-weeders",
     "name": "KrishiGears Power Weeder Model - Kp - 1000 (7.5 Hp) - Petrol",
@@ -3007,6 +3050,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "ri-sc-1150-6699",
     "category": "power-weeders",
     "name": "KrishiGears Power Weeder Model Sc - 1150 (9 Hp) - Petrol",
@@ -3057,6 +3101,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "ri-kpd-1350-e-2356",
     "category": "power-weeders",
     "name": "KrishiGears Power Weeder Model KPD- 1350-E (6 Hp) - OHV 4-Stroke",
@@ -3107,6 +3152,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "ri-sc-1000-d-4542",
     "category": "power-weeders",
     "name": "KrishiGears Power Weeder Model Sc - 1000-D (12 HP) - 4 Stroke",
@@ -3157,6 +3203,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "ri-kp-1050-a-e-5777",
     "category": "power-weeders",
     "name": "KrishiGears Power Weeder Model KP- 1050 A E (9 Hp) - Petrol",
@@ -3207,6 +3254,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "ri-kp-500-2346",
     "category": "power-weeders",
     "name": "KrishiGears Power Weeder Model Kp- 500 (5 Hp) - Petrol",
@@ -3257,6 +3305,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "ri-sc-800-6692",
     "category": "power-weeders",
     "name": "KrishiGears Power Weeder Model - Sc- 800 (7.5 Hp) - Petrol",
@@ -3307,6 +3356,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "ri-fj-1200-0927",
     "category": "power-weeders",
     "name": "KrishiGears Power Weeder Model Fj -1200",
@@ -3357,6 +3407,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "ri-fj-600-ho-2081",
     "category": "power-weeders",
     "name": "KrishiGears Power Weeder Model Fj - 600 Honda Powered (7.5 Hp)",
@@ -3403,6 +3454,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "ri-254022073-2073",
     "category": "power-weeders",
     "name": "KrishiGears Power Tiller Sc -90 7.5hp - 4 Stroke",
@@ -3453,6 +3505,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "ri-gx-160-2719",
     "category": "power-weeders",
     "name": "KrishiGears Power Weeder 7.5 Hp Model Gx-160 - 4 Stroke",
@@ -3503,6 +3556,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "ri-sc-1000-8480",
     "category": "power-weeders",
     "name": "KrishiGears Power Weeder Model - Sc-1000 (7.5 HP) - 4 Stroke OHV Petrol Engine",
@@ -3553,6 +3607,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "ri-sc-1000-s-7307",
     "category": "power-weeders",
     "name": "KrishiGears Power Weeder Model - Sc 1000-S (7.5 HP) - 170F Gasoline Engine 4 Stroke OHV Petrol Engine",
@@ -3603,6 +3658,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "ri-kp-1250-8465",
     "category": "power-weeders",
     "name": "KrishiGears Power Weeder Model-Kp 1250 (7.5 Hp) - Petrol",
@@ -3652,6 +3708,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "ri-cg-530-0002",
     "category": "power-weeders",
     "name": "KrishiGears Power Weeder Model Cg - 530 (3 hp) - 2 stroke",
@@ -3702,6 +3759,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "ri-sc-1000-z-e-3146",
     "category": "power-weeders",
     "name": "KrishiGears Power Weeder Model Sc 1000 Z- E (10 Hp) - Diesel",
@@ -3751,6 +3809,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "ri-cg-600-3322",
     "category": "power-weeders",
     "name": "KrishiGears Power Weeder Model - Cg - 600 (3 Hp) - Petrol",
@@ -3800,6 +3859,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "leo-cg-520-4521",
     "category": "power-weeders",
     "name": "KrishiGears Mini Tiller Model Cg 520 (2.4 Hp / 52 Cc) Cg 530 - 2-Stroke",
@@ -3850,6 +3910,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "leo-295837443-7443",
     "category": "brush-cutters",
     "name": "KrishiGears Side Pack Brushcutter CG-530 (2.4 HP) - 2 Stroke",
@@ -3900,6 +3961,7 @@ export const PRODUCTS = [
     "gst": 18
   },
   {
+    "provisional": true,
     "slug": "leo-cg-680-0294",
     "category": "power-weeders",
     "name": "KrishiGears Mini Tiller - Model CG-680 - 2-Stroke",
@@ -3950,6 +4012,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "leo-253407350-7350",
     "category": "farm-machinery",
     "name": "KrishiGears Chain Saw 62 Cc 2 Stroke (2.2 kW)",
@@ -3998,6 +4061,7 @@ export const PRODUCTS = [
     "gst": 18
   },
   {
+    "provisional": true,
     "slug": "leo-rover-850-sp-1843",
     "category": "lawn-mowers",
     "name": "KrishiGears Walk Behind Mowers Model ROVER-850 SP (5.5 HP)",
@@ -4049,6 +4113,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "leo-254165680-5680",
     "category": "farm-machinery",
     "name": "KrishiGears Earth Auger Wheel Type 3.5hp / 68cc",
@@ -4098,6 +4163,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "leo-wp-15-2557",
     "category": "farm-machinery",
     "name": "KrishiGears Water Pump Model Wp -15 (1 HP) - 4 Stroke",
@@ -4147,6 +4213,7 @@ export const PRODUCTS = [
     "gst": 18
   },
   {
+    "provisional": true,
     "slug": "leo-303454139-4139",
     "category": "brush-cutters",
     "name": "KrishiGears Rotary Slasher Shrub Master (10 hp) - Petrol",
@@ -4197,6 +4264,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "leo-392-9514",
     "category": "lawn-mowers",
     "name": "KrishiGears Rotary Lawn Mower Model 392 (7.5 HP) - Petrol",
@@ -4247,6 +4315,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "leo-393-9876",
     "category": "lawn-mowers",
     "name": "KrishiGears Rotary Lawn Mower Model 393 (7.5 HP) - Petrol",
@@ -4297,6 +4366,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "leo-0378-1872",
     "category": "lawn-mowers",
     "name": "KrishiGears Wheel Type Manual Lawn Mower (steel Frame) (Model 0378 )",
@@ -4347,6 +4417,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "leo-297634235-4235",
     "category": "farm-machinery",
     "name": "KrishiGears Chaff Cutter Machine - Electric",
@@ -4396,6 +4467,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "leo-chain-saw-sh-6799",
     "category": "power-weeder-spare-parts",
     "name": "KrishiGears Electric Chain Sharpener",
@@ -4440,6 +4512,7 @@ export const PRODUCTS = [
     "gst": 18
   },
   {
+    "provisional": true,
     "slug": "leo-34586930-6930",
     "category": "power-weeder-spare-parts",
     "name": "KrishiGears Cast Iron Clutch Brush Cutter - Petrol/Diesel",
@@ -4489,6 +4562,7 @@ export const PRODUCTS = [
     "gst": 18
   },
   {
+    "provisional": true,
     "slug": "leo-34586928-6928",
     "category": "power-weeder-spare-parts",
     "name": "KrishiGears Carburetor For Brush Cutter Parts",
@@ -4539,6 +4613,7 @@ export const PRODUCTS = [
     "gst": 18
   },
   {
+    "provisional": true,
     "slug": "leo-34586965-6965",
     "category": "power-weeder-spare-parts",
     "name": "KrishiGears Tap N GO Brush Cutter - Petrol/Diesel",
@@ -4588,6 +4663,7 @@ export const PRODUCTS = [
     "gst": 18
   },
   {
+    "provisional": true,
     "slug": "leo-303454205-4205",
     "category": "power-weeder-spare-parts",
     "name": "KrishiGears Brush Cutter Trimmer Line",
@@ -4636,6 +4712,7 @@ export const PRODUCTS = [
     "gst": 18
   },
   {
+    "provisional": true,
     "slug": "leo-34586948-6948",
     "category": "power-weeder-spare-parts",
     "name": "KrishiGears Cast Iron Spark Plug Cap For Brush Cutter",
@@ -4686,6 +4763,7 @@ export const PRODUCTS = [
     "gst": 18
   },
   {
+    "provisional": true,
     "slug": "leo-26277631-7631",
     "category": "power-weeder-spare-parts",
     "name": "KrishiGears Brush Cutter Spare Parts",
@@ -4735,6 +4813,7 @@ export const PRODUCTS = [
     "gst": 18
   },
   {
+    "provisional": true,
     "slug": "leo-34586968-6968",
     "category": "power-weeder-spare-parts",
     "name": "KrishiGears 5 INCH 2 Tooth Brush Cutter Blade",
@@ -4785,6 +4864,7 @@ export const PRODUCTS = [
     "gst": 18
   },
   {
+    "provisional": true,
     "slug": "leo-34586974-6974",
     "category": "power-weeder-spare-parts",
     "name": "KrishiGears 10 INCH HSS Brush Cutter Blades",
@@ -4834,6 +4914,7 @@ export const PRODUCTS = [
     "gst": 18
   },
   {
+    "provisional": true,
     "slug": "leo-34586983-6983",
     "category": "power-weeder-spare-parts",
     "name": "KrishiGears 10 INCH Silver 100 T Brush Cutter Blade",
@@ -4883,6 +4964,7 @@ export const PRODUCTS = [
     "gst": 18
   },
   {
+    "provisional": true,
     "slug": "leo-34586972-6972",
     "category": "power-weeder-spare-parts",
     "name": "KrishiGears 2 Tooth Brush Cutter Blade",
@@ -4932,6 +5014,7 @@ export const PRODUCTS = [
     "gst": 18
   },
   {
+    "provisional": true,
     "slug": "leo-397-9478",
     "category": "lawn-mowers",
     "name": "KrishiGears Wheel Type Lawn Mower Model- 397",
@@ -4981,6 +5064,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "leo-391-7692",
     "category": "lawn-mowers",
     "name": "KrishiGears Rotary Lawn Mower Model 391 (5 hp 139 cc)",
@@ -5030,6 +5114,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "leo-395-9215",
     "category": "lawn-mowers",
     "name": "KrishiGears Rotary Lawn Mower Model 395 - Petrol",
@@ -5080,6 +5165,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "leo-zf-6123-4367",
     "category": "lawn-mowers",
     "name": "KrishiGears Rotary Lawn Mower Model ZF - 6123 (1600 W) - Electric",
@@ -5130,6 +5216,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "leo-376-8052",
     "category": "lawn-mowers",
     "name": "KrishiGears Rotary Lawn Mower Model 376 (1600 W)",
@@ -5180,6 +5267,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "leo-0382-18-inc-2366",
     "category": "lawn-mowers",
     "name": "KrishiGears Engine Heavy Duty Roller Model 0382 18 INCH Lawn Mower",
@@ -5230,6 +5318,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "leo-376-in-22-in-5239",
     "category": "lawn-mowers",
     "name": "KrishiGears Rotary Lawn Mower Model 376 in 22 inch - Electric",
@@ -5280,6 +5369,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "ri-394-8942",
     "category": "lawn-mowers",
     "name": "KrishiGears Rotary Lawn Mower Model 394 - Petrol",
@@ -5330,6 +5420,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "leo-376-in-17-7094",
     "category": "lawn-mowers",
     "name": "KrishiGears Rotary Lawn Mower Model 376 in 17 (1200 W) - Electric",
@@ -5380,6 +5471,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "leo-0385-8277",
     "category": "lawn-mowers",
     "name": "KrishiGears Power Lawn Mower Model 0385",
@@ -5429,6 +5521,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "ri-332541464-1464",
     "category": "lawn-mowers",
     "name": "KrishiGears Rotary Lawn Mower (7.5 HP) - Petrol",
@@ -5480,6 +5573,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "leo-390-7210",
     "category": "lawn-mowers",
     "name": "KrishiGears Rotary Lawn Mower Model 390 (5 HP 139cc)",
@@ -5528,6 +5622,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "leo-pro-cut-910-3461",
     "category": "lawn-mowers",
     "name": "KrishiGears 50 mm Model Pro Cut-910 Walk Behind Mowers (2.04 HP)",
@@ -5579,6 +5674,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "leo-zf-6127-7076",
     "category": "lawn-mowers",
     "name": "KrishiGears Rotary Lawn Mower Model ZF - 6127 (1600 W)",
@@ -5629,6 +5725,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "leo-zf-6124-1571",
     "category": "lawn-mowers",
     "name": "KrishiGears Rotary Lawn Mower Model Zf - 6124 (1200 W)",
@@ -5679,6 +5776,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "ri-bkr-ri-1800-3962",
     "category": "lawn-mowers",
     "name": "KrishiGears Rotary Lawn Mower Model - 396 (1800 W)",
@@ -5729,6 +5827,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "leo-pro-cut-910-8493",
     "category": "lawn-mowers",
     "name": "KrishiGears 14 Inch Model Pro Cut-910 Walk Behind Lawn Mowers (2.1 hp)",
@@ -5780,6 +5879,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "ri-332551977-1977",
     "category": "lawn-mowers",
     "name": "KrishiGears 45cm 10mm Manual Cutting Lawn Mower (1 HP)",
@@ -5831,6 +5931,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "leo-model-rover-9908",
     "category": "lawn-mowers",
     "name": "KrishiGears Rover- Model- 850 SP Walk Behind Lawn Mowers",
@@ -5882,6 +5983,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "ri-376-in-17-2952",
     "category": "lawn-mowers",
     "name": "KrishiGears Rotary Lawn Mower Model 376 in 17 (2 HP) - Electric",
@@ -5933,6 +6035,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "ri-376-in-22-in-6681",
     "category": "lawn-mowers",
     "name": "KrishiGears Rotary Lawn Mower Model 376 in 22 inch (3 HP) - Electric",
@@ -5984,6 +6087,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "ri-392-7363",
     "category": "lawn-mowers",
     "name": "KrishiGears Rotary Lawn Mower Model 392 (7.5 HP) - Petrol",
@@ -6035,6 +6139,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "leo-0381-5052",
     "category": "lawn-mowers",
     "name": "KrishiGears Diesel Ride On Lawn Mower Model - 0381 (5 HP)",
@@ -6085,6 +6190,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "leo-386-9195",
     "category": "lawn-mowers",
     "name": "KrishiGears Roller Type Petrol Lawn Mower Model - 386",
@@ -6135,6 +6241,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "leo-20402307-2307",
     "category": "farm-machinery",
     "name": "KrishiGears Garden Roller",
@@ -6184,6 +6291,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "leo-382-8975",
     "category": "lawn-mowers",
     "name": "KrishiGears Roller Type Petrol Lawn Mower Model - 382",
@@ -6233,6 +6341,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "leo-258558586-8586",
     "category": "lawn-mowers",
     "name": "KrishiGears Cub Cadet - Lx46 Fab Lawn Mower (20 HP)",
@@ -6284,6 +6393,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "leo-0381-9107",
     "category": "lawn-mowers",
     "name": "KrishiGears Roller Type Diesel Lawn Mower Model - 0381 (15 HP)",
@@ -6334,6 +6444,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "leo-model-pro-cu-0732",
     "category": "lawn-mowers",
     "name": "KrishiGears 18 Inch Model Pro Cut-720 Walk Behind Mowers",
@@ -6385,6 +6496,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "leo-296052269-2269",
     "category": "brush-cutters",
     "name": "KrishiGears Wheel String Trimmer (1.0 kW) - Petrol",
@@ -6435,6 +6547,7 @@ export const PRODUCTS = [
     "gst": 18
   },
   {
+    "provisional": true,
     "slug": "leo-297386313-6313",
     "category": "lawn-mowers",
     "name": "KrishiGears Rotary Mower Self Propelled 225cc",
@@ -6481,6 +6594,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "leo-0381-2663",
     "category": "lawn-mowers",
     "name": "KrishiGears Roller Type Diesel Lawn Mower Model - 0381 (20 HP)",
@@ -6531,6 +6645,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "leo-pro-cut-950-4145",
     "category": "lawn-mowers",
     "name": "KrishiGears 15 Mm Model Pro Cut-950 Walk Behind Mowers (2.24 HP)",
@@ -6582,6 +6697,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "leo-model-rover-7967",
     "category": "lawn-mowers",
     "name": "KrishiGears 18 INCH Model ROVER-820 Petrol Walk Behind Mowers",
@@ -6633,6 +6749,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "leo-375-3993",
     "category": "lawn-mowers",
     "name": "KrishiGears Green Mower Model - 375 (5.5 HP)",
@@ -6683,6 +6800,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "leo-322540525-0525",
     "category": "brush-cutters",
     "name": "KrishiGears Wheeled String Trimmer (4.5 kW) - Petrol",
@@ -6733,6 +6851,7 @@ export const PRODUCTS = [
     "gst": 18
   },
   {
+    "provisional": true,
     "slug": "leo-386-8522",
     "category": "lawn-mowers",
     "name": "KrishiGears Roller Type Electric Lawn Mower Model - 386 - Corded Electric",
@@ -6783,6 +6902,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "leo-zf6127-leo-e-3513",
     "category": "lawn-mowers",
     "name": "KrishiGears Model ZF6127 Electric Lawn Mower (1600 W)",
@@ -6833,6 +6953,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "leo-384-8837",
     "category": "lawn-mowers",
     "name": "KrishiGears Roller Type Lawn Mower Model - 384",
@@ -6883,6 +7004,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "leo-cg-530-9160",
     "category": "brush-cutters",
     "name": "KrishiGears Brushcutter Model Cg-530 (2.4 hp 50cc) - 2 Stroke",
@@ -6933,6 +7055,7 @@ export const PRODUCTS = [
     "gst": 18
   },
   {
+    "provisional": true,
     "slug": "leo-cg-530-8458",
     "category": "brush-cutters",
     "name": "KrishiGears Multi Tool Brush Cutter Model -Cg 530 (2.4 HP 52cc) - 2 Stroke",
@@ -6983,6 +7106,7 @@ export const PRODUCTS = [
     "gst": 18
   },
   {
+    "provisional": true,
     "slug": "leo-297263000-3000",
     "category": "brush-cutters",
     "name": "KrishiGears Back Pack Brushcutter Gx- 50 (2.0 kW) - 4 stroke",
@@ -7033,6 +7157,7 @@ export const PRODUCTS = [
     "gst": 18
   },
   {
+    "provisional": true,
     "slug": "leo-297380561-0561",
     "category": "brush-cutters",
     "name": "KrishiGears Cordless Brush Cutter (1.5 HP) - battery operated",
@@ -7083,6 +7208,7 @@ export const PRODUCTS = [
     "gst": 18
   },
   {
+    "provisional": true,
     "slug": "leo-re-1400-6087",
     "category": "brush-cutters",
     "name": "KrishiGears Electric Brush Cutter Model Re-1400 (1400 watts)",
@@ -7132,6 +7258,7 @@ export const PRODUCTS = [
     "gst": 18
   },
   {
+    "provisional": true,
     "slug": "leo-re-2200-9709",
     "category": "brush-cutters",
     "name": "KrishiGears Electric Brush Cutter Model Re-2200 (2.0 kW)",
@@ -7182,6 +7309,7 @@ export const PRODUCTS = [
     "gst": 18
   },
   {
+    "provisional": true,
     "slug": "leo-297279169-9169",
     "category": "brush-cutters",
     "name": "KrishiGears Mitsubishi Powered Brushcutter - Tu-43 (2.1hp) - 2 Stroke",
@@ -7233,6 +7361,7 @@ export const PRODUCTS = [
     "gst": 18
   },
   {
+    "provisional": true,
     "slug": "leo-332557074-7074",
     "category": "brush-cutters",
     "name": "KrishiGears Wheeled String Trimmer (4.5 kW) - Petrol",
@@ -7284,6 +7413,7 @@ export const PRODUCTS = [
     "gst": 18
   },
   {
+    "provisional": true,
     "slug": "leo-253009174-9174",
     "category": "brush-cutters",
     "name": "KrishiGears Wheel Type Brushcutter Cg - 530 (2.4 HP) - 2 Stroke",
@@ -7334,6 +7464,7 @@ export const PRODUCTS = [
     "gst": 18
   },
   {
+    "provisional": true,
     "slug": "leo-34586937-6937",
     "category": "brush-cutters",
     "name": "KrishiGears Ignition Coil For Brush Cutter",
@@ -7385,6 +7516,7 @@ export const PRODUCTS = [
     "gst": 18
   },
   {
+    "provisional": true,
     "slug": "leo-94097441-7441",
     "category": "brush-cutters",
     "name": "KrishiGears Side Pack Brushcutter Cg-530 (2.4 HP) - 2 stroke",
@@ -7435,6 +7567,7 @@ export const PRODUCTS = [
     "gst": 18
   },
   {
+    "provisional": true,
     "slug": "leo-297280912-0912",
     "category": "brush-cutters",
     "name": "KrishiGears Wheel Type Brushcutter Gx-35 (1.3 HP) - 4 Stroke",
@@ -7485,6 +7618,7 @@ export const PRODUCTS = [
     "gst": 18
   },
   {
+    "provisional": true,
     "slug": "leo-252814707-4707",
     "category": "brush-cutters",
     "name": "KrishiGears Back Pack Brushcutter Cg-530 (2.4 HP) - 2 Stroke",
@@ -7535,6 +7669,7 @@ export const PRODUCTS = [
     "gst": 18
   },
   {
+    "provisional": true,
     "slug": "leo-295837771-7771",
     "category": "brush-cutters",
     "name": "KrishiGears Back Pack Brushcutter CG-530 (52cc) - 2 Stroke",
@@ -7585,6 +7720,7 @@ export const PRODUCTS = [
     "gst": 18
   },
   {
+    "provisional": true,
     "slug": "ri-297272678-2678",
     "category": "brush-cutters",
     "name": "KrishiGears Side Pack Brush cutter Cg-400 (2.6 HP 56 cc) - 2 Stroke",
@@ -7632,6 +7768,7 @@ export const PRODUCTS = [
     "gst": 18
   },
   {
+    "provisional": true,
     "slug": "leo-297381357-1357",
     "category": "brush-cutters",
     "name": "KrishiGears 20v Cordless Multi Tool Brush Cutter",
@@ -7677,6 +7814,7 @@ export const PRODUCTS = [
     "gst": 18
   },
   {
+    "provisional": true,
     "slug": "leo-gx-35-2041",
     "category": "brush-cutters",
     "name": "KrishiGears Side Pack Brushcutter Model Gx - 35 (1.3 HP) - 4 Stroke",
@@ -7727,6 +7865,7 @@ export const PRODUCTS = [
     "gst": 18
   },
   {
+    "provisional": true,
     "slug": "leo-296052723-2723",
     "category": "brush-cutters",
     "name": "KrishiGears Back Pack Brushcutter Cg-530 (2.4 HP) - 2 Stroke",
@@ -7777,6 +7916,7 @@ export const PRODUCTS = [
     "gst": 18
   },
   {
+    "provisional": true,
     "slug": "leo-297262606-2606",
     "category": "brush-cutters",
     "name": "KrishiGears Side Pack Brushcutter Gx-50 (2 HP) - 4 Stroke",
@@ -7823,6 +7963,7 @@ export const PRODUCTS = [
     "gst": 18
   },
   {
+    "provisional": true,
     "slug": "leo-297262381-2381",
     "category": "brush-cutters",
     "name": "KrishiGears Back Pack Brushcutter Gx-35 (1.3 HP) - 4 Stroke",
@@ -7869,6 +8010,7 @@ export const PRODUCTS = [
     "gst": 18
   },
   {
+    "provisional": true,
     "slug": "leo-gx-35-8104",
     "category": "brush-cutters",
     "name": "KrishiGears Side Pack Brushcutter Model GX - 35 (35.8cc) - 4 Stroke",
@@ -7916,6 +8058,7 @@ export const PRODUCTS = [
     "gst": 18
   },
   {
+    "provisional": true,
     "slug": "rly-173f",
     "category": "power-weeders",
     "name": "KrishiGears RAPL-MC-173D Chain Cultivator | 247cc Diesel",
@@ -7974,6 +8117,7 @@ export const PRODUCTS = [
     "video": "https://www.youtube.com/watch?v=VsoCx32SJl8"
   },
   {
+    "provisional": true,
     "slug": "rly-170f",
     "category": "power-weeders",
     "name": "KrishiGears RAPL-MC-170G Chain Cultivator | 212cc Petrol",
@@ -8032,6 +8176,7 @@ export const PRODUCTS = [
     "video": "https://www.youtube.com/watch?v=VsoCx32SJl8"
   },
   {
+    "provisional": true,
     "slug": "rly-cr-r50-b",
     "category": "crop-reapers",
     "name": "KrishiGears CR-R50-B Baffle Crop Reaper | 50cc 4-Stroke Petrol Paddy Harvester",
@@ -8085,6 +8230,7 @@ export const PRODUCTS = [
     "priceNotice": "Indicative base price: confirmed quotation subject to cutter bar width and tractor/engine mounting specs."
   },
   {
+    "provisional": true,
     "slug": "rly-cr-r52-b",
     "category": "crop-reapers",
     "name": "KrishiGears CR-R52-B Baffle Crop Reaper | 52cc 2-Stroke Backpack Paddy Harvester",
@@ -8138,6 +8284,7 @@ export const PRODUCTS = [
     "priceNotice": "Indicative base price: confirmed quotation subject to cutter bar width and tractor/engine mounting specs."
   },
   {
+    "provisional": true,
     "slug": "rly-cr-r52-s",
     "category": "crop-reapers",
     "name": "KrishiGears CR-R52-S Baffle Crop Reaper | 52cc 2-Stroke Petrol Paddy Harvester",
@@ -8191,6 +8338,7 @@ export const PRODUCTS = [
     "priceNotice": "Indicative base price: confirmed quotation subject to cutter bar width and tractor/engine mounting specs."
   },
   {
+    "provisional": true,
     "slug": "rly-cr-r35-b",
     "category": "crop-reapers",
     "name": "KrishiGears CR-R35-B Baffle Crop Reaper | 35cc 4-Stroke Petrol Paddy Harvester",
@@ -8245,6 +8393,7 @@ export const PRODUCTS = [
     "priceNotice": "Indicative base price: confirmed quotation subject to cutter bar width and tractor/engine mounting specs."
   },
   {
+    "provisional": true,
     "slug": "rly-cr-r35-s",
     "category": "crop-reapers",
     "name": "KrishiGears CR-R35-S Baffle Crop Reaper | 35cc 4-Stroke Petrol",
@@ -8301,6 +8450,7 @@ export const PRODUCTS = [
     "priceNotice": "Indicative base price: confirmed quotation subject to cutter bar width and tractor/engine mounting specs."
   },
   {
+    "provisional": true,
     "slug": "rly-1e40f-2",
     "category": "crop-reapers",
     "name": "KrishiGears CR-R43W-S Baffle Crop Reaper | 43cc 2-Stroke Agricultural Cutter",
@@ -8360,6 +8510,7 @@ export const PRODUCTS = [
     "priceNotice": "Indicative base price: confirmed quotation subject to cutter bar width and tractor/engine mounting specs."
   },
   {
+    "provisional": true,
     "slug": "rly-cr-r50-s",
     "category": "crop-reapers",
     "name": "KrishiGears CR-R50-S Baffle Crop Reaper | 50 CC",
@@ -8419,6 +8570,7 @@ export const PRODUCTS = [
     "priceNotice": "Indicative base price: confirmed quotation subject to cutter bar width and tractor/engine mounting specs."
   },
   {
+    "provisional": true,
     "slug": "rly-rapl-tb-52",
     "category": "crop-reapers",
     "name": "KrishiGears RAPL-TB-52 Wheel Type Baffle Crop Reaper | 52 CC",
@@ -8481,6 +8633,7 @@ export const PRODUCTS = [
     "priceNotice": "Indicative base price: confirmed quotation subject to cutter bar width and tractor/engine mounting specs."
   },
   {
+    "provisional": true,
     "slug": "rly-m-52",
     "category": "crop-reapers",
     "name": "KrishiGears M-52 Baffle Crop Reaper | 52 CC 2 HP",
@@ -8541,6 +8694,7 @@ export const PRODUCTS = [
     "priceNotice": "Indicative base price: confirmed quotation subject to cutter bar width and tractor/engine mounting specs."
   },
   {
+    "provisional": true,
     "slug": "rly-m-35s",
     "category": "crop-reapers",
     "name": "KrishiGears M-35S Baffle Crop Reaper | 35 CC 4-Stroke",
@@ -8809,6 +8963,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "rly-rh-3800d-sp",
     "category": "power-weeders",
     "name": "KrishiGears RH-3800D-SP Front Rotary Mini Tiller | 247 CC",
@@ -8870,6 +9025,7 @@ export const PRODUCTS = [
     "video": "https://www.youtube.com/watch?v=nkRqMu6Vg9c"
   },
   {
+    "provisional": true,
     "slug": "rly-rh-3800d",
     "category": "power-weeders",
     "name": "KrishiGears RH-3800D Front Rotary Mini Tiller | 247 CC",
@@ -8930,6 +9086,7 @@ export const PRODUCTS = [
     "video": "https://www.youtube.com/watch?v=PhpDKwwD8P0"
   },
   {
+    "provisional": true,
     "slug": "rly-rh-3800g-sp",
     "category": "power-weeders",
     "name": "KrishiGears RH-3800G-SP Front Rotary Mini Tiller",
@@ -8989,6 +9146,7 @@ export const PRODUCTS = [
     "video": "https://www.youtube.com/watch?v=rcK9SEWUIgg"
   },
   {
+    "provisional": true,
     "slug": "rly-rh-3800g",
     "category": "power-weeders",
     "name": "KrishiGears RH-3800G Front Rotary Mini Tiller | 212 CC 4 KW",
@@ -9050,6 +9208,7 @@ export const PRODUCTS = [
     "video": "https://www.youtube.com/watch?v=4D9oSwaOMds"
   },
   {
+    "provisional": true,
     "slug": "rly-rh-2600",
     "category": "power-weeders",
     "name": "KrishiGears RH-2600 Front Rotary Mini Tiller | 212 CC 4 KW",
@@ -9112,6 +9271,7 @@ export const PRODUCTS = [
     "video": "https://www.youtube.com/watch?v=Jq3QhvR6vQo"
   },
   {
+    "provisional": true,
     "slug": "rly-rh-2000",
     "category": "power-weeders",
     "name": "KrishiGears RH-2000 Front Rotary Mini Tiller",
@@ -9173,6 +9333,7 @@ export const PRODUCTS = [
     "video": "https://www.youtube.com/watch?v=GLFbhme3q-o"
   },
   {
+    "provisional": true,
     "slug": "rly-rap-l-rh-6301",
     "category": "power-weeders",
     "name": "KrishiGears RAPL-RH-6301 63CC Petrol Mini Weeder | Buy Online",
@@ -9229,6 +9390,7 @@ export const PRODUCTS = [
     "video": "https://www.youtube.com/watch?v=MsESNW2Lw9o"
   },
   {
+    "provisional": true,
     "slug": "rly-my-300g",
     "category": "power-weeders",
     "name": "KrishiGears MY-300G Mini Power Tiller | 63cc",
@@ -9286,6 +9448,7 @@ export const PRODUCTS = [
     "video": "https://www.youtube.com/watch?v=wT2guo2vykk"
   },
   {
+    "provisional": true,
     "slug": "rly-my-573d-upgraded",
     "category": "power-weeders",
     "name": "KrishiGears MY-573D Upgraded Diesel Power Weeder | 247 CC",
@@ -9343,6 +9506,7 @@ export const PRODUCTS = [
     "video": "https://www.youtube.com/watch?v=yHplBY2aolo"
   },
   {
+    "provisional": true,
     "slug": "rly-my-550g",
     "category": "power-weeders",
     "name": "KrishiGears MY-550G Upgraded Petrol Power Weeder | 212 CC, 4 KW",
@@ -9394,6 +9558,7 @@ export const PRODUCTS = [
     "video": "https://www.youtube.com/watch?v=269ibONKkDk"
   },
   {
+    "provisional": true,
     "slug": "rly-my-470g-hl",
     "category": "power-weeders",
     "name": "KrishiGears MY-470G-HL Upgraded Petrol Power Weeder | 212 CC",
@@ -9446,6 +9611,7 @@ export const PRODUCTS = [
     "video": "https://www.youtube.com/watch?v=ir6SxHbADeY"
   },
   {
+    "provisional": true,
     "slug": "rly-my-473d-upgraded",
     "category": "power-weeders",
     "name": "KrishiGears MY-473D Upgraded Diesel Power Weeder | 247 CC",
@@ -9506,6 +9672,7 @@ export const PRODUCTS = [
     "video": "https://www.youtube.com/watch?v=L1lMBoAhZZ0"
   },
   {
+    "provisional": true,
     "slug": "rly-my-800gh",
     "category": "power-weeders",
     "name": "KrishiGears MY-800GH Petrol Power Weeder | 212 CC",
@@ -9565,6 +9732,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "rly-rapl-rh-773d-premium",
     "category": "power-weeders",
     "name": "KrishiGears RAPL-RH-773D Premium Power Weeder | 247 CC Diesel",
@@ -9625,6 +9793,7 @@ export const PRODUCTS = [
     "video": "https://www.youtube.com/watch?v=3caFNOGZp6w"
   },
   {
+    "provisional": true,
     "slug": "rly-my-750gh",
     "category": "power-weeders",
     "name": "KrishiGears MY-750GH Petrol Power Weeder | 212 CC",
@@ -9685,6 +9854,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "rly-rapl-rh-700g",
     "category": "power-weeders",
     "name": "KrishiGears RAPL-RH-700G Petrol Power Weeder | 212 CC",
@@ -9743,6 +9913,7 @@ export const PRODUCTS = [
     "video": "https://www.youtube.com/watch?v=W0nOdMcamCE"
   },
   {
+    "provisional": true,
     "slug": "rly-my-600g",
     "category": "power-weeders",
     "name": "KrishiGears MY-600G Power Weeder | Petrol Power Weeder",
@@ -9802,6 +9973,7 @@ export const PRODUCTS = [
     "video": "https://www.youtube.com/watch?v=1H2wY6Tf1YQ"
   },
   {
+    "provisional": true,
     "slug": "rly-my-673d-kama-engine",
     "category": "power-weeders",
     "name": "KrishiGears MY-673D Power Weeder | Diesel Power Weeder",
@@ -9859,6 +10031,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "rly-my-685d",
     "category": "power-weeders",
     "name": "KrishiGears MY-685D Power Weeder | 406 CC Diesel",
@@ -9911,6 +10084,7 @@ export const PRODUCTS = [
     "video": "https://www.youtube.com/watch?v=T9FhEhaZngo"
   },
   {
+    "provisional": true,
     "slug": "rly-my-685d-de-kama-engine",
     "category": "power-weeders",
     "name": "KrishiGears MY-685D-DE Power Weeder | 406 CC Diesel",
@@ -9967,6 +10141,7 @@ export const PRODUCTS = [
     "gst": 5
   },
     {
+    "provisional": true,
     "slug": "rly-my-570g",
     "category": "power-weeders",
     "name": "KrishiGears MY-570G Power Weeder | 212 CC Petrol",
@@ -10027,6 +10202,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "kg-my-573d",
     "category": "power-weeders",
     "name": "KrishiGears KG-MY-573D Power Weeder | 247 CC Diesel",
@@ -10089,6 +10265,7 @@ export const PRODUCTS = [
     "video": "https://www.youtube.com/watch?v=yHplBY2aolo"
   },
   {
+    "provisional": true,
     "slug": "rly-my-578d",
     "category": "power-weeders",
     "name": "KrishiGears MY-578D Diesel Power Weeder | 296cc, 32 Blades",
@@ -10151,6 +10328,7 @@ export const PRODUCTS = [
     "video": "https://www.youtube.com/watch?v=Kxh0zchNuMw"
   },
   {
+    "provisional": true,
     "slug": "kg-my-585d",
     "category": "power-weeders",
     "name": "KrishiGears KG-MY-585D Diesel Power Weeder | 406cc, 40 Blades",
@@ -10209,6 +10387,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "rly-my-585d-de",
     "category": "power-weeders",
     "name": "KrishiGears MY-585D-DE Diesel Power Weeder | 406 CC, 5.5 kW",
@@ -10272,6 +10451,7 @@ export const PRODUCTS = [
     "gst": 5
   },
     {
+    "provisional": true,
     "slug": "rly-my-480g",
     "category": "power-weeders",
     "name": "KrishiGears MY-480G Petrol Power Weeder | 212 CC, 4 kW",
@@ -10332,6 +10512,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "rly-my-478d",
     "category": "power-weeders",
     "name": "KrishiGears MY-478D Diesel Power Weeder | 296CC Gear Drive",
@@ -10392,6 +10573,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "rly-my-473d",
     "category": "power-weeders",
     "name": "KrishiGears MY-473D Diesel Power Weeder | 247 CC Gear Drive",
@@ -10453,6 +10635,7 @@ export const PRODUCTS = [
     "video": "https://www.youtube.com/watch?v=L1lMBoAhZZ0"
   },
   {
+    "provisional": true,
     "slug": "rly-my-470g",
     "category": "power-weeders",
     "name": "KrishiGears MY-470G Petrol Power Weeder | Heavy Duty Farm Machine",
@@ -10516,6 +10699,7 @@ export const PRODUCTS = [
     "video": "https://www.youtube.com/watch?v=ir6SxHbADeY"
   },
   {
+    "provisional": true,
     "slug": "rly-my-450g",
     "category": "power-weeders",
     "name": "KrishiGears MY-450G Petrol Power Weeder | 212 CC Gear Drive Machine",
@@ -10576,6 +10760,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "rly-my-380g",
     "category": "power-weeders",
     "name": "KrishiGears MY-380G Petrol Power Weeder | 212 CC Gear Drive",
@@ -10636,6 +10821,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "rly-my-370g",
     "category": "power-weeders",
     "name": "KrishiGears MY-370G Petrol Power Weeder | Agricultural Power Weeder",
@@ -10695,6 +10881,7 @@ export const PRODUCTS = [
     "video": "https://www.youtube.com/watch?v=3gjU1Ybtb10"
   },
   {
+    "provisional": true,
     "slug": "rly-my-360g",
     "category": "power-weeders",
     "name": "KrishiGears Power Weeder MY-360G | 212 CC Petrol Weeder",
@@ -10753,6 +10940,7 @@ export const PRODUCTS = [
     "video": "https://www.youtube.com/watch?v=2Yp4xsMhtkQ"
   },
   {
+    "provisional": true,
     "slug": "rly-my-373d",
     "category": "power-weeders",
     "name": "KrishiGears Power Weeder MY-373D | 173F Diesel Power Weeder",
@@ -10812,6 +11000,7 @@ export const PRODUCTS = [
     "video": "https://www.youtube.com/watch?v=72bSCq8HP0M"
   },
   {
+    "provisional": true,
     "slug": "rly-rapl-sm-g90",
     "category": "farm-machinery",
     "name": "KrishiGears Stubble Mower RAPL-SM-G90",
@@ -10859,6 +11048,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "rly-rapl-sm-g50",
     "category": "farm-machinery",
     "name": "KrishiGears Stubble Mower RAPL-SM-G50",
@@ -10909,6 +11099,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "rly-rapl-apw-7000d",
     "category": "power-weeders",
     "name": "KrishiGears Power Weeder Cum Stubble Mower RAPL-APW-7000D",
@@ -10961,6 +11152,7 @@ export const PRODUCTS = [
     "video": "https://www.youtube.com/watch?v=2eT-PCl364E"
   },
   {
+    "provisional": true,
     "slug": "rly-rapl-apw-6000g",
     "category": "power-weeders",
     "name": "KrishiGears Power Weeder Cum Stubble Mower RAPL-APW-6000G",
@@ -11013,6 +11205,7 @@ export const PRODUCTS = [
     "video": "https://www.youtube.com/watch?v=LMiOYEk-LsM"
   },
   {
+    "provisional": true,
     "slug": "rly-rapl-apw-5000g",
     "category": "power-weeders",
     "name": "KrishiGears Power Weeder Cum Stubble Mower RAPL-APW-5000G",
@@ -11065,6 +11258,7 @@ export const PRODUCTS = [
     "video": "https://www.youtube.com/watch?v=VD0wYkgW8K0"
   },
   {
+    "provisional": true,
     "slug": "rly-my-573d",
     "category": "power-weeders",
     "name": "KrishiGears Power Weeder MY-573D",
@@ -11121,6 +11315,7 @@ export const PRODUCTS = [
     "video": "https://www.youtube.com/watch?v=yHplBY2aolo"
   },
   {
+    "provisional": true,
     "slug": "rly-my-470-gh",
     "category": "power-weeders",
     "name": "KrishiGears Power Weeder MY-470-GH",
@@ -11177,6 +11372,7 @@ export const PRODUCTS = [
     "video": "https://www.youtube.com/watch?v=ir6SxHbADeY"
   },
   {
+    "provisional": true,
     "slug": "rly-my-550g-es",
     "category": "power-weeders",
     "name": "KrishiGears Power Weeder – MY-550G-ES",
@@ -11233,6 +11429,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "rly-my-585d",
     "category": "power-weeders",
     "name": "KrishiGears Power Weeder MY-585D",
@@ -11288,6 +11485,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "slug": "rly-my-585-de",
     "category": "power-weeders",
     "name": "KrishiGears Power Weeder MY-585-DE",
@@ -11343,6 +11541,7 @@ export const PRODUCTS = [
     "gst": 5
   },
   {
+    "provisional": true,
     "brand": "KrishiGears",
     "slug": "kg-cr120-crop-reaper",
     "category": "crop-reapers",
@@ -11375,6 +11574,7 @@ export const PRODUCTS = [
     "farmingtoolsHandle": "kg-stg-reaper-2fp"
   },
   {
+    "provisional": true,
     "brand": "KrishiGears",
     "slug": "kg-6n100-rice-flour-mill",
     "category": "farm-machinery",
@@ -11407,6 +11607,7 @@ export const PRODUCTS = [
     "farmingtoolsHandle": "kg-stg-sun-6n100-sasfm3-66756afd"
   },
   {
+    "provisional": true,
     "brand": "KrishiGears",
     "slug": "kg-sa03-pulverizer",
     "category": "farm-machinery",
@@ -11439,6 +11640,7 @@ export const PRODUCTS = [
     "farmingtoolsHandle": "kg-stg-sun-sa-03-5bedc6d5"
   },
   {
+    "provisional": true,
     "brand": "KrishiGears",
     "slug": "kg-bs100-trolley-sprayer",
     "category": "farm-machinery",
@@ -11474,6 +11676,7 @@ export const PRODUCTS = [
     "farmingtoolsHandle": "kg-stg-really-rapl-bs-100-2546f2dc"
   },
   {
+    "provisional": true,
     "brand": "KrishiGears",
     "slug": "kg-fg180-thermal-fogger",
     "category": "farm-machinery",
@@ -11506,6 +11709,7 @@ export const PRODUCTS = [
     "farmingtoolsHandle": "kg-stg-really-r180-35d88dc2"
   },
   {
+    "provisional": true,
     "brand": "KrishiGears",
     "slug": "kg-ea63-earth-auger",
     "category": "earth-augers",
@@ -11539,6 +11743,7 @@ export const PRODUCTS = [
     "farmingtoolsHandle": "kg-stg-x1-power-x1-ea63-e61aa99e"
   },
   {
+    "provisional": true,
     "brand": "KrishiGears",
     "slug": "kg-cs72-chainsaw",
     "category": "farm-machinery",
@@ -11571,6 +11776,7 @@ export const PRODUCTS = [
     "farmingtoolsHandle": "kg-stg-x1-power-x1-7200-208d7675"
   },
   {
+    "provisional": true,
     "brand": "KrishiGears",
     "slug": "kg-wp30-water-pump",
     "category": "farm-machinery",
@@ -11604,6 +11810,7 @@ export const PRODUCTS = [
     "farmingtoolsHandle": "kg-stg-x1-power-x1-wp30-a016bdbf"
   },
   {
+    "provisional": true,
     "brand": "KrishiGears",
     "slug": "kg-gx50-brush-cutter",
     "category": "brush-cutters",
@@ -11636,6 +11843,7 @@ export const PRODUCTS = [
     "farmingtoolsHandle": "kg-stg-x1-power-x1-gx50lt-1e1c9186"
   },
   {
+    "provisional": true,
     "brand": "KrishiGears",
     "slug": "kg-ps35n-knapsack-sprayer",
     "category": "farm-machinery",
@@ -11669,6 +11877,7 @@ export const PRODUCTS = [
     "farmingtoolsHandle": "kg-stg-x1-power-x1-ps35n-254ca05b"
   },
   {
+    "provisional": true,
     "brand": "KrishiGears",
     "slug": "kg-cc06-chaff-cutter",
     "category": "farm-machinery",
@@ -11704,6 +11913,7 @@ export const PRODUCTS = [
     "farmingtoolsHandle": "kg-stg-mitsuyama-my-cc-0-6-a62fc5b6"
   },
   {
+    "provisional": true,
     "brand": "KrishiGears",
     "slug": "kg-888k-power-weeder",
     "category": "power-weeders",
@@ -11736,6 +11946,7 @@ export const PRODUCTS = [
     "farmingtoolsHandle": "kg-stg-dw-888k-power-weeder"
   },
   {
+    "provisional": true,
     "brand": "KrishiGears",
     "slug": "kg-dw52-sidepack-cutter",
     "category": "brush-cutters",
@@ -11768,6 +11979,7 @@ export const PRODUCTS = [
     "farmingtoolsHandle": "kg-stg-dw-sp-brush-cutter"
   },
   {
+    "provisional": true,
     "brand": "KrishiGears",
     "slug": "kg-4g120-crop-reaper",
     "category": "crop-reapers",
@@ -11800,6 +12012,7 @@ export const PRODUCTS = [
     "farmingtoolsHandle": "kg-stg-riga-4g120-power-reaper"
   },
   {
+    "provisional": true,
     "brand": "KrishiGears",
     "slug": "kg-bc68-brush-cutter",
     "category": "brush-cutters",
@@ -11832,6 +12045,7 @@ export const PRODUCTS = [
     "farmingtoolsHandle": "kg-stg-mecstroke-sm-68hp-18fab2c0"
   },
   {
+    "provisional": true,
     "brand": "KrishiGears",
     "slug": "kg-bit150-auger-bit",
     "category": "earth-augers",
@@ -11864,6 +12078,7 @@ export const PRODUCTS = [
     "farmingtoolsHandle": "kg-stg-mecstroke-sm-bit150-5fa1b608"
   },
   {
+    "provisional": true,
     "brand": "KrishiGears",
     "slug": "kg-hose-100m-5layer",
     "category": "farm-machinery",
@@ -11896,6 +12111,7 @@ export const PRODUCTS = [
     "farmingtoolsHandle": "kg-stg-mecstroke-sm125nr-c956bd6f"
   },
   {
+    "provisional": true,
     "brand": "KrishiGears",
     "slug": "kg-hose-50m-5layer",
     "category": "farm-machinery",
@@ -11928,6 +12144,7 @@ export const PRODUCTS = [
     "farmingtoolsHandle": "kg-stg-mecstroke-sm126nr-0d068899"
   },
   {
+    "provisional": true,
     "brand": "KrishiGears",
     "slug": "kg-trimmer-line-50m",
     "category": "brush-cutters",
@@ -11960,6 +12177,7 @@ export const PRODUCTS = [
     "farmingtoolsHandle": "kg-stg-mecstroke-ms-tl-square-4f26efe0"
   },
   {
+    "provisional": true,
     "brand": "KrishiGears",
     "slug": "kg-wp52-water-pump",
     "category": "farm-machinery",
@@ -11992,6 +12210,7 @@ export const PRODUCTS = [
     "farmingtoolsHandle": "kg-stg-mecstroke-mswp52-27bff501"
   },
   {
+    "provisional": true,
     "brand": "KrishiGears",
     "slug": "kg-wp35-water-pump",
     "category": "farm-machinery",
@@ -12024,6 +12243,7 @@ export const PRODUCTS = [
     "farmingtoolsHandle": "kg-stg-mecstroke-mswp35-8170ff2d"
   },
   {
+    "provisional": true,
     "brand": "KrishiGears",
     "slug": "kg-eb260-leaf-blower",
     "category": "farm-machinery",
@@ -12059,6 +12279,7 @@ export const PRODUCTS = [
     "farmingtoolsHandle": "kg-stg-mecstroke-eb-260-ebdbc680"
   },
   {
+    "provisional": true,
     "brand": "KrishiGears",
     "slug": "kg-eb9900-backpack-blower",
     "category": "farm-machinery",
@@ -12094,6 +12315,7 @@ export const PRODUCTS = [
     "farmingtoolsHandle": "kg-stg-mecstroke-eb-9900-b2365bca"
   },
   {
+    "provisional": true,
     "brand": "KrishiGears",
     "slug": "kg-lm196-lawn-mower",
     "category": "lawn-mowers",
@@ -12126,6 +12348,7 @@ export const PRODUCTS = [
     "farmingtoolsHandle": "kg-stg-mecstroke-sm196lm-4581c71d"
   },
   {
+    "provisional": true,
     "brand": "KrishiGears",
     "slug": "kg-7000p-power-weeder",
     "category": "power-weeders",
@@ -12158,6 +12381,7 @@ export const PRODUCTS = [
     "farmingtoolsHandle": "kg-stg-mecstroke-ms-7000-b98de1e6"
   },
   {
+    "provisional": true,
     "brand": "KrishiGears",
     "slug": "kg-sp196-self-mower",
     "category": "lawn-mowers",
@@ -12190,6 +12414,7 @@ export const PRODUCTS = [
     "farmingtoolsHandle": "kg-stg-mecstroke-sm196sp-bc833399"
   },
   {
+    "provisional": true,
     "brand": "KrishiGears",
     "slug": "kg-ht23-hedge-trimmer",
     "category": "lawn-mowers",
@@ -12222,6 +12447,7 @@ export const PRODUCTS = [
     "farmingtoolsHandle": "kg-stg-mecstroke-sm-ht23-d53be687"
   },
   {
+    "provisional": true,
     "brand": "KrishiGears",
     "slug": "kg-9000r-recoil-diesel",
     "category": "power-weeders",
@@ -12254,6 +12480,7 @@ export const PRODUCTS = [
     "farmingtoolsHandle": "kg-stg-mecstroke-ms-9000-c8496988"
   },
   {
+    "provisional": true,
     "brand": "KrishiGears",
     "slug": "kg-sa02-spice-grinder",
     "category": "farm-machinery",
@@ -12286,6 +12513,7 @@ export const PRODUCTS = [
     "farmingtoolsHandle": "kg-stg-sun-sa-02a-61a40b99"
   },
   {
+    "provisional": true,
     "brand": "KrishiGears",
     "slug": "kg-msfm-flour-mill",
     "category": "farm-machinery",
@@ -12318,6 +12546,7 @@ export const PRODUCTS = [
     "farmingtoolsHandle": "kg-stg-sun-sa-msfm-ba375ffb"
   },
   {
+    "provisional": true,
     "brand": "KrishiGears",
     "slug": "kg-ctnm15-rice-mill",
     "category": "farm-machinery",
@@ -12350,6 +12579,7 @@ export const PRODUCTS = [
     "farmingtoolsHandle": "kg-stg-sun-ctnm-15d-57b10afe"
   },
   {
+    "provisional": true,
     "brand": "KrishiGears",
     "slug": "kg-6ln5000-rice-plant",
     "category": "farm-machinery",
@@ -12382,6 +12612,7 @@ export const PRODUCTS = [
     "farmingtoolsHandle": "kg-stg-sun-sa-6ln5000-42b61188"
   },
   {
+    "provisional": true,
     "brand": "KrishiGears",
     "slug": "kg-jnf20-ss-polisher",
     "category": "farm-machinery",
@@ -12414,6 +12645,7 @@ export const PRODUCTS = [
     "farmingtoolsHandle": "kg-stg-sun-jnf-20-40-ss-d0011fcc"
   },
   {
+    "provisional": true,
     "brand": "KrishiGears",
     "slug": "kg-jnf20-rice-dehusker",
     "category": "farm-machinery",
@@ -12446,6 +12678,7 @@ export const PRODUCTS = [
     "farmingtoolsHandle": "kg-stg-sun-jnf-20-40-be80b76c"
   },
   {
+    "provisional": true,
     "brand": "KrishiGears",
     "slug": "kg-6000d-diesel-weeder",
     "category": "power-weeders",
@@ -12478,6 +12711,7 @@ export const PRODUCTS = [
     "farmingtoolsHandle": "kg-stg-sun-sa-6000d-fd52640a"
   },
   {
+    "provisional": true,
     "brand": "KrishiGears",
     "slug": "kg-9000d-diesel-weeder",
     "category": "power-weeders",
@@ -12510,6 +12744,7 @@ export const PRODUCTS = [
     "farmingtoolsHandle": "kg-stg-sun-sa-9000-3f143c41"
   },
   {
+    "provisional": true,
     "brand": "KrishiGears",
     "slug": "kg-rm40-rice-mill",
     "category": "farm-machinery",
@@ -12543,6 +12778,7 @@ export const PRODUCTS = [
     "farmingtoolsHandle": "kg-stg-x1-power-x1-rm40-58ebbcf3"
   },
   {
+    "provisional": true,
     "brand": "KrishiGears",
     "slug": "kg-ks34-power-sprayer",
     "category": "farm-machinery",
@@ -12575,6 +12811,7 @@ export const PRODUCTS = [
     "farmingtoolsHandle": "kg-stg-x1-power-x1-ks34-0858cba2"
   },
   {
+    "provisional": true,
     "brand": "KrishiGears",
     "slug": "kg-ks35-power-sprayer",
     "category": "farm-machinery",
@@ -12607,6 +12844,7 @@ export const PRODUCTS = [
     "farmingtoolsHandle": "kg-stg-x1-power-x1-ks35-e8c1ad5b"
   },
   {
+    "provisional": true,
     "brand": "KrishiGears",
     "slug": "kg-pw280-pressure-washer",
     "category": "farm-machinery",
@@ -12639,6 +12877,7 @@ export const PRODUCTS = [
     "farmingtoolsHandle": "kg-stg-x1-power-x1-pw-280-79df9fa6"
   },
   {
+    "provisional": true,
     "brand": "KrishiGears",
     "slug": "kg-pw180-pressure-washer",
     "category": "farm-machinery",
@@ -12671,6 +12910,7 @@ export const PRODUCTS = [
     "farmingtoolsHandle": "kg-stg-x1-power-x1-pw-180-ee69014e"
   },
   {
+    "provisional": true,
     "brand": "KrishiGears",
     "slug": "kg-pw160-pressure-washer",
     "category": "farm-machinery",
@@ -12704,6 +12944,7 @@ export const PRODUCTS = [
     "farmingtoolsHandle": "kg-stg-x1-power-x1-pw-160-db50e61b"
   },
   {
+    "provisional": true,
     "brand": "KrishiGears",
     "slug": "kg-cs65-chainsaw",
     "category": "farm-machinery",
@@ -12736,6 +12977,7 @@ export const PRODUCTS = [
     "farmingtoolsHandle": "kg-stg-x1-power-x1-6500-63fe480d"
   },
   {
+    "provisional": true,
     "brand": "KrishiGears",
     "slug": "kg-cs6258-chainsaw",
     "category": "farm-machinery",
@@ -12768,6 +13010,7 @@ export const PRODUCTS = [
     "farmingtoolsHandle": "kg-stg-x1-power-x1-6258-84d215c0"
   },
   {
+    "provisional": true,
     "brand": "KrishiGears",
     "slug": "kg-cs62-chainsaw",
     "category": "farm-machinery",
@@ -12800,6 +13043,7 @@ export const PRODUCTS = [
     "farmingtoolsHandle": "kg-stg-x1-power-x1-6200-3e3923a8"
   },
   {
+    "provisional": true,
     "brand": "KrishiGears",
     "slug": "kg-cs59-chainsaw",
     "category": "farm-machinery",
@@ -12832,6 +13076,7 @@ export const PRODUCTS = [
     "farmingtoolsHandle": "kg-stg-x1-power-x1-5900-587b6f13"
   },
   {
+    "provisional": true,
     "brand": "KrishiGears",
     "slug": "kg-lm212-lawn-mower",
     "category": "lawn-mowers",
@@ -12864,6 +13109,7 @@ export const PRODUCTS = [
     "farmingtoolsHandle": "kg-stg-x1-power-x1-lmp-212-9794abfa"
   },
   {
+    "provisional": true,
     "brand": "KrishiGears",
     "slug": "kg-wp15-water-pump",
     "category": "farm-machinery",
@@ -12897,6 +13143,7 @@ export const PRODUCTS = [
     "farmingtoolsHandle": "kg-stg-x1-power-x1-wp15-5c528ade"
   },
   {
+    "provisional": true,
     "brand": "KrishiGears",
     "slug": "kg-wp10-water-pump",
     "category": "farm-machinery",
@@ -12930,6 +13177,7 @@ export const PRODUCTS = [
     "farmingtoolsHandle": "kg-stg-x1-power-x1-wp10-1eddd48f"
   },
   {
+    "provisional": true,
     "brand": "KrishiGears",
     "slug": "kg-st520-power-weeder",
     "category": "power-weeders",
@@ -12963,6 +13211,7 @@ export const PRODUCTS = [
     "farmingtoolsHandle": "kg-stg-x1-power-x1-st520-884e45db"
   },
   {
+    "provisional": true,
     "brand": "KrishiGears",
     "slug": "kg-pse22-htp-pump",
     "category": "farm-machinery",
@@ -12996,6 +13245,7 @@ export const PRODUCTS = [
     "farmingtoolsHandle": "kg-stg-x1-power-x1-pse22-554d73d4"
   },
   {
+    "provisional": true,
     "brand": "KrishiGears",
     "slug": "kg-pse30-htp-pump",
     "category": "farm-machinery",
@@ -13029,6 +13279,7 @@ export const PRODUCTS = [
     "farmingtoolsHandle": "kg-stg-x1-power-x1-pse-30-f7d8a1a7"
   },
   {
+    "provisional": true,
     "brand": "KrishiGears",
     "slug": "kg-psk22-htp-pump",
     "category": "farm-machinery",
@@ -13062,6 +13313,7 @@ export const PRODUCTS = [
     "farmingtoolsHandle": "kg-stg-x1-power-x1-psk22-a758ee7d"
   },
   {
+    "provisional": true,
     "brand": "KrishiGears",
     "slug": "kg-psk30-htp-pump",
     "category": "farm-machinery",
@@ -13095,6 +13347,7 @@ export const PRODUCTS = [
     "farmingtoolsHandle": "kg-stg-x1-power-x1-psk30-9952bef4"
   },
   {
+    "provisional": true,
     "brand": "KrishiGears",
     "slug": "kg-ps35d-knapsack-sprayer",
     "category": "farm-machinery",
@@ -13128,6 +13381,7 @@ export const PRODUCTS = [
     "farmingtoolsHandle": "kg-stg-x1-power-x1-ps35d-3a318bfa"
   },
   {
+    "provisional": true,
     "brand": "KrishiGears",
     "slug": "kg-ps34-knapsack-sprayer",
     "category": "farm-machinery",
@@ -13160,6 +13414,7 @@ export const PRODUCTS = [
     "farmingtoolsHandle": "kg-stg-x1-power-x1-ps34f-28954558"
   },
   {
+    "provisional": true,
     "brand": "KrishiGears",
     "slug": "kg-jx35-sidepack-cutter",
     "category": "brush-cutters",
@@ -13192,6 +13447,7 @@ export const PRODUCTS = [
     "farmingtoolsHandle": "kg-stg-x1-power-x1-jx35-0640a7fd"
   },
   {
+    "provisional": true,
     "brand": "KrishiGears",
     "slug": "kg-bc520-brush-cutter",
     "category": "brush-cutters",
@@ -13224,6 +13480,7 @@ export const PRODUCTS = [
     "farmingtoolsHandle": "kg-stg-x1-power-bch-520-81113749"
   },
   {
+    "provisional": true,
     "brand": "KrishiGears",
     "slug": "kg-bc430-brush-cutter",
     "category": "brush-cutters",
@@ -13256,6 +13513,7 @@ export const PRODUCTS = [
     "farmingtoolsHandle": "kg-stg-x1-power-bch-430-96924feb"
   },
   {
+    "provisional": true,
     "brand": "KrishiGears",
     "slug": "kg-gx35-brush-cutter",
     "category": "brush-cutters",
@@ -13288,6 +13546,7 @@ export const PRODUCTS = [
     "farmingtoolsHandle": "kg-stg-x1-power-x1-gx35lt-d69636d2"
   },
   {
+    "provisional": true,
     "brand": "KrishiGears",
     "slug": "kg-pw1550-pressure-washer",
     "category": "farm-machinery",
@@ -13322,6 +13581,7 @@ export const PRODUCTS = [
     "farmingtoolsHandle": "kg-stg-mitsuyama-myh-hpw-1550-50b44889"
   },
   {
+    "provisional": true,
     "brand": "KrishiGears",
     "slug": "kg-pw1600-pressure-washer",
     "category": "farm-machinery",
@@ -18686,6 +18946,10 @@ export const PRODUCTS = [
     "gst": 18
   }
 ];
+
+// Provisional KrishiGears models (no live, verified farmingtools.in SKU behind them) are
+// kept in the data for audit but are NOT published: no page, no sitemap entry, no API row.
+export const PRODUCTS = ALL_PRODUCTS.filter((p) => !p.provisional);
 
 export const TESTIMONIALS = [
   {
