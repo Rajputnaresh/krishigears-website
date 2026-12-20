@@ -116,7 +116,7 @@ Small air-cooled single-cylinder petrol and diesel engines powering agricultural
 
 1. **Measure Clean Petrol:** Measure exactly 1 Litre of fresh unleaded petrol into a separate clean fuel mixing container. Never use stale petrol stored over 30 days.
 2. **Measure 2T Oil Volume:** Use a graduated measuring bottle or syringe to draw exactly 40 ml of 2T engine oil (1:25 ratio) for standard mineral oil, or 25 ml (1:40 ratio) for JASO-FD synthetic oil.
-3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tinted tint.
+3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tint.
 4. **Filter & Fill Tank:** Pour the pre-mixed fuel into the brush cutter tank using a fine-mesh funnel to block dust and dirt particles.
 
 ## Factory Tolerance & Recommended Maintenance Matrix
@@ -134,7 +134,7 @@ For agricultural workshops, mechanics, and equipment dealers across India, maint
 
 - **Surface Hardening:** Cultivator tines, auger tips, and drive shafts must carry induction hardening (HRC 48–52) to resist abrasion in quartz and gravel soils.
 - **Viton Seals:** Use double-lip Viton oil seals on rotor output shafts to withstand high soil friction and prevent oil contamination.
-- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7.5HP, 9HP petrol engines, 173F/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
+- **Fitment Support:** KrishiGears supplies dimension-checked replacement spare parts for 168F/170F petrol engines, 173F/186F diesel models, and 52cc/63cc 2-stroke / GX35 equipment after confirming your model plate ([see 168F/170F/GX35 fitment guide](/spare-parts/168f-170f-gx35-fitment-guide)).
 
 ## Frequently Asked Field Questions & Expert Answers\n\n### Q: How do I know if my engine has blown piston rings or a bad valve seal?\n**Expert Resolution:** Bluish exhaust smoke under heavy throttle indicates worn piston rings burning oil. White smoke on cold start that disappears after warming up is normal moisture; persistent dense white smoke suggests fuel contamination.\n\n### Q: Why does my engine backfire through the carburetor?\n**Expert Resolution:** Backfiring through the intake indicates an overly lean fuel mixture, a sticking intake valve, or retarded ignition timing from a sheared flywheel woodruff key.\n\n### Q: How do I store a farm machinery engine over the off-season?\n**Expert Resolution:** Drain the fuel tank and run the engine until the carburetor bowl is completely dry. Remove the spark plug, inject 5ml of clean engine oil into the cylinder, pull the recoil 3 times to coat the bore, and store with valves closed.\n\n`
   },
@@ -167,7 +167,7 @@ Small air-cooled single-cylinder petrol and diesel engines powering agricultural
 
 1. **Measure Clean Petrol:** Measure exactly 1 Litre of fresh unleaded petrol into a separate clean fuel mixing container. Never use stale petrol stored over 30 days.
 2. **Measure 2T Oil Volume:** Use a graduated measuring bottle or syringe to draw exactly 40 ml of 2T engine oil (1:25 ratio) for standard mineral oil, or 25 ml (1:40 ratio) for JASO-FD synthetic oil.
-3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tinted tint.
+3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tint.
 4. **Filter & Fill Tank:** Pour the pre-mixed fuel into the brush cutter tank using a fine-mesh funnel to block dust and dirt particles.
 
 ## Factory Tolerance & Recommended Maintenance Matrix
@@ -185,20 +185,26 @@ For agricultural workshops, mechanics, and equipment dealers across India, maint
 
 - **Surface Hardening:** Cultivator tines, auger tips, and drive shafts must carry induction hardening (HRC 48–52) to resist abrasion in quartz and gravel soils.
 - **Viton Seals:** Use double-lip Viton oil seals on rotor output shafts to withstand high soil friction and prevent oil contamination.
-- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7.5HP, 9HP petrol engines, 173F/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
+- **Fitment Support:** KrishiGears supplies dimension-checked replacement spare parts for 168F/170F petrol engines, 173F/186F diesel models, and 52cc/63cc 2-stroke / GX35 equipment after confirming your model plate ([see 168F/170F/GX35 fitment guide](/spare-parts/168f-170f-gx35-fitment-guide)).
 
 ## Frequently Asked Field Questions & Expert Answers\n\n### Q: How do I know if my engine has blown piston rings or a bad valve seal?\n**Expert Resolution:** Bluish exhaust smoke under heavy throttle indicates worn piston rings burning oil. White smoke on cold start that disappears after warming up is normal moisture; persistent dense white smoke suggests fuel contamination.\n\n### Q: Why does my engine backfire through the carburetor?\n**Expert Resolution:** Backfiring through the intake indicates an overly lean fuel mixture, a sticking intake valve, or retarded ignition timing from a sheared flywheel woodruff key.\n\n### Q: How do I store a farm machinery engine over the off-season?\n**Expert Resolution:** Drain the fuel tank and run the engine until the carburetor bowl is completely dry. Remove the spark plug, inject 5ml of clean engine oil into the cylinder, pull the recoil 3 times to coat the bore, and store with valves closed.\n\n\n\n---\n\n**Need parts for this repair?** KrishiGears stocks [power weeder spare parts — carburetors, fuel filters, injector lines](/products/category/power-weeder-spare-parts) procured per order — MOQ 2 units, GST invoicing, dealer wholesale pricing on request.`
   },
   "carburetor-overflow-petrol-leakage-fix": {
     slug: "carburetor-overflow-petrol-leakage-fix",
     title: "Power Weeder Carburetor Overflow: How to Fix Petrol Leaking from Air Filter",
-    meta_title: "Carburetor Overflow Fix: Petrol Leaking Repair",
-    meta_description: "Fix carburetor overflow & petrol leakage without removing the carb: clean stuck float needle, inspect Viton tip & add an in-line filter (168F/170F/GX35).",
-    excerpt: "Direct fix for carburetor petrol overflow: shut off fuel cock, clean the float bowl & stuck brass float needle seat, inspect rubber viton tip, and splice an in-line fuel filter.",
+    meta_title: "Carburetor Overflow Fix (Without Removing) — Petrol Leak Guide",
+    meta_description: "Stop carburetor overflow without removing the carb: fuel-cock flush, float-bowl tap & drain screw clear, plus stuck Viton needle & inline filter fix (168F/170F/GX35).",
+    excerpt: "Stop carburetor petrol overflow in minutes: try the no-removal drain & tap fix first, then clean the float bowl, Viton needle seat, and splice an in-line fuel filter.",
     cover_image: "/images/products/carburetor.webp",
     created_at: "2026-01-03T10:00:00Z",
     tags: ["Carburetor", "Petrol Leak", "Float Needle", "Repair"],
     content: `Petrol dripping continuously from the air filter housing or the carburetor throat is an extreme fire hazard and dilutes engine oil inside the crankcase.
+
+> **Quick Answer: How to Fix Carburetor Overflow Without Removing It**
+> 1. **Shut off the fuel cock** and catch leaking fuel in a clean tray.
+> 2. **Tap the float bowl gently** 4–5 times with the wooden/rubber handle of a screwdriver — stuck dirt on the float needle often releases immediately without opening the carburetor.
+> 3. **Open the side bowl drain screw**, flush 50–100 ml of fresh petrol through to rinse sediment out, re-tighten, turn the fuel cock on, and check if dripping stops.
+> If fuel still drips after flushing, follow the float-bowl inspection steps below.
 
 ## Root Cause: Stuck Float Needle
 The carburetor needle valve regulates fuel entry. If fine rust particles from the fuel tank or sticky ethanol residue lodge between the needle and brass seat, the needle cannot seal, causing fuel to overflow into the air intake and cylinder.
@@ -218,7 +224,7 @@ Small air-cooled single-cylinder petrol and diesel engines powering agricultural
 
 1. **Measure Clean Petrol:** Measure exactly 1 Litre of fresh unleaded petrol into a separate clean fuel mixing container. Never use stale petrol stored over 30 days.
 2. **Measure 2T Oil Volume:** Use a graduated measuring bottle or syringe to draw exactly 40 ml of 2T engine oil (1:25 ratio) for standard mineral oil, or 25 ml (1:40 ratio) for JASO-FD synthetic oil.
-3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tinted tint.
+3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tint.
 4. **Filter & Fill Tank:** Pour the pre-mixed fuel into the brush cutter tank using a fine-mesh funnel to block dust and dirt particles.
 
 ## Factory Tolerance & Recommended Maintenance Matrix
@@ -236,7 +242,7 @@ For agricultural workshops, mechanics, and equipment dealers across India, maint
 
 - **Surface Hardening:** Cultivator tines, auger tips, and drive shafts must carry induction hardening (HRC 48–52) to resist abrasion in quartz and gravel soils.
 - **Viton Seals:** Use double-lip Viton oil seals on rotor output shafts to withstand high soil friction and prevent oil contamination.
-- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7.5HP, 9HP petrol engines, 173F/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
+- **Fitment Support:** KrishiGears supplies dimension-checked replacement spare parts for 168F/170F petrol engines, 173F/186F diesel models, and 52cc/63cc 2-stroke / GX35 equipment after confirming your model plate ([see 168F/170F/GX35 fitment guide](/spare-parts/168f-170f-gx35-fitment-guide)).
 
 ## Frequently Asked Field Questions & Expert Answers\n\n### Q: How do I know if my engine has blown piston rings or a bad valve seal?\n**Expert Resolution:** Bluish exhaust smoke under heavy throttle indicates worn piston rings burning oil. White smoke on cold start that disappears after warming up is normal moisture; persistent dense white smoke suggests fuel contamination.\n\n### Q: Why does my engine backfire through the carburetor?\n**Expert Resolution:** Backfiring through the intake indicates an overly lean fuel mixture, a sticking intake valve, or retarded ignition timing from a sheared flywheel woodruff key.\n\n### Q: How do I store a farm machinery engine over the off-season?\n**Expert Resolution:** Drain the fuel tank and run the engine until the carburetor bowl is completely dry. Remove the spark plug, inject 5ml of clean engine oil into the cylinder, pull the recoil 3 times to coat the bore, and store with valves closed.\n\n`
   },
@@ -269,7 +275,7 @@ Small air-cooled single-cylinder petrol and diesel engines powering agricultural
 
 1. **Measure Clean Petrol:** Measure exactly 1 Litre of fresh unleaded petrol into a separate clean fuel mixing container. Never use stale petrol stored over 30 days.
 2. **Measure 2T Oil Volume:** Use a graduated measuring bottle or syringe to draw exactly 40 ml of 2T engine oil (1:25 ratio) for standard mineral oil, or 25 ml (1:40 ratio) for JASO-FD synthetic oil.
-3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tinted tint.
+3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tint.
 4. **Filter & Fill Tank:** Pour the pre-mixed fuel into the brush cutter tank using a fine-mesh funnel to block dust and dirt particles.
 
 ## Factory Tolerance & Recommended Maintenance Matrix
@@ -287,7 +293,7 @@ For agricultural workshops, mechanics, and equipment dealers across India, maint
 
 - **Surface Hardening:** Cultivator tines, auger tips, and drive shafts must carry induction hardening (HRC 48–52) to resist abrasion in quartz and gravel soils.
 - **Viton Seals:** Use double-lip Viton oil seals on rotor output shafts to withstand high soil friction and prevent oil contamination.
-- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7.5HP, 9HP petrol engines, 173F/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
+- **Fitment Support:** KrishiGears supplies dimension-checked replacement spare parts for 168F/170F petrol engines, 173F/186F diesel models, and 52cc/63cc 2-stroke / GX35 equipment after confirming your model plate ([see 168F/170F/GX35 fitment guide](/spare-parts/168f-170f-gx35-fitment-guide)).
 
 ## Frequently Asked Field Questions & Expert Answers\n\n### Q: How do I know if my engine has blown piston rings or a bad valve seal?\n**Expert Resolution:** Bluish exhaust smoke under heavy throttle indicates worn piston rings burning oil. White smoke on cold start that disappears after warming up is normal moisture; persistent dense white smoke suggests fuel contamination.\n\n### Q: Why does my engine backfire through the carburetor?\n**Expert Resolution:** Backfiring through the intake indicates an overly lean fuel mixture, a sticking intake valve, or retarded ignition timing from a sheared flywheel woodruff key.\n\n### Q: How do I store a farm machinery engine over the off-season?\n**Expert Resolution:** Drain the fuel tank and run the engine until the carburetor bowl is completely dry. Remove the spark plug, inject 5ml of clean engine oil into the cylinder, pull the recoil 3 times to coat the bore, and store with valves closed.\n\n`
   },
@@ -322,7 +328,7 @@ Small air-cooled single-cylinder petrol and diesel engines powering agricultural
 
 1. **Measure Clean Petrol:** Measure exactly 1 Litre of fresh unleaded petrol into a separate clean fuel mixing container. Never use stale petrol stored over 30 days.
 2. **Measure 2T Oil Volume:** Use a graduated measuring bottle or syringe to draw exactly 40 ml of 2T engine oil (1:25 ratio) for standard mineral oil, or 25 ml (1:40 ratio) for JASO-FD synthetic oil.
-3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tinted tint.
+3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tint.
 4. **Filter & Fill Tank:** Pour the pre-mixed fuel into the brush cutter tank using a fine-mesh funnel to block dust and dirt particles.
 
 ## Factory Tolerance & Recommended Maintenance Matrix
@@ -340,7 +346,7 @@ For agricultural workshops, mechanics, and equipment dealers across India, maint
 
 - **Surface Hardening:** Cultivator tines, auger tips, and drive shafts must carry induction hardening (HRC 48–52) to resist abrasion in quartz and gravel soils.
 - **Viton Seals:** Use double-lip Viton oil seals on rotor output shafts to withstand high soil friction and prevent oil contamination.
-- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7.5HP, 9HP petrol engines, 173F/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
+- **Fitment Support:** KrishiGears supplies dimension-checked replacement spare parts for 168F/170F petrol engines, 173F/186F diesel models, and 52cc/63cc 2-stroke / GX35 equipment after confirming your model plate ([see 168F/170F/GX35 fitment guide](/spare-parts/168f-170f-gx35-fitment-guide)).
 
 ## Frequently Asked Field Questions & Expert Answers\n\n### Q: How do I know if my engine has blown piston rings or a bad valve seal?\n**Expert Resolution:** Bluish exhaust smoke under heavy throttle indicates worn piston rings burning oil. White smoke on cold start that disappears after warming up is normal moisture; persistent dense white smoke suggests fuel contamination.\n\n### Q: Why does my engine backfire through the carburetor?\n**Expert Resolution:** Backfiring through the intake indicates an overly lean fuel mixture, a sticking intake valve, or retarded ignition timing from a sheared flywheel woodruff key.\n\n### Q: How do I store a farm machinery engine over the off-season?\n**Expert Resolution:** Drain the fuel tank and run the engine until the carburetor bowl is completely dry. Remove the spark plug, inject 5ml of clean engine oil into the cylinder, pull the recoil 3 times to coat the bore, and store with valves closed.\n\n`
   },
@@ -372,7 +378,7 @@ Small air-cooled single-cylinder petrol and diesel engines powering agricultural
 
 1. **Measure Clean Petrol:** Measure exactly 1 Litre of fresh unleaded petrol into a separate clean fuel mixing container. Never use stale petrol stored over 30 days.
 2. **Measure 2T Oil Volume:** Use a graduated measuring bottle or syringe to draw exactly 40 ml of 2T engine oil (1:25 ratio) for standard mineral oil, or 25 ml (1:40 ratio) for JASO-FD synthetic oil.
-3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tinted tint.
+3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tint.
 4. **Filter & Fill Tank:** Pour the pre-mixed fuel into the brush cutter tank using a fine-mesh funnel to block dust and dirt particles.
 
 ## Factory Tolerance & Recommended Maintenance Matrix
@@ -390,7 +396,7 @@ For agricultural workshops, mechanics, and equipment dealers across India, maint
 
 - **Surface Hardening:** Cultivator tines, auger tips, and drive shafts must carry induction hardening (HRC 48–52) to resist abrasion in quartz and gravel soils.
 - **Viton Seals:** Use double-lip Viton oil seals on rotor output shafts to withstand high soil friction and prevent oil contamination.
-- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7.5HP, 9HP petrol engines, 173F/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
+- **Fitment Support:** KrishiGears supplies dimension-checked replacement spare parts for 168F/170F petrol engines, 173F/186F diesel models, and 52cc/63cc 2-stroke / GX35 equipment after confirming your model plate ([see 168F/170F/GX35 fitment guide](/spare-parts/168f-170f-gx35-fitment-guide)).
 
 ## Frequently Asked Field Questions & Expert Answers\n\n### Q: How do I know if my engine has blown piston rings or a bad valve seal?\n**Expert Resolution:** Bluish exhaust smoke under heavy throttle indicates worn piston rings burning oil. White smoke on cold start that disappears after warming up is normal moisture; persistent dense white smoke suggests fuel contamination.\n\n### Q: Why does my engine backfire through the carburetor?\n**Expert Resolution:** Backfiring through the intake indicates an overly lean fuel mixture, a sticking intake valve, or retarded ignition timing from a sheared flywheel woodruff key.\n\n### Q: How do I store a farm machinery engine over the off-season?\n**Expert Resolution:** Drain the fuel tank and run the engine until the carburetor bowl is completely dry. Remove the spark plug, inject 5ml of clean engine oil into the cylinder, pull the recoil 3 times to coat the bore, and store with valves closed.\n\n`
   },
@@ -422,7 +428,7 @@ Small air-cooled single-cylinder petrol and diesel engines powering agricultural
 
 1. **Measure Clean Petrol:** Measure exactly 1 Litre of fresh unleaded petrol into a separate clean fuel mixing container. Never use stale petrol stored over 30 days.
 2. **Measure 2T Oil Volume:** Use a graduated measuring bottle or syringe to draw exactly 40 ml of 2T engine oil (1:25 ratio) for standard mineral oil, or 25 ml (1:40 ratio) for JASO-FD synthetic oil.
-3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tinted tint.
+3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tint.
 4. **Filter & Fill Tank:** Pour the pre-mixed fuel into the brush cutter tank using a fine-mesh funnel to block dust and dirt particles.
 
 ## Factory Tolerance & Recommended Maintenance Matrix
@@ -440,7 +446,7 @@ For agricultural workshops, mechanics, and equipment dealers across India, maint
 
 - **Surface Hardening:** Cultivator tines, auger tips, and drive shafts must carry induction hardening (HRC 48–52) to resist abrasion in quartz and gravel soils.
 - **Viton Seals:** Use double-lip Viton oil seals on rotor output shafts to withstand high soil friction and prevent oil contamination.
-- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7.5HP, 9HP petrol engines, 173F/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
+- **Fitment Support:** KrishiGears supplies dimension-checked replacement spare parts for 168F/170F petrol engines, 173F/186F diesel models, and 52cc/63cc 2-stroke / GX35 equipment after confirming your model plate ([see 168F/170F/GX35 fitment guide](/spare-parts/168f-170f-gx35-fitment-guide)).
 
 ## Frequently Asked Field Questions & Expert Answers\n\n### Q: How do I know if my engine has blown piston rings or a bad valve seal?\n**Expert Resolution:** Bluish exhaust smoke under heavy throttle indicates worn piston rings burning oil. White smoke on cold start that disappears after warming up is normal moisture; persistent dense white smoke suggests fuel contamination.\n\n### Q: Why does my engine backfire through the carburetor?\n**Expert Resolution:** Backfiring through the intake indicates an overly lean fuel mixture, a sticking intake valve, or retarded ignition timing from a sheared flywheel woodruff key.\n\n### Q: How do I store a farm machinery engine over the off-season?\n**Expert Resolution:** Drain the fuel tank and run the engine until the carburetor bowl is completely dry. Remove the spark plug, inject 5ml of clean engine oil into the cylinder, pull the recoil 3 times to coat the bore, and store with valves closed.\n\n`
   },
@@ -471,7 +477,7 @@ Small air-cooled single-cylinder petrol and diesel engines powering agricultural
 
 1. **Measure Clean Petrol:** Measure exactly 1 Litre of fresh unleaded petrol into a separate clean fuel mixing container. Never use stale petrol stored over 30 days.
 2. **Measure 2T Oil Volume:** Use a graduated measuring bottle or syringe to draw exactly 40 ml of 2T engine oil (1:25 ratio) for standard mineral oil, or 25 ml (1:40 ratio) for JASO-FD synthetic oil.
-3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tinted tint.
+3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tint.
 4. **Filter & Fill Tank:** Pour the pre-mixed fuel into the brush cutter tank using a fine-mesh funnel to block dust and dirt particles.
 
 ## Factory Tolerance & Recommended Maintenance Matrix
@@ -489,7 +495,7 @@ For agricultural workshops, mechanics, and equipment dealers across India, maint
 
 - **Surface Hardening:** Cultivator tines, auger tips, and drive shafts must carry induction hardening (HRC 48–52) to resist abrasion in quartz and gravel soils.
 - **Viton Seals:** Use double-lip Viton oil seals on rotor output shafts to withstand high soil friction and prevent oil contamination.
-- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7.5HP, 9HP petrol engines, 173F/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
+- **Fitment Support:** KrishiGears supplies dimension-checked replacement spare parts for 168F/170F petrol engines, 173F/186F diesel models, and 52cc/63cc 2-stroke / GX35 equipment after confirming your model plate ([see 168F/170F/GX35 fitment guide](/spare-parts/168f-170f-gx35-fitment-guide)).
 
 ## Frequently Asked Field Questions & Expert Answers\n\n### Q: How do I know if my engine has blown piston rings or a bad valve seal?\n**Expert Resolution:** Bluish exhaust smoke under heavy throttle indicates worn piston rings burning oil. White smoke on cold start that disappears after warming up is normal moisture; persistent dense white smoke suggests fuel contamination.\n\n### Q: Why does my engine backfire through the carburetor?\n**Expert Resolution:** Backfiring through the intake indicates an overly lean fuel mixture, a sticking intake valve, or retarded ignition timing from a sheared flywheel woodruff key.\n\n### Q: How do I store a farm machinery engine over the off-season?\n**Expert Resolution:** Drain the fuel tank and run the engine until the carburetor bowl is completely dry. Remove the spark plug, inject 5ml of clean engine oil into the cylinder, pull the recoil 3 times to coat the bore, and store with valves closed.\n\n`
   },
@@ -567,7 +573,7 @@ Small air-cooled single-cylinder petrol and diesel engines powering agricultural
 
 1. **Measure Clean Petrol:** Measure exactly 1 Litre of fresh unleaded petrol into a separate clean fuel mixing container. Never use stale petrol stored over 30 days.
 2. **Measure 2T Oil Volume:** Use a graduated measuring bottle or syringe to draw exactly 40 ml of 2T engine oil (1:25 ratio) for standard mineral oil, or 25 ml (1:40 ratio) for JASO-FD synthetic oil.
-3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tinted tint.
+3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tint.
 4. **Filter & Fill Tank:** Pour the pre-mixed fuel into the brush cutter tank using a fine-mesh funnel to block dust and dirt particles.
 
 ## Factory Tolerance & Recommended Maintenance Matrix
@@ -585,7 +591,7 @@ For agricultural workshops, mechanics, and equipment dealers across India, maint
 
 - **Surface Hardening:** Cultivator tines, auger tips, and drive shafts must carry induction hardening (HRC 48–52) to resist abrasion in quartz and gravel soils.
 - **Viton Seals:** Use double-lip Viton oil seals on rotor output shafts to withstand high soil friction and prevent oil contamination.
-- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7.5HP, 9HP petrol engines, 173F/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
+- **Fitment Support:** KrishiGears supplies dimension-checked replacement spare parts for 168F/170F petrol engines, 173F/186F diesel models, and 52cc/63cc 2-stroke / GX35 equipment after confirming your model plate ([see 168F/170F/GX35 fitment guide](/spare-parts/168f-170f-gx35-fitment-guide)).
 
 ## Frequently Asked Field Questions & Expert Answers\n\n### Q: How do I know if my engine has blown piston rings or a bad valve seal?\n**Expert Resolution:** Bluish exhaust smoke under heavy throttle indicates worn piston rings burning oil. White smoke on cold start that disappears after warming up is normal moisture; persistent dense white smoke suggests fuel contamination.\n\n### Q: Why does my engine backfire through the carburetor?\n**Expert Resolution:** Backfiring through the intake indicates an overly lean fuel mixture, a sticking intake valve, or retarded ignition timing from a sheared flywheel woodruff key.\n\n### Q: How do I store a farm machinery engine over the off-season?\n**Expert Resolution:** Drain the fuel tank and run the engine until the carburetor bowl is completely dry. Remove the spark plug, inject 5ml of clean engine oil into the cylinder, pull the recoil 3 times to coat the bore, and store with valves closed.\n\n`
   },
@@ -1069,7 +1075,7 @@ Small air-cooled single-cylinder petrol and diesel engines powering agricultural
 
 1. **Measure Clean Petrol:** Measure exactly 1 Litre of fresh unleaded petrol into a separate clean fuel mixing container. Never use stale petrol stored over 30 days.
 2. **Measure 2T Oil Volume:** Use a graduated measuring bottle or syringe to draw exactly 40 ml of 2T engine oil (1:25 ratio) for standard mineral oil, or 25 ml (1:40 ratio) for JASO-FD synthetic oil.
-3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tinted tint.
+3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tint.
 4. **Filter & Fill Tank:** Pour the pre-mixed fuel into the brush cutter tank using a fine-mesh funnel to block dust and dirt particles.
 
 ## Factory Tolerance & Recommended Maintenance Matrix
@@ -1087,7 +1093,7 @@ For agricultural workshops, mechanics, and equipment dealers across India, maint
 
 - **Surface Hardening:** Cultivator tines, auger tips, and drive shafts must carry induction hardening (HRC 48–52) to resist abrasion in quartz and gravel soils.
 - **Viton Seals:** Use double-lip Viton oil seals on rotor output shafts to withstand high soil friction and prevent oil contamination.
-- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7.5HP, 9HP petrol engines, 173F/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
+- **Fitment Support:** KrishiGears supplies dimension-checked replacement spare parts for 168F/170F petrol engines, 173F/186F diesel models, and 52cc/63cc 2-stroke / GX35 equipment after confirming your model plate ([see 168F/170F/GX35 fitment guide](/spare-parts/168f-170f-gx35-fitment-guide)).
 
 ## Frequently Asked Field Questions & Expert Answers\n\n### Q: How do I know if my engine has blown piston rings or a bad valve seal?\n**Expert Resolution:** Bluish exhaust smoke under heavy throttle indicates worn piston rings burning oil. White smoke on cold start that disappears after warming up is normal moisture; persistent dense white smoke suggests fuel contamination.\n\n### Q: Why does my engine backfire through the carburetor?\n**Expert Resolution:** Backfiring through the intake indicates an overly lean fuel mixture, a sticking intake valve, or retarded ignition timing from a sheared flywheel woodruff key.\n\n### Q: How do I store a farm machinery engine over the off-season?\n**Expert Resolution:** Drain the fuel tank and run the engine until the carburetor bowl is completely dry. Remove the spark plug, inject 5ml of clean engine oil into the cylinder, pull the recoil 3 times to coat the bore, and store with valves closed.\n\n`
   },
@@ -1119,7 +1125,7 @@ Small air-cooled single-cylinder petrol and diesel engines powering agricultural
 
 1. **Measure Clean Petrol:** Measure exactly 1 Litre of fresh unleaded petrol into a separate clean fuel mixing container. Never use stale petrol stored over 30 days.
 2. **Measure 2T Oil Volume:** Use a graduated measuring bottle or syringe to draw exactly 40 ml of 2T engine oil (1:25 ratio) for standard mineral oil, or 25 ml (1:40 ratio) for JASO-FD synthetic oil.
-3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tinted tint.
+3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tint.
 4. **Filter & Fill Tank:** Pour the pre-mixed fuel into the brush cutter tank using a fine-mesh funnel to block dust and dirt particles.
 
 ## Factory Tolerance & Recommended Maintenance Matrix
@@ -1137,7 +1143,7 @@ For agricultural workshops, mechanics, and equipment dealers across India, maint
 
 - **Surface Hardening:** Cultivator tines, auger tips, and drive shafts must carry induction hardening (HRC 48–52) to resist abrasion in quartz and gravel soils.
 - **Viton Seals:** Use double-lip Viton oil seals on rotor output shafts to withstand high soil friction and prevent oil contamination.
-- **Fitment Support:** KrishiGears provides model-matched replacement spare parts for standard 7.5HP, 9HP petrol engines, 173F/186F diesel models, and 52cc/63cc 2-stroke equipment with PAN-India express dispatch.
+- **Fitment Support:** KrishiGears supplies dimension-checked replacement spare parts for 168F/170F petrol engines, 173F/186F diesel models, and 52cc/63cc 2-stroke / GX35 equipment after confirming your model plate ([see 168F/170F/GX35 fitment guide](/spare-parts/168f-170f-gx35-fitment-guide)).
 
 ## Frequently Asked Field Questions & Expert Answers\n\n### Q: How do I know if my engine has blown piston rings or a bad valve seal?\n**Expert Resolution:** Bluish exhaust smoke under heavy throttle indicates worn piston rings burning oil. White smoke on cold start that disappears after warming up is normal moisture; persistent dense white smoke suggests fuel contamination.\n\n### Q: Why does my engine backfire through the carburetor?\n**Expert Resolution:** Backfiring through the intake indicates an overly lean fuel mixture, a sticking intake valve, or retarded ignition timing from a sheared flywheel woodruff key.\n\n### Q: How do I store a farm machinery engine over the off-season?\n**Expert Resolution:** Drain the fuel tank and run the engine until the carburetor bowl is completely dry. Remove the spark plug, inject 5ml of clean engine oil into the cylinder, pull the recoil 3 times to coat the bore, and store with valves closed.\n\n`
   },
@@ -1716,9 +1722,9 @@ For agricultural workshops, mechanics, and equipment dealers across India, maint
   "2-stroke-brush-cutter-petrol-oil-ratio-calculator": {
     slug: "2-stroke-brush-cutter-petrol-oil-ratio-calculator",
     title: "1 Liter Petrol Me Kitna 2T Oil Padta Hai? 2-Stroke Brush Cutter Oil Ratio (1:25 vs 1:40)",
-    meta_title: "How Much 2T Oil for 1L Petrol? 40ml vs 25ml",
-    meta_description: "2-stroke brush cutter 2T oil ratio per 1 litre petrol: 40 ml (1:25) mineral or 25 ml (1:40) JASO-FD synthetic. Exact chart & Hindi/English guide.",
-    excerpt: "Exact 2T oil quantity per 1 litre petrol for 2-stroke brush cutters (52cc/43cc/33cc): mix 40 ml standard 2T oil (1:25) or 25 ml JASO-FD synthetic (1:40) to prevent piston seizure.",
+    meta_title: "1 Liter Petrol Me Kitna 2T Oil Padta Hai? (40ml / 25ml Chart)",
+    meta_description: "1 liter petrol mein 40 ml standard 2T oil (1:25) ya 25 ml JASO-FD synthetic (1:40) dalen. Exact 1L–5L brush cutter mixing chart, 20ml pouch note & Hindi/English guide.",
+    excerpt: "1 liter petrol mein 40 ml mineral 2T oil (1:25) ya 25 ml JASO-FD synthetic oil (1:40) dalein. Exact 1L–5L chart for 52cc/43cc/33cc 2-stroke brush cutters.",
     cover_image: "/images/products/brush-cutter.webp",
     created_at: "2026-02-06T10:00:00Z",
     tags: ["2T Oil", "Fuel Mixing", "2-Stroke", "Engine Care"],
@@ -1753,7 +1759,7 @@ Brush cutters and crop harvesters operate at extreme crankshaft speeds of 7,500 
 
 1. **Measure Clean Petrol:** Measure exactly 1 Litre of fresh unleaded petrol into a separate clean fuel mixing container. Never use stale petrol stored over 30 days.
 2. **Measure 2T Oil Volume:** Use a graduated measuring beaker, calibrated bottle, or syringe to draw exactly 40 ml of 2T engine oil (1:25 ratio) or 25 ml (1:40 ratio) as prescribed by your engine manual.
-3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tinted tint.
+3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tint.
 4. **Filter & Fill Tank:** Pour the pre-mixed fuel into the brush cutter tank using a fine-mesh funnel to block dust and dirt particles.
 
 ## Factory Tolerance & Recommended Maintenance Matrix
@@ -1776,7 +1782,7 @@ For agricultural workshops, mechanics, and equipment dealers across India, maint
 
 ## Frequently Asked Field Questions & Expert Answers
 
-### Q: 1 liter petrol me kitna 2t oil padta hai?\n**Expert Resolution:** Pehle apni machine ke engine manual mein prescribed ratio verify karein. Aamtaur par 1 liter petrol mein 40 ml standard 2T oil (1:25 ratio) graduated beaker se naap kar milaya jata hai. Agar engine manual JASO-FD fully synthetic 2T oil allow karta hai, toh 25 ml (1:40 ratio) dalein. Bottle cap se andaze se kabhi na dalein; khet me bina sahi naap ke chalane par piston 15 minute ke andar garam hokar cylinder me jaam (seize) ho sakta hai.\n\n### Q: 2 stroke brush cutter petrol oil ratio kya hona chahiye?\n**Expert Resolution:** Exact ratio 1:25 hota hai (40ml 2T oil prati 1 Litre petrol). Nayi machine ke break-in period aur heavy paddy/wheat harvesting ke dauran 1:25 ratio sabse safe hai. Synthetic JASO-FD oil ke saath 1:40 (25ml per liter) ratio use kiya jata hai.\n\n### Q: 2t oil ratio for grass cutter: kya seedhe petrol tank me oil daal sakte hain?\n**Expert Resolution:** Kabhi bhi 2T oil seedhe brush cutter ya grass cutter ke petrol tank me na daalein. 2T oil petrol se bhari hota hai aur tank ke tal me baith jata hai, jisse carburetor block ho jata hai aur spark plug foul ho jata hai. Hamesha alag can me petrol aur 2T oil ko 15 second shake karke pre-mix karein.\n\n### Q: Why does my 2-stroke brush cutter bog down when I pull the throttle?\n**Expert Resolution:** Bogging under load is usually caused by a partially clogged carburetor main jet, a stiffened metering diaphragm that cannot pulse fuel, or an exhaust spark arrestor screen blocked with 2T carbon soot.\n\n### Q: Why does my nylon trimmer line snap repeatedly inside the head?\n**Expert Resolution:** Trimmer line breaks rapidly if operated too close to masonry stones, if using degraded brittle line stored in dry sunlight, or if running oversized gauge line (>2.7mm) that overheats the eyelet grommets.\n\n### Q: How do I avoid gearhead overheating when harvesting paddy?\n**Expert Resolution:** Grease the bevel gear head every morning with high-temp lithium grease and periodically clear wound weed fibers from behind the anti-wrap flanged collar.\n\n\n\n---\n\n**Tired of mixing 2T oil?** Upgrade to a zero-smoke [KrishiGears KG-GX35 4-Stroke Brush Cutter on FarmingTools.in](https://farmingtools.in/products/kg-stg-x1-power-x1-gx35lt-d69636d2) (pure petrol, 1-year service support, pan-India spares), browse [B2B brush cutters & spares](/products/category/brush-cutters), or [chat with our machinery technician on WhatsApp](https://wa.me/916006078815?text=Hello%20KrishiGears%2C%20I%20read%20your%202T%20oil%20ratio%20guide%20and%20need%20a%20brush%20cutter%20recommendation) for instant model & spare parts support.`
+### Q: 1 liter petrol me kitna 2t oil padta hai?\n**Expert Resolution:** Pehle apni machine ke engine manual mein prescribed ratio verify karein. Aamtaur par 1 liter petrol mein 40 ml standard 2T oil (1:25 ratio) graduated beaker se naap kar milaya jata hai. Agar engine manual JASO-FD fully synthetic 2T oil allow karta hai, toh 25 ml (1:40 ratio) dalein. Bottle cap se andaze se kabhi na dalein; khet me bina sahi naap ke chalane par piston 15 minute ke andar garam hokar cylinder me jaam (seize) ho sakta hai.\n\n### Q: 20ml 2T oil pouch 1 liter petrol ke liye kaafi hai?\n**Expert Resolution:** Nahi — standard 20 ml 2T pouch sirf ~500 ml petrol (1:25 ratio) ke liye sahi hai. 1 liter petrol mein mineral/semi-synthetic oil ke liye **do 20 ml pouch (40 ml total)** dalein (ya sirf tabhi 25 ml dalen jab engine manual JASO-FD fully synthetic oil allow kare).\n\n### Q: 2 stroke brush cutter petrol oil ratio kya hona chahiye?\n**Expert Resolution:** Exact ratio 1:25 hota hai (40ml 2T oil prati 1 Litre petrol). Nayi machine ke break-in period aur heavy paddy/wheat harvesting ke dauran 1:25 ratio sabse safe hai. Synthetic JASO-FD oil ke saath 1:40 (25ml per liter) ratio use kiya jata hai.\n\n### Q: 2t oil ratio for grass cutter: kya seedhe petrol tank me oil daal sakte hain?\n**Expert Resolution:** Kabhi bhi 2T oil seedhe brush cutter ya grass cutter ke petrol tank me na daalein. 2T oil petrol se bhari hota hai aur tank ke tal me baith jata hai, jisse carburetor block ho jata hai aur spark plug foul ho jata hai. Hamesha alag can me petrol aur 2T oil ko 15 second shake karke pre-mix karein.\n\n### Q: Why does my 2-stroke brush cutter bog down when I pull the throttle?\n**Expert Resolution:** Bogging under load is usually caused by a partially clogged carburetor main jet, a stiffened metering diaphragm that cannot pulse fuel, or an exhaust spark arrestor screen blocked with 2T carbon soot.\n\n### Q: Why does my nylon trimmer line snap repeatedly inside the head?\n**Expert Resolution:** Trimmer line breaks rapidly if operated too close to masonry stones, if using degraded brittle line stored in dry sunlight, or if running oversized gauge line (>2.7mm) that overheats the eyelet grommets.\n\n### Q: How do I avoid gearhead overheating when harvesting paddy?\n**Expert Resolution:** Grease the bevel gear head every morning with high-temp lithium grease and periodically clear wound weed fibers from behind the anti-wrap flanged collar.\n\n\n\n---\n\n**Tired of mixing 2T oil?** Upgrade to a zero-smoke [KrishiGears KG-GX35 4-Stroke Brush Cutter on FarmingTools.in](https://farmingtools.in/products/kg-stg-x1-power-x1-gx35lt-d69636d2) (pure petrol, standard 6-month OEM engine warranty + optional 1-year Gold Shield upgrade, pan-India spares), browse [B2B brush cutters & spares](/products/category/brush-cutters), or [chat with our machinery technician on WhatsApp](https://wa.me/916006078815?text=Hello%20KrishiGears%2C%20I%20read%20your%202T%20oil%20ratio%20guide%20and%20need%20a%20brush%20cutter%20recommendation) for instant model & spare parts support.`
   },
   "nylon-trimmer-line-breaking-and-jamming-in-bump-feed": {
     slug: "nylon-trimmer-line-breaking-and-jamming-in-bump-feed",
