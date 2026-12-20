@@ -11,8 +11,10 @@ export async function GET(
 ) {
   const { path } = await params;
   const key = (path || []).join("/");
-  const source = (SUPPLIER_MEDIA as Record<string, string>)[key];
-  if (!source) {
+  const source = Object.hasOwn(SUPPLIER_MEDIA, key)
+    ? (SUPPLIER_MEDIA as Record<string, string>)[key]
+    : undefined;
+  if (!source || typeof source !== "string") {
     return new Response("Not Found", { status: 404 });
   }
 
