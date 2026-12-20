@@ -1,8 +1,8 @@
-import { SUPPLIER_MEDIA } from "@/data/supplierCatalog.generated.js";
+import supplierMedia from "@/data/supplierMedia.server.json";
 
 // Neutral, immutable image endpoint for the generated supplier catalogue.
 // The public URL (/media/catalog/<file>) carries no supplier branding; the
-// original Shopify CDN asset is resolved server-side from SUPPLIER_MEDIA.
+// original Shopify CDN asset is resolved server-side from supplierMedia.server.json.
 export const revalidate = false;
 
 export async function GET(
@@ -11,8 +11,8 @@ export async function GET(
 ) {
   const { path } = await params;
   const key = (path || []).join("/");
-  const source = Object.hasOwn(SUPPLIER_MEDIA, key)
-    ? (SUPPLIER_MEDIA as Record<string, string>)[key]
+  const source = Object.hasOwn(supplierMedia, key)
+    ? (supplierMedia as Record<string, string>)[key]
     : undefined;
   if (!source || typeof source !== "string") {
     return new Response("Not Found", { status: 404 });
