@@ -559,25 +559,25 @@ export default function Home() {
               </div>
             </div>
 
-            {/* Card 2: 7 HP Deep Earthing Auger Rig (20-Ft Depth) */}
+            {/* Card 2: 7.5 HP Deep Earthing Auger Rig (20-Ft Depth) */}
             <div className="kg-card kg-contractor-card rounded-2xl p-6 flex flex-col justify-between transition-all duration-200 hover:-translate-y-1 hover:shadow-[0_16px_32px_-8px_rgba(163,230,53,0.12)]">
               <div>
                 <div className="relative h-48 bg-zinc-950/70 rounded-xl overflow-hidden mb-5 border border-zinc-800 flex items-center justify-center p-3 kg-contractor-img-box">
                   <img
                     src="https://cdn.shopify.com/s/files/1/0776/7028/5470/files/krishigears-kg-eea700-deep-earthing-auger_bd4e258d-7a81-4fd7-9aa4-42a959d60850.jpg?v=1795271982"
-                    alt="KrishiGears 7 HP Deep Earthing Auger Rig"
+                    alt="KrishiGears 7.5 HP Deep Earthing Auger Rig"
                     className="max-h-full max-w-full object-contain"
                   />
                   <span className="absolute top-3 left-3 bg-emerald-400 text-zinc-950 text-[10px] font-black uppercase tracking-wider px-2.5 py-1 rounded-md shadow-sm">
-                    7 HP &bull; 20-Ft Rig
+                    7.5 HP &bull; 20-Ft Rig
                   </span>
                 </div>
-                <h3 className="text-lg font-bold text-zinc-100 mb-1">KrishiGears KG-EEA700 7 HP Deep Earthing Rig</h3>
+                <h3 className="text-lg font-bold text-zinc-100 mb-1">KrishiGears KG-EEA700 7.5 HP Deep Earthing Rig</h3>
                 <p className="text-xs text-zinc-400 mb-4">Solar power chemical earthing pits, substations &amp; deep vertical boring</p>
                 <ul className="text-xs text-zinc-300 space-y-2.5 mb-6">
                   <li className="flex items-center gap-2">
                     <CheckCircle2 className="h-4 w-4 text-lime-400 shrink-0" />
-                    <span><strong>7 HP Powertrain:</strong> 212cc 4-stroke commercial OHV petrol engine</span>
+                    <span><strong>7.5 HP Powertrain:</strong> 212cc 4-stroke commercial OHV petrol engine</span>
                   </li>
                   <li className="flex items-center gap-2">
                     <CheckCircle2 className="h-4 w-4 text-lime-400 shrink-0" />

@@ -58,7 +58,7 @@ export default function About() {
               </p>
               <div className="text-xs text-zinc-400 font-mono space-y-1 pt-3 border-t border-zinc-800/80">
                 <div>Portals: <span className="text-zinc-200">krishigears.com</span> · <span className="text-zinc-200">erp.krishigears.in</span></div>
-                <div>Focus: 7HP &amp; 9HP Power Weeders, Tillers, Heavy Augers &amp; Wholesale Spares</div>
+                <div>Focus: 7.5HP &amp; 9HP Power Weeders, Tillers, Heavy Augers &amp; Wholesale Spares</div>
               </div>
             </div>
 

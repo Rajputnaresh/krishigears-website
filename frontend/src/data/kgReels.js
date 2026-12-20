@@ -2,10 +2,10 @@ export const KG_REELS = [
   {
     "stem": "01-kg-7500-power-weeder",
     "model": "KRISHIGEARS KG-7500",
-    "subtitle": "7 HP Self-Propelled Petrol Power Weeder",
+    "subtitle": "7.5 HP Self-Propelled Petrol Power Weeder",
     "bullets": [
       "Engine: 170F 212cc 4-Stroke OHV Petrol",
-      "Power: 7 HP (6.97 HP @ 3600 RPM) | Direct Gear Drive",
+      "Power: 7.5 HP (6.97 HP @ 3600 RPM) | Direct Gear Drive",
       "Tilling: 24-42 in Width | 4-8 in Depth | 32 Blades",
       "Tank: 3.6L Petrol (No 2T Oil Mixing) | GST Invoice"
     ],
@@ -30,9 +30,9 @@ export const KG_REELS = [
   {
     "stem": "03-kg-eea700-deep-earthing-auger",
     "model": "KRISHIGEARS KG-EEA700",
-    "subtitle": "7 HP Deep Earthing Vertical Auger Rig",
+    "subtitle": "7.5 HP Deep Earthing Vertical Auger Rig",
     "bullets": [
-      "Engine: 7 HP (212cc) 4-Stroke Air-Cooled Petrol",
+      "Engine: 7.5 HP (212cc) 4-Stroke Air-Cooled Petrol",
       "Drilling Depth: 10 to 20 Feet Vertical Earthing Pit",
       "Frame: Dual-Column Guide Rail + Hand-Crank Winch",
       "Bits: 6-Inch (150mm) & 8-Inch (200mm) Compatible"
@@ -44,9 +44,9 @@ export const KG_REELS = [
   {
     "stem": "05-kg-cr120-crop-reaper",
     "model": "KRISHIGEARS KG-CR120",
-    "subtitle": "7 HP 4-Foot Paddy & Wheat Crop Reaper",
+    "subtitle": "7.5 HP 4-Foot Paddy & Wheat Crop Reaper",
     "bullets": [
-      "Engine: 7 HP 212cc 4-Stroke OHV Petrol",
+      "Engine: 7.5 HP 212cc 4-Stroke OHV Petrol",
       "Cutting Width: 120 cm (4 Feet) Front Sickle Bar",
       "Speed: 1.0-1.5 Acres/Hr | Cut Height: 30-50 mm",
       "Low Shatter Loss (<1%) | Independent Clutches"
@@ -156,9 +156,9 @@ export const KG_REELS = [
   {
     "stem": "13-kg-wp30-water-pump",
     "model": "KRISHIGEARS KG-WP30",
-    "subtitle": "7 HP 3-Inch Agricultural Water Pump",
+    "subtitle": "7.5 HP 3-Inch Agricultural Water Pump",
     "bullets": [
-      "Engine: 212cc 4-Stroke Petrol (7 HP) | Aluminum Volute",
+      "Engine: 212cc 4-Stroke Petrol (7.5 HP) | Aluminum Volute",
       "Port Size: 3-Inch Suction & Outlet with Couplers",
       "Head / Lift: 7m Suction Lift | 22-28m Delivery Head",
       "Discharge: 30,000-60,000 LPH High-Flow Output"
@@ -226,9 +226,9 @@ export const KG_REELS = [
   {
     "stem": "20-kg-4g120-crop-reaper",
     "model": "KRISHIGEARS KG-4G120",
-    "subtitle": "7 HP Heavy-Duty Front-Mount Crop Reaper",
+    "subtitle": "7.5 HP Heavy-Duty Front-Mount Crop Reaper",
     "bullets": [
-      "Engine: 7 HP 212cc 4-Stroke OHV Petrol",
+      "Engine: 7.5 HP 212cc 4-Stroke OHV Petrol",
       "Cutting Width: 120 cm (4 Feet) Front Sickle Bar",
       "Speed: 1.0-1.5 Acres/Hr | Cut Height: 30-50 mm",
       "Independent Cutter/Wheel Clutch | Lug Tyres"
@@ -240,9 +240,9 @@ export const KG_REELS = [
   {
     "stem": "21-kg-750-gear-weeder",
     "model": "KRISHIGEARS KG-750",
-    "subtitle": "7 HP Gear-Drive Petrol Power Weeder",
+    "subtitle": "7.5 HP Gear-Drive Petrol Power Weeder",
     "bullets": [
-      "Engine: 212cc 4-Stroke OHV Petrol (7 HP @ 3600 RPM)",
+      "Engine: 212cc 4-Stroke OHV Petrol (7.5 HP @ 3600 RPM)",
       "Transmission: Direct Gear Drive (2F + 1R + N)",
       "Cultivation: 24-42 in Width | 4-8 in Depth",
       "Zero Belts | Recoil Start | Pan-India Spares"
@@ -492,9 +492,9 @@ export const KG_REELS = [
   {
     "stem": "32-kg-7000p-power-weeder",
     "model": "KRISHIGEARS KG-7000P",
-    "subtitle": "7 HP Petrol Multi-Speed Power Weeder",
+    "subtitle": "7.5 HP Petrol Multi-Speed Power Weeder",
     "bullets": [
-      "Engine: 212cc 4-Stroke OHV Petrol (7 HP @ 3600 RPM)",
+      "Engine: 212cc 4-Stroke OHV Petrol (7.5 HP @ 3600 RPM)",
       "Transmission: Direct Gear Drive (2F + 1R + N)",
       "Cultivation: 24-42 in Width | 4-8 in Depth",
       "Zero Belts | Recoil Start | GST Tax Invoice"

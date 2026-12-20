@@ -13,7 +13,7 @@ export default function FarmerUtilityEngine() {
 
   const SUBSIDY_CONFIG = {
     weeder: {
-      name: "KrishiGears 7HP Power Weeder (Gear-Drive)",
+      name: "KrishiGears 7.5HP Power Weeder (Gear-Drive)",
       price: 42000,
       hsn: "8432",
       gst: "5%",
@@ -124,7 +124,7 @@ export default function FarmerUtilityEngine() {
                 </label>
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
                   {[
-                    { id: "weeder", title: "7HP Power Weeder", tag: "HSN 8432 (5% GST)" },
+                    { id: "weeder", title: "7.5HP Power Weeder", tag: "HSN 8432 (5% GST)" },
                     { id: "sprayer", title: "HTP Power Sprayer", tag: "HSN 8424 (18% GST)" },
                     { id: "reaper", title: "Multicrop Reaper", tag: "HSN 8433 (5% GST)" },
                   ].map((m) => (

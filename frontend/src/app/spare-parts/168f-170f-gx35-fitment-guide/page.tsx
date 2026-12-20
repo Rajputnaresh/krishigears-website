@@ -116,7 +116,7 @@ export default function SparesFitmentGuidePage() {
             168F, 170F and GX35 Engine Spares and Fitment Authority Guide
           </h1>
           <p className="text-zinc-300 text-base sm:text-lg leading-relaxed max-w-4xl">
-            Finding the correct replacement parts for agricultural machinery in India is frequently complicated by identical-looking engine castings with completely different internal tolerances. A 168F petrol engine (196cc / 6.5 HP) and a 170F power weeder engine (208cc–212cc / 7.0 HP) share identical exterior bolt footprints for recoil starters and carburetors, but internal engine block components—specifically cylinder bores, pistons, and piston rings—are completely incompatible. Similarly, Honda-clone GX35 4-stroke brush cutters require specialized 28mm 9-spline drive couplings and dedicated 10W-30 engine oil sumps that differ entirely from common 2-stroke 43cc/52cc trimmers.
+            Finding the correct replacement parts for agricultural machinery in India is frequently complicated by identical-looking engine castings with completely different internal tolerances. A 168F petrol engine (196cc / 6.5 HP) and a 170F power weeder engine (208cc–212cc / 7.5 HP) share identical exterior bolt footprints for recoil starters and carburetors, but internal engine block components—specifically cylinder bores, pistons, and piston rings—are completely incompatible. Similarly, Honda-clone GX35 4-stroke brush cutters require specialized 28mm 9-spline drive couplings and dedicated 10W-30 engine oil sumps that differ entirely from common 2-stroke 43cc/52cc trimmers.
           </p>
           <p className="text-zinc-400 text-sm">
             Based on our systematic analysis of 359 engine spare parts search and maintenance query rows across India, striking-distance repair demand requires verified physical measurement and exact model matching.
@@ -193,7 +193,7 @@ export default function SparesFitmentGuidePage() {
                 <tr>
                   <td className="p-3 font-semibold text-white">Rated Power Output</td>
                   <td className="p-3">6.5 HP (4.8 kW) @ 3600 RPM</td>
-                  <td className="p-3">7.0 HP (5.2 kW) @ 3600 RPM</td>
+                  <td className="p-3">7.5 HP (5.2 kW) @ 3600 RPM</td>
                   <td className="p-3">1.3 HP (1.0 kW) @ 7000 RPM</td>
                 </tr>
                 <tr>
@@ -600,7 +600,7 @@ export default function SparesFitmentGuidePage() {
             <div className="p-4 rounded-lg border border-zinc-800 bg-zinc-900/30 space-y-2">
               <div className="font-bold text-white">Q1: Is a 170F recoil starter interchangeable with a 168F power weeder engine?</div>
               <p className="text-zinc-300 text-xs sm:text-sm">
-                Yes. Both 168F (196cc / 6.5 HP) and 170F (208cc–212cc / 7.0 HP) petrol engines share an identical 3-bolt recoil starter mounting circle with 160 mm bolt-hole pitch and compatible starter cup engagement. You can install a standard 168F/170F recoil assembly on either petrol engine without bracket modifications. Note that diesel 170F engines use a larger, heavier 195–205 mm metal starter shroud and are not interchangeable.
+                Yes. Both 168F (196cc / 6.5 HP) and 170F (208cc–212cc / 7.5 HP) petrol engines share an identical 3-bolt recoil starter mounting circle with 160 mm bolt-hole pitch and compatible starter cup engagement. You can install a standard 168F/170F recoil assembly on either petrol engine without bracket modifications. Note that diesel 170F engines use a larger, heavier 195–205 mm metal starter shroud and are not interchangeable.
               </p>
             </div>
 

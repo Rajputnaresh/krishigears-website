@@ -23,7 +23,7 @@ export default function RefundPolicyPage() {
       <section className="mt-8 space-y-3">
         <h2 className="text-xl font-semibold">2. Pre-Dispatch Advance Token Refunds (100% Refundable)</h2>
         <p className="leading-relaxed text-zinc-300">
-          When you place an order or booking for machinery (such as a 7HP or 9HP Power Weeder) via KrishiGears, FarmingTools.in, or our authorized sales desk, an advance token deposit (standard ₹2,500) or full order amount is paid online via Razorpay to reserve factory allocation at SourceIndia Industries, Jaipur.
+          When you place an order or booking for machinery (such as a 7.5HP or 9HP Power Weeder) via KrishiGears, FarmingTools.in, or our authorized sales desk, an advance token deposit (standard ₹2,500) or full order amount is paid online via Razorpay to reserve dispatch allocation with our partner OEM depot.
         </p>
         <p className="leading-relaxed text-zinc-300">
           <strong>If you choose to cancel your booking prior to factory dispatch and bilty issuance, you are entitled to a full 100% refund of your advance deposit.</strong> No cancellation charges or processing penalties will be deducted.

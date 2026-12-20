@@ -73,7 +73,7 @@ export async function generateMetadata({
   return {
     title: clampTitle(`${stateName} Dealer Hub | Power Weeders & Spares`, 46),
     description: clampDescription(
-      `Become an authorized KrishiGears dealer in ${stateName}. B2B wholesale pricing on 7HP/9HP power weeders, genuine OEM spare parts, protected territory, and ${agronomy.subsidy_scheme} DBT support.`,
+      `Become an authorized KrishiGears dealer in ${stateName}. B2B wholesale pricing on 7.5HP/9HP power weeders, genuine OEM spare parts, protected territory, and ${agronomy.subsidy_scheme} DBT support.`,
       155
     ),
     alternates: {

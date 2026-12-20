@@ -19,7 +19,7 @@ const CATEGORIES: Record<string, { name: string; singular: string; icon: any; de
     name: 'Power Weeders',
     singular: 'Power Weeder',
     icon: Tractor,
-    desc: 'Heavy-duty 7HP & 9HP petrol/diesel intercultivators engineered for inter-row weeding and deep rotary soil aeration.'
+    desc: 'Heavy-duty 7.5HP & 9HP petrol/diesel intercultivators engineered for inter-row weeding and deep rotary soil aeration.'
   },
   'power-weeder-spare-parts': {
     name: 'Power Weeder Spare Parts',
@@ -460,7 +460,7 @@ export default async function LocationCategoryPage({ params }: { params: Promise
               <li className="flex items-start gap-2.5">
                 <div className="h-1.5 w-1.5 rounded-full bg-lime-500 mt-2 shrink-0"></div>
                 <div>
-                  <strong className="text-white">Engine Requirement:</strong> 7 HP petrol for light inter-row work or 5.5HP/9HP diesel for deep black cotton tilling.
+                  <strong className="text-white">Engine Requirement:</strong> 7.5 HP petrol for light inter-row work or 5.5HP/9HP diesel for deep black cotton tilling.
                 </div>
               </li>
               <li className="flex items-start gap-2.5">

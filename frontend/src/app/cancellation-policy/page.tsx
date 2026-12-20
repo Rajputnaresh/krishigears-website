@@ -23,7 +23,7 @@ export default function CancellationPolicyPage() {
       <section className="mt-8 space-y-3">
         <h2 className="text-xl font-semibold">2. Pre-Dispatch Order Cancellation (By Buyer)</h2>
         <p className="leading-relaxed text-zinc-300">
-          Customers may cancel their agricultural machinery booking at any time prior to factory dispatch from SourceIndia Industries, Jaipur, and before the formal Lorry Receipt (Bilty) is generated.
+          Customers may cancel their agricultural machinery booking at any time prior to dispatch from the assigned partner OEM depot and before the formal Lorry Receipt (Bilty) is generated.
         </p>
         <div className="rounded-xl border border-zinc-800 bg-zinc-900/60 p-4 text-sm text-zinc-300 space-y-2">
           <div><strong>• Cancellation Window:</strong> Typically within <strong>24 to 48 hours</strong> of placing the order, or until the factory dispatch confirmation notification is issued.</div>

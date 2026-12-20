@@ -57,7 +57,7 @@ const glossaryTerms = [
     term: "Secondary Tillage vs Primary Tillage",
     category: "Soil Mechanics",
     definition: "Primary tillage refers to the initial deep breaking, lifting, and inversion of uncultivated or compacted soil (depth 15–25 cm) using moldboard plows. Secondary tillage involves lighter rotary pulverization (depth 8–15 cm) using power weeders or rotavators to break clods, incorporate fertilizer, and prepare a seedbed.",
-    impact: "5HP to 7HP rotary weeders are secondary tillage machines; attempting primary deep clay plowing without pre-loosening causes excessive belt slippage."
+    impact: "5HP to 7.5HP rotary weeders are secondary tillage machines; attempting primary deep clay plowing without pre-loosening causes excessive belt slippage."
   },
   {
     term: "2-in-1 Dual Manual-Battery Knapsack Sprayer",
@@ -80,7 +80,7 @@ const glossaryTerms = [
   {
     term: "Vertical Guided Deep Solar Earthing Bore Rig (20-Ft Class)",
     category: "Solar & Electrical Piling",
-    definition: "A 7 HP (212cc) vertical boring frame (KrishiGears KG-EEA700) combining a 6-foot upright guide column with 5-foot modular locking extension rods and a 4-inch tungsten-carbide pilot bit.",
+    definition: "A 7.5 HP (212cc) vertical boring frame (KrishiGears KG-EEA700) combining a 6-foot upright guide column with 5-foot modular locking extension rods and a 4-inch tungsten-carbide pilot bit.",
     impact: "Drills plumb 10-ft to 20-ft deep chemical earthing pits for solar plants and substations safely without handheld torque kickback."
   },
   {
@@ -92,7 +92,7 @@ const glossaryTerms = [
   {
     term: "4-Foot Self-Propelled Crop Reaper (KG-CR120 / 4G120)",
     category: "Crop Harvesting",
-    definition: "A 7 HP walk-behind mechanical harvester with a 1200mm front reciprocating sickle bar, star wheels, and side-discharge conveyor belt that cuts wheat, paddy, soybean, and fodder cleanly at ground level.",
+    definition: "A 7.5 HP walk-behind mechanical harvester with a 1200mm front reciprocating sickle bar, star wheels, and side-discharge conveyor belt that cuts wheat, paddy, soybean, and fodder cleanly at ground level.",
     impact: "Harvests roughly 0.8 to 1 acre per hour and lays neat windrow bundles for easy bundling with minimal grain shatter."
   },
   {

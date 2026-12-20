@@ -15,7 +15,7 @@
       { "label": "Commercial confirmation", "detail": "Request the actual proposed model and verified brand, configuration, availability, warranty and dispatch terms." }
     ],
     "examples": [
-      { "name": "KrishiGears KG-EEA700 — 7 HP Deep Earthing Vertical Bore Rig (Up to 20 Ft)", "attributes": "212cc 4-stroke vertical guided bore drilling rig with 5-ft modular connecting rods and 4-inch carbide bit (₹48,500 retail benchmark). Bore drilling equipment only — not an electrical installation certification.", "source": "/products/kg-eea700-earthing-auger" }
+      { "name": "KrishiGears KG-EEA700 — 7.5 HP Deep Earthing Vertical Bore Rig (Up to 20 Ft)", "attributes": "212cc 4-stroke vertical guided bore drilling rig with 5-ft modular connecting rods and 4-inch carbide bit (₹48,500 retail benchmark). Bore drilling equipment only — not an electrical installation certification.", "source": "/products/kg-eea700-earthing-auger" }
     ],
     "exampleNote": "Bore drilling equipment is supplied for approved site bore preparation only; electrical earthing design, testing, and compliance remain with qualified electrical personnel.",
     "safetyTitle": "Electrical and excavation safety",

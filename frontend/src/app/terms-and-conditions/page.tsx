@@ -42,11 +42,11 @@ export default function TermsAndConditionsPage() {
           KRISHIGEARS INDIA PRIVATE LIMITED provides agricultural machinery and implements through its brand portals:
         </p>
         <ul className="list-disc pl-5 space-y-1.5 text-zinc-300 text-sm">
-          <li><strong>B2B Wholesale &amp; Dealerships (KrishiGears):</strong> Serving machinery dealerships, district distributors, FPOs, and custom hiring centres with 7HP/9HP power weeders, back-rotary tillers, post hole diggers, and bulk OEM spares. Orders are supported by formal GST invoices, transit e-way bills, and dealer agreements.</li>
+          <li><strong>B2B Wholesale &amp; Dealerships (KrishiGears):</strong> Serving machinery dealerships, district distributors, FPOs, and custom hiring centres with 7.5HP/9HP power weeders, back-rotary tillers, post hole diggers, and bulk OEM spares. Orders are supported by formal GST invoices, transit e-way bills, and dealer agreements.</li>
           <li><strong>Consumer &amp; Retail E-Commerce (FarmingTools.in):</strong> Serving individual farmers, landscapers, and orchardists across India with direct parcel dispatches, genuine attachments, handheld sprayers, and brush cutter components.</li>
         </ul>
         <p className="leading-relaxed text-zinc-300 text-sm">
-          All machines undergo factory quality checks at our associate manufacturing facility, SourceIndia Industries, Jaipur, Rajasthan, prior to boxing and dispatch.
+          All machines are ordered per confirmed sale and undergo pre-dispatch quality verification at the assigned partner OEM dispatch depot prior to crating and transport handover.
         </p>
       </section>
 

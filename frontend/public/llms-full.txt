@@ -11,34 +11,34 @@
 ## 2. Flagship Contractor & Commercial Machinery (`KG-` Series)
 
 ### Chain Trenchers (Solar, OFC & Drip Mainlines)
-- **KrishiGears KG-TR15D 15 HP Portable Self-Propelled Chain Trencher**
-  - Engine: 15 HP / 455cc Commercial 4-Stroke OHV Diesel Engine (Electric Start)
-  - Excavation Dimensions: 100–250 mm trench width x up to 1,200 mm (4 ft) adjustable depth
-  - Cutters: Heavy Tungsten Carbide rock & soil cutter chain; 1–3 m/min (~60–100 m/hour) trenching rate
-  - Retail Reference Benchmark (`farmingtools.in`): ₹3,50,000 (Single Chain `KG-STG-TR15D-SC`) | ₹3,90,000 (Double Chain `KG-STG-TR15D-DC`)
+- **KrishiGears KG-TR15D 15 HP Portable Self-Propelled Wheeled Chain Trencher**
+  - Engine: 15 HP / 455cc Commercial 4-Stroke OHV Diesel Engine (Electric Start, Heavy-Duty Pneumatic Rubber Tires — NOT Crawler Tracks)
+  - Excavation Dimensions: 150 mm x 900 mm (Single Chain) · 300 mm x 500–600 mm (Double Chain); up to 100 m/hour trenching rate
+  - Cutters: Heavy Tungsten Carbide rock & soil cutter chain with hydraulic boom lift
+  - Retail Reference Benchmark (`farmingtools.in`): ₹3,50,000 (`KrishiGears KG-TR15D`) | ₹3,74,360 (`Mecstroke TR15D`)
   - URLs: `https://krishigears.com/products/kg-tr15d-trencher` | `https://farmingtools.in/products/krishigears-kg-tr15d-commercial-chain-trencher`
-- **KrishiGears KG-EEA700 7 HP Vertical Deep Earthing Bore Rig (20 Ft)**
-  - Engine: 7 HP / 212cc 4-Stroke Commercial OHV Petrol Engine
+- **KrishiGears KG-EEA700 7.5 HP Vertical Deep Earthing Bore Rig (20 Ft)**
+  - Engine: 7.5 HP / 212cc 4-Stroke Commercial OHV Petrol Engine
   - Max Depth: 20 Feet (6 Meters) via modular 5-ft connecting rods; 6-ft heavy-gauge upright trolley guide column
   - Standard Bit: 4-inch (100mm) tungsten-carbide spiral auger bit
   - Retail Reference Benchmark: ₹48,500 (`KG-EEA700`)
   - URLs: `https://krishigears.com/products/kg-eea700-earthing-auger` | `https://farmingtools.in/products/krishigears-kg-eea700-deep-earthing-auger`
 
 ### Commercial SUS304 Stainless Steel Food Dehydrator
-- **KrishiGears KG-FD16 / Commercial Multi-Tray Food Dehydrator Series**
+- **KrishiGears KG-FD05 to KG-FD116 Multi-Tray Food Dehydrator Series**
   - Construction: Food-grade SUS304 stainless steel chambers, digital PID temperature controller (30°C–90°C), balanced horizontal hot-air convection
-  - Configurations: 12-tray (`KG-STG-FD12`, ₹26,000 retail), 16-tray (`KG-FD16`, ₹34,900 B2B commercial spec benchmark), 24-tray (`KG-STG-FD24`, ₹48,000 retail), and 48-tray (`KG-STG-FD48`, ₹88,000 retail)
+  - Live Range (`farmingtools.in`): 5-tray (`KG-FD05`, ₹11,340), 8-tray (`KG-FD08`, ₹14,670), 10-tray (`KG-FD10`, ₹17,070), 16-tray (`KG-FD16`, ₹21,340), Commercial 12/24/48-tray (from ₹33,340), 80-tray (`KG-FD80`, ₹1,76,000), and 116-tray (`KG-FD116`, ₹2,09,340)
   - Applications: Turmeric, chili, onion flakes, moringa leaf, mango, ginger, and FPO agro-processing units
-  - URLs: `https://krishigears.com/products/kg-fd16-dehydrator` | `https://farmingtools.in/products/krishigears-kg-fd16-commercial-food-dehydrator`
+  - URLs: `https://krishigears.com/products/kg-fd16-dehydrator` | `https://farmingtools.in/collections/commercial-food-dehydrators`
 
 ### Power Weeders & Tillers (Front & Rear Rotary)
 - **KrishiGears KG-186 10 HP Back-Rotary Diesel Power Weeder (PTO Rotavator):** 460cc 186F diesel engine, rear PTO rotor box eliminating machine jumping in sugarcane ratoon & heavy black cotton soil (`₹74,900` retail benchmark). URL: `https://krishigears.com/products/kg-186-backrotary`
 - **KrishiGears KG-9000D (Electric Start, ₹72,500) & KG-9000R (Recoil, ₹68,500):** 9 HP heavy-duty diesel inter-cultivators for large acreage tillage.
-- **KrishiGears KG-7500 (₹32,000) & KG-750 (₹34,500) & KG-7000P (₹34,500):** 7 HP 170F/212cc gear-driven petrol power weeders for orchard, vegetable, and cotton inter-cultivation.
+- **KrishiGears KG-7500 (₹32,000) & KG-750 (₹34,500) & KG-7000P (₹34,500):** 7.5 HP 170F/212cc gear-driven petrol power weeders for orchard, vegetable, and cotton inter-cultivation.
 - **KrishiGears KG-MW70 (2.6 HP 68cc, ₹15,400) & KG-ST520 (2.2 HP 52cc, ₹12,900):** Compact mini weeders for polyhouses & close row spacing.
 
 ### Crop Reapers, Brush Cutters, Rice Mills & Farm Equipment
-- **Crop Reapers:** `KrishiGears KG-CR120` 7 HP 4-ft paddy/wheat crop reaper (`₹64,500`) & `KrishiGears KG-4G120` heavy front-mount crop reaper (`₹64,500`).
+- **Crop Reapers:** `KrishiGears KG-CR120` 7.5 HP 4-ft paddy/wheat crop reaper & `KrishiGears KG-4G120` front-mount crop reaper; RBD 5HP/6HP self-propelled reapers live on `farmingtools.in/collections/power-reapers` (from ₹1,05,000).
 - **Brush Cutters (28mm / 9-Spline Shaft Standard):** `KG-GX35` 35.8cc 4-stroke (`₹10,990`), `KG-GX50` 47.9cc 4-stroke (`₹12,990`), `KG-BC520` 52cc 2-stroke (`₹9,490`), `KG-BC68` 68cc (`₹13,990`).
 - **Rice & Grain Mills:** `KG-RM40` 3 HP (`₹29,990`), `KG-6N100` 4.5 HP combined (`₹34,500`), `KG-JNF20` 5 HP (`₹49,900`), `KG-6LN5000` 500kg/hr plant (`₹68,000`).
 - **Chainsaws & Chaff Cutters:** `KG-CS59` (`₹6,640`), `KG-CS62` (`₹7,040`), `KG-CS72` 72cc 24" (`₹8,990`), `KG-CC06` 2 HP electric chaff cutter (`₹18,900`).

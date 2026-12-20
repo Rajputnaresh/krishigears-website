@@ -2159,9 +2159,8 @@ export const PRODUCTS = [
     "comparePrice": null,
     "images": [
       "/images/catalog/bi-bi-600.webp",
-      "https://bushraimpex.com/machines/Bi-600 ATV Series 2.png",
-      "https://bushraimpex.com/machines/Bi-600 ATV Series.png",
-      "https://bushraimpex.com/machines/Bi-600%20ATV%20Series.png"
+      "/images/catalog/oem-x1/bi-600-atv-series-2.webp",
+      "/images/catalog/oem-x1/bi-600-atv-series.webp"
     ],
     "specs": {
       "Starting": "Recoil",
@@ -2216,8 +2215,7 @@ export const PRODUCTS = [
     "comparePrice": null,
     "images": [
       "/images/catalog/bi-bi-600p-h-l.webp",
-      "https://bushraimpex.com/machines/Bi-600P HL Series.png",
-      "https://bushraimpex.com/machines/Bi-600P%20HL%20Series.png"
+      "/images/catalog/oem-x1/bi-600p-hl-series.webp"
     ],
     "specs": {
       "Transmission": "Gear Drive",
@@ -2273,8 +2271,7 @@ export const PRODUCTS = [
     "comparePrice": 28000,
     "images": [
       "/images/catalog/kg-mw-70-mini.webp",
-      "https://bushraimpex.com/machines/X1-MW-70 Mini Weeder.png",
-      "https://bushraimpex.com/machines/X1-MW-70%20Mini%20Weeder.png"
+      "/images/catalog/oem-x1/x1-mw-70-mini-weeder.webp"
     ],
     "specs": {
       "Engine Model": "1E48F-S",
@@ -11520,8 +11517,7 @@ export const PRODUCTS = [
     ],
     "images": [
       "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-ea63-e61aa99e_39b9b1c0-0928-4f6c-a7d5-a1e25eff9b20.jpg?v=1795339982",
-      "https://bushraimpex.com/machines/X1-EA63 Earth Auger.png",
-      "https://bushraimpex.com/machines/X1-EA63%20Earth%20Auger.png"
+      "/images/catalog/oem-x1/x1-ea63-earth-auger.webp"
     ],
     "specs": {
       "Engine": "63cc 2-Stroke Air-Cooled Petrol (3.0 HP)",
@@ -11586,8 +11582,7 @@ export const PRODUCTS = [
     ],
     "images": [
       "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-wp30-a016bdbf_f2d9685e-8411-43b3-b1cc-835f41a71221.jpg?v=1795339967",
-      "https://bushraimpex.com/machines/X1-WP30 Water Pump - Copy.png",
-      "https://bushraimpex.com/machines/X1-WP30%20Water%20Pump%20-%20Copy.png"
+      "/images/catalog/oem-x1/x1-wp30-water-pump.webp"
     ],
     "specs": {
       "Engine": "212cc 4-Stroke Petrol (7.5 HP) | Aluminum Volute",
@@ -11652,8 +11647,7 @@ export const PRODUCTS = [
     ],
     "images": [
       "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-ps35n-254ca05b_894f0444-7593-4c50-b233-e34b6ce0a747.jpg?v=1795339943",
-      "https://bushraimpex.com/machines/X1-PS35N Portable Sprayer.png",
-      "https://bushraimpex.com/machines/X1-PS35N%20Portable%20Sprayer.png"
+      "/images/catalog/oem-x1/x1-ps35n-portable-sprayer.webp"
     ],
     "specs": {
       "Engine": "35.8cc 4-Stroke Petrol (1.5 HP) | 10W-30 Sump",
@@ -12527,8 +12521,7 @@ export const PRODUCTS = [
     ],
     "images": [
       "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-rm40-58ebbcf3_943536ae-ed65-4ef9-b161-d2ad35ebb9ce.jpg?v=1795339990",
-      "https://bushraimpex.com/machines/X1 RM40 Rice Mill.png",
-      "https://bushraimpex.com/machines/X1%20RM40%20Rice%20Mill.png"
+      "/images/catalog/oem-x1/x1-rm40-rice-mill.webp"
     ],
     "specs": {
       "Motor": "3.0 HP Copper Motor (220V Single-Phase)",
@@ -12689,8 +12682,7 @@ export const PRODUCTS = [
     ],
     "images": [
       "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-pw-160-db50e61b_a2724162-266a-43e6-8dc2-f3b9b0ca2978.jpg?v=1795339931",
-      "https://bushraimpex.com/machines/X1-PW-160 Pressure Washer.png",
-      "https://bushraimpex.com/machines/X1-PW-160%20Pressure%20Washer.png"
+      "/images/catalog/oem-x1/x1-pw-160-pressure-washer.webp"
     ],
     "specs": {
       "Motor": "1600W (2.1 HP) Pure Copper Induction",
@@ -12883,8 +12875,7 @@ export const PRODUCTS = [
     ],
     "images": [
       "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-wp15-5c528ade_3ee96164-f062-4431-b7d6-e4156c31350c.jpg?v=1795339965",
-      "https://bushraimpex.com/machines/X1-WP15 Water Pump.png",
-      "https://bushraimpex.com/machines/X1-WP15%20Water%20Pump.png"
+      "/images/catalog/oem-x1/x1-wp15-water-pump.webp"
     ],
     "specs": {
       "Engine": "98cc 4-Stroke Petrol (2.5 HP)",
@@ -12917,8 +12908,7 @@ export const PRODUCTS = [
     ],
     "images": [
       "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-wp10-1eddd48f_febdf4ba-fd92-471a-bb30-7f30a349d1fb.jpg?v=1795339961",
-      "https://bushraimpex.com/machines/X1-WP10 Water Pump.png",
-      "https://bushraimpex.com/machines/X1-WP10%20Water%20Pump.png"
+      "/images/catalog/oem-x1/x1-wp10-water-pump.webp"
     ],
     "specs": {
       "Engine": "35cc 2-Stroke Petrol (1.5 HP)",
@@ -12951,8 +12941,7 @@ export const PRODUCTS = [
     ],
     "images": [
       "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-st520-884e45db_2ca6beb4-0eff-429e-8229-97b45daab866.jpg?v=1795339919",
-      "https://bushraimpex.com/machines/X1-ST520 Tiller.png",
-      "https://bushraimpex.com/machines/X1-ST520%20Tiller.png"
+      "/images/catalog/oem-x1/x1-st520-tiller.webp"
     ],
     "specs": {
       "Engine": "52cc 2-Stroke Petrol (2.2 HP)",
@@ -12985,8 +12974,7 @@ export const PRODUCTS = [
     ],
     "images": [
       "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-pse22-554d73d4.jpg?v=1795272796",
-      "https://bushraimpex.com/machines/X1-PSE-22 Electric Sprayer - Copy.png",
-      "https://bushraimpex.com/machines/X1-PSE-22%20Electric%20Sprayer%20-%20Copy.png"
+      "/images/catalog/oem-x1/x1-pse-22-electric-sprayer.webp"
     ],
     "specs": {
       "Type": "Heavy Triple-Plunger 22mm HTP Pump",
@@ -13019,8 +13007,7 @@ export const PRODUCTS = [
     ],
     "images": [
       "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-pse-30-f7d8a1a7.jpg?v=1795272804",
-      "https://bushraimpex.com/machines/X1-PSE-30 Electric Sprayer.png",
-      "https://bushraimpex.com/machines/X1-PSE-30%20Electric%20Sprayer.png"
+      "/images/catalog/oem-x1/x1-pse-30-electric-sprayer.webp"
     ],
     "specs": {
       "Type": "Heavy Triple-Plunger 30mm HTP Pump",
@@ -13053,8 +13040,7 @@ export const PRODUCTS = [
     ],
     "images": [
       "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-psk22-a758ee7d.jpg?v=1795272781",
-      "https://bushraimpex.com/machines/X1-PSK22 HTP Power Sprayer.png",
-      "https://bushraimpex.com/machines/X1-PSK22%20HTP%20Power%20Sprayer.png"
+      "/images/catalog/oem-x1/x1-psk22-htp-power-sprayer.webp"
     ],
     "specs": {
       "Type": "Heavy Triple-Plunger 22mm HTP Pump",
@@ -13087,8 +13073,7 @@ export const PRODUCTS = [
     ],
     "images": [
       "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-psk30-9952bef4.jpg?v=1795272788",
-      "https://bushraimpex.com/machines/X1-PSK30 HTP Power Sprayer.png",
-      "https://bushraimpex.com/machines/X1-PSK30%20HTP%20Power%20Sprayer.png"
+      "/images/catalog/oem-x1/x1-psk30-htp-power-sprayer.webp"
     ],
     "specs": {
       "Type": "Heavy Triple-Plunger 30mm HTP Pump",
@@ -13121,8 +13106,7 @@ export const PRODUCTS = [
     ],
     "images": [
       "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg-stg-x1-power-x1-ps35d-3a318bfa_f8ea1561-0a5e-4197-9cfd-d1a8017e8fd5.jpg?v=1795339937",
-      "https://bushraimpex.com/machines/X1-PS35D Portable Sprayer.png",
-      "https://bushraimpex.com/machines/X1-PS35D%20Portable%20Sprayer.png"
+      "/images/catalog/oem-x1/x1-ps35d-portable-sprayer.webp"
     ],
     "specs": {
       "Engine": "35.8cc 4-Stroke Petrol (1.5 HP)",

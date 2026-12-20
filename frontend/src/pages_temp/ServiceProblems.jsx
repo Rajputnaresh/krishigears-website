@@ -11,7 +11,7 @@ import { REPAIR_FAQS } from "@/lib/service-support.mjs";
 import { pickRandom } from "@/lib/random";
 
 const ALL_ENGINE_PROBLEMS = [
-  { issue: "KG- 7HP Petrol won't start in morning", causes: ["Choke not engaged", "Fuel valve closed", "Carburetor bowl dry", "Spark plug carbon fouled"] },
+  { issue: "KG- 7.5HP Petrol won't start in morning", causes: ["Choke not engaged", "Fuel valve closed", "Carburetor bowl dry", "Spark plug carbon fouled"] },
   { issue: "KG- 5.5HP Diesel starting trouble (Cold)", causes: ["Decompression lever not used", "Air trapped in diesel line", "Fuel filter clogged with sludge", "Low compression"] },
   { issue: "KG- 10HP engine stalls under load", causes: ["Fuel delivery restricted", "Air filter soaked in oil/dust", "Valve clearance too tight", "Governor spring weak"] },
   { issue: "Black smoke from exhaust (Diesel models)", causes: ["Overloading in heavy wet soil", "Air filter blocked", "Fuel injector nozzle dripping", "Poor diesel quality"] },

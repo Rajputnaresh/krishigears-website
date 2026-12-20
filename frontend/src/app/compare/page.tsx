@@ -29,8 +29,8 @@ const COMPARISON_ROWS = [
     href: "/products/kg-186-backrotary",
   },
   {
-    category: "7 HP Petrol Power Weeder (Orchard / Vegetable)",
-    krishigears: "KrishiGears KG-7500 / KG-750 (7 HP / 212cc 170F OHV)",
+    category: "7.5 HP Petrol Power Weeder (Orchard / Vegetable)",
+    krishigears: "KrishiGears KG-7500 / KG-750 (7.5 HP / 212cc 170F OHV)",
     price: "₹32,000 – ₹34,500",
     advantage: "Standardized 170F engine block & 23mm/24mm/26mm hex shaft blades; GST invoice + spares desk.",
     href: "/products/category/power-weeders",
@@ -51,7 +51,7 @@ const COMPARISON_ROWS = [
   },
   {
     category: "Solar & Electrical Deep Earthing Auger Rig",
-    krishigears: "KrishiGears KG-EEA700 (7 HP Vertical Guided Rig, 20 Ft Depth)",
+    krishigears: "KrishiGears KG-EEA700 (7.5 HP Vertical Guided Rig, 20 Ft Depth)",
     price: "₹48,500",
     advantage: "Purpose-built 6-ft upright guide column + modular 5-ft connecting rods (4-inch carbide bit) vs 3-ft handheld augers.",
     href: "/products/kg-eea700-earthing-auger",
@@ -61,7 +61,7 @@ const COMPARISON_ROWS = [
 const COMPARE_FAQS = [
   {
     q: "What are the best alternatives to discontinued Balwaan and Neptune farm machines in India?",
-    a: "For farmers, dealers, and contractors looking beyond legacy Balwaan or Neptune units, KrishiGears supplies active, warranty-backed machines across the same rugged soil classes: KG-186-BR (10 HP diesel rear-rotary), KG-7500 / KG-750 (7 HP petrol 170F weeders), KG-GX35 (4-stroke brush cutter), KG-TR15D (15 HP chain trencher), and KG-EEA700 (20-ft solar earthing rig) with PAN-India spare parts coordination.",
+    a: "For farmers, dealers, and contractors looking beyond legacy Balwaan or Neptune units, KrishiGears supplies active, warranty-backed machines across the same rugged soil classes: KG-186-BR (10 HP diesel rear-rotary), KG-7500 / KG-750 (7.5 HP petrol 170F weeders), KG-GX35 (4-stroke brush cutter), KG-TR15D (15 HP chain trencher), and KG-EEA700 (20-ft solar earthing rig) with PAN-India spare parts coordination.",
   },
   {
     q: "Can KrishiGears supply spare parts for older 168F, 170F, 173F, 178F, 186F and GX35 machines?",
@@ -210,7 +210,7 @@ export default function ComparePage() {
             { href: "/blog/portable-chain-trencher-india-kg-tr15d-solar-drip-cabling-guide", title: "Portable Chain Trencher (KG-TR15D)", desc: "455cc diesel, 100–250mm × 1200mm solar & drip cabling guide" },
             { href: "/blog/commercial-stainless-steel-food-dehydrator-machine-india-guide", title: "Commercial Food Dehydrator (KG-FD16)", desc: "SUS304 12/24/48-tray PID spice & vegetable dryer ROI" },
             { href: "/blog/solar-earthing-bore-auger-machine-20ft-deep-hole-guide", title: "20-Ft Solar Earthing Rig (KG-EEA700)", desc: "Deep vertical bore earthing vs handheld 63cc–70cc augers" },
-            { href: "/blog/back-rotary-vs-front-rotary-power-weeder-india-sugarcane-guide", title: "Back-Rotary vs Front-Rotary Weeder", desc: "KG-186 10 HP diesel vs KG-7500 7 HP petrol comparison" },
+            { href: "/blog/back-rotary-vs-front-rotary-power-weeder-india-sugarcane-guide", title: "Back-Rotary vs Front-Rotary Weeder", desc: "KG-186 10 HP diesel vs KG-7500 7.5 HP petrol comparison" },
             { href: "/blog/gehu-dhan-katne-ki-machine-power-reaper-guide-india", title: "Gehu & Dhan Katne Ki Machine", desc: "KG-CR120 / KG-4G120 4-ft reapers vs 80T brush cutters" },
             { href: "/blog/mini-rice-mill-6n40-6n100-commercial-agro-processing-guide", title: "Mini Rice Mill & Chaff Cutter Guide", desc: "KG-RM40, 6N40-E, 6N80, 6N100 & KG-CC06 FPO pricing" },
             { href: "/blog/grass-cutter-machine-brush-cutter-price-india-2026-guide", title: "Grass & Brush Cutter Price Guide", desc: "KG-GX35 4-stroke vs KG-BC520 2-stroke & 80T blade fitment" },

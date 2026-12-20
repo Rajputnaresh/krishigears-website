@@ -14,7 +14,7 @@ export const STATE_AGRONOMY: Record<string, StateAgronomy> = {
     name: "Maharashtra",
     soil: "Deep Black Cotton Soils (Regur) & Red Lateritic Pockets",
     crops: "Cotton, Soybean, Sugarcane, Pomegranate, Onion",
-    recommended_weeder: "KG-177F 9HP Diesel & KG-170F 7HP Petrol with 32 curved dryland tines",
+    recommended_weeder: "KG-177F 9HP Diesel & KG-170F 7.5HP Petrol with 32 curved dryland tines",
     subsidy_scheme: "MahaDBT Farmer Schemes (Krishi Yantrikikaran)",
     subsidy_pct: "40% to 50% (Up to ₹25,000–₹35,000 direct bank transfer)",
     dispatch_hub: "Jaipur Central Facility → VRL / TCI depots in Pune, Nagpur, Nashik & Kolhapur (24–36h)",
@@ -33,7 +33,7 @@ export const STATE_AGRONOMY: Record<string, StateAgronomy> = {
     name: "Rajasthan",
     soil: "Arid Sandy Loam, Clay Loam & Calcareous Soils",
     crops: "Mustard, Bajra, Groundnut, Wheat, Cumin, Guar",
-    recommended_weeder: "KG-170F 7HP Petrol & Back-Rotary Weeder with dust-sealed air filters",
+    recommended_weeder: "KG-170F 7.5HP Petrol & Back-Rotary Weeder with dust-sealed air filters",
     subsidy_scheme: "RajKisan Sathi Portal (Krishi Yantra Subsidy)",
     subsidy_pct: "40% to 50% DBT subsidy with physical verification",
     dispatch_hub: "Factory Direct from VKI Industrial Area / Transport Nagar, Jaipur (Regional Road Freight)",
@@ -63,7 +63,7 @@ export const STATE_AGRONOMY: Record<string, StateAgronomy> = {
       },
       {
         question: "Which weeder is best for soybean inter-cultivation in Malwa?",
-        answer: "The KG-170F 7HP Petrol Weeder with adjustable rotary width (18 to 36 inches) is ideal for soybean rows, clearing weeds close to plant stems without damaging root nodules."
+        answer: "The KG-170F 7.5HP Petrol Weeder with adjustable rotary width (18 to 36 inches) is ideal for soybean rows, clearing weeds close to plant stems without damaging root nodules."
       }
     ]
   },
@@ -90,7 +90,7 @@ export const STATE_AGRONOMY: Record<string, StateAgronomy> = {
     name: "Bihar",
     soil: "Rich Alluvial & Flood-Plains Loam (North Bihar Terai & South Bihar Loam)",
     crops: "Paddy, Maize, Wheat, Litchi, Mango, Pulses",
-    recommended_weeder: "KG-170F 7HP Petrol Weeder with Ditcher & Mud Wheel Kit",
+    recommended_weeder: "KG-170F 7.5HP Petrol Weeder with Ditcher & Mud Wheel Kit",
     subsidy_scheme: "Bihar OFMD DBT Portal (dbtagriculture.bihar.gov.in)",
     subsidy_pct: "Up to 50% subsidy with direct OFMD permit issuance",
     dispatch_hub: "Jaipur → Railway Freight & Transport routes to Patna, Muzaffarpur, Gaya & Bhagalpur",
@@ -128,7 +128,7 @@ export const STATE_AGRONOMY: Record<string, StateAgronomy> = {
     name: "Haryana",
     soil: "Alluvial Sandy Loam & Light Clay",
     crops: "Wheat, Mustard, Cotton, Bajra, Paddy, Sugarcane",
-    recommended_weeder: "KG-170F 7HP Petrol & KG-ICP-P170-LDE Electric Start Weeder",
+    recommended_weeder: "KG-170F 7.5HP Petrol & KG-ICP-P170-LDE Electric Start Weeder",
     subsidy_scheme: "AgriHaryana Portal (agriharyana.gov.in / SMAM)",
     subsidy_pct: "40% to 50% DBT subsidy under state mechanization schemes",
     dispatch_hub: "Jaipur → Express Road Logistics to Karnal, Hisar, Rohtak, Gurugram & Panipat (18–24h)",
@@ -147,7 +147,7 @@ export const STATE_AGRONOMY: Record<string, StateAgronomy> = {
     name: "Gujarat",
     soil: "Black Cotton Soils, Goradu (Sandy Loam) & Coastal Alluvial",
     crops: "Cotton, Groundnut, Castor, Cumin, Wheat, Sugarcane",
-    recommended_weeder: "KG-170F 7HP Petrol & KG-177F 9HP Diesel with Heavy Ridge Maker",
+    recommended_weeder: "KG-170F 7.5HP Petrol & KG-177F 9HP Diesel with Heavy Ridge Maker",
     subsidy_scheme: "i-Khedut Portal (ikhedut.gujarat.gov.in)",
     subsidy_pct: "Up to 40%–50% subsidy with pre-sanction approval",
     dispatch_hub: "Jaipur → Western Freight corridor to Ahmedabad, Surat, Rajkot & Vadodara (24–36h)",
@@ -158,7 +158,7 @@ export const STATE_AGRONOMY: Record<string, StateAgronomy> = {
       },
       {
         question: "Which weeder works best in Saurashtra groundnut farming?",
-        answer: "The KG-170F 7HP petrol weeder with soft-soil tines handles inter-row cultivation in groundnut and cumin without damaging root spread."
+        answer: "The KG-170F 7.5HP petrol weeder with soft-soil tines handles inter-row cultivation in groundnut and cumin without damaging root spread."
       }
     ]
   },
@@ -166,7 +166,7 @@ export const STATE_AGRONOMY: Record<string, StateAgronomy> = {
     name: "Karnataka",
     soil: "Red Sandy Loam, Medium Black Soils & Coastal Laterite",
     crops: "Arecanut, Coffee, Maize, Ragi, Sugarcane, Cotton",
-    recommended_weeder: "KG-ICP-UP170-SH Rear-Tine Weeder & Compact 7HP Petrol Cultivator",
+    recommended_weeder: "KG-ICP-UP170-SH Rear-Tine Weeder & Compact 7.5HP Petrol Cultivator",
     subsidy_scheme: "Karnataka Raitha Siri & SMAM DBT Portal",
     subsidy_pct: "50% DBT subsidy for SC/ST and small/marginal farmers",
     dispatch_hub: "Jaipur → SafeXpress / VRL transport corridor to Bengaluru, Hubballi, Mysuru & Mangaluru",
@@ -177,7 +177,7 @@ export const STATE_AGRONOMY: Record<string, StateAgronomy> = {
       },
       {
         question: "Which weeder is best for arecanut and coconut plantations in Karnataka?",
-        answer: "Our compact KG-170F 7HP power weeder easily maneuvers around tree basins in Malnad and Coastal arecanut groves, clearing stubborn weeds and mixing green manure."
+        answer: "Our compact KG-170F 7.5HP power weeder easily maneuvers around tree basins in Malnad and Coastal arecanut groves, clearing stubborn weeds and mixing green manure."
       }
     ]
   },
@@ -185,7 +185,7 @@ export const STATE_AGRONOMY: Record<string, StateAgronomy> = {
     name: "Tamil Nadu",
     soil: "Red Loam, Black Soils & Deltaic Coastal Alluvium (Cauvery Delta)",
     crops: "Paddy, Coconut, Sugarcane, Banana, Groundnut, Cotton",
-    recommended_weeder: "KG-170F 7HP Petrol & Back-Rotary Inter-Cultivator",
+    recommended_weeder: "KG-170F 7.5HP Petrol & Back-Rotary Inter-Cultivator",
     subsidy_scheme: "Uzhavan App & Agrisnet Tamil Nadu Portal",
     subsidy_pct: "40% to 50% subsidy under Sub-Mission on Agricultural Mechanization",
     dispatch_hub: "Jaipur → Express Road Logistics to Chennai, Coimbatore, Madurai & Trichy",
@@ -204,7 +204,7 @@ export const STATE_AGRONOMY: Record<string, StateAgronomy> = {
     name: "Telangana",
     soil: "Red Earth (Chalka Soils) & Deep Black Cotton Soils",
     crops: "Cotton, Paddy, Maize, Red Gram, Chilli, Turmeric",
-    recommended_weeder: "KG-170F 7HP Petrol & KG-177F 9HP Diesel with Ridger",
+    recommended_weeder: "KG-170F 7.5HP Petrol & KG-177F 9HP Diesel with Ridger",
     subsidy_scheme: "Telangana Rythu Bandhu & Agri Mechanization Portal",
     subsidy_pct: "Up to 50% financial assistance for certified farm implements",
     dispatch_hub: "Jaipur → Direct Transport to Hyderabad, Warangal, Karimnagar & Nizamabad",
@@ -215,7 +215,7 @@ export const STATE_AGRONOMY: Record<string, StateAgronomy> = {
       },
       {
         question: "Which machine is best for turmeric and chilli cultivation in Telangana?",
-        answer: "The KG-170F 7HP Petrol Weeder fitted with narrow-blade rotary sets is specifically sized for ridge cultivation in chilli and turmeric plots."
+        answer: "The KG-170F 7.5HP Petrol Weeder fitted with narrow-blade rotary sets is specifically sized for ridge cultivation in chilli and turmeric plots."
       }
     ]
   },
@@ -223,7 +223,7 @@ export const STATE_AGRONOMY: Record<string, StateAgronomy> = {
     name: "Andhra Pradesh",
     soil: "Red Loamy Soils & Coastal Alluvial Black Cotton Soils",
     crops: "Chilli, Cotton, Paddy, Groundnut, Tobacco, Oil Palm",
-    recommended_weeder: "KG-177F 9HP Diesel & KG-170F 7HP Petrol with Heavy Cultivator",
+    recommended_weeder: "KG-177F 9HP Diesel & KG-170F 7.5HP Petrol with Heavy Cultivator",
     subsidy_scheme: "AP Rythu Bharosa Kendras (RBK) & SMAM Portal",
     subsidy_pct: "40% to 50% subsidy processed through local RBK centers",
     dispatch_hub: "Jaipur → Direct Freight to Vijayawada, Guntur, Kurnool & Visakhapatnam",
@@ -242,7 +242,7 @@ export const STATE_AGRONOMY: Record<string, StateAgronomy> = {
     name: "West Bengal",
     soil: "Gangetic Alluvial, Coastal Saline & Terai Loam",
     crops: "Aman/Boro Paddy, Jute, Potato, Mustard, Vegetables",
-    recommended_weeder: "KG-170F 7HP Petrol & KG-177F 9HP Diesel with wetland cage wheels and ditching blades",
+    recommended_weeder: "KG-170F 7.5HP Petrol & KG-177F 9HP Diesel with wetland cage wheels and ditching blades",
     subsidy_scheme: "Matir Katha / Financial Support for Farm Mechanization (FSSM)",
     subsidy_pct: "40% to 50% DBT subsidy on power weeders and tillers",
     dispatch_hub: "Jaipur Logistics Hub -> Kolkata / Howrah / Siliguri Depots (Scheduled Freight)",
@@ -261,7 +261,7 @@ export const STATE_AGRONOMY: Record<string, StateAgronomy> = {
     name: "Odisha",
     soil: "Red Loam, Coastal Alluvial, Lateritic & Black Soils",
     crops: "Paddy, Pulses (Urad/Moong), Groundnut, Mustard, Vegetables, Cashew",
-    recommended_weeder: "KG-177F 9HP Diesel & KG-170F 7HP Petrol with heavy-duty rotary tines",
+    recommended_weeder: "KG-177F 9HP Diesel & KG-170F 7.5HP Petrol with heavy-duty rotary tines",
     subsidy_scheme: "Krushak Odisha / Farm Mechanization DBT (Balaram / SAFAL)",
     subsidy_pct: "40% to 50% DBT subsidy for general; up to 60% for women/SC/ST farmers",
     dispatch_hub: "Jaipur Logistics Facility -> Bhubaneswar, Cuttack & Sambalpur Transporters (Road Freight)",
@@ -299,7 +299,7 @@ export const STATE_AGRONOMY: Record<string, StateAgronomy> = {
     name: "Jharkhand",
     soil: "Red Gravelly Upland Soils (Tanr) & Clay Loam Lowlands (Don)",
     crops: "Paddy, Maize, Arhar (Pigeon Pea), Vegetables, Mustard",
-    recommended_weeder: "KG-170F 7HP Petrol & KG-177F 9HP Diesel Multi-Purpose Weeder",
+    recommended_weeder: "KG-170F 7.5HP Petrol & KG-177F 9HP Diesel Multi-Purpose Weeder",
     subsidy_scheme: "Jharkhand Krishi Yantrikaran Protsahan Yojana",
     subsidy_pct: "50% DBT subsidy on certified power weeders and tillers",
     dispatch_hub: "Jaipur Central Hub -> Ranchi, Jamshedpur & Dhanbad Logistics Depots (Road Freight)",
@@ -310,7 +310,7 @@ export const STATE_AGRONOMY: Record<string, StateAgronomy> = {
       },
       {
         question: "Are KrishiGears weeders suitable for terraced Tanr lands?",
-        answer: "Yes, the KG-170F 7HP Petrol weeder is lightweight (under 75kg) and easy to maneuver across narrow upland terrace steps."
+        answer: "Yes, the KG-170F 7.5HP Petrol weeder is lightweight (under 75kg) and easy to maneuver across narrow upland terrace steps."
       }
     ]
   },
@@ -318,7 +318,7 @@ export const STATE_AGRONOMY: Record<string, StateAgronomy> = {
     name: "Kerala",
     soil: "Coastal Sandy, Lateritic & High-Altitude Hill/Forest Soils",
     crops: "Rubber, Coconut, Areca Nut, Black Pepper, Cardamom, Banana, Spices",
-    recommended_weeder: "KG-170F 7HP Petrol Mini-Weeder & Portable Earth Augers for saplings",
+    recommended_weeder: "KG-170F 7.5HP Petrol Mini-Weeder & Portable Earth Augers for saplings",
     subsidy_scheme: "Subhiksha Keralam & Kerala Agricultural Mechanization Mission",
     subsidy_pct: "40% to 50% subsidy under State Horticulture Mission (SHM)",
     dispatch_hub: "Jaipur Hub -> Kochi, Thrissur & Kozhikode Express Depots (48-72h)",
@@ -329,7 +329,7 @@ export const STATE_AGRONOMY: Record<string, StateAgronomy> = {
       },
       {
         question: "Which weeder is best for coconut and rubber inter-row weed clearance?",
-        answer: "The compact KG-170F 7HP Petrol model maneuvers effortlessly between tree basins without damaging shallow lateral roots."
+        answer: "The compact KG-170F 7.5HP Petrol model maneuvers effortlessly between tree basins without damaging shallow lateral roots."
       }
     ]
   },
@@ -337,7 +337,7 @@ export const STATE_AGRONOMY: Record<string, StateAgronomy> = {
     name: "Himachal Pradesh",
     soil: "Brown Hill Soils, Mountain Glacial Loam & Gravelly Alluvium",
     crops: "Apples, Stone Fruits (Plum/Peach), Off-Season Vegetables, Maize",
-    recommended_weeder: "KG-170F 7HP Petrol Narrow-Tread Weeder & Portable Chain Trenchers",
+    recommended_weeder: "KG-170F 7.5HP Petrol Narrow-Tread Weeder & Portable Chain Trenchers",
     subsidy_scheme: "HP Krishi Yantrikaran Scheme & National Horticulture Mission (NHM)",
     subsidy_pct: "50% subsidy for hill horticulture machinery",
     dispatch_hub: "Jaipur Facility -> Chandigarh / Solan / Mandi Transport Centers (24-36h)",
@@ -348,7 +348,7 @@ export const STATE_AGRONOMY: Record<string, StateAgronomy> = {
       },
       {
         question: "Can KrishiGears machines navigate steep terrace apple orchards?",
-        answer: "Yes, our narrow-frame 7HP petrol units feature adjustable handles and low center of gravity engineered specifically for narrow hill terrace contours."
+        answer: "Yes, our narrow-frame 7.5HP petrol units feature adjustable handles and low center of gravity engineered specifically for narrow hill terrace contours."
       }
     ]
   },
@@ -356,7 +356,7 @@ export const STATE_AGRONOMY: Record<string, StateAgronomy> = {
     name: "Uttarakhand",
     soil: "Hill Brown Forest Soils, Gravelly Bhabar & Terai Alluvium",
     crops: "Apple, Pear, Hill Millets (Mandua), Pulses, Sugarcane (Terai belt)",
-    recommended_weeder: "KG-170F 7HP Petrol for hills & KG-177F 9HP Diesel for Udham Singh Nagar Terai",
+    recommended_weeder: "KG-170F 7.5HP Petrol for hills & KG-177F 9HP Diesel for Udham Singh Nagar Terai",
     subsidy_scheme: "Uttarakhand Krishi Yantrikaran Protsahan Scheme",
     subsidy_pct: "40% to 50% DBT grant on agricultural mechanization",
     dispatch_hub: "Jaipur Logistics Hub -> Dehradun, Haridwar & Rudrapur Transport Depots (24-36h)",
@@ -375,7 +375,7 @@ export const STATE_AGRONOMY: Record<string, StateAgronomy> = {
     name: "Assam",
     soil: "Brahmaputra Alluvial Loam, Riverine Clay & Sub-Himalayan Red Soils",
     crops: "Ahu/Sali/Boro Paddy, Tea Gardens, Mustard, Jute, Areca Nut",
-    recommended_weeder: "KG-170F 7HP Petrol Multi-Tine & KG-177F 9HP Diesel with cage wheels",
+    recommended_weeder: "KG-170F 7.5HP Petrol Multi-Tine & KG-177F 9HP Diesel with cage wheels",
     subsidy_scheme: "CMSGUY & SMAM Assam Mechanization Mission",
     subsidy_pct: "50% to 70% subsidy for smallholders and FPOs",
     dispatch_hub: "Jaipur Hub -> Guwahati / Tinsukia / Silchar Freight Corridors (72h)",
@@ -403,7 +403,7 @@ export function getStateAgronomy(slug: string): StateAgronomy {
     name: readable,
     soil: "Alluvial, Loamy & Mixed Regional Farm Soils",
     crops: "Paddy, Wheat, Pulses, Vegetables & Cash Crops",
-    recommended_weeder: "KG-170F 7HP Petrol & KG-177F 9HP Diesel All-Terrain Weeder",
+    recommended_weeder: "KG-170F 7.5HP Petrol & KG-177F 9HP Diesel All-Terrain Weeder",
     subsidy_scheme: "State DBT Agriculture Mechanization & Central SMAM Scheme",
     subsidy_pct: "40% to 50% DBT grant on certified farm machinery",
     dispatch_hub: "Jaipur Logistics Corridor → Regional Transport Depots",

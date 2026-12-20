@@ -87,7 +87,7 @@ export default function WhatsAppLeadModal({
             </Label>
             <Input
               required
-              placeholder="e.g. 7HP Power Weeder, 10HP Diesel, Blades, Carburetor"
+              placeholder="e.g. 7.5HP Power Weeder, 10HP Diesel, Blades, Carburetor"
               value={requirement}
               onChange={(e) => setRequirement(e.target.value)}
               className="bg-black border-zinc-700 text-white placeholder:text-zinc-500 text-sm focus:border-lime-500"
