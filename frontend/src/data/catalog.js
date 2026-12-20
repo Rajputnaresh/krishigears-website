@@ -708,6 +708,7 @@ const ALL_PRODUCTS = [
     "video": "https://www.youtube.com/watch?v=tW62bIWnJwc"
   },
   {
+    "provisional": true,
     "brand": "KrishiGears",
     "slug": "kg-baby-weeder",
     "category": "power-weeders",
