@@ -524,7 +524,7 @@ Power weeders and intercultivators are the backbone of row-crop weed management 
 
 1. **Measure Clean Petrol:** Measure exactly 1 Litre of fresh unleaded petrol into a separate clean fuel mixing container. Never use stale petrol stored over 30 days.
 2. **Measure 2T Oil Volume:** Use a graduated measuring bottle or syringe to draw exactly 40 ml of 2T engine oil (1:25 ratio) for standard mineral oil, or 25 ml (1:40 ratio) for JASO-FD synthetic oil.
-3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tinted tint.
+3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tint.
 4. **Filter & Fill Tank:** Pour the pre-mixed fuel into the brush cutter tank using a fine-mesh funnel to block dust and dirt particles.
 
 ## Factory Tolerance & Recommended Maintenance Matrix
@@ -626,7 +626,7 @@ Power weeders and intercultivators are the backbone of row-crop weed management 
 
 1. **Measure Clean Petrol:** Measure exactly 1 Litre of fresh unleaded petrol into a separate clean fuel mixing container. Never use stale petrol stored over 30 days.
 2. **Measure 2T Oil Volume:** Use a graduated measuring bottle or syringe to draw exactly 40 ml of 2T engine oil (1:25 ratio) for standard mineral oil, or 25 ml (1:40 ratio) for JASO-FD synthetic oil.
-3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tinted tint.
+3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tint.
 4. **Filter & Fill Tank:** Pour the pre-mixed fuel into the brush cutter tank using a fine-mesh funnel to block dust and dirt particles.
 
 ## Factory Tolerance & Recommended Maintenance Matrix
@@ -679,7 +679,7 @@ Power weeders and intercultivators are the backbone of row-crop weed management 
 
 1. **Measure Clean Petrol:** Measure exactly 1 Litre of fresh unleaded petrol into a separate clean fuel mixing container. Never use stale petrol stored over 30 days.
 2. **Measure 2T Oil Volume:** Use a graduated measuring bottle or syringe to draw exactly 40 ml of 2T engine oil (1:25 ratio) for standard mineral oil, or 25 ml (1:40 ratio) for JASO-FD synthetic oil.
-3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tinted tint.
+3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tint.
 4. **Filter & Fill Tank:** Pour the pre-mixed fuel into the brush cutter tank using a fine-mesh funnel to block dust and dirt particles.
 
 ## Factory Tolerance & Recommended Maintenance Matrix
@@ -727,7 +727,7 @@ Power weeders and intercultivators are the backbone of row-crop weed management 
 
 1. **Measure Clean Petrol:** Measure exactly 1 Litre of fresh unleaded petrol into a separate clean fuel mixing container. Never use stale petrol stored over 30 days.
 2. **Measure 2T Oil Volume:** Use a graduated measuring bottle or syringe to draw exactly 40 ml of 2T engine oil (1:25 ratio) for standard mineral oil, or 25 ml (1:40 ratio) for JASO-FD synthetic oil.
-3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tinted tint.
+3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tint.
 4. **Filter & Fill Tank:** Pour the pre-mixed fuel into the brush cutter tank using a fine-mesh funnel to block dust and dirt particles.
 
 ## Factory Tolerance & Recommended Maintenance Matrix
@@ -777,7 +777,7 @@ Power weeders and intercultivators are the backbone of row-crop weed management 
 
 1. **Measure Clean Petrol:** Measure exactly 1 Litre of fresh unleaded petrol into a separate clean fuel mixing container. Never use stale petrol stored over 30 days.
 2. **Measure 2T Oil Volume:** Use a graduated measuring bottle or syringe to draw exactly 40 ml of 2T engine oil (1:25 ratio) for standard mineral oil, or 25 ml (1:40 ratio) for JASO-FD synthetic oil.
-3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tinted tint.
+3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tint.
 4. **Filter & Fill Tank:** Pour the pre-mixed fuel into the brush cutter tank using a fine-mesh funnel to block dust and dirt particles.
 
 ## Factory Tolerance & Recommended Maintenance Matrix
@@ -829,7 +829,7 @@ Power weeders and intercultivators are the backbone of row-crop weed management 
 
 1. **Measure Clean Petrol:** Measure exactly 1 Litre of fresh unleaded petrol into a separate clean fuel mixing container. Never use stale petrol stored over 30 days.
 2. **Measure 2T Oil Volume:** Use a graduated measuring bottle or syringe to draw exactly 40 ml of 2T engine oil (1:25 ratio) for standard mineral oil, or 25 ml (1:40 ratio) for JASO-FD synthetic oil.
-3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tinted tint.
+3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tint.
 4. **Filter & Fill Tank:** Pour the pre-mixed fuel into the brush cutter tank using a fine-mesh funnel to block dust and dirt particles.
 
 ## Factory Tolerance & Recommended Maintenance Matrix
@@ -880,7 +880,7 @@ Power weeders and intercultivators are the backbone of row-crop weed management 
 
 1. **Measure Clean Petrol:** Measure exactly 1 Litre of fresh unleaded petrol into a separate clean fuel mixing container. Never use stale petrol stored over 30 days.
 2. **Measure 2T Oil Volume:** Use a graduated measuring bottle or syringe to draw exactly 40 ml of 2T engine oil (1:25 ratio) for standard mineral oil, or 25 ml (1:40 ratio) for JASO-FD synthetic oil.
-3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tinted tint.
+3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tint.
 4. **Filter & Fill Tank:** Pour the pre-mixed fuel into the brush cutter tank using a fine-mesh funnel to block dust and dirt particles.
 
 ## Factory Tolerance & Recommended Maintenance Matrix
@@ -928,7 +928,7 @@ Power weeders and intercultivators are the backbone of row-crop weed management 
 
 1. **Measure Clean Petrol:** Measure exactly 1 Litre of fresh unleaded petrol into a separate clean fuel mixing container. Never use stale petrol stored over 30 days.
 2. **Measure 2T Oil Volume:** Use a graduated measuring bottle or syringe to draw exactly 40 ml of 2T engine oil (1:25 ratio) for standard mineral oil, or 25 ml (1:40 ratio) for JASO-FD synthetic oil.
-3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tinted tint.
+3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tint.
 4. **Filter & Fill Tank:** Pour the pre-mixed fuel into the brush cutter tank using a fine-mesh funnel to block dust and dirt particles.
 
 ## Factory Tolerance & Recommended Maintenance Matrix
@@ -973,7 +973,7 @@ Power weeders and intercultivators are the backbone of row-crop weed management 
 
 1. **Measure Clean Petrol:** Measure exactly 1 Litre of fresh unleaded petrol into a separate clean fuel mixing container. Never use stale petrol stored over 30 days.
 2. **Measure 2T Oil Volume:** Use a graduated measuring bottle or syringe to draw exactly 40 ml of 2T engine oil (1:25 ratio) for standard mineral oil, or 25 ml (1:40 ratio) for JASO-FD synthetic oil.
-3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tinted tint.
+3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tint.
 4. **Filter & Fill Tank:** Pour the pre-mixed fuel into the brush cutter tank using a fine-mesh funnel to block dust and dirt particles.
 
 ## Factory Tolerance & Recommended Maintenance Matrix
@@ -1024,7 +1024,7 @@ Power weeders and intercultivators are the backbone of row-crop weed management 
 
 1. **Measure Clean Petrol:** Measure exactly 1 Litre of fresh unleaded petrol into a separate clean fuel mixing container. Never use stale petrol stored over 30 days.
 2. **Measure 2T Oil Volume:** Use a graduated measuring bottle or syringe to draw exactly 40 ml of 2T engine oil (1:25 ratio) for standard mineral oil, or 25 ml (1:40 ratio) for JASO-FD synthetic oil.
-3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tinted tint.
+3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tint.
 4. **Filter & Fill Tank:** Pour the pre-mixed fuel into the brush cutter tank using a fine-mesh funnel to block dust and dirt particles.
 
 ## Factory Tolerance & Recommended Maintenance Matrix
@@ -1172,7 +1172,7 @@ Power weeders and intercultivators are the backbone of row-crop weed management 
 
 1. **Measure Clean Petrol:** Measure exactly 1 Litre of fresh unleaded petrol into a separate clean fuel mixing container. Never use stale petrol stored over 30 days.
 2. **Measure 2T Oil Volume:** Use a graduated measuring bottle or syringe to draw exactly 40 ml of 2T engine oil (1:25 ratio) for standard mineral oil, or 25 ml (1:40 ratio) for JASO-FD synthetic oil.
-3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tinted tint.
+3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tint.
 4. **Filter & Fill Tank:** Pour the pre-mixed fuel into the brush cutter tank using a fine-mesh funnel to block dust and dirt particles.
 
 ## Factory Tolerance & Recommended Maintenance Matrix
@@ -1225,7 +1225,7 @@ Power weeders and intercultivators are the backbone of row-crop weed management 
 
 1. **Measure Clean Petrol:** Measure exactly 1 Litre of fresh unleaded petrol into a separate clean fuel mixing container. Never use stale petrol stored over 30 days.
 2. **Measure 2T Oil Volume:** Use a graduated measuring bottle or syringe to draw exactly 40 ml of 2T engine oil (1:25 ratio) for standard mineral oil, or 25 ml (1:40 ratio) for JASO-FD synthetic oil.
-3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tinted tint.
+3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tint.
 4. **Filter & Fill Tank:** Pour the pre-mixed fuel into the brush cutter tank using a fine-mesh funnel to block dust and dirt particles.
 
 ## Factory Tolerance & Recommended Maintenance Matrix
@@ -1275,7 +1275,7 @@ Power weeders and intercultivators are the backbone of row-crop weed management 
 
 1. **Measure Clean Petrol:** Measure exactly 1 Litre of fresh unleaded petrol into a separate clean fuel mixing container. Never use stale petrol stored over 30 days.
 2. **Measure 2T Oil Volume:** Use a graduated measuring bottle or syringe to draw exactly 40 ml of 2T engine oil (1:25 ratio) for standard mineral oil, or 25 ml (1:40 ratio) for JASO-FD synthetic oil.
-3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tinted tint.
+3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tint.
 4. **Filter & Fill Tank:** Pour the pre-mixed fuel into the brush cutter tank using a fine-mesh funnel to block dust and dirt particles.
 
 ## Factory Tolerance & Recommended Maintenance Matrix
@@ -1320,7 +1320,7 @@ Power weeders and intercultivators are the backbone of row-crop weed management 
 
 1. **Measure Clean Petrol:** Measure exactly 1 Litre of fresh unleaded petrol into a separate clean fuel mixing container. Never use stale petrol stored over 30 days.
 2. **Measure 2T Oil Volume:** Use a graduated measuring bottle or syringe to draw exactly 40 ml of 2T engine oil (1:25 ratio) for standard mineral oil, or 25 ml (1:40 ratio) for JASO-FD synthetic oil.
-3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tinted tint.
+3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tint.
 4. **Filter & Fill Tank:** Pour the pre-mixed fuel into the brush cutter tank using a fine-mesh funnel to block dust and dirt particles.
 
 ## Factory Tolerance & Recommended Maintenance Matrix
@@ -1368,7 +1368,7 @@ Power weeders and intercultivators are the backbone of row-crop weed management 
 
 1. **Measure Clean Petrol:** Measure exactly 1 Litre of fresh unleaded petrol into a separate clean fuel mixing container. Never use stale petrol stored over 30 days.
 2. **Measure 2T Oil Volume:** Use a graduated measuring bottle or syringe to draw exactly 40 ml of 2T engine oil (1:25 ratio) for standard mineral oil, or 25 ml (1:40 ratio) for JASO-FD synthetic oil.
-3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tinted tint.
+3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tint.
 4. **Filter & Fill Tank:** Pour the pre-mixed fuel into the brush cutter tank using a fine-mesh funnel to block dust and dirt particles.
 
 ## Factory Tolerance & Recommended Maintenance Matrix
@@ -1415,7 +1415,7 @@ Power weeders and intercultivators are the backbone of row-crop weed management 
 
 1. **Measure Clean Petrol:** Measure exactly 1 Litre of fresh unleaded petrol into a separate clean fuel mixing container. Never use stale petrol stored over 30 days.
 2. **Measure 2T Oil Volume:** Use a graduated measuring bottle or syringe to draw exactly 40 ml of 2T engine oil (1:25 ratio) for standard mineral oil, or 25 ml (1:40 ratio) for JASO-FD synthetic oil.
-3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tinted tint.
+3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tint.
 4. **Filter & Fill Tank:** Pour the pre-mixed fuel into the brush cutter tank using a fine-mesh funnel to block dust and dirt particles.
 
 ## Factory Tolerance & Recommended Maintenance Matrix
@@ -1459,7 +1459,7 @@ Power weeders and intercultivators are the backbone of row-crop weed management 
 
 1. **Measure Clean Petrol:** Measure exactly 1 Litre of fresh unleaded petrol into a separate clean fuel mixing container. Never use stale petrol stored over 30 days.
 2. **Measure 2T Oil Volume:** Use a graduated measuring bottle or syringe to draw exactly 40 ml of 2T engine oil (1:25 ratio) for standard mineral oil, or 25 ml (1:40 ratio) for JASO-FD synthetic oil.
-3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tinted tint.
+3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tint.
 4. **Filter & Fill Tank:** Pour the pre-mixed fuel into the brush cutter tank using a fine-mesh funnel to block dust and dirt particles.
 
 ## Factory Tolerance & Recommended Maintenance Matrix
@@ -1504,7 +1504,7 @@ Power weeders and intercultivators are the backbone of row-crop weed management 
 
 1. **Measure Clean Petrol:** Measure exactly 1 Litre of fresh unleaded petrol into a separate clean fuel mixing container. Never use stale petrol stored over 30 days.
 2. **Measure 2T Oil Volume:** Use a graduated measuring bottle or syringe to draw exactly 40 ml of 2T engine oil (1:25 ratio) for standard mineral oil, or 25 ml (1:40 ratio) for JASO-FD synthetic oil.
-3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tinted tint.
+3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tint.
 4. **Filter & Fill Tank:** Pour the pre-mixed fuel into the brush cutter tank using a fine-mesh funnel to block dust and dirt particles.
 
 ## Factory Tolerance & Recommended Maintenance Matrix
@@ -1548,7 +1548,7 @@ Power weeders and intercultivators are the backbone of row-crop weed management 
 
 1. **Measure Clean Petrol:** Measure exactly 1 Litre of fresh unleaded petrol into a separate clean fuel mixing container. Never use stale petrol stored over 30 days.
 2. **Measure 2T Oil Volume:** Use a graduated measuring bottle or syringe to draw exactly 40 ml of 2T engine oil (1:25 ratio) for standard mineral oil, or 25 ml (1:40 ratio) for JASO-FD synthetic oil.
-3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tinted tint.
+3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tint.
 4. **Filter & Fill Tank:** Pour the pre-mixed fuel into the brush cutter tank using a fine-mesh funnel to block dust and dirt particles.
 
 ## Factory Tolerance & Recommended Maintenance Matrix
@@ -1593,7 +1593,7 @@ Power weeders and intercultivators are the backbone of row-crop weed management 
 
 1. **Measure Clean Petrol:** Measure exactly 1 Litre of fresh unleaded petrol into a separate clean fuel mixing container. Never use stale petrol stored over 30 days.
 2. **Measure 2T Oil Volume:** Use a graduated measuring bottle or syringe to draw exactly 40 ml of 2T engine oil (1:25 ratio) for standard mineral oil, or 25 ml (1:40 ratio) for JASO-FD synthetic oil.
-3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tinted tint.
+3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tint.
 4. **Filter & Fill Tank:** Pour the pre-mixed fuel into the brush cutter tank using a fine-mesh funnel to block dust and dirt particles.
 
 ## Factory Tolerance & Recommended Maintenance Matrix
@@ -1645,7 +1645,7 @@ Brush cutters and crop harvesters operate at extreme crankshaft speeds of 7,500 
 
 1. **Measure Clean Petrol:** Measure exactly 1 Litre of fresh unleaded petrol into a separate clean fuel mixing container. Never use stale petrol stored over 30 days.
 2. **Measure 2T Oil Volume:** Use a graduated measuring bottle or syringe to draw exactly 40 ml of 2T engine oil (1:25 ratio) for standard mineral oil, or 25 ml (1:40 ratio) for JASO-FD synthetic oil.
-3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tinted tint.
+3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tint.
 4. **Filter & Fill Tank:** Pour the pre-mixed fuel into the brush cutter tank using a fine-mesh funnel to block dust and dirt particles.
 
 ## Factory Tolerance & Recommended Maintenance Matrix
@@ -1696,7 +1696,7 @@ Brush cutters and crop harvesters operate at extreme crankshaft speeds of 7,500 
 
 1. **Measure Clean Petrol:** Measure exactly 1 Litre of fresh unleaded petrol into a separate clean fuel mixing container. Never use stale petrol stored over 30 days.
 2. **Measure 2T Oil Volume:** Use a graduated measuring bottle or syringe to draw exactly 40 ml of 2T engine oil (1:25 ratio) for standard mineral oil, or 25 ml (1:40 ratio) for JASO-FD synthetic oil.
-3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tinted tint.
+3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tint.
 4. **Filter & Fill Tank:** Pour the pre-mixed fuel into the brush cutter tank using a fine-mesh funnel to block dust and dirt particles.
 
 ## Factory Tolerance & Recommended Maintenance Matrix
@@ -1810,7 +1810,7 @@ Brush cutters and crop harvesters operate at extreme crankshaft speeds of 7,500 
 
 1. **Measure Clean Petrol:** Measure exactly 1 Litre of fresh unleaded petrol into a separate clean fuel mixing container. Never use stale petrol stored over 30 days.
 2. **Measure 2T Oil Volume:** Use a graduated measuring bottle or syringe to draw exactly 40 ml of 2T engine oil (1:25 ratio) for standard mineral oil, or 25 ml (1:40 ratio) for JASO-FD synthetic oil.
-3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tinted tint.
+3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tint.
 4. **Filter & Fill Tank:** Pour the pre-mixed fuel into the brush cutter tank using a fine-mesh funnel to block dust and dirt particles.
 
 ## Factory Tolerance & Recommended Maintenance Matrix
@@ -1855,7 +1855,7 @@ Brush cutters and crop harvesters operate at extreme crankshaft speeds of 7,500 
 
 1. **Measure Clean Petrol:** Measure exactly 1 Litre of fresh unleaded petrol into a separate clean fuel mixing container. Never use stale petrol stored over 30 days.
 2. **Measure 2T Oil Volume:** Use a graduated measuring bottle or syringe to draw exactly 40 ml of 2T engine oil (1:25 ratio) for standard mineral oil, or 25 ml (1:40 ratio) for JASO-FD synthetic oil.
-3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tinted tint.
+3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tint.
 4. **Filter & Fill Tank:** Pour the pre-mixed fuel into the brush cutter tank using a fine-mesh funnel to block dust and dirt particles.
 
 ## Factory Tolerance & Recommended Maintenance Matrix
@@ -1900,7 +1900,7 @@ Earth augers and post hole diggers generate immense rotational torque through co
 
 1. **Measure Clean Petrol:** Measure exactly 1 Litre of fresh unleaded petrol into a separate clean fuel mixing container. Never use stale petrol stored over 30 days.
 2. **Measure 2T Oil Volume:** Use a graduated measuring bottle or syringe to draw exactly 40 ml of 2T engine oil (1:25 ratio) for standard mineral oil, or 25 ml (1:40 ratio) for JASO-FD synthetic oil.
-3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tinted tint.
+3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tint.
 4. **Filter & Fill Tank:** Pour the pre-mixed fuel into the brush cutter tank using a fine-mesh funnel to block dust and dirt particles.
 
 ## Factory Tolerance & Recommended Maintenance Matrix
@@ -1946,7 +1946,7 @@ Power weeders and intercultivators are the backbone of row-crop weed management 
 
 1. **Measure Clean Petrol:** Measure exactly 1 Litre of fresh unleaded petrol into a separate clean fuel mixing container. Never use stale petrol stored over 30 days.
 2. **Measure 2T Oil Volume:** Use a graduated measuring bottle or syringe to draw exactly 40 ml of 2T engine oil (1:25 ratio) for standard mineral oil, or 25 ml (1:40 ratio) for JASO-FD synthetic oil.
-3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tinted tint.
+3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tint.
 4. **Filter & Fill Tank:** Pour the pre-mixed fuel into the brush cutter tank using a fine-mesh funnel to block dust and dirt particles.
 
 ## Factory Tolerance & Recommended Maintenance Matrix
@@ -1995,7 +1995,7 @@ Power weeders and intercultivators are the backbone of row-crop weed management 
 
 1. **Measure Clean Petrol:** Measure exactly 1 Litre of fresh unleaded petrol into a separate clean fuel mixing container. Never use stale petrol stored over 30 days.
 2. **Measure 2T Oil Volume:** Use a graduated measuring bottle or syringe to draw exactly 40 ml of 2T engine oil (1:25 ratio) for standard mineral oil, or 25 ml (1:40 ratio) for JASO-FD synthetic oil.
-3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tinted tint.
+3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tint.
 4. **Filter & Fill Tank:** Pour the pre-mixed fuel into the brush cutter tank using a fine-mesh funnel to block dust and dirt particles.
 
 ## Factory Tolerance & Recommended Maintenance Matrix
@@ -2047,7 +2047,7 @@ Operating a profitable agricultural machinery showroom and service center requir
 
 1. **Measure Clean Petrol:** Measure exactly 1 Litre of fresh unleaded petrol into a separate clean fuel mixing container. Never use stale petrol stored over 30 days.
 2. **Measure 2T Oil Volume:** Use a graduated measuring bottle or syringe to draw exactly 40 ml of 2T engine oil (1:25 ratio) for standard mineral oil, or 25 ml (1:40 ratio) for JASO-FD synthetic oil.
-3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tinted tint.
+3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tint.
 4. **Filter & Fill Tank:** Pour the pre-mixed fuel into the brush cutter tank using a fine-mesh funnel to block dust and dirt particles.
 
 ## Factory Tolerance & Recommended Maintenance Matrix
@@ -2095,7 +2095,7 @@ Operating a profitable agricultural machinery showroom and service center requir
 
 1. **Measure Clean Petrol:** Measure exactly 1 Litre of fresh unleaded petrol into a separate clean fuel mixing container. Never use stale petrol stored over 30 days.
 2. **Measure 2T Oil Volume:** Use a graduated measuring bottle or syringe to draw exactly 40 ml of 2T engine oil (1:25 ratio) for standard mineral oil, or 25 ml (1:40 ratio) for JASO-FD synthetic oil.
-3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tinted tint.
+3. **Pre-Mix Thoroughly:** Add the measured 2T oil into the petrol can, seal the cap, and shake vigorously for 15 seconds until the petrol takes on a uniform blue/green tint.
 4. **Filter & Fill Tank:** Pour the pre-mixed fuel into the brush cutter tank using a fine-mesh funnel to block dust and dirt particles.
 
 ## Factory Tolerance & Recommended Maintenance Matrix
