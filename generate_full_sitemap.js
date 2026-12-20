@@ -23,6 +23,14 @@ const staticRoutes = [
   { path: '/spare-parts', prio: '0.95', freq: 'daily' },
   { path: '/spare-parts/168f-170f-gx35-fitment-guide', prio: '0.9', freq: 'weekly' },
   { path: '/compare', prio: '0.9', freq: 'weekly' },
+  { path: '/compare/balwaan-power-weeder-alternative', prio: '0.9', freq: 'weekly' },
+  { path: '/compare/neptune-power-sprayer-alternative', prio: '0.9', freq: 'weekly' },
+  { path: '/compare/balwaan-earth-auger-alternative', prio: '0.9', freq: 'weekly' },
+  { path: '/compare/balwaan-brush-cutter-alternative', prio: '0.9', freq: 'weekly' },
+  { path: '/compare/kisankraft-power-weeder-alternative', prio: '0.9', freq: 'weekly' },
+  { path: '/compare/neptune-tiller-brush-cutter-alternative', prio: '0.9', freq: 'weekly' },
+  { path: '/compare/commercial-dehydrator-vs-solar-dryer', prio: '0.9', freq: 'weekly' },
+  { path: '/compare/chain-trencher-vs-jcb-manual-digging', prio: '0.9', freq: 'weekly' },
   { path: '/power-weeder-spare-parts-in-india', prio: '0.9', freq: 'weekly' },
   { path: '/power-weeders-in-india', prio: '0.9', freq: 'weekly' }
 ];

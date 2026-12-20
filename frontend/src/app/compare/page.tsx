@@ -2,6 +2,7 @@ import { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, Wrench, ShieldCheck, Layers } from "lucide-react";
 import { COMPANY } from "@/data/catalog";
+import { COMPARISON_PAGES } from "@/data/comparisons";
 import { clampTitle, clampDescription } from "@/lib/seo-metadata";
 
 export const metadata: Metadata = {
@@ -204,10 +205,29 @@ export default function ComparePage() {
       </section>
 
       <section className="space-y-4">
+        <h2 className="kg-h2 text-white">Dedicated Competitor &amp; Category Alternative Guides</h2>
+        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          {COMPARISON_PAGES.map((c) => (
+            <Link key={c.slug} href={`/compare/${c.slug}`} className="border border-zinc-800 rounded-xl p-4 bg-zinc-900/40 hover:border-lime-500/60 transition block space-y-1.5">
+              <div className="text-[11px] font-bold uppercase tracking-wider text-lime-400">{c.eyebrow.split("·")[1]?.trim() || "Comparison"}</div>
+              <div className="font-bold text-white text-sm leading-snug">{c.metaTitle} →</div>
+              <p className="text-xs text-zinc-400 line-clamp-2">{c.metaDescription}</p>
+            </Link>
+          ))}
+        </div>
+      </section>
+
+      <section className="space-y-4">
         <h2 className="kg-h2 text-white">2026 Technical Buyer &amp; Spec Guides</h2>
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
           {[
-            { href: "/blog/portable-chain-trencher-india-kg-tr15d-solar-drip-cabling-guide", title: "Portable Chain Trencher (KG-TR15D)", desc: "455cc diesel, 100–250mm × 1200mm solar & drip cabling guide" },
+            { href: "/blog/food-dehydrator-machine-price-india-kg-fd05-to-kg-fd116-guide", title: "Food Dehydrator Price India (FD05–FD116)", desc: "Complete 5-tray to 116-tray SS304 PID drying guide & ROI" },
+            { href: "/blog/hand-pallet-truck-hydraulic-stacker-drum-lifter-price-india-2026", title: "Pallet Truck & Hydraulic Stacker Guide", desc: "3T/5T hand pallet trucks, stackers, drum lifters & scissor lifts" },
+            { href: "/blog/masala-pulverizer-atta-chakki-oil-expeller-price-india-2026", title: "Masala Pulverizer, Chakki & Oil Expeller", desc: "Food processing machinery benchmarks for FPOs & agro units" },
+            { href: "/blog/chain-trencher-trench-digger-machine-price-india-tr15d-guide", title: "Chain Trencher Price India (TR15D)", desc: "Pneumatic-tire wheeled trencher SC vs DC comparison" },
+            { href: "/blog/back-rotary-power-weeder-price-india-2026-rear-tine-buying-guide", title: "Back-Rotary Power Weeder Guide 2026", desc: "Rear-tine PTO physics for sugarcane & black cotton soil" },
+            { href: "/blog/4-stroke-brush-cutter-machine-price-india-2026-buyers-guide", title: "4-Stroke Brush Cutter Buyers Guide 2026", desc: "GX35/GX50 vs 2-stroke, blades & 28mm 9-spline fitment" },
+            { href: "/blog/portable-chain-trencher-india-kg-tr15d-solar-drip-cabling-guide", title: "Portable Chain Trencher (KG-TR15D)", desc: "455cc diesel, 150×900mm SC / 300×500–600mm DC solar & drip guide" },
             { href: "/blog/commercial-stainless-steel-food-dehydrator-machine-india-guide", title: "Commercial Food Dehydrator (KG-FD16)", desc: "SUS304 12/24/48-tray PID spice & vegetable dryer ROI" },
             { href: "/blog/solar-earthing-bore-auger-machine-20ft-deep-hole-guide", title: "20-Ft Solar Earthing Rig (KG-EEA700)", desc: "Deep vertical bore earthing vs handheld 63cc–70cc augers" },
             { href: "/blog/back-rotary-vs-front-rotary-power-weeder-india-sugarcane-guide", title: "Back-Rotary vs Front-Rotary Weeder", desc: "KG-186 10 HP diesel vs KG-7500 7.5 HP petrol comparison" },

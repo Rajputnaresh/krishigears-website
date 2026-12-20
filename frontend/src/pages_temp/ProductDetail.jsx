@@ -308,6 +308,23 @@ export default function ProductDetail() {
               </a>
             </div>
 
+            {product.brand && product.brand !== "KrishiGears" && (
+              <div className="mt-4 p-4 rounded-xl border border-lime-500/30 bg-lime-500/5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <div>
+                  <div className="text-[11px] font-bold text-lime-400 uppercase tracking-wider">KrishiGears Brand-First Recommendation</div>
+                  <p className="text-xs text-zinc-300 mt-1">
+                    Looking for direct <strong>KrishiGears</strong> flagship machines with 1-year service support, GST billing &amp; dealer pricing? Compare side-by-side before confirming your order.
+                  </p>
+                </div>
+                <Link
+                  href="/compare"
+                  className="shrink-0 px-4 py-2 bg-lime-500 hover:bg-lime-400 text-black text-xs font-bold rounded-lg transition inline-flex items-center justify-center"
+                >
+                  Compare KrishiGears →
+                </Link>
+              </div>
+            )}
+
             {/* Features */}
             <div className="mt-10">
               <div className="kg-eyebrow mb-4">Key Features</div>
