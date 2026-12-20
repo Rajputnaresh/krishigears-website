@@ -6,6 +6,8 @@ import {
   Trees, Sprout, Wheat, Cog, Settings, CircleDot, Package
 } from "lucide-react";
 
+import { SUPPLIER_PRODUCTS } from "./supplierCatalog.generated.js";
+
 export const LOGO_URL = "/logo-96.webp";
 export const LOGO_LARGE_URL = "/logo512.png";
 export const HERO_BG = "/assets/brand/hero-bg.webp";
@@ -385,7 +387,7 @@ const warrantyStd = "12 months manufacturer warranty + KrishiGears after-sales s
 const warranty6 = "6 months manufacturer warranty + KrishiGears after-sales service network.";
 
 // ----------- PRODUCT CATALOG -----------
-const ALL_PRODUCTS = [
+const CURATED_PRODUCTS = [
   {
     "brand": "KrishiGears",
     "slug": "kg-7500",
@@ -18947,6 +18949,10 @@ const ALL_PRODUCTS = [
     "gst": 18
   }
 ];
+
+// KrishiGears-branded B2B catalogue generated from the live farmingtools.in supplier range
+// (non-rival suppliers only, KG-prefixed models, quote-only). See scripts/generate_supplier_catalog.py.
+const ALL_PRODUCTS = [...CURATED_PRODUCTS, ...SUPPLIER_PRODUCTS];
 
 // Provisional KrishiGears models (no live, verified farmingtools.in SKU behind them) are
 // kept in the data for audit but are NOT published: no page, no sitemap entry, no API row.
