@@ -32,7 +32,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-950A",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -69,7 +69,7 @@ export const SUPPLIER_PRODUCTS = [
 "Features: Low Broken Rice Rate, Cyclone Dust Collector",
 "GST tax invoice (HSN 8437 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8437",
 "gst": 18,
 "product_type": "Combined Processing Machines",
@@ -106,7 +106,7 @@ export const SUPPLIER_PRODUCTS = [
 "Features: Low Broken Rice Rate, Cyclone Dust Collector",
 "GST tax invoice (HSN 8437 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8437",
 "gst": 18,
 "product_type": "Combined Processing Machines",
@@ -143,7 +143,7 @@ export const SUPPLIER_PRODUCTS = [
 "Features: Low Broken Rice Rate, Cyclone Dust Collector",
 "GST tax invoice (HSN 8437 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8437",
 "gst": 18,
 "product_type": "Combined Processing Machines",
@@ -179,7 +179,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-CG-520-CG-530",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -217,7 +217,7 @@ export const SUPPLIER_PRODUCTS = [
 "Cutting Speed: 1,800 RPM",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
 "product_type": "Tea Harvesters",
@@ -255,7 +255,7 @@ export const SUPPLIER_PRODUCTS = [
 "Cutting Speed: 1,800 RPM",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
 "product_type": "Tea Harvesters",
@@ -293,7 +293,7 @@ export const SUPPLIER_PRODUCTS = [
 "Suction Depth: 7 Meters",
 "GST tax invoice (HSN 8413 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8413",
 "gst": 18,
 "product_type": "Water Pumps",
@@ -331,7 +331,7 @@ export const SUPPLIER_PRODUCTS = [
 "Inlet & Outlet Size: 50 mm (2 inch)",
 "GST tax invoice (HSN 8413 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8413",
 "gst": 18,
 "product_type": "Water Pumps",
@@ -371,7 +371,7 @@ export const SUPPLIER_PRODUCTS = [
 "Gears: R, 0, 1, 2",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -405,7 +405,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-DX-SPP-6300",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Seeders",
@@ -439,7 +439,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-EA-5200",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Seeders",
@@ -476,7 +476,7 @@ export const SUPPLIER_PRODUCTS = [
 "Gears: R, 0, 1, 2",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -515,7 +515,7 @@ export const SUPPLIER_PRODUCTS = [
 "Fuel Tank: 550 ml",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Chainsaws",
@@ -554,7 +554,7 @@ export const SUPPLIER_PRODUCTS = [
 "Fuel Tank: 550 ml",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Chainsaws",
@@ -593,7 +593,7 @@ export const SUPPLIER_PRODUCTS = [
 "Auto Stop: Yes",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Pressure Washers",
@@ -632,7 +632,7 @@ export const SUPPLIER_PRODUCTS = [
 "Fuel Tank: 550 ml",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Chainsaws",
@@ -671,7 +671,7 @@ export const SUPPLIER_PRODUCTS = [
 "Fuel Tank: 550 ml",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Chainsaws",
@@ -706,7 +706,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-RAPL-EA-2S-5210",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Seeders",
@@ -742,7 +742,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-RAPL-EA-2S-6310",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Seeders",
@@ -778,7 +778,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-RAPL-PS-41G",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
 "product_type": "Htp Sprayers",
@@ -813,7 +813,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-RAPL-BS-1612DM-RAPL-20DM-12V",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
 "product_type": "Sprayers",
@@ -850,7 +850,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-RAPL-WP-98G",
 "GST tax invoice (HSN 8413 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8413",
 "gst": 18,
 "product_type": "Water Pumps",
@@ -886,7 +886,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-RAPL-CC-92-1-0",
 "GST tax invoice (HSN 8436 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8436",
 "gst": 5,
 "product_type": "Chaff Cutters",
@@ -920,7 +920,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-RAPL-CC-92-2-0",
 "GST tax invoice (HSN 8436 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8436",
 "gst": 5,
 "product_type": "Chaff Cutters",
@@ -956,7 +956,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-6N40-E",
 "GST tax invoice (HSN 8437 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8437",
 "gst": 18,
 "product_type": "Rice Mills",
@@ -992,7 +992,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-RAPL-RM-6N40-VS",
 "GST tax invoice (HSN 8437 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8437",
 "gst": 18,
 "product_type": "Rice Mills",
@@ -1028,7 +1028,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-RAPL-CRM-6N40-9FC20-VS",
 "GST tax invoice (HSN 8437 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8437",
 "gst": 18,
 "product_type": "Rice Mills",
@@ -1065,7 +1065,7 @@ export const SUPPLIER_PRODUCTS = [
 "Type: Oil-Free Ultra Quiet",
 "GST tax invoice (HSN 8414 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8414",
 "gst": 18,
 "product_type": "Air Compressors",
@@ -1104,7 +1104,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-RAPL-TH-2105-B",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
 "product_type": "Tea Harvesters",
@@ -1144,7 +1144,7 @@ export const SUPPLIER_PRODUCTS = [
 "Auto Stop: Yes",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Pressure Washers",
@@ -1178,7 +1178,7 @@ export const SUPPLIER_PRODUCTS = [
 "Extraction: Traditional Cold-Press Kachhi Ghani Quality",
 "GST tax invoice (HSN 8438 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8438",
 "gst": 18,
 "product_type": "Oil Mills",
@@ -1212,7 +1212,7 @@ export const SUPPLIER_PRODUCTS = [
 "Extraction: Traditional Cold-Press Kachhi Ghani Quality",
 "GST tax invoice (HSN 8438 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8438",
 "gst": 18,
 "product_type": "Oil Mills",
@@ -1246,7 +1246,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-SA-02A-B",
 "GST tax invoice (HSN 8437 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8437",
 "gst": 18,
 "product_type": "Grinders & Crushers",
@@ -1283,7 +1283,7 @@ export const SUPPLIER_PRODUCTS = [
 "Features: Low Broken Rice Rate, Cyclone Dust Collector",
 "GST tax invoice (HSN 8437 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8437",
 "gst": 18,
 "product_type": "Combined Processing Machines",
@@ -1320,7 +1320,7 @@ export const SUPPLIER_PRODUCTS = [
 "Features: Low Broken Rice Rate, Cyclone Dust Collector",
 "GST tax invoice (HSN 8437 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8437",
 "gst": 18,
 "product_type": "Combined Processing Machines",
@@ -1357,7 +1357,7 @@ export const SUPPLIER_PRODUCTS = [
 "Features: Low Broken Rice Rate, Cyclone Dust Collector",
 "GST tax invoice (HSN 8437 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8437",
 "gst": 18,
 "product_type": "Combined Processing Machines",
@@ -1394,7 +1394,7 @@ export const SUPPLIER_PRODUCTS = [
 "Features: Low Broken Rice Rate, Cyclone Dust Collector",
 "GST tax invoice (HSN 8437 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8437",
 "gst": 18,
 "product_type": "Combined Processing Machines",
@@ -1431,7 +1431,7 @@ export const SUPPLIER_PRODUCTS = [
 "Features: Low Broken Rice Rate, Cyclone Dust Collector",
 "GST tax invoice (HSN 8437 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8437",
 "gst": 18,
 "product_type": "Combined Processing Machines",
@@ -1468,7 +1468,7 @@ export const SUPPLIER_PRODUCTS = [
 "Features: Low Broken Rice Rate, Cyclone Dust Collector",
 "GST tax invoice (HSN 8437 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8437",
 "gst": 18,
 "product_type": "Rice Mills",
@@ -1505,7 +1505,7 @@ export const SUPPLIER_PRODUCTS = [
 "Features: Low Broken Rice Rate, Cyclone Dust Collector",
 "GST tax invoice (HSN 8437 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8437",
 "gst": 18,
 "product_type": "Rice Mills",
@@ -1541,7 +1541,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-9Z-2-0",
 "GST tax invoice (HSN 8436 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8436",
 "gst": 5,
 "product_type": "Chaff Cutters",
@@ -1584,7 +1584,7 @@ export const SUPPLIER_PRODUCTS = [
 "Knife Blades: 4 pcs",
 "GST tax invoice (HSN 8436 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8436",
 "gst": 5,
 "product_type": "Chaff Cutters",
@@ -1627,7 +1627,7 @@ export const SUPPLIER_PRODUCTS = [
 "Knife Blades: 5 pcs",
 "GST tax invoice (HSN 8436 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8436",
 "gst": 5,
 "product_type": "Chaff Cutters",
@@ -1663,7 +1663,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-9Z-0-5-CONVEYOR",
 "GST tax invoice (HSN 8436 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8436",
 "gst": 5,
 "product_type": "Chaff Cutters",
@@ -1700,7 +1700,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-SZ15P",
 "GST tax invoice (HSN 8465 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8465",
 "gst": 18,
 "product_type": "Wood Chippers & Shredders",
@@ -1737,7 +1737,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-SZ30P",
 "GST tax invoice (HSN 8465 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8465",
 "gst": 18,
 "product_type": "Wood Chippers & Shredders",
@@ -1774,7 +1774,7 @@ export const SUPPLIER_PRODUCTS = [
 "Gears: R, 0, 1, 2",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -1811,7 +1811,7 @@ export const SUPPLIER_PRODUCTS = [
 "Type: Oil-Free Ultra Quiet",
 "GST tax invoice (HSN 8414 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8414",
 "gst": 18,
 "product_type": "Air Compressors",
@@ -1848,7 +1848,7 @@ export const SUPPLIER_PRODUCTS = [
 "Type: Oil-Free Ultra Quiet",
 "GST tax invoice (HSN 8414 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8414",
 "gst": 18,
 "product_type": "Air Compressors",
@@ -1884,7 +1884,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-DW-888K",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -1918,7 +1918,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-BC-DW",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Brush Cutters",
@@ -1952,7 +1952,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-SA-03",
 "GST tax invoice (HSN 8437 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8437",
 "gst": 18,
 "product_type": "Grinders & Crushers",
@@ -1986,7 +1986,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-SA-02A",
 "GST tax invoice (HSN 8437 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8437",
 "gst": 18,
 "product_type": "Grinders & Crushers",
@@ -2023,7 +2023,7 @@ export const SUPPLIER_PRODUCTS = [
 "Features: Low Broken Rice Rate, Cyclone Dust Collector",
 "GST tax invoice (HSN 8437 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8437",
 "gst": 18,
 "product_type": "Rice Mills",
@@ -2060,7 +2060,7 @@ export const SUPPLIER_PRODUCTS = [
 "Features: Low Broken Rice Rate, Cyclone Dust Collector",
 "GST tax invoice (HSN 8437 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8437",
 "gst": 18,
 "product_type": "Combined Processing Machines",
@@ -2097,7 +2097,7 @@ export const SUPPLIER_PRODUCTS = [
 "Features: Low Broken Rice Rate, Cyclone Dust Collector",
 "GST tax invoice (HSN 8437 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8437",
 "gst": 18,
 "product_type": "Combined Processing Machines",
@@ -2134,7 +2134,7 @@ export const SUPPLIER_PRODUCTS = [
 "Features: Low Broken Rice Rate, Cyclone Dust Collector",
 "GST tax invoice (HSN 8437 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8437",
 "gst": 18,
 "product_type": "Combined Processing Machines",
@@ -2171,7 +2171,7 @@ export const SUPPLIER_PRODUCTS = [
 "Gears: Forward + Reverse Full Gearbox",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -2208,7 +2208,7 @@ export const SUPPLIER_PRODUCTS = [
 "Gears: Forward + Reverse Full Gearbox",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -2246,7 +2246,7 @@ export const SUPPLIER_PRODUCTS = [
 "Rated Voltage: 220V",
 "GST tax invoice (HSN 8437 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8437",
 "gst": 18,
 "product_type": "Rice Mills",
@@ -2287,7 +2287,7 @@ export const SUPPLIER_PRODUCTS = [
 "Pump: Brass",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
 "product_type": "Sprayers",
@@ -2328,7 +2328,7 @@ export const SUPPLIER_PRODUCTS = [
 "Pump: Brass",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
 "product_type": "Sprayers",
@@ -2366,7 +2366,7 @@ export const SUPPLIER_PRODUCTS = [
 "Fuel Type: Petrol + 2T Oil Mixture (25:1)",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Chainsaws",
@@ -2404,7 +2404,7 @@ export const SUPPLIER_PRODUCTS = [
 "Fuel Type: Petrol + 2T Oil Mixture (25:1)",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Chainsaws",
@@ -2442,7 +2442,7 @@ export const SUPPLIER_PRODUCTS = [
 "Fuel Type: Petrol + 2T Oil Mixture (25:1)",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Chainsaws",
@@ -2480,7 +2480,7 @@ export const SUPPLIER_PRODUCTS = [
 "Fuel Type: Petrol + 2T Oil Mixture (25:1)",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Chainsaws",
@@ -2518,7 +2518,7 @@ export const SUPPLIER_PRODUCTS = [
 "Fuel Type: Petrol + 2T Oil Mixture (25:1)",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Chainsaws",
@@ -2559,7 +2559,7 @@ export const SUPPLIER_PRODUCTS = [
 "Cutting Width: 560 mm (22 inch)",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
 "product_type": "Lawn Mowers",
@@ -2598,7 +2598,7 @@ export const SUPPLIER_PRODUCTS = [
 "Fuel Mix Rate: 1:40 (2T Oil : Petrol)",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Earth Augers",
@@ -2631,7 +2631,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-ST520",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -2668,7 +2668,7 @@ export const SUPPLIER_PRODUCTS = [
 "Particle Size: 0.5 - 20 Microns",
 "GST tax invoice (HSN 8424 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 18,
 "product_type": "Fogging Machines",
@@ -2707,7 +2707,7 @@ export const SUPPLIER_PRODUCTS = [
 "Auto Stop: Yes",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Pressure Washers",
@@ -2744,7 +2744,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-186BR",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -2789,7 +2789,7 @@ export const SUPPLIER_PRODUCTS = [
 "KrishiGears 50cc Backpack Brush Cutter (Without Tiller): Brush Cutters same brand water pump attachment family; confirm mount and outlet size",
 "GST tax invoice (HSN 8413 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8413",
 "gst": 18,
 "product_type": "Water Pump Accessories",
@@ -2835,7 +2835,7 @@ export const SUPPLIER_PRODUCTS = [
 "KrishiGears 50cc Backpack Brush Cutter (Without Tiller): Brush Cutters same brand brush cutter attachment category; confirm shaft and coupler fitment",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Chainsaw Accessories",
@@ -2874,7 +2874,7 @@ export const SUPPLIER_PRODUCTS = [
 "KrishiGears 50cc Backpack Brush Cutter (Without Tiller): Brush Cutters same brand brush cutter blade category; confirm arbor and guard fitment",
 "GST tax invoice (HSN 8202 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8202",
 "gst": 18,
 "product_type": "Brush Cutter Blades",
@@ -2914,7 +2914,7 @@ export const SUPPLIER_PRODUCTS = [
 "KrishiGears 50cc Backpack Brush Cutter (Without Tiller): Brush Cutters same brand brush cutter trimming category; confirm thread/head fitment",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Trimmer Heads & Lines",
@@ -2954,7 +2954,7 @@ export const SUPPLIER_PRODUCTS = [
 "Fuel: Petrol | 4*8 Tyres | 32 Blades | Side Disk",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -3001,7 +3001,7 @@ export const SUPPLIER_PRODUCTS = [
 "Weight: 7kg (Lightweight Design)",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Chainsaws",
@@ -3050,7 +3050,7 @@ export const SUPPLIER_PRODUCTS = [
 "Weight: 15-20 lbs (6.8-9 kg) | Included Chains: 2",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Chainsaws",
@@ -3094,7 +3094,7 @@ export const SUPPLIER_PRODUCTS = [
 "Capacity: Approx. 250 sq. meters/hour",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Rice Transplanters",
@@ -3136,7 +3136,7 @@ export const SUPPLIER_PRODUCTS = [
 "Start type: Recoil pull cord",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -3177,7 +3177,7 @@ export const SUPPLIER_PRODUCTS = [
 "Weight: Lightweight / Portable",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -3217,7 +3217,7 @@ export const SUPPLIER_PRODUCTS = [
 "Warranty: As per product and brand warranty terms",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
 "product_type": "Power Reapers",
@@ -3258,7 +3258,7 @@ export const SUPPLIER_PRODUCTS = [
 "Capacity: Harvests wheat up to 2X faster compared to manual methods.",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
 "product_type": "Power Reapers",
@@ -3298,7 +3298,7 @@ export const SUPPLIER_PRODUCTS = [
 "Warranty: As per product and brand warranty terms",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
 "product_type": "Power Reapers",
@@ -3339,7 +3339,7 @@ export const SUPPLIER_PRODUCTS = [
 "Warranty: As per product and brand warranty terms",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
 "product_type": "Power Reapers",
@@ -3381,7 +3381,7 @@ export const SUPPLIER_PRODUCTS = [
 "Fuel consumption: Approx. 700–900 ml per hour (crop and field dependent)",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
 "product_type": "Power Reapers",
@@ -3423,7 +3423,7 @@ export const SUPPLIER_PRODUCTS = [
 "Capacity: 1000+ kg/hour",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
 "product_type": "Threshers & Winnowers",
@@ -3457,7 +3457,7 @@ export const SUPPLIER_PRODUCTS = [
 "Machine / part type: Hedge Trimmer",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Hedge Trimmers",
@@ -3498,7 +3498,7 @@ export const SUPPLIER_PRODUCTS = [
 "Power or capacity: 72cc 2-stroke petrol engine",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Earth Augers",
@@ -3539,7 +3539,7 @@ export const SUPPLIER_PRODUCTS = [
 "Warranty: Confirm current warranty before dispatch",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Earth Augers",
@@ -3580,7 +3580,7 @@ export const SUPPLIER_PRODUCTS = [
 "Warranty: 6 months (per manufacturer)",
 "GST tax invoice (HSN 8513 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8513",
 "gst": 18,
 "product_type": "Torches & Lighting",
@@ -3619,7 +3619,7 @@ export const SUPPLIER_PRODUCTS = [
 "Warranty: 5-year warranty against defects (per manufacturer)",
 "GST tax invoice (HSN 8513 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8513",
 "gst": 18,
 "product_type": "Torches & Lighting",
@@ -3658,7 +3658,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KrishiGears-SP-50CC-CS",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Brush Cutters",
@@ -3699,7 +3699,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KrishiGears-EBC",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Brush Cutters",
@@ -3742,7 +3742,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KrishiGears-BP-35CC-CS",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Brush Cutters",
@@ -3786,7 +3786,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KrishiGears-35CC",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Brush Cutters",
@@ -3828,7 +3828,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KrishiGears-BP-50CC-C",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Brush Cutters",
@@ -3874,7 +3874,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KrishiGears-50CC-BPW",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Brush Cutters",
@@ -3915,7 +3915,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-BC-35CC-BP-TL",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Brush Cutters",
@@ -3961,7 +3961,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KrishiGears-BP-50CC-A",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Brush Cutters",
@@ -4005,7 +4005,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KrishiGears-50CC-BPT",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Brush Cutters",
@@ -4049,7 +4049,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KrishiGears-35CCSP",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Brush Cutters",
@@ -4092,7 +4092,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KrishiGears-35CC-BP",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Brush Cutters",
@@ -4136,7 +4136,7 @@ export const SUPPLIER_PRODUCTS = [
 "Fuel / power source: Petrol / Diesel (as per model)",
 "GST tax invoice (HSN 8413 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8413",
 "gst": 18,
 "product_type": "Water Pumps",
@@ -4179,7 +4179,7 @@ export const SUPPLIER_PRODUCTS = [
 "Suction size: 3 inches (76 mm)",
 "GST tax invoice (HSN 8413 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8413",
 "gst": 18,
 "product_type": "Water Pumps",
@@ -4221,7 +4221,7 @@ export const SUPPLIER_PRODUCTS = [
 "Capacity: Dry fodder 700 kg/hr | Fresh fodder 800 kg/hr",
 "GST tax invoice (HSN 8436 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8436",
 "gst": 5,
 "product_type": "Chaff Cutters",
@@ -4264,7 +4264,7 @@ export const SUPPLIER_PRODUCTS = [
 "Horsepower / power: 3 HP",
 "GST tax invoice (HSN 8436 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8436",
 "gst": 5,
 "product_type": "Chaff Cutters",
@@ -4307,7 +4307,7 @@ export const SUPPLIER_PRODUCTS = [
 "Machine type: Chaff cutter with aata chakki (motor not included)",
 "GST tax invoice (HSN 8436 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8436",
 "gst": 5,
 "product_type": "Chaff Cutters",
@@ -4353,7 +4353,7 @@ export const SUPPLIER_PRODUCTS = [
 "Horsepower / power: 3 HP",
 "GST tax invoice (HSN 8436 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8436",
 "gst": 5,
 "product_type": "Chaff Cutters",
@@ -4399,7 +4399,7 @@ export const SUPPLIER_PRODUCTS = [
 "Machine type: Electric motor (heavy-duty gear system)",
 "GST tax invoice (HSN 8436 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8436",
 "gst": 5,
 "product_type": "Chaff Cutters",
@@ -4444,7 +4444,7 @@ export const SUPPLIER_PRODUCTS = [
 "Power source: 100% Manual (no fuel, battery or electricity)",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Seeders",
@@ -4487,7 +4487,7 @@ export const SUPPLIER_PRODUCTS = [
 "Charging time: 6–8 hours",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
 "product_type": "Sprayers",
@@ -4522,7 +4522,7 @@ export const SUPPLIER_PRODUCTS = [
 "Fuel: Manual",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
 "product_type": "Sprayers",
@@ -4570,7 +4570,7 @@ export const SUPPLIER_PRODUCTS = [
 "Engine or motor: 6 HP 4-Stroke Petrol Engine",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
 "product_type": "Lawn Mowers",
@@ -4618,7 +4618,7 @@ export const SUPPLIER_PRODUCTS = [
 "Engine or motor: 6.5 HP 4-Stroke Petrol Engine",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
 "product_type": "Lawn Mowers",
@@ -4666,7 +4666,7 @@ export const SUPPLIER_PRODUCTS = [
 "Machine / part type: Electric Lawn Mower",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
 "product_type": "Lawn Mowers",
@@ -4714,7 +4714,7 @@ export const SUPPLIER_PRODUCTS = [
 "Bar / blade / cutting size: 16 Inches (406 mm)",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
 "product_type": "Lawn Mowers",
@@ -4744,7 +4744,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-2FPC",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
 "product_type": "Power Reapers",
@@ -4774,7 +4774,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-3FD",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
 "product_type": "Power Reapers",
@@ -4804,7 +4804,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-2FD",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
 "product_type": "Power Reapers",
@@ -4834,7 +4834,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-2FP",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
 "product_type": "Power Reapers",
@@ -4865,7 +4865,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-MY-HPW-1600",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Pressure Washers",
@@ -4897,7 +4897,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-RAPL-BS-100",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
 "product_type": "Sprayers",
@@ -4929,7 +4929,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-MY-CC-0-6",
 "GST tax invoice (HSN 8436 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8436",
 "gst": 5,
 "product_type": "Chaff Cutters",
@@ -4959,7 +4959,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-GX35LT",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Brush Cutters",
@@ -4989,7 +4989,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-BCH-520",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Brush Cutters",
@@ -5019,7 +5019,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-BCH-430",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Brush Cutters",
@@ -5049,7 +5049,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-GX50LT",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Brush Cutters",
@@ -5079,7 +5079,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-JX35",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Brush Cutters",
@@ -5109,7 +5109,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-PS35D",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
 "product_type": "Sprayers",
@@ -5139,7 +5139,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-PS34F",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
 "product_type": "Sprayers",
@@ -5169,7 +5169,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-PS35N",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
 "product_type": "Sprayers",
@@ -5199,7 +5199,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-PSK22",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
 "product_type": "Htp Sprayers",
@@ -5229,7 +5229,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-PSK30",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
 "product_type": "Htp Sprayers",
@@ -5260,7 +5260,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-PSE-30",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
 "product_type": "Htp Sprayers",
@@ -5290,7 +5290,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-WP30",
 "GST tax invoice (HSN 8413 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8413",
 "gst": 18,
 "product_type": "Water Pumps",
@@ -5321,7 +5321,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-PSE22",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
 "product_type": "Htp Sprayers",
@@ -5351,7 +5351,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-WP15",
 "GST tax invoice (HSN 8413 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8413",
 "gst": 18,
 "product_type": "Water Pumps",
@@ -5381,7 +5381,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-WP10",
 "GST tax invoice (HSN 8413 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8413",
 "gst": 18,
 "product_type": "Water Pumps",
@@ -5411,7 +5411,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-EA63",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Earth Augers",
@@ -5441,7 +5441,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-PW-180",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Pressure Washers",
@@ -5471,7 +5471,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-PW-160",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Pressure Washers",
@@ -5501,7 +5501,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-PW-280",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Pressure Washers",
@@ -5538,7 +5538,7 @@ export const SUPPLIER_PRODUCTS = [
 "Features: Low Broken Rice Rate, Cyclone Dust Collector",
 "GST tax invoice (HSN 8437 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8437",
 "gst": 18,
 "product_type": "Combined Processing Machines",
@@ -5568,7 +5568,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-MW-70",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -5598,7 +5598,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-MS-9000",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -5628,7 +5628,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-SM-HT23",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Hedge Trimmers",
@@ -5658,7 +5658,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-SM-RC78144F",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -5688,7 +5688,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-SM196SP",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
 "product_type": "Lawn Mowers",
@@ -5718,7 +5718,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-SM196LM",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
 "product_type": "Lawn Mowers",
@@ -5748,7 +5748,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-MS-7000",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -5779,7 +5779,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-EB-9900-2",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Leaf Blowers",
@@ -5809,7 +5809,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-MSWP35",
 "GST tax invoice (HSN 8413 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8413",
 "gst": 18,
 "product_type": "Water Pumps",
@@ -5841,7 +5841,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-EB-260-2",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Leaf Blowers",
@@ -5871,7 +5871,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-MSWP52",
 "GST tax invoice (HSN 8413 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8413",
 "gst": 18,
 "product_type": "Water Pumps",
@@ -5903,7 +5903,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-SM126NR",
 "GST tax invoice (HSN 3917 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "3917",
 "gst": 18,
 "product_type": "Hose Pipes",
@@ -5933,7 +5933,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-TL-SQUARE",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Trimmer Heads & Lines",
@@ -5965,7 +5965,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-SM125NR",
 "GST tax invoice (HSN 3917 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "3917",
 "gst": 18,
 "product_type": "Hose Pipes",
@@ -5995,7 +5995,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-SM-68HP",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Brush Cutters",
@@ -6025,7 +6025,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-SM-BIT150",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Earth Auger Bits",
@@ -6061,7 +6061,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-BA-021-1",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -6105,7 +6105,7 @@ export const SUPPLIER_PRODUCTS = [
 "Transmission: Gear Drive",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -6141,7 +6141,7 @@ export const SUPPLIER_PRODUCTS = [
 "Cutting Loss: < 1%",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
 "product_type": "Power Reapers",
@@ -6171,7 +6171,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-RAPL-WP-35G",
 "GST tax invoice (HSN 8413 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8413",
 "gst": 18,
 "product_type": "Water Pumps",
@@ -6215,7 +6215,7 @@ export const SUPPLIER_PRODUCTS = [
 "Transmission: Gear Drive",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -6260,7 +6260,7 @@ export const SUPPLIER_PRODUCTS = [
 "Engine Approval: FMITTI Approved",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -6305,7 +6305,7 @@ export const SUPPLIER_PRODUCTS = [
 "Maximum Power: 3.6 KW",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -6353,7 +6353,7 @@ export const SUPPLIER_PRODUCTS = [
 "Engine Capacity: 212 CC",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -6389,7 +6389,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-RAPL-WP15JX",
 "GST tax invoice (HSN 8413 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8413",
 "gst": 18,
 "product_type": "Water Pumps",
@@ -6433,7 +6433,7 @@ export const SUPPLIER_PRODUCTS = [
 "Engine Capacity: 212 CC",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -6475,7 +6475,7 @@ export const SUPPLIER_PRODUCTS = [
 "Specification 5: blade size:80x30x5.5mm",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
 "product_type": "Grass & Stubble Mowers",
@@ -6515,7 +6515,7 @@ export const SUPPLIER_PRODUCTS = [
 "Specification 5: blade size:80x30x5.5mm",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
 "product_type": "Grass & Stubble Mowers",
@@ -6553,7 +6553,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-RAPL-TH-2412",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
 "product_type": "Tea Harvesters",
@@ -6597,7 +6597,7 @@ export const SUPPLIER_PRODUCTS = [
 "Specification 5: WIDTH OF WEEDER: 600MM",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -6641,7 +6641,7 @@ export const SUPPLIER_PRODUCTS = [
 "Specification 5: WIDTH OF WEEDER: 700MM",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -6685,7 +6685,7 @@ export const SUPPLIER_PRODUCTS = [
 "Specification 5: WIDTH OF WEEDER: 500MM",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -6729,7 +6729,7 @@ export const SUPPLIER_PRODUCTS = [
 "Maximum Speed: 3600 RPM",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -6773,7 +6773,7 @@ export const SUPPLIER_PRODUCTS = [
 "Maximum Speed: 3600 RPM",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -6818,7 +6818,7 @@ export const SUPPLIER_PRODUCTS = [
 "Speed: 1440 RPM",
 "GST tax invoice (HSN 8414 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8414",
 "gst": 18,
 "product_type": "Air Compressors",
@@ -6849,7 +6849,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-RAPL-WP-52G",
 "GST tax invoice (HSN 8413 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8413",
 "gst": 18,
 "product_type": "Water Pumps",
@@ -6894,7 +6894,7 @@ export const SUPPLIER_PRODUCTS = [
 "Speed: 1440 RPM",
 "GST tax invoice (HSN 8414 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8414",
 "gst": 18,
 "product_type": "Air Compressors",
@@ -6938,7 +6938,7 @@ export const SUPPLIER_PRODUCTS = [
 "Engine Power: 4 kW",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Cultivators",
@@ -6983,7 +6983,7 @@ export const SUPPLIER_PRODUCTS = [
 "Engine Power: 3.6 kW",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Cultivators",
@@ -7028,7 +7028,7 @@ export const SUPPLIER_PRODUCTS = [
 "Power: 7.5 HP max",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -7072,7 +7072,7 @@ export const SUPPLIER_PRODUCTS = [
 "Power: 7.5 HP max",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -7117,7 +7117,7 @@ export const SUPPLIER_PRODUCTS = [
 "Power: 7.5 HP max",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -7161,7 +7161,7 @@ export const SUPPLIER_PRODUCTS = [
 "Power: 7.5 HP max",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -7209,7 +7209,7 @@ export const SUPPLIER_PRODUCTS = [
 "Power: 7.5 HP max",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -7253,7 +7253,7 @@ export const SUPPLIER_PRODUCTS = [
 "Power: 7.5 HP max",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -7300,7 +7300,7 @@ export const SUPPLIER_PRODUCTS = [
 "Consumption: 650 ml / hour",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -7344,7 +7344,7 @@ export const SUPPLIER_PRODUCTS = [
 "Power: 7.5 HP max",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -7392,7 +7392,7 @@ export const SUPPLIER_PRODUCTS = [
 "Fuel: Diesel / 5.5 Litre",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -7436,7 +7436,7 @@ export const SUPPLIER_PRODUCTS = [
 "Power: 7.5 HP max",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -7480,7 +7480,7 @@ export const SUPPLIER_PRODUCTS = [
 "Power: 7.5 HP max",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -7524,7 +7524,7 @@ export const SUPPLIER_PRODUCTS = [
 "Power: 7.5 HP max",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -7569,7 +7569,7 @@ export const SUPPLIER_PRODUCTS = [
 "Power: 7.5 HP max",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -7610,7 +7610,7 @@ export const SUPPLIER_PRODUCTS = [
 "Fuel: Petrol",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -7653,7 +7653,7 @@ export const SUPPLIER_PRODUCTS = [
 "Max Power: 7.5 HP",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -7691,7 +7691,7 @@ export const SUPPLIER_PRODUCTS = [
 "Edition: Backpack Edition",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Brush Cutters",
@@ -7728,7 +7728,7 @@ export const SUPPLIER_PRODUCTS = [
 "Edition: Walbro Edition",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Brush Cutters",
@@ -7758,7 +7758,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-KPD-1350-2",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -7788,7 +7788,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-KPDE-1000",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -7818,7 +7818,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-KPD-1000",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -7848,7 +7848,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-KPD-1350-1",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -7878,7 +7878,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-SC-820",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -7908,7 +7908,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-KP-1000",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -7938,7 +7938,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-SC-55",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -7968,7 +7968,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-FJ-600",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -7998,7 +7998,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-SC-800",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -8028,7 +8028,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-LM-14",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
 "product_type": "Lawn Mowers",
@@ -8058,7 +8058,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-LM-13",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
 "product_type": "Lawn Mowers",
@@ -8088,7 +8088,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-LM-9",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
 "product_type": "Lawn Mowers",
@@ -8118,7 +8118,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-LM-8",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
 "product_type": "Lawn Mowers",
@@ -8148,7 +8148,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-ZF-6123",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
 "product_type": "Lawn Mowers",
@@ -8178,7 +8178,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-GX-50",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Brush Cutters",
@@ -8208,7 +8208,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-RE-1400",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Brush Cutters",
@@ -8238,7 +8238,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-DW268EASM",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Earth Augers",
@@ -8268,7 +8268,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-DW778BG",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -8298,7 +8298,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-DW-900-2",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
 "product_type": "Htp Sprayers",
@@ -8344,7 +8344,7 @@ export const SUPPLIER_PRODUCTS = [
 "Rated Output: 7.5 HP/4.0kw",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -8374,7 +8374,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-DW-900-3",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
 "product_type": "Htp Sprayers",
@@ -8415,7 +8415,7 @@ export const SUPPLIER_PRODUCTS = [
 "Power: 1.65kW / 6500rpm",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -8461,7 +8461,7 @@ export const SUPPLIER_PRODUCTS = [
 "Rated Output: 7.5 HP/4.0kw",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -8507,7 +8507,7 @@ export const SUPPLIER_PRODUCTS = [
 "Displacement: 224cc , 4 stroke",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Earth Augers",
@@ -8553,7 +8553,7 @@ export const SUPPLIER_PRODUCTS = [
 "Machine Type: Semi-Automatic",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Earth Augers",
@@ -8595,7 +8595,7 @@ export const SUPPLIER_PRODUCTS = [
 "Bar Length: 18 Inch",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Chainsaws",
@@ -8636,7 +8636,7 @@ export const SUPPLIER_PRODUCTS = [
 "Power: 1.65kW / 6500rpm",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -8682,7 +8682,7 @@ export const SUPPLIER_PRODUCTS = [
 "Machine Type: Semi-Automatic",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Earth Augers",
@@ -8725,7 +8725,7 @@ export const SUPPLIER_PRODUCTS = [
 "Output: 7-8 Ltr/Min",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
 "product_type": "Sprayers",
@@ -8769,7 +8769,7 @@ export const SUPPLIER_PRODUCTS = [
 "Power (RPM: 3600 RPM",
 "GST tax invoice (HSN 8407 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8407",
 "gst": 18,
 "product_type": "Engines & Motors",
@@ -8805,7 +8805,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-EAB",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Earth Auger Bits",
@@ -8841,7 +8841,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-HS-SM",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
 "product_type": "Htp Sprayers",
@@ -8887,7 +8887,7 @@ export const SUPPLIER_PRODUCTS = [
 "Rate Power: 2.0kw/6500 rpm",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Brush Cutters",
@@ -8933,7 +8933,7 @@ export const SUPPLIER_PRODUCTS = [
 "Rate Power: 2.0kw/6500 rpm",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Brush Cutters",
@@ -8979,7 +8979,7 @@ export const SUPPLIER_PRODUCTS = [
 "Features: Fuel-efficient,high output operation smooth performance ,easy to use",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Brush Cutters",
@@ -9025,7 +9025,7 @@ export const SUPPLIER_PRODUCTS = [
 "Brand: KrishiGears",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Earth Augers",
@@ -9071,7 +9071,7 @@ export const SUPPLIER_PRODUCTS = [
 "Features: Fuel-efficient,high output operation smooth performance ,easy to use",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Earth Augers",
@@ -9112,7 +9112,7 @@ export const SUPPLIER_PRODUCTS = [
 "Rate Power: 1.5hp/6500 rpm",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Brush Cutters",
@@ -9147,7 +9147,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-MY-HPS-12T",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Seeders",
@@ -9193,7 +9193,7 @@ export const SUPPLIER_PRODUCTS = [
 "Usage/Application: For Plantation, Fencing & other uses",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Earth Augers",
@@ -9235,7 +9235,7 @@ export const SUPPLIER_PRODUCTS = [
 "Voltage: 220V",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Pressure Washers",
@@ -9267,7 +9267,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-MY-RHA-1000",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Tiller Attachments",
@@ -9306,7 +9306,7 @@ export const SUPPLIER_PRODUCTS = [
 "Specification 5: AUTO STOP (YES/NO) -YES",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Pressure Washers",
@@ -9338,7 +9338,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-MY-RHA-800",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Tiller Attachments",
@@ -9376,7 +9376,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-RAPL-TH-2105",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
 "product_type": "Tea Harvesters",
@@ -9414,7 +9414,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-RAPL-TH-2410",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
 "product_type": "Tea Harvesters",
@@ -9460,7 +9460,7 @@ export const SUPPLIER_PRODUCTS = [
 "Motor Winding: 100% Copper",
 "GST tax invoice (HSN 8436 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8436",
 "gst": 5,
 "product_type": "Chaff Cutters",
@@ -9502,7 +9502,7 @@ export const SUPPLIER_PRODUCTS = [
 "Specification 5: GEAR-2F,1R",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
 "product_type": "Power Reapers",
@@ -9539,7 +9539,7 @@ export const SUPPLIER_PRODUCTS = [
 "Specification 5: SHAFT-SPLINE TYPE",
 "GST tax invoice (HSN 8407 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8407",
 "gst": 18,
 "product_type": "Engines & Motors",
@@ -9571,7 +9571,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-RAPL-GE-RA80",
 "GST tax invoice (HSN 8407 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8407",
 "gst": 18,
 "product_type": "Engines & Motors",
@@ -9603,7 +9603,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-RAPL-GE-168F",
 "GST tax invoice (HSN 8407 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8407",
 "gst": 18,
 "product_type": "Engines & Motors",
@@ -9642,7 +9642,7 @@ export const SUPPLIER_PRODUCTS = [
 "Specification 5: MATERIAL-STAINLESS STEEL",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Rice Transplanters",
@@ -9674,7 +9674,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-PSW-RAPL-MS",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Pressure Washers",
@@ -9706,7 +9706,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-PSW-RAPL-SS",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Pressure Washers",
@@ -9750,7 +9750,7 @@ export const SUPPLIER_PRODUCTS = [
 "Speed: 2850 RPM",
 "GST tax invoice (HSN 8414 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8414",
 "gst": 18,
 "product_type": "Air Compressors",
@@ -9791,7 +9791,7 @@ export const SUPPLIER_PRODUCTS = [
 "Power: 2.5 HP",
 "GST tax invoice (HSN 8414 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8414",
 "gst": 18,
 "product_type": "Air Compressors",
@@ -9834,7 +9834,7 @@ export const SUPPLIER_PRODUCTS = [
 "Speed: 2850 RPM",
 "GST tax invoice (HSN 8414 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8414",
 "gst": 18,
 "product_type": "Air Compressors",
@@ -9870,7 +9870,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-RAPL-RM-6N70",
 "GST tax invoice (HSN 8437 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8437",
 "gst": 18,
 "product_type": "Rice Mills",
@@ -9907,7 +9907,7 @@ export const SUPPLIER_PRODUCTS = [
 "Specification 5: PRODUCTIVITY(KH/HR) – 400-1000 KG/H",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
 "product_type": "Threshers & Winnowers",
@@ -9945,7 +9945,7 @@ export const SUPPLIER_PRODUCTS = [
 "Specification 5: GRINDING CAPACITY(KG/HR) – 60",
 "GST tax invoice (HSN 8437 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8437",
 "gst": 18,
 "product_type": "Rice Mills",
@@ -9981,7 +9981,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-RAPL-RM-6N80",
 "GST tax invoice (HSN 8437 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8437",
 "gst": 18,
 "product_type": "Rice Mills",
@@ -10017,7 +10017,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-RAPL-RM-6N100",
 "GST tax invoice (HSN 8437 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8437",
 "gst": 18,
 "product_type": "Rice Mills",
@@ -10056,7 +10056,7 @@ export const SUPPLIER_PRODUCTS = [
 "Specification 5: MAX CHIPPING CAPACITY(MM) – 100",
 "GST tax invoice (HSN 8465 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8465",
 "gst": 18,
 "product_type": "Wood Chippers & Shredders",
@@ -10094,7 +10094,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-RAPL-WP30R",
 "GST tax invoice (HSN 8413 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8413",
 "gst": 18,
 "product_type": "Water Pumps",
@@ -10131,7 +10131,7 @@ export const SUPPLIER_PRODUCTS = [
 "Specification 5: BLADE SIZE(MM)- 200*55* 7MM",
 "GST tax invoice (HSN 8465 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8465",
 "gst": 18,
 "product_type": "Wood Chippers & Shredders",
@@ -10169,7 +10169,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-RAPL-WP20R",
 "GST tax invoice (HSN 8413 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8413",
 "gst": 18,
 "product_type": "Water Pumps",
@@ -10203,7 +10203,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-RAPL-MS-12T",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Seeders",
@@ -10237,7 +10237,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-RAPL-MS-14T",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Seeders",
@@ -10270,7 +10270,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-RAPL-MS-2D",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Seeders",
@@ -10304,7 +10304,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-RAPL-MS-14T-MULTI",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Seeders",
@@ -10337,7 +10337,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-RAPL-MS-1S",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Seeders",
@@ -10369,7 +10369,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-RAPL-HP-8-5-100",
 "GST tax invoice (HSN 3917 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "3917",
 "gst": 18,
 "product_type": "Hose Pipes",
@@ -10401,7 +10401,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-RAPL-HP-10-100",
 "GST tax invoice (HSN 3917 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "3917",
 "gst": 18,
 "product_type": "Hose Pipes",
@@ -10433,7 +10433,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-RAPL-HP-8-5-50",
 "GST tax invoice (HSN 3917 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "3917",
 "gst": 18,
 "product_type": "Hose Pipes",
@@ -10472,7 +10472,7 @@ export const SUPPLIER_PRODUCTS = [
 "Specification 5: SMART LEAKAGE CAP",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
 "product_type": "Sprayers",
@@ -10511,7 +10511,7 @@ export const SUPPLIER_PRODUCTS = [
 "Specification 5: SMART LEAKAGE CAP",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
 "product_type": "Sprayers",
@@ -10552,7 +10552,7 @@ export const SUPPLIER_PRODUCTS = [
 "Specification 5: HEAVY FRAME WITH GUN HOLDER",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
 "product_type": "Sprayers",
@@ -10592,7 +10592,7 @@ export const SUPPLIER_PRODUCTS = [
 "Specification 5: 90 CMS BRASS GUN",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
 "product_type": "Sprayers",
@@ -10633,7 +10633,7 @@ export const SUPPLIER_PRODUCTS = [
 "Specification 5: HEAVY FRAME WITH GUN HOLDER",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
 "product_type": "Sprayers",
@@ -10670,7 +10670,7 @@ export const SUPPLIER_PRODUCTS = [
 "Specification 5: 3 PCS MASTER BOX",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
 "product_type": "Sprayers",
@@ -10711,7 +10711,7 @@ export const SUPPLIER_PRODUCTS = [
 "Specification 5: HOLDER",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
 "product_type": "Sprayers",
@@ -10748,7 +10748,7 @@ export const SUPPLIER_PRODUCTS = [
 "Specification 5: 3 PCS MASTER BOX",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
 "product_type": "Sprayers",
@@ -10785,7 +10785,7 @@ export const SUPPLIER_PRODUCTS = [
 "Specification 5: 3 PCS MASTER BOX",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
 "product_type": "Sprayers",
@@ -10821,7 +10821,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-RAPL-BS-812S",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
 "product_type": "Sprayers",
@@ -10858,7 +10858,7 @@ export const SUPPLIER_PRODUCTS = [
 "Specification 5: 3 PCS MASTER BOX",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
 "product_type": "Sprayers",
@@ -10890,7 +10890,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-RAPL-PS-168F-50B3",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
 "product_type": "Htp Sprayers",
@@ -10922,7 +10922,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-RAPL-PS-26A",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
 "product_type": "Htp Sprayers",
@@ -10954,7 +10954,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-RAPL-PS-168F-22B",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
 "product_type": "Htp Sprayers",
@@ -10986,7 +10986,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-RAPL-PPS-50G",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
 "product_type": "Sprayers",
@@ -11020,7 +11020,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-RAPL-POPS-35G",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
 "product_type": "Htp Sprayers",
@@ -11054,7 +11054,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-RAPL-PPS-35-K",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
 "product_type": "Htp Sprayers",
@@ -11084,7 +11084,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-RAPL-PS-A80",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
 "product_type": "Htp Sprayers",
@@ -11118,7 +11118,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-RAPL-POPS-139G",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
 "product_type": "Htp Sprayers",
@@ -11148,7 +11148,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-RAPL-PS-A65",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
 "product_type": "Htp Sprayers",
@@ -11178,7 +11178,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-A-30",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
 "product_type": "Htp Sprayers",
@@ -11208,7 +11208,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-B-50",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
 "product_type": "Htp Sprayers",
@@ -11238,7 +11238,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-A-22",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
 "product_type": "Htp Sprayers",
@@ -11275,7 +11275,7 @@ export const SUPPLIER_PRODUCTS = [
 "Specification 5: OIL MIX RATIO- 1:25",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Chainsaws",
@@ -11314,7 +11314,7 @@ export const SUPPLIER_PRODUCTS = [
 "Specification 5: OIL MIX RATIO- 1:25",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Chainsaws",
@@ -11356,7 +11356,7 @@ export const SUPPLIER_PRODUCTS = [
 "Blades: 32 Pcs",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -11399,7 +11399,7 @@ export const SUPPLIER_PRODUCTS = [
 "Engine Type: 4-Stroke",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -11445,7 +11445,7 @@ export const SUPPLIER_PRODUCTS = [
 "Engine Power: 247 CC / 3.6 kW",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -11491,7 +11491,7 @@ export const SUPPLIER_PRODUCTS = [
 "Engine Power: 212 CC / 4 kW",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -11538,7 +11538,7 @@ export const SUPPLIER_PRODUCTS = [
 "Engine Power: 247 CC / 3.6 kW",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -11585,7 +11585,7 @@ export const SUPPLIER_PRODUCTS = [
 "Power: 4 KW",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -11633,7 +11633,7 @@ export const SUPPLIER_PRODUCTS = [
 "Power: 4 KW",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -11679,7 +11679,7 @@ export const SUPPLIER_PRODUCTS = [
 "Engine Power: 212cc / 4 kW",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -11726,7 +11726,7 @@ export const SUPPLIER_PRODUCTS = [
 "Engine Type: 2-Stroke",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
 "product_type": "Power Reapers",
@@ -11767,7 +11767,7 @@ export const SUPPLIER_PRODUCTS = [
 "Fuel: Oil Mix Petrol 1:25",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -11811,7 +11811,7 @@ export const SUPPLIER_PRODUCTS = [
 "Engine Type: 4-Stroke",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
 "product_type": "Power Reapers",
@@ -11854,7 +11854,7 @@ export const SUPPLIER_PRODUCTS = [
 "Fuel Type: Petrol",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
 "product_type": "Power Reapers",
@@ -11899,7 +11899,7 @@ export const SUPPLIER_PRODUCTS = [
 "Engine Power: 1.5 kW",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
 "product_type": "Power Reapers",
@@ -11941,7 +11941,7 @@ export const SUPPLIER_PRODUCTS = [
 "Approval: SMAM Portal Check Recommended",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
 "product_type": "Power Reapers",
@@ -11985,7 +11985,7 @@ export const SUPPLIER_PRODUCTS = [
 "Approval: SMAM Portal Check Recommended",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
 "product_type": "Power Reapers",
@@ -12027,7 +12027,7 @@ export const SUPPLIER_PRODUCTS = [
 "Approval: SMAM Portal Check Recommended",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
 "product_type": "Power Reapers",
@@ -12069,7 +12069,7 @@ export const SUPPLIER_PRODUCTS = [
 "Voltage: 220V",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Pressure Washers",
@@ -12110,7 +12110,7 @@ export const SUPPLIER_PRODUCTS = [
 "Engine Model: JX50 / 4-Stroke",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
 "product_type": "Power Reapers",
@@ -12151,7 +12151,7 @@ export const SUPPLIER_PRODUCTS = [
 "Specification 5: ROTATING SPEED (RPM) – 2800",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Pressure Washers",
@@ -12193,7 +12193,7 @@ export const SUPPLIER_PRODUCTS = [
 "Voltage: 220V",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Pressure Washers",
@@ -12236,7 +12236,7 @@ export const SUPPLIER_PRODUCTS = [
 "Engine Power: 63cc / 2.3 kW",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -12275,7 +12275,7 @@ export const SUPPLIER_PRODUCTS = [
 "Specification 5: OIL MIX RATIO- 1:25",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Chainsaws",
@@ -12307,7 +12307,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-MY-WA30",
 "GST tax invoice (HSN 8413 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8413",
 "gst": 18,
 "product_type": "Water Pumps",
@@ -12349,7 +12349,7 @@ export const SUPPLIER_PRODUCTS = [
 "Engine Power: 2 HP",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
 "product_type": "Power Reapers",
@@ -12381,7 +12381,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-M-35B",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
 "product_type": "Power Reapers",
@@ -12426,7 +12426,7 @@ export const SUPPLIER_PRODUCTS = [
 "Engine Power: 1.25 HP",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
 "product_type": "Power Reapers",
@@ -12469,7 +12469,7 @@ export const SUPPLIER_PRODUCTS = [
 "Displacement: 212 CC",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -12512,7 +12512,7 @@ export const SUPPLIER_PRODUCTS = [
 "Maximum Power: 5.5 kW / 3600 RPM",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -12556,7 +12556,7 @@ export const SUPPLIER_PRODUCTS = [
 "Max Power / RPM: 4 KW / 3600 RPM",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -12598,7 +12598,7 @@ export const SUPPLIER_PRODUCTS = [
 "Starting System: Recoil",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -12641,7 +12641,7 @@ export const SUPPLIER_PRODUCTS = [
 "Starting System: Recoil",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -12689,7 +12689,7 @@ export const SUPPLIER_PRODUCTS = [
 "Displacement: 247 CC",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -12736,7 +12736,7 @@ export const SUPPLIER_PRODUCTS = [
 "Maximum Power: 4 kW / 3600 RPM",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -12782,7 +12782,7 @@ export const SUPPLIER_PRODUCTS = [
 "Maximum Power: 4 kW / 3600 RPM",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -12828,7 +12828,7 @@ export const SUPPLIER_PRODUCTS = [
 "Engine Displacement: 212 CC",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -12876,7 +12876,7 @@ export const SUPPLIER_PRODUCTS = [
 "Engine Capacity: 247 CC",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -12923,7 +12923,7 @@ export const SUPPLIER_PRODUCTS = [
 "Engine Capacity: 296 CC",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -12971,7 +12971,7 @@ export const SUPPLIER_PRODUCTS = [
 "Fuel Tank Capacity: 5 Litres",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -13018,7 +13018,7 @@ export const SUPPLIER_PRODUCTS = [
 "Engine Capacity: 212 CC",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -13066,7 +13066,7 @@ export const SUPPLIER_PRODUCTS = [
 "Fuel Tank Capacity: 5 Litres",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -13110,7 +13110,7 @@ export const SUPPLIER_PRODUCTS = [
 "TRANSMISSION: GEAR",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -13151,7 +13151,7 @@ export const SUPPLIER_PRODUCTS = [
 "POWER: 5.5 KW",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -13188,7 +13188,7 @@ export const SUPPLIER_PRODUCTS = [
 "Gears: R, 0, 1, 2",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -13231,7 +13231,7 @@ export const SUPPLIER_PRODUCTS = [
 "BLADES: 32 PCS DRY LAND",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -13274,7 +13274,7 @@ export const SUPPLIER_PRODUCTS = [
 "BLADES: 32 PCS DRY LAND",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -13317,7 +13317,7 @@ export const SUPPLIER_PRODUCTS = [
 "BLADES: 40 PCS DRY LAND",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -13357,7 +13357,7 @@ export const SUPPLIER_PRODUCTS = [
 "BLADES: 32 PCS DRY LAND",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -13399,7 +13399,7 @@ export const SUPPLIER_PRODUCTS = [
 "BLADES: 40 PCS DRY LAND",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -13436,7 +13436,7 @@ export const SUPPLIER_PRODUCTS = [
 "Weight: 10.5 kg",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
 "product_type": "Htp Sprayers",
@@ -13474,7 +13474,7 @@ export const SUPPLIER_PRODUCTS = [
 "Outlet: 2 inch",
 "GST tax invoice (HSN 8413 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8413",
 "gst": 18,
 "product_type": "Water Pumps",
@@ -13511,7 +13511,7 @@ export const SUPPLIER_PRODUCTS = [
 "Weight: 7.5 kg",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
 "product_type": "Htp Sprayers",
@@ -13541,7 +13541,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-SC-1150",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -13571,7 +13571,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-KP-1050",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -13601,7 +13601,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-SC-1000-D",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -13631,7 +13631,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-FJ-1200",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -13661,7 +13661,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-KP-500",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -13691,7 +13691,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-SC-90",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -13721,7 +13721,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-SC-1000",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -13751,7 +13751,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-GX-160",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -13781,7 +13781,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-KP-1250",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -13816,7 +13816,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-SC-1000-S",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -13846,7 +13846,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-SC-1000-Z",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -13876,7 +13876,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-SC-1000-Z-E",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -13906,7 +13906,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-KP-850A",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -13936,7 +13936,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-CG-600",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -13966,7 +13966,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-CG-400",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Brush Cutters",
@@ -13996,7 +13996,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-CG-380",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -14026,7 +14026,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-LM-15",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
 "product_type": "Lawn Mowers",
@@ -14056,7 +14056,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-LM-16",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
 "product_type": "Lawn Mowers",
@@ -14086,7 +14086,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-LM-17",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
 "product_type": "Lawn Mowers",
@@ -14116,7 +14116,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-4G",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
 "product_type": "Power Reapers",
@@ -14146,7 +14146,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-JX-35",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
 "product_type": "Sprayers",
@@ -14176,7 +14176,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-LM-7",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
 "product_type": "Lawn Mowers",
@@ -14206,7 +14206,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-BA-021-2",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -14236,7 +14236,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-LM-5",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
 "product_type": "Lawn Mowers",
@@ -14266,7 +14266,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-LM-4",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
 "product_type": "Lawn Mowers",
@@ -14296,7 +14296,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-LM-2",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
 "product_type": "Lawn Mowers",
@@ -14326,7 +14326,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-LM-12",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
 "product_type": "Lawn Mowers",
@@ -14356,7 +14356,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-ZF-6124",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
 "product_type": "Lawn Mowers",
@@ -14386,7 +14386,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-LM-6",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
 "product_type": "Lawn Mowers",
@@ -14416,7 +14416,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-LM-3",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
 "product_type": "Lawn Mowers",
@@ -14446,7 +14446,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-LM-10",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
 "product_type": "Lawn Mowers",
@@ -14476,7 +14476,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-LM-1",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
 "product_type": "Lawn Mowers",
@@ -14506,7 +14506,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-LM-11",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
 "product_type": "Lawn Mowers",
@@ -14536,7 +14536,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-CG-530",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Brush Cutters",
@@ -14566,7 +14566,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-RE-2200",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Brush Cutters",
@@ -14596,7 +14596,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-TH-130",
 "GST tax invoice (HSN 8424 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 18,
 "product_type": "Fogging Machines",
@@ -14626,7 +14626,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-FG",
 "GST tax invoice (HSN 8424 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 18,
 "product_type": "Fogging Machines",
@@ -14656,7 +14656,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-120K",
 "GST tax invoice (HSN 8424 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 18,
 "product_type": "Fogging Machines",
@@ -14686,7 +14686,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-BF-150",
 "GST tax invoice (HSN 8424 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 18,
 "product_type": "Fogging Machines",
@@ -14716,7 +14716,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-TS-35A",
 "GST tax invoice (HSN 8424 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 18,
 "product_type": "Fogging Machines",
@@ -14746,7 +14746,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-180K",
 "GST tax invoice (HSN 8424 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 18,
 "product_type": "Fogging Machines",
@@ -14776,7 +14776,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-HT-230",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Hedge Trimmers",
@@ -14806,7 +14806,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-80P",
 "GST tax invoice (HSN 8424 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 18,
 "product_type": "Fogging Machines",
@@ -14836,7 +14836,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-JRE-1006",
 "GST tax invoice (HSN 8465 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8465",
 "gst": 18,
 "product_type": "Wood Chippers & Shredders",
@@ -14866,7 +14866,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-YEHT-0508",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Hedge Trimmers",
@@ -14896,7 +14896,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-JRE-1005",
 "GST tax invoice (HSN 8465 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8465",
 "gst": 18,
 "product_type": "Wood Chippers & Shredders",
@@ -14926,7 +14926,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-JRE-1002",
 "GST tax invoice (HSN 8465 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8465",
 "gst": 18,
 "product_type": "Wood Chippers & Shredders",
@@ -14956,7 +14956,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-JRE-1009",
 "GST tax invoice (HSN 8465 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8465",
 "gst": 18,
 "product_type": "Wood Chippers & Shredders",
@@ -14986,7 +14986,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-HS-3",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
 "product_type": "Htp Sprayers",
@@ -15016,7 +15016,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-HS-2",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
 "product_type": "Htp Sprayers",
@@ -15046,7 +15046,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-HS-1",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
 "product_type": "Htp Sprayers",
@@ -15076,7 +15076,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-SM-2",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
 "product_type": "Grass & Stubble Mowers",
@@ -15106,7 +15106,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-SM-1",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
 "product_type": "Grass & Stubble Mowers",
@@ -15136,7 +15136,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-EB-9900-1",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Leaf Blowers",
@@ -15166,7 +15166,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-EB-650",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Leaf Blowers",
@@ -15196,7 +15196,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-EBV-260",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Leaf Blowers",
@@ -15226,7 +15226,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-EB-260-1",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Leaf Blowers",
@@ -15256,7 +15256,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-WP-10",
 "GST tax invoice (HSN 8413 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8413",
 "gst": 18,
 "product_type": "Water Pumps",
@@ -15286,7 +15286,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-WP-20",
 "GST tax invoice (HSN 8413 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8413",
 "gst": 18,
 "product_type": "Water Pumps",
@@ -15316,7 +15316,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-WP-15",
 "GST tax invoice (HSN 8413 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8413",
 "gst": 18,
 "product_type": "Water Pumps",
@@ -15346,7 +15346,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-WP-40",
 "GST tax invoice (HSN 8413 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8413",
 "gst": 18,
 "product_type": "Water Pumps",
@@ -15376,7 +15376,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-CG-680",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -15422,7 +15422,7 @@ export const SUPPLIER_PRODUCTS = [
 "Features: fuel-efficient,high output operation smooth performance ,easy to use",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Earth Augers",
@@ -15452,7 +15452,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-21V-4A",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
 "product_type": "Tea Harvesters",
@@ -15486,7 +15486,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-MS-T1001",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Trimmer Heads & Lines",
@@ -15527,7 +15527,7 @@ export const SUPPLIER_PRODUCTS = [
 "Max. Power: 2.6hp",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -15573,7 +15573,7 @@ export const SUPPLIER_PRODUCTS = [
 "Features: fuel-efficient,high output operation smooth performance ,easy to use",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Brush Cutters",
@@ -15615,7 +15615,7 @@ export const SUPPLIER_PRODUCTS = [
 "KrishiGears RK-HTP-80A HTP Sprayer 80 L/min: HTP Sprayers same brand spraying accessory family; confirm pressure rating and connector",
 "GST tax invoice (HSN 3917 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "3917",
 "gst": 18,
 "product_type": "Hose Pipes",
@@ -15654,7 +15654,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: 100 m 5-Layer Agricultural Hose Pipe (280 kg/cm²)",
 "GST tax invoice (HSN 3917 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "3917",
 "gst": 18,
 "product_type": "Hose Pipes",
@@ -15691,7 +15691,7 @@ export const SUPPLIER_PRODUCTS = [
 "Transmission/Gears: GEAR DRIVE",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Cultivators",
@@ -15730,7 +15730,7 @@ export const SUPPLIER_PRODUCTS = [
 "Machine type: Chaff cutter",
 "GST tax invoice (HSN 8436 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8436",
 "gst": 5,
 "product_type": "Chaff Cutters",
@@ -15769,7 +15769,7 @@ export const SUPPLIER_PRODUCTS = [
 "Machine type: Chaff cutter",
 "GST tax invoice (HSN 8436 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8436",
 "gst": 5,
 "product_type": "Chaff Cutters",
@@ -15809,7 +15809,7 @@ export const SUPPLIER_PRODUCTS = [
 "Machine type: Chaff cutter",
 "GST tax invoice (HSN 8436 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8436",
 "gst": 5,
 "product_type": "Chaff Cutters",
@@ -15841,7 +15841,7 @@ export const SUPPLIER_PRODUCTS = [
 "Power: 1.25KW",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Brush Cutters",
@@ -15873,7 +15873,7 @@ export const SUPPLIER_PRODUCTS = [
 "Power: 1.47 KW",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Brush Cutters",
@@ -15905,7 +15905,7 @@ export const SUPPLIER_PRODUCTS = [
 "Power: 1.2KW",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Brush Cutters",
@@ -15937,7 +15937,7 @@ export const SUPPLIER_PRODUCTS = [
 "Power: 1.3KW",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Brush Cutters",
@@ -15970,7 +15970,7 @@ export const SUPPLIER_PRODUCTS = [
 "Power: 1.2KW",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Brush Cutters",
@@ -16003,7 +16003,7 @@ export const SUPPLIER_PRODUCTS = [
 "Power: 1.5KW",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Brush Cutters",
@@ -16035,7 +16035,7 @@ export const SUPPLIER_PRODUCTS = [
 "Power: 1.25KW",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Brush Cutters",
@@ -16073,7 +16073,7 @@ export const SUPPLIER_PRODUCTS = [
 "Working width: 1200MM (120 cm)",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
 "product_type": "Power Reapers",
@@ -16114,7 +16114,7 @@ export const SUPPLIER_PRODUCTS = [
 "Fuel / power source: PETROL",
 "GST tax invoice (HSN 8413 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8413",
 "gst": 18,
 "product_type": "Water Pumps",
@@ -16155,7 +16155,7 @@ export const SUPPLIER_PRODUCTS = [
 "Fuel / power source: PETROL",
 "GST tax invoice (HSN 8413 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8413",
 "gst": 18,
 "product_type": "Water Pumps",
@@ -16196,7 +16196,7 @@ export const SUPPLIER_PRODUCTS = [
 "Fuel / power source: PETROL",
 "GST tax invoice (HSN 8413 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8413",
 "gst": 18,
 "product_type": "Water Pumps",
@@ -16235,7 +16235,7 @@ export const SUPPLIER_PRODUCTS = [
 "Fuel / power source: Electric",
 "GST tax invoice (HSN 8413 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8413",
 "gst": 18,
 "product_type": "Water Pumps",
@@ -16274,7 +16274,7 @@ export const SUPPLIER_PRODUCTS = [
 "Fuel / power source: Electric",
 "GST tax invoice (HSN 8413 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8413",
 "gst": 18,
 "product_type": "Water Pumps",
@@ -16313,7 +16313,7 @@ export const SUPPLIER_PRODUCTS = [
 "Fuel / power source: Electric",
 "GST tax invoice (HSN 8413 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8413",
 "gst": 18,
 "product_type": "Water Pumps",
@@ -16354,7 +16354,7 @@ export const SUPPLIER_PRODUCTS = [
 "Fuel / power source: PETROL",
 "GST tax invoice (HSN 8413 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8413",
 "gst": 18,
 "product_type": "Water Pumps",
@@ -16399,7 +16399,7 @@ export const SUPPLIER_PRODUCTS = [
 "KrishiGears RK-WP-P03 Water Pump 5.1HP 212CC: Water Pumps same brand water pump attachment family; confirm mount and outlet size",
 "GST tax invoice (HSN 8413 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8413",
 "gst": 18,
 "product_type": "Water Pump Accessories",
@@ -16444,7 +16444,7 @@ export const SUPPLIER_PRODUCTS = [
 "KrishiGears RK-WP-P03 Water Pump 5.1HP 212CC: Water Pumps same brand water pump attachment family; confirm mount and outlet size",
 "GST tax invoice (HSN 8413 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8413",
 "gst": 18,
 "product_type": "Water Pump Accessories",
@@ -16482,7 +16482,7 @@ export const SUPPLIER_PRODUCTS = [
 "Suction size: 7M",
 "GST tax invoice (HSN 8413 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8413",
 "gst": 18,
 "product_type": "Water Pump Accessories",
@@ -16520,7 +16520,7 @@ export const SUPPLIER_PRODUCTS = [
 "Fuel: 1300ML",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -16558,7 +16558,7 @@ export const SUPPLIER_PRODUCTS = [
 "Fuel: 1000ML",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -16589,7 +16589,7 @@ export const SUPPLIER_PRODUCTS = [
 "Warranty: As per product and brand warranty terms",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Spare Parts",
@@ -16626,7 +16626,7 @@ export const SUPPLIER_PRODUCTS = [
 "Category: Engines & Motors",
 "GST tax invoice (HSN 8407 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8407",
 "gst": 18,
 "product_type": "Engines & Motors",
@@ -16663,7 +16663,7 @@ export const SUPPLIER_PRODUCTS = [
 "Category: Engines & Motors",
 "GST tax invoice (HSN 8407 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8407",
 "gst": 18,
 "product_type": "Engines & Motors",
@@ -16701,7 +16701,7 @@ export const SUPPLIER_PRODUCTS = [
 "Warranty: As per product and brand warranty terms",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Earth Augers",
@@ -16739,7 +16739,7 @@ export const SUPPLIER_PRODUCTS = [
 "Warranty: As per product and brand warranty terms",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Earth Augers",
@@ -16777,7 +16777,7 @@ export const SUPPLIER_PRODUCTS = [
 "Warranty: As per product and brand warranty terms",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Earth Augers",
@@ -16814,7 +16814,7 @@ export const SUPPLIER_PRODUCTS = [
 "Category: Earth Augers",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Earth Augers",
@@ -16851,7 +16851,7 @@ export const SUPPLIER_PRODUCTS = [
 "Category: Earth Augers",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Earth Augers",
@@ -16887,7 +16887,7 @@ export const SUPPLIER_PRODUCTS = [
 "Production capacity: >2000 kg/hr",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
 "product_type": "Threshers & Winnowers",
@@ -16923,7 +16923,7 @@ export const SUPPLIER_PRODUCTS = [
 "Production capacity: 1500 kg/hr",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
 "product_type": "Threshers & Winnowers",
@@ -16962,7 +16962,7 @@ export const SUPPLIER_PRODUCTS = [
 "Production capacity: 1500–2000 kg/hr",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
 "product_type": "Threshers & Winnowers",
@@ -16996,7 +16996,7 @@ export const SUPPLIER_PRODUCTS = [
 "Warranty: As per product and brand warranty terms",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
 "product_type": "Grass & Stubble Mowers",
@@ -17030,7 +17030,7 @@ export const SUPPLIER_PRODUCTS = [
 "Warranty: As per product and brand warranty terms",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
 "product_type": "Grass & Stubble Mowers",
@@ -17064,7 +17064,7 @@ export const SUPPLIER_PRODUCTS = [
 "Warranty: As per product and brand warranty terms",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
 "product_type": "Grass & Stubble Mowers",
@@ -17098,7 +17098,7 @@ export const SUPPLIER_PRODUCTS = [
 "Warranty: As per product and brand warranty terms",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
 "product_type": "Grass & Stubble Mowers",
@@ -17139,7 +17139,7 @@ export const SUPPLIER_PRODUCTS = [
 "Machine / part type: Chainsaw",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Chainsaws",
@@ -17180,7 +17180,7 @@ export const SUPPLIER_PRODUCTS = [
 "Machine / part type: Chainsaw",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Chainsaws",
@@ -17220,7 +17220,7 @@ export const SUPPLIER_PRODUCTS = [
 "Machine / part type: Chainsaw",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Chainsaws",
@@ -17259,7 +17259,7 @@ export const SUPPLIER_PRODUCTS = [
 "Fuel: Petrol | 4×10 Tyres | Kama Handle",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -17299,7 +17299,7 @@ export const SUPPLIER_PRODUCTS = [
 "Fuel: Petrol | Single or Double Fender Option",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -17338,7 +17338,7 @@ export const SUPPLIER_PRODUCTS = [
 "Fuel: Petrol",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -17377,7 +17377,7 @@ export const SUPPLIER_PRODUCTS = [
 "Fuel: PETROL | KAMA HANDLE | 40 BLADES & SIDE DISK | DOUBLE FENDER | ATV TYRE",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -17416,7 +17416,7 @@ export const SUPPLIER_PRODUCTS = [
 "Fuel: Petrol | Less Vibration & 360 Deg. Easy to turn handle",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -17455,7 +17455,7 @@ export const SUPPLIER_PRODUCTS = [
 "Fuel: Petrol | Light, Cover & Double Fender | ATV Tyre",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -17495,7 +17495,7 @@ export const SUPPLIER_PRODUCTS = [
 "Fuel: Petrol",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -17535,7 +17535,7 @@ export const SUPPLIER_PRODUCTS = [
 "Fuel: Petrol",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -17574,7 +17574,7 @@ export const SUPPLIER_PRODUCTS = [
 "Fuel: Diesel | Double Shock Absorber handle",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -17614,7 +17614,7 @@ export const SUPPLIER_PRODUCTS = [
 "Fuel: Diesel",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -17655,7 +17655,7 @@ export const SUPPLIER_PRODUCTS = [
 "Fuel: Diesel | Kama Handle | 4*10 Tyres | 32 Blades",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -17695,7 +17695,7 @@ export const SUPPLIER_PRODUCTS = [
 "Fuel: Diesel",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -17735,7 +17735,7 @@ export const SUPPLIER_PRODUCTS = [
 "Fuel: Diesel | Kama Handle | Light | Cover",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -17775,7 +17775,7 @@ export const SUPPLIER_PRODUCTS = [
 "Fuel: Diesel | Single & Double Fender",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -17815,7 +17815,7 @@ export const SUPPLIER_PRODUCTS = [
 "Fuel: Diesel | Kama Handle | 40 Blades",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -17854,7 +17854,7 @@ export const SUPPLIER_PRODUCTS = [
 "Fuel: Diesel | Kama Handle | 4*10 Tyres | 32 Blades",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -17896,7 +17896,7 @@ export const SUPPLIER_PRODUCTS = [
 "Seed capacity: 2–3 kg",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Seeders",
@@ -17938,7 +17938,7 @@ export const SUPPLIER_PRODUCTS = [
 "Seed capacity: 2–3 kg",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Seeders",
@@ -17972,7 +17972,7 @@ export const SUPPLIER_PRODUCTS = [
 "Seeding capacity: 5000–6000 seeds/day",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Seeders",
@@ -18013,7 +18013,7 @@ export const SUPPLIER_PRODUCTS = [
 "Seed capacity: 2–3 kg",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Seeders",
@@ -18054,7 +18054,7 @@ export const SUPPLIER_PRODUCTS = [
 "Pressure: 7.1L/MIN",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
 "product_type": "Sprayers",
@@ -18093,7 +18093,7 @@ export const SUPPLIER_PRODUCTS = [
 "Motor/Engine: 4 Stroke, Single Cylinder, Air Cooled",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
 "product_type": "Sprayers",
@@ -18132,7 +18132,7 @@ export const SUPPLIER_PRODUCTS = [
 "Motor/Engine: 4 Stroke, Single Cylinder, Air Cooled",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
 "product_type": "Sprayers",
@@ -18171,7 +18171,7 @@ export const SUPPLIER_PRODUCTS = [
 "Motor/Engine: 4 Stroke, Single Cylinder, Air Cooled",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
 "product_type": "Sprayers",
@@ -18212,7 +18212,7 @@ export const SUPPLIER_PRODUCTS = [
 "Pressure: 20KG/CM²",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
 "product_type": "Sprayers",
@@ -18253,7 +18253,7 @@ export const SUPPLIER_PRODUCTS = [
 "Pressure: 20KG/CM²",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
 "product_type": "Sprayers",
@@ -18294,7 +18294,7 @@ export const SUPPLIER_PRODUCTS = [
 "Pressure: 20KG/CM²",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
 "product_type": "Sprayers",
@@ -18333,7 +18333,7 @@ export const SUPPLIER_PRODUCTS = [
 "Motor/Engine: 5–6.5 HP",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
 "product_type": "HTP Sprayers",
@@ -18372,7 +18372,7 @@ export const SUPPLIER_PRODUCTS = [
 "Motor/Engine: 3–7.5 HP",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
 "product_type": "HTP Sprayers",
@@ -18410,7 +18410,7 @@ export const SUPPLIER_PRODUCTS = [
 "Motor/Engine: 1–2 HP",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
 "product_type": "HTP Sprayers",
@@ -18448,7 +18448,7 @@ export const SUPPLIER_PRODUCTS = [
 "Motor/Engine: 3–5.5 HP",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
 "product_type": "HTP Sprayers",
@@ -18489,7 +18489,7 @@ export const SUPPLIER_PRODUCTS = [
 "Pressure: 7.1L/MIN",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
 "product_type": "Sprayers",
@@ -18528,7 +18528,7 @@ export const SUPPLIER_PRODUCTS = [
 "Pump: Aluminium",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
 "product_type": "Sprayers",
@@ -18569,7 +18569,7 @@ export const SUPPLIER_PRODUCTS = [
 "Pressure: 20KG/CM²",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
 "product_type": "Sprayers",
@@ -18603,7 +18603,7 @@ export const SUPPLIER_PRODUCTS = [
 "Power: 1.2HP",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
 "product_type": "Sprayers",
@@ -18645,7 +18645,7 @@ export const SUPPLIER_PRODUCTS = [
 "Power or capacity: 63cc 2-stroke, max 8,500 RPM",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Earth Augers",
@@ -18686,7 +18686,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KrishiGears-SP-50CC-A",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Brush Cutters",
@@ -18730,7 +18730,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KrishiGears-SP-50CC-T",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Brush Cutters",
@@ -18773,7 +18773,7 @@ export const SUPPLIER_PRODUCTS = [
 "Operating speed: 2800 RPM (motor)",
 "GST tax invoice (HSN 8437 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8437",
 "gst": 18,
 "product_type": "Rice Mills",
@@ -18816,7 +18816,7 @@ export const SUPPLIER_PRODUCTS = [
 "Operating speed: 2800 RPM (motor)",
 "GST tax invoice (HSN 8437 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8437",
 "gst": 18,
 "product_type": "Rice Mills",
@@ -18858,7 +18858,7 @@ export const SUPPLIER_PRODUCTS = [
 "Weight: 6.5 kg",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
 "product_type": "Sprayers",
@@ -18901,7 +18901,7 @@ export const SUPPLIER_PRODUCTS = [
 "Capacity: 18 liters",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8424",
 "gst": 5,
 "product_type": "Sprayers",
@@ -18943,7 +18943,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KrishiGears-SP-50CC",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8467",
 "gst": 18,
 "product_type": "Brush Cutters",
@@ -18982,7 +18982,7 @@ export const SUPPLIER_PRODUCTS = [
 "Warranty: Confirm current warranty before dispatch",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Earth Augers",
@@ -19024,7 +19024,7 @@ export const SUPPLIER_PRODUCTS = [
 "Capacity: Approx. 1 acre per hour",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
 "product_type": "Power Reapers",
@@ -19061,7 +19061,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-PR-10HP-SEAT-STEER-START",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
 "product_type": "Power Reapers",
@@ -19098,7 +19098,7 @@ export const SUPPLIER_PRODUCTS = [
 "Warranty: As per product and brand warranty terms",
 "GST tax invoice (HSN 8433 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8433",
 "gst": 5,
 "product_type": "Power Reapers",
@@ -19133,7 +19133,7 @@ export const SUPPLIER_PRODUCTS = [
 "Warranty: As per product and brand warranty terms",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -19178,7 +19178,7 @@ export const SUPPLIER_PRODUCTS = [
 "Transmission/Gears: Direct Gear (2 Forward + 1 Reverse)",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",
@@ -19213,7 +19213,7 @@ export const SUPPLIER_PRODUCTS = [
 "Model: KG-PW-7-5HP-PET-START",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
-"warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+"warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
 "hsn": "8432",
 "gst": 5,
 "product_type": "Power Weeders",

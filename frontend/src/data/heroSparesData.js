@@ -33,18 +33,18 @@ export const HERO_SPARES_MACHINES = [
     name: "KrishiGears KG-TR15D 15 HP Portable Chain Trencher",
     category: "Commercial Chain Trencher",
     image: "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg_tr15d_trencher.jpg",
-    engineSpec: "420cc Commercial Petrol · 15 HP · Tungsten Carbide Chain",
+    engineSpec: "15 HP 455cc 4-Stroke OHV Diesel · Electric Start · Tungsten Carbide Chain",
     parts: [
       { id: 1, nameEn: "Tungsten Carbide Trenching Chain", nameHi: "कार्बाइड ट्रेंचिंग चेन सेट", sku: "TR15D-CHN-01", fitment: "600mm Depth / 100mm Width", dispatch: "2-4 days", x: 22, y: 68 },
       { id: 2, nameEn: "Heavy-Duty Centrifugal Clutch", nameHi: "सेंट्रीफ्यूगल क्लच असेंबली", sku: "TR15D-CLT-02", fitment: "25.4mm Keyed Crank Shaft", dispatch: "2-4 days", x: 54, y: 46 },
       { id: 3, nameEn: "Twin B-Section Drive Belt Pair", nameHi: "डबल वी-बेल्ट सेट", sku: "TR15D-BLT-03", fitment: "B-42 Reinforced Aramid", dispatch: "2-4 days", x: 46, y: 53 },
-      { id: 4, nameEn: "420cc Carburetor Assembly", nameHi: "420cc कार्बोरेटर असेंबली", sku: "TR15D-CRB-04", fitment: "15HP 4-Stroke Petrol", dispatch: "2-4 days", x: 60, y: 34 },
+      { id: 4, nameEn: "Engine Fuel Filter & Injector Kit", nameHi: "डीजल फ़्यूल फ़िल्टर और इंजेक्टर किट", sku: "TR15D-FLT-04", fitment: "15HP 455cc OHV Diesel", dispatch: "2-4 days", x: 60, y: 34 },
       { id: 5, nameEn: "Soil Auger Spoil Removal Screw", nameHi: "मिट्टी हटाने वाला ऑगर स्क्रू", sku: "TR15D-AUG-05", fitment: "Side Discharge 100mm", dispatch: "2-4 days", x: 30, y: 62 },
       { id: 6, nameEn: "Boom Nose Idler Sprocket & Bearing", nameHi: "बूम नोज़ स्प्रोकेट और बेयरिंग", sku: "TR15D-SPR-06", fitment: "Sealed 6205-2RS Pair", dispatch: "2-4 days", x: 14, y: 78 }
     ],
     triage: [
       { symptom: "Chain stalls when hitting gravel", checks: ["Check twin B-belt tension (max 10mm deflection)", "Inspect centrifugal clutch shoe springs", "Clear compacted mud from nose sprocket"] },
-      { symptom: "Engine hunts or won't idle", checks: ["Drain water from carburetor float bowl", "Clean paper + foam air pre-filter", "Use fresh unleaded petrol (< 15 days old)"] },
+      { symptom: "Engine hunts or won't idle", checks: ["Bleed air and inspect diesel fuel filter", "Clean paper + foam air pre-filter", "Use clean filtered diesel and check injector line"] },
       { symptom: "Trench wall collapses", checks: ["Reduce forward pull speed on hard strata", "Verify spoil auger clears dirt > 20cm away", "Check boom angle lock pin"] },
       { symptom: "Excess vibration on boom", checks: ["Check chain slack (15–20mm mid-span)", "Replace chipped tungsten teeth in pairs", "Grease nose bearing nipple before shift"] }
     ]

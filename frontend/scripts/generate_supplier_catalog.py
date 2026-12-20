@@ -177,7 +177,7 @@ ALIAS_TOKENS = {
 # Literal vendor-name prefixes that are dropped from a supplier model code
 # ("RBD-PT-7HP" -> "PT-7HP", "X1-JX35" -> "JX35"). Series prefixes such as MY, SM,
 # RK or RAPL are part of the supplier's model designation and are kept.
-STRIP_MODEL_PREFIX = {"RBD", "X1", "LEO", "SUN", "VAR", "VAR-", "VARDHMAN", "ANDAVAR", "AND"}
+STRIP_MODEL_PREFIX = {"RBD", "X1", "LEO", "SUN", "VAR", "VARDHMAN", "ANDAVAR", "AND"}
 
 
 def title_model(title: str, vendor: str):
@@ -474,7 +474,7 @@ def build_entries(snapshot: list[dict]) -> tuple[list[dict], dict[str, str]]:
             "images": images,
             "specs": specs,
             "features": features,
-            "warranty": "12 months manufacturer warranty + KrishiGears after-sales service network.",
+            "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
             "hsn": hsn,
             "gst": gst,
             "product_type": ptype,
