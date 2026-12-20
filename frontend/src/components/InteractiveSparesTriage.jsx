@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { Wrench, ShoppingBag, MessageCircle, CheckSquare, Plus, Check, Copy } from "lucide-react";
-import { HERO_SPARES_MACHINES, buildSparesWhatsAppUrl } from "@/data/heroSparesData";
+import { HERO_SPARES_MACHINES, buildSparesWhatsAppUrl, FARMINGTOOLS_SPARES_URL } from "@/data/heroSparesData";
 
 export default function InteractiveSparesTriage() {
   const [selectedId, setSelectedId] = useState(HERO_SPARES_MACHINES[0].id);
@@ -16,7 +16,6 @@ export default function InteractiveSparesTriage() {
   const activePart = activeMachine.parts.find((p) => p.id === activePartId) || activeMachine.parts[0];
   const activeTriage = activeMachine.triage[activeSymptomIdx] || activeMachine.triage[0];
   const kitItems = activeMachine.parts.filter((p) => kitSkus.includes(p.sku));
-  const kitTotal = kitItems.reduce((sum, p) => sum + p.priceInr, 0);
 
   function handleMachineChange(id) {
     const next = HERO_SPARES_MACHINES.find((m) => m.id === id);
@@ -32,8 +31,8 @@ export default function InteractiveSparesTriage() {
   }
 
   const kitQuoteText = `Hello KrishiGears Parts Desk, I need a Spare Kit Quote for ${activeMachine.name} (${activeMachine.id}):\n${kitItems
-    .map((p, idx) => `${idx + 1}. ${p.nameEn} (${p.sku}) - ₹${p.priceInr.toLocaleString("en-IN")}`)
-    .join("\n")}\nEstimated Total (GST incl.): ₹${kitTotal.toLocaleString("en-IN")}\nPlease confirm fitment & dispatch.`;
+    .map((p, idx) => `${idx + 1}. ${p.nameEn} (${p.sku})`)
+    .join("\n")}\nPlease share the current price, confirm fitment & dispatch.`;
 
   async function copyKitQuote() {
     try {
@@ -60,7 +59,7 @@ export default function InteractiveSparesTriage() {
             Exploded Spare Parts &amp; <span className="text-lime-400">DIY Check</span>
           </h2>
           <p className="mt-2 text-zinc-400 text-sm sm:text-base">
-            Select a KrishiGears machine, tap any assembly hotspot to confirm SKU fitment &amp; GST-inclusive rate, or run the 60-second pre-warranty field check.
+            Select a KrishiGears machine, tap any assembly hotspot to confirm SKU fitment — prices and ordering are on FarmingTools.in — or run the 60-second pre-warranty field check.
           </p>
         </div>
 
@@ -176,18 +175,23 @@ export default function InteractiveSparesTriage() {
                     <span className="text-zinc-400">Fitment Spec</span>
                     <span className="font-semibold text-zinc-200">{activePart.fitment}</span>
                   </div>
-                  <div className="mt-2 flex items-center justify-between border-t border-zinc-800 pt-2">
-                    <span className="text-zinc-400">GST-Inclusive Price</span>
-                    <span className="text-xl font-extrabold text-lime-400 tabular-nums">
-                      ₹{activePart.priceInr.toLocaleString("en-IN")}
-                    </span>
+                  <div className="mt-2 flex items-center justify-between gap-2 border-t border-zinc-800 pt-2">
+                    <span className="text-zinc-400">Price &amp; ordering</span>
+                    <a
+                      href={`${FARMINGTOOLS_SPARES_URL}#${activeMachine.id.toLowerCase()}`}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="font-bold text-lime-400 underline"
+                    >
+                      View price on FarmingTools.in →
+                    </a>
                   </div>
                 </div>
 
                 <div className="mt-4 grid grid-cols-1 gap-2.5 sm:grid-cols-2">
                   <a
                     href={buildSparesWhatsAppUrl(
-                      `Hello KrishiGears Parts Desk, I need ${activePart.nameEn} (SKU: ${activePart.sku}) for ${activeMachine.name} at ₹${activePart.priceInr}. Please confirm fitment & dispatch.`
+                      `Hello KrishiGears Parts Desk, I need ${activePart.nameEn} (SKU: ${activePart.sku}) for ${activeMachine.name}. Please share the current price and confirm fitment & dispatch.`
                     )}
                     target="_blank"
                     rel="noreferrer"
@@ -226,9 +230,6 @@ export default function InteractiveSparesTriage() {
                   <ShoppingBag className="h-4 w-4 text-lime-400" />
                   <span>Spare Kit Builder ({kitItems.length})</span>
                 </div>
-                <span className="text-base font-extrabold text-lime-400 tabular-nums">
-                  ₹{kitTotal.toLocaleString("en-IN")}
-                </span>
               </div>
 
               {kitItems.length === 0 ? (
@@ -243,7 +244,6 @@ export default function InteractiveSparesTriage() {
                         <span className="truncate font-medium">
                           {item.nameEn} (<span className="font-mono">{item.sku}</span>)
                         </span>
-                        <span className="font-bold">₹{item.priceInr.toLocaleString("en-IN")}</span>
                       </li>
                     ))}
                   </ul>
