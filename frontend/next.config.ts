@@ -1,4 +1,5 @@
 import type { NextConfig } from "next";
+import { LEGACY_PRODUCT_REDIRECTS } from "./src/data/legacyProductRedirects";
 
 const nextConfig: NextConfig = {
   images: {
@@ -39,6 +40,7 @@ const nextConfig: NextConfig = {
     }
 
     return [
+      ...LEGACY_PRODUCT_REDIRECTS,
       ...blogCloneRedirects,
       { source: '/dealers', destination: '/dealer-network', permanent: true },
       { source: '/dealer', destination: '/dealer-network', permanent: true },
