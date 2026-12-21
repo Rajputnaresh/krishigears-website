@@ -99,9 +99,13 @@ const organizationJsonLd = {
       "sameAs": [
         "https://www.indiamart.com/krishigears/",
         "https://farmingtools.in",
-        "https://www.facebook.com/krishigears",
+        "https://linktr.ee/krishigears",
+        "https://www.facebook.com/profile.php?id=61590667827482",
         "https://www.instagram.com/krishigears",
-        "https://www.youtube.com/@krishigears"
+        "https://www.youtube.com/@krishigears",
+        "https://x.com/krishigears",
+        "https://www.threads.com/@krishigears",
+        "https://www.pinterest.com/krishigears"
       ]
     },
     {

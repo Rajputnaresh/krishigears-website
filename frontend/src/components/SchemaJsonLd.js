@@ -33,9 +33,13 @@ export function organizationJsonLd() {
     },
     sameAs: [
       "https://farmingtools.in",
-      "https://www.facebook.com/krishigears",
+      "https://linktr.ee/krishigears",
+      "https://www.facebook.com/profile.php?id=61590667827482",
       "https://www.instagram.com/krishigears",
       "https://www.youtube.com/@krishigears",
+      "https://x.com/krishigears",
+      "https://www.threads.com/@krishigears",
+      "https://www.pinterest.com/krishigears",
     ],
     description:
       "KrishiGears is a B2B agricultural machinery brand serving dealers, OEM partners, institutions, FPOs and government tenders across India. Retail purchases are fulfilled through our sister site FarmingTools.in.",

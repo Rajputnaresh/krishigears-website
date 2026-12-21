@@ -59,10 +59,10 @@ export default function Footer() {
           </p>
           <div className="mt-6 flex gap-3">
           {[
-            { Icon: FacebookIcon, label: "KrishiGears Official Facebook Page", href: "https://www.facebook.com/krishigears" },
+            { Icon: FacebookIcon, label: "KrishiGears Official Facebook Profile", href: "https://www.facebook.com/profile.php?id=61590667827482" },
             { Icon: InstagramIcon, label: "KrishiGears Instagram Machinery Showcase", href: "https://www.instagram.com/krishigears" },
             { Icon: YoutubeIcon, label: "KrishiGears YouTube Demonstration Channel", href: "https://www.youtube.com/@krishigears" },
-            { Icon: TwitterIcon, label: "KrishiGears Twitter Updates", href: "https://twitter.com/krishigears" },
+            { Icon: TwitterIcon, label: "KrishiGears X Updates", href: "https://x.com/krishigears" },
           ].map(({ Icon: I, label, href }) => (
             <a key={label} href={href} target="_blank" rel="noopener noreferrer" aria-label={label} className="h-9 w-9 grid place-items-center border border-zinc-700 rounded-md hover:border-lime-500 hover:text-lime-400 text-zinc-300 transition">
               <I className="h-4 w-4" />
