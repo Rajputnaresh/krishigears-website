@@ -59,7 +59,7 @@ export default function Footer() {
           </p>
           <div className="mt-6 flex gap-3">
           {[
-            { Icon: FacebookIcon, label: "KrishiGears Official Facebook Profile", href: "https://www.facebook.com/profile.php?id=61590667827482" },
+            { Icon: FacebookIcon, label: "KrishiGears Official Facebook Page", href: "https://www.facebook.com/profile.php?id=61591148578908" },
             { Icon: InstagramIcon, label: "KrishiGears Instagram Machinery Showcase", href: "https://www.instagram.com/krishigears" },
             { Icon: YoutubeIcon, label: "KrishiGears YouTube Demonstration Channel", href: "https://www.youtube.com/@krishigears" },
             { Icon: TwitterIcon, label: "KrishiGears X Updates", href: "https://x.com/krishigears" },
@@ -68,6 +68,8 @@ export default function Footer() {
               <I className="h-4 w-4" />
             </a>
           ))}
+          <a href="https://www.threads.com/@krishigears" target="_blank" rel="noopener noreferrer" aria-label="KrishiGears Threads" className="h-9 px-3 inline-flex items-center border border-zinc-700 rounded-md hover:border-lime-500 hover:text-lime-400 text-zinc-300 text-xs font-semibold transition">Threads</a>
+          <a href="https://www.linkedin.com/in/krishigears-hamesha-786a7a411/" target="_blank" rel="noopener noreferrer" aria-label="KrishiGears LinkedIn" className="h-9 px-3 inline-flex items-center border border-zinc-700 rounded-md hover:border-lime-500 hover:text-lime-400 text-zinc-300 text-xs font-semibold transition">LinkedIn</a>
           </div>
         </div>
 
