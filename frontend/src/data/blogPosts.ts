@@ -3711,12 +3711,7 @@ See live specs and photos on [KG-TR15D Trencher](/products/kg-tr15d-trencher) or
     tags: ["Back Rotary Power Weeder", "Rear Tine Weeder", "Power Weeder Price", "Sugarcane", "KG-186"],
     meta_title: "Back Rotary Power Weeder Price India 2026",
     meta_description: "Back rotary power weeder price in India: ₹58,800 (9HP petrol) to ₹74,900–₹1,43,990 (10HP diesel). Compare rear-tine vs front-tine for sugarcane & hard soil.",
-    content: `**Quick Answer:** **Back rotary (rear-tine) power weeder** prices in India (2026) range from **₹58,800** (\
-
----
-
-**Honda buyer?** See the [Honda power weeder price & genuine check guide (2026)](https://farmingtools.in/pages/honda-power-weeder-price-india-2026) and the [Honda FJ500 price & specs page](https://farmingtools.in/blogs/krishigears-farming-knowledge-hub/honda-fj500-price-specs-2026) on FarmingTools.in.
-`Double Wolf 950A\` 9 HP petrol) to **₹74,900** (\`KrishiGears KG-186\` 10 HP diesel) and **₹1,43,990** (\`X1 Power X1-186BR\` diesel). Compared with front-tine 7.5HP weeders, rear-tine machines keep heavy rotary blades behind self-propelled drive wheels—cutting operator recoil and delivering deeper seedbeds in hard black cotton soil and sugarcane ratoons.
+    content: `**Quick Answer:** **Back rotary (rear-tine) power weeder** prices in India (2026) range from **₹58,800** (\`Double Wolf 950A\` 9 HP petrol) to **₹74,900** (\`KrishiGears KG-186\` 10 HP diesel) and **₹1,43,990** (\`X1 Power X1-186BR\` diesel). Compared with front-tine 7.5HP weeders, rear-tine machines keep heavy rotary blades behind self-propelled drive wheels—cutting operator recoil and delivering deeper seedbeds in hard black cotton soil and sugarcane ratoons.
 
 ## 1. Live Back-Rotary Power Weeder Models & Prices (2026)
 
@@ -3742,7 +3737,12 @@ Browse [Rear-Rotary Power Weeders on FarmingTools.in](https://farmingtools.in/co
 **Answer:** Entry petrol back rotary weeders like the \`Double Wolf 950A\` (9 HP) start around **₹58,800**, while 10 HP diesel models (\`KrishiGears KG-186\`) start at **₹74,900** and heavy commercial units reach **₹1,43,990**.
 
 ### Q: Is diesel or petrol better for a back rotary weeder?
-**Answer:** Diesel (\`186F\`) costs more upfront but delivers higher low-RPM torque and lower fuel expense per acre for heavy clay soils and high annual hours. Petrol (\`177F\`) keeps purchase weight and upfront cost lower for seasonal vegetable farms.`
+**Answer:** Diesel (\`186F\`) costs more upfront but delivers higher low-RPM torque and lower fuel expense per acre for heavy clay soils and high annual hours. Petrol (\`177F\`) keeps purchase weight and upfront cost lower for seasonal vegetable farms.
+
+---
+
+**Honda buyer?** See the [Honda power weeder price & genuine check guide (2026)](https://farmingtools.in/pages/honda-power-weeder-price-india-2026) and the [Honda FJ500 price & specs page](https://farmingtools.in/blogs/krishigears-farming-knowledge-hub/honda-fj500-price-specs-2026) on FarmingTools.in.
+`
   },
   "4-stroke-brush-cutter-machine-price-india-2026-buyers-guide": {
     slug: "4-stroke-brush-cutter-machine-price-india-2026-buyers-guide",
