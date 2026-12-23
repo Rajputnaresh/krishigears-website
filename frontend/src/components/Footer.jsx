@@ -199,6 +199,7 @@ export default function Footer() {
             </div>
             <div className="flex flex-wrap gap-x-4 gap-y-2 text-sm text-zinc-400">
               <Link href="/power-weeders-in-india" className="hover:text-lime-400">Power Weeder Dealer Network</Link>
+                            <a href="https://farmingtools.in/pages/portable-trenchers" target="_blank" rel="noopener" className="hover:text-lime-400">Portable Trencher Price &amp; Specs (2026)</a>
               <a href="https://farmingtools.in/pages/honda-power-weeder-price-india-2026" target="_blank" rel="noopener" className="hover:text-lime-400">Honda Power Weeder Price &amp; Genuine Check (2026)</a>
               <a href="https://farmingtools.in/blogs/krishigears-farming-knowledge-hub/honda-fj500-price-specs-2026" target="_blank" rel="noopener" className="hover:text-lime-400">Honda FJ500 Price &amp; Specs (2026)</a>
               <Link href="/power-weeder-spare-parts-in-india" className="hover:text-lime-400">Power Weeder Spare Parts Supply</Link>

@@ -2968,7 +2968,12 @@ Unlike massive hydraulic excavators that churn wide, uneven gouges and damage su
 To ensure maximum uptime in abrasive red, alluvial, or rocky Deccan trap soils:
 1. Chain Tension Inspection: Maintain 12mm to 15mm chain sag midway along the boom.
 2. Carbide Tooth Replacement: Inspect tungsten carbide cutting teeth after every 5,000 running feet; replace individually without discarding the chain chassis.
-3. Engine Air Filtration: Utilize dual-stage cyclonic oil-bath air cleaners to protect the 15HP four-stroke engine from fine airborne dust.`
+3. Engine Air Filtration: Utilize dual-stage cyclonic oil-bath air cleaners to protect the 15HP four-stroke engine from fine airborne dust.
+
+---
+
+**Compare prices & specs:** see the [portable trencher price guide 2026 (KG-TR15D) on FarmingTools.in](https://farmingtools.in/pages/portable-trenchers) — price, digging depth, ₹/metre trenching costs and FAQ.
+`
   },
   "commercial-food-dehydrator-horticulture-processing-guide": {
     slug: "commercial-food-dehydrator-horticulture-processing-guide",
@@ -3123,7 +3128,12 @@ A mechanized earth auger drills a uniform, deep post hole in under 45 seconds. K
 **Expert Resolution:** Single Chain (₹3,50,000 benchmark) handles narrow cable and drip lateral trenches, while Double Chain (₹3,90,000 benchmark) provides wider clearance for larger HDPE mainlines and dual armored cables.
 
 ### Q: Does KrishiGears supply trencher replacement chains and carbide teeth?
-**Expert Resolution:** Yes. Replacement digging chains, tungsten-carbide cutter teeth, and wear sprockets are procured per confirmed model order with GST invoicing and dispatch timing shared on quotation.`
+**Expert Resolution:** Yes. Replacement digging chains, tungsten-carbide cutter teeth, and wear sprockets are procured per confirmed model order with GST invoicing and dispatch timing shared on quotation.
+
+---
+
+**Compare prices & specs:** see the [portable trencher price guide 2026 (KG-TR15D) on FarmingTools.in](https://farmingtools.in/pages/portable-trenchers) — price, digging depth, ₹/metre trenching costs and FAQ.
+`
   },
   "commercial-stainless-steel-food-dehydrator-machine-india-guide": {
     slug: "commercial-stainless-steel-food-dehydrator-machine-india-guide",
@@ -3700,7 +3710,12 @@ See live specs and photos on [KG-TR15D Trencher](/products/kg-tr15d-trencher) or
 **Answer:** TR15D self-propelled trenchers run on **heavy-duty pneumatic rubber tires** (NOT crawler tracks), paired with a front guide wheel and hydraulic cutting-boom lift.
 
 ### Q: How fast can a 15 HP wheeled chain trencher dig?
-**Answer:** Up to **100 m/hr** depending on soil hardness, moisture, stones, and selected chain width/depth.`
+**Answer:** Up to **100 m/hr** depending on soil hardness, moisture, stones, and selected chain width/depth.
+
+---
+
+**Compare prices & specs:** see the [portable trencher price guide 2026 (KG-TR15D) on FarmingTools.in](https://farmingtools.in/pages/portable-trenchers) — price, digging depth, ₹/metre trenching costs and FAQ.
+`
   },
   "back-rotary-power-weeder-price-india-2026-rear-tine-buying-guide": {
     slug: "back-rotary-power-weeder-price-india-2026-rear-tine-buying-guide",
