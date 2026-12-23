@@ -3048,7 +3048,12 @@ The KrishiGears engineering team analyzes the mechanical differences to guide yo
 - Engine: Heavy-Duty 186F 10HP Air-Cooled Direct-Injection Diesel Engine.
 - Transmission: All-gear driven 2 Forward + 1 Reverse speeds with independent rotary PTO engagement.
 - Working Width: Adjustable 600mm to 900mm with side discs for clean trench definition.
-- Safety Features: Emergency dead-man clutch release lever and heavy steel debris flap.`
+- Safety Features: Emergency dead-man clutch release lever and heavy steel debris flap.
+
+---
+
+**Also comparing Honda-powered options?** Read the [Honda power weeder price list, models & genuine check (2026)](https://farmingtools.in/pages/honda-power-weeder-price-india-2026) on FarmingTools.in — Honda PW200-3F, Honda SCS-1000GX, and Honda GX200 / GX160-powered weeders in stock.
+`
   },
   "heavy-duty-earth-auger-fencing-tree-plantation-selection-guide": {
     slug: "heavy-duty-earth-auger-fencing-tree-plantation-selection-guide",
@@ -3706,7 +3711,12 @@ See live specs and photos on [KG-TR15D Trencher](/products/kg-tr15d-trencher) or
     tags: ["Back Rotary Power Weeder", "Rear Tine Weeder", "Power Weeder Price", "Sugarcane", "KG-186"],
     meta_title: "Back Rotary Power Weeder Price India 2026",
     meta_description: "Back rotary power weeder price in India: ₹58,800 (9HP petrol) to ₹74,900–₹1,43,990 (10HP diesel). Compare rear-tine vs front-tine for sugarcane & hard soil.",
-    content: `**Quick Answer:** **Back rotary (rear-tine) power weeder** prices in India (2026) range from **₹58,800** (\`Double Wolf 950A\` 9 HP petrol) to **₹74,900** (\`KrishiGears KG-186\` 10 HP diesel) and **₹1,43,990** (\`X1 Power X1-186BR\` diesel). Compared with front-tine 7.5HP weeders, rear-tine machines keep heavy rotary blades behind self-propelled drive wheels—cutting operator recoil and delivering deeper seedbeds in hard black cotton soil and sugarcane ratoons.
+    content: `**Quick Answer:** **Back rotary (rear-tine) power weeder** prices in India (2026) range from **₹58,800** (\
+
+---
+
+**Honda buyer?** See the [Honda power weeder price & genuine check guide (2026)](https://farmingtools.in/pages/honda-power-weeder-price-india-2026) and the [Honda FJ500 price & specs page](https://farmingtools.in/blogs/krishigears-farming-knowledge-hub/honda-fj500-price-specs-2026) on FarmingTools.in.
+`Double Wolf 950A\` 9 HP petrol) to **₹74,900** (\`KrishiGears KG-186\` 10 HP diesel) and **₹1,43,990** (\`X1 Power X1-186BR\` diesel). Compared with front-tine 7.5HP weeders, rear-tine machines keep heavy rotary blades behind self-propelled drive wheels—cutting operator recoil and delivering deeper seedbeds in hard black cotton soil and sugarcane ratoons.
 
 ## 1. Live Back-Rotary Power Weeder Models & Prices (2026)
 
