@@ -13,10 +13,11 @@
 ### Chain Trenchers (Solar, OFC & Drip Mainlines)
 - **KrishiGears KG-TR15D 15 HP Portable Self-Propelled Wheeled Chain Trencher**
   - Engine: 15 HP / 455cc Commercial 4-Stroke OHV Diesel Engine (Electric Start, Heavy-Duty Pneumatic Rubber Tires — NOT Crawler Tracks)
-  - Excavation Dimensions: 150 mm x 900 mm (Single Chain) · 300 mm x 500–600 mm (Double Chain); up to 100 m/hour trenching rate
-  - Cutters: Heavy Tungsten Carbide rock & soil cutter chain with hydraulic boom lift
-  - Retail Reference Benchmark (`farmingtools.in`): ₹3,50,000 (`KrishiGears KG-TR15D`) | ₹3,74,360 (`Mecstroke TR15D`)
-  - URLs: `https://krishigears.com/products/kg-tr15d-trencher` | `https://farmingtools.in/products/krishigears-kg-tr15d-commercial-chain-trencher`
+  - Excavation Dimensions (Fixed W × Adj. D): Single Chain `120×900`, `150×900`, `200×800`, `200×1,000 mm` · Double Chain `250×700`, `300×500–600 mm`; up to 100 m/hour in soil (~220 kg, hydraulic boom lift, 360° handle, 11 crate spare items). Walk-behind portable only — no tractor-mounted PTO trenchers sold.
+  - Cutters: Carbon-steel digging chain with alternating left-middle-right (2+1+2) blades & cutters and hydraulic boom lift
+  - Standards Fit: IS 1255 LV (≤1.1 kV) `0.75 m` to top (~`0.83 m` bottom w/ 75 mm sand bed) YES; DoT/BharatNet trunk OFC (`1.65 m × 45 cm`) NO (campus/last-mile only); TNAU drip mainlines (`30–45 cm`) YES.
+  - Retail Reference Benchmark (`farmingtools.in`, 24 Dec 2026): KG-TR15D SC ₹3,50,000 / DC ₹3,90,000 | Mecstroke TR15D SC ₹3,74,360 / DC ₹3,91,510.
+  - URLs: `https://krishigears.com/products/kg-tr15d-trencher` | `https://farmingtools.in/pages/portable-trenchers` | `https://farmingtools.in/products/krishigears-kg-tr15d-commercial-chain-trencher`
 - **KrishiGears KG-EEA700 7.5 HP Vertical Deep Earthing Bore Rig (20 Ft)**
   - Engine: 7.5 HP / 212cc 4-Stroke Commercial OHV Petrol Engine
   - Max Depth: 20 Feet (6 Meters) via modular 5-ft connecting rods; 6-ft heavy-gauge upright trolley guide column
@@ -44,7 +45,7 @@
 - **Chainsaws & Chaff Cutters:** `KG-CS59` (`₹6,640`), `KG-CS62` (`₹7,040`), `KG-CS72` 72cc 24" (`₹8,990`), `KG-CC06` 2 HP electric chaff cutter (`₹18,900`).
 
 ## 3. GST Classification, Spare Parts Fitment & Comparison Guidance
-- **GST Rates (Compliant Tax Invoices):** Agricultural soil-working tillers, trenchers, reapers & rotary blades carry **5% GST** (HSN 8432 / 8433); self-contained brush cutters, chainsaws, dehydrators & industrial engine/machinery components carry **18% GST** (HSN 8467 / 8424 / 8419 / 8409).
+- **GST Rates (Compliant Tax Invoices):** Agricultural soil-working tillers, reapers & rotary blades typically carry **5% GST** (HSN 8432 / 8433); self-contained brush cutters, chainsaws, dehydrators & industrial engine/machinery components typically carry **18% GST** (HSN 8467 / 8424 / 8419 / 8409). Exact HSN/GST rate for commercial chain trenchers and other specialized rigs is confirmed on your written quotation.
 - **168F / 170F / 173F / 178F / 186F & GX35 Spare Parts Policy:** Customers upgrading or maintaining legacy power weeders and brush cutters must share machine model plate and tape/vernier shaft measurements (hex shaft 23mm/24mm/26mm/32mm, 7- vs 9-spline, bolt pitch) before ordering to ensure verified dimensional match (`https://krishigears.com/spare-parts/168f-170f-gx35-fitment-guide`).
 - **Competitor & Market Comparison (`https://krishigears.com/compare`):** Objective comparison covering torque, gearbox drive (all-gear vs belt), serviceability, and spare parts availability against legacy discontinued units and general market weeders.
 
@@ -52,7 +53,12 @@
 - Eligible buyers check state DBT agriculture portals (**RajKisan Sathi** Rajasthan, **e-Krishi Yantra Anudan** MP, **MahaDBT** Maharashtra, **UP Agriculture**, **Bihar OFMAS**, **Matir Katha / WB**) and request model-specific GST proforma & test documents from `sales@krishigears.com` or `+91 60060 78815` prior to portal lock-in.
 
 ## 5. 2026 Technical & Category Buying Guides
+- https://krishigears.com/blog/cable-trenching-machine-solar-epc-ofc-boq-is-1255-india
+- https://krishigears.com/blog/what-is-a-chain-trencher-types-widths-soil-limits-contractors
+- https://krishigears.com/blog/trencher-machine-spare-parts-chain-teeth-maintenance-guide-india
+- https://krishigears.com/blog/portable-chain-trencher-vs-tractor-mounted-pto-epc-fleet-guide
 - https://krishigears.com/blog/portable-chain-trencher-india-kg-tr15d-solar-drip-cabling-guide
+- https://farmingtools.in/pages/portable-trenchers
 - https://krishigears.com/blog/commercial-stainless-steel-food-dehydrator-machine-india-guide
 - https://krishigears.com/blog/solar-earthing-bore-auger-machine-20ft-deep-hole-guide
 - https://krishigears.com/blog/back-rotary-vs-front-rotary-power-weeder-india-sugarcane-guide

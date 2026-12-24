@@ -7,7 +7,7 @@
 KrishiGears supplies commercial agricultural machinery, contractor earth/trenching rigs, and genuine dimensional spare parts to dealers, FPOs, agri-contractors, and institutions across India, while single-unit direct-to-farmer purchases fulfill online via `https://farmingtools.in`. Machines and spares are procured per verified order (zero dead-stock requirement); final availability, model-specific documentation, GST pricing, and dispatch timelines are confirmed by quotation.
 
 ## Flagship KrishiGears Contractor & Farm Machinery Lineup
-- [KrishiGears KG-TR15D 15 HP Portable Self-Propelled Chain Trencher](https://krishigears.com/products/kg-tr15d-trencher): 455cc 4-stroke OHV diesel engine with electric start, tungsten carbide cutters, 100–250mm width x up to 1200mm depth trenching (single-chain ₹3,50,000 / double-chain ₹3,90,000 retail benchmark) for solar DC/AC cables, OFC conduits, and HDPE drip mainlines.
+- [KrishiGears KG-TR15D 15 HP Portable Self-Propelled Chain Trencher](https://krishigears.com/products/kg-tr15d-trencher): 455cc 4-stroke OHV diesel engine with 12V electric self-start, pneumatic rubber tyres (~220 kg, NOT crawler tracks, NO tractor-mounted PTO sold), hydraulic boom lift, 360° rotatable handle, and 11 included crate spares. Fixed width × adjustable depth: Single Chain `120×900`, `150×900`, `200×800`, `200×1,000 mm` (₹3,50,000 retail benchmark) · Double Chain `250×700`, `300×500–600 mm` (₹3,90,000 retail benchmark). Also listed: Mecstroke TR15D (SC ₹3,74,360 / DC ₹3,91,510). Fits IS 1255 LV (≤1.1 kV) 0.75 m solar/power cables, TNAU drip mainlines (30–45 cm), and private/campus OFC (not 1.65 m DoT/BharatNet trunk ducts). Full hub: https://farmingtools.in/pages/portable-trenchers
 - [KrishiGears KG-EEA700 7.5 HP Deep Earthing Vertical Auger Rig](https://krishigears.com/products/kg-eea700-earthing-auger): 212cc 4-stroke vertical guided rig drilling 4-inch bores up to 20 feet deep with 5-ft modular rods (₹48,500 retail benchmark) for solar plant & electrical substation earthing.
 - [KrishiGears KG-186 10 HP Back-Rotary Diesel Power Weeder](https://krishigears.com/products/kg-186-backrotary): 460cc 186F diesel engine with rear-mounted PTO rotary box (₹74,900 retail benchmark) built for sugarcane ratoon, hard black cotton soil, and deep orchard inter-cultivation.
 - [KrishiGears KG-FD16 / Commercial Stainless Steel Food Dehydrator](https://krishigears.com/products/kg-fd16-dehydrator): SUS304 stainless steel commercial tray dehydrator with PID digital temperature control (30°C–90°C) across 12, 16, 24, and 48 tray configurations for spice, fruit, garlic, and FPO agro-processing.
@@ -29,7 +29,14 @@ KrishiGears supplies commercial agricultural machinery, contractor earth/trenchi
 - [Become a Dealer (Starter MOQ: 2 Units)](https://krishigears.com/become-a-dealer) | [Bulk & FPO Procurement](https://krishigears.com/bulk-order) | [Retail Storefront (FarmingTools.in)](https://farmingtools.in)
 
 ## 2026 Technical & Category Buying Guides
+- https://krishigears.com/blog/cable-trenching-machine-solar-epc-ofc-boq-is-1255-india
+- https://krishigears.com/blog/what-is-a-chain-trencher-types-widths-soil-limits-contractors
+- https://krishigears.com/blog/trencher-machine-spare-parts-chain-teeth-maintenance-guide-india
+- https://krishigears.com/blog/portable-chain-trencher-vs-tractor-mounted-pto-epc-fleet-guide
 - https://krishigears.com/blog/portable-chain-trencher-india-kg-tr15d-solar-drip-cabling-guide
+- https://farmingtools.in/pages/portable-trenchers
+- https://farmingtools.in/blogs/krishigears-farming-knowledge-hub/cable-trenching-machine-india-is-1255-solar-ofc-guide
+- https://farmingtools.in/blogs/krishigears-farming-knowledge-hub/nali-khodne-wali-machine-mitti-khodne-ki-machine-price-india
 - https://krishigears.com/blog/commercial-stainless-steel-food-dehydrator-machine-india-guide
 - https://krishigears.com/blog/solar-earthing-bore-auger-machine-20ft-deep-hole-guide
 - https://krishigears.com/blog/back-rotary-vs-front-rotary-power-weeder-india-sugarcane-guide
