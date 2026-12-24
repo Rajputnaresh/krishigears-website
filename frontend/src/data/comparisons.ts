@@ -415,23 +415,23 @@ export const COMPARISON_PAGES: ComparisonPageData[] = [
     recommendations: [
       {
         title: "KrishiGears KG-TR15D 15 HP Wheeled Chain Trencher",
-        spec: "455cc OHV diesel · Electric start · Pneumatic tires · Single/Double chain",
-        priceRef: "₹3,50,000 retail benchmark",
+        spec: "455cc OHV diesel · 12V electric start · Pneumatic tyres · SC 120–200×800–1,000 mm / DC 250–300×500–600 mm",
+        priceRef: "₹3,50,000 (SC) / ₹3,90,000 (DC) retail benchmark",
         b2bHref: "/products/kg-tr15d-trencher",
         retailHref: "https://farmingtools.in/products/krishigears-kg-tr15d-commercial-chain-trencher",
         tag: "Flagship Contractor Rig",
       },
       {
         title: "Mecstroke TR15D Portable Chain Trencher",
-        spec: "Self-propelled wheeled diesel trencher with spare kit",
-        priceRef: "₹3,74,360 retail benchmark",
+        spec: "Self-propelled wheeled diesel trencher on pneumatic tyres + 11 crate spares",
+        priceRef: "₹3,74,360 (SC) / ₹3,91,510 (DC) retail benchmark",
         b2bHref: "/bulk-order",
         retailHref: "https://farmingtools.in/products/mecstroke-tr15d-portable-trencher",
         tag: "Alternative Config",
       },
     ],
-    relatedGuideHref: "/blog/chain-trencher-trench-digger-machine-price-india-tr15d-guide",
-    relatedGuideLabel: "Read TR15D Single vs Double Chain Guide",
+    relatedGuideHref: "/blog/cable-trenching-machine-solar-epc-ofc-boq-is-1255-india",
+    relatedGuideLabel: "Read Cable Trenching Machine & IS 1255 Solar EPC BOQ Guide",
     faqs: [
       {
         q: "Does the KG-TR15D run on rubber crawler tracks or tires?",

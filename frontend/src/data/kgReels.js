@@ -467,7 +467,7 @@ export const KG_REELS = [
     "subtitle": "15 HP Self-Propelled Commercial Chain Trencher",
     "bullets": [
       "Engine: 15 HP (455cc) 4-Stroke Diesel Electric-Start",
-      "Trench Width: 100-250 mm | Max Depth: 1200 mm (4 Ft)",
+      "Width: 120-300 mm | Depth: 500-1000 mm (Chain-Dep.)",
       "Chain: Tungsten-Carbide Tipped + Auger Deflector",
       "Speed: 1-3 m/min | Self-Propelled Lug Wheels"
     ],

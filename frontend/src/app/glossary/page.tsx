@@ -68,8 +68,26 @@ const glossaryTerms = [
   {
     term: "Self-Propelled Portable Chain Trencher (KG-TR15D Class)",
     category: "Commercial Trenching",
-    definition: "A walk-behind 15 HP (455cc OHV Diesel, Electric Start) chain trencher equipped with tungsten-carbide cutting teeth to excavate 100–250mm narrow trenches up to 1200mm deep without needing an excavator or tractor.",
-    impact: "Built for solar EPC DC/AC cable alleys, OFC fiber conduits, and HDPE drip irrigation mainlines where backhoes cannot fit."
+    definition: "A walk-behind 15 HP (455cc OHV Diesel, Electric Start with built-in 12V battery) wheeled chain trencher on pneumatic rubber tyres (~220 kg) with a hydraulic boom lift and 360° rotatable handle. Fixed-width booms cut 120×900 mm, 150×900 mm, 200×800 mm, or 200×1,000 mm (Single Chain) and 250×700 mm or 300×500–600 mm (Double Chain).",
+    impact: "Built for solar EPC LV DC/AC cable alleys, private/campus OFC ducts, and HDPE drip irrigation mainlines where wide excavators cannot enter."
+  },
+  {
+    term: "Cable Trenching Machine",
+    category: "Commercial Trenching",
+    definition: "A narrow-slot excavation machine (120–300 mm wide) purpose-built for laying underground power, solar DC/AC, and optical fiber (OFC) cables with vertical trench walls, side-discharge soil removal, and minimal backfill volume compared to a backhoe bucket.",
+    impact: "Cuts backfill restoration labor by reducing excavated spoil width from 450–600 mm (JCB bucket) down to 120–200 mm (Single Chain)."
+  },
+  {
+    term: "IS 1255 Underground Cable Burial Depth",
+    category: "Electrical Standards (India)",
+    definition: "Indian Standard code of practice for power cables up to 33 kV: measured from finished ground level to the top of the cable — LV/LT (up to 1.1 kV) 0.75 m, MV (3.3–11 kV) 0.90 m, and HV (22–33 kV) 1.05 m — plus a 75 mm sifted sand bed below, 75 mm sand cushion above, protective brick/RCC tile cover, and warning tape.",
+    impact: "Adding 75 mm bedding puts LV trench bottom near 0.83 m (covered by a 150×900 mm Single Chain portable trencher), while 22–33 kV requires heavier equipment."
+  },
+  {
+    term: "Single-Chain vs Double-Chain Trencher (Inverse Width-Depth)",
+    category: "Commercial Trenching",
+    definition: "On a 15 HP single-cylinder walk-behind frame, trench width is fixed by the chain/boom setup while depth is adjustable. Single-chain booms cut narrower and deeper (120–200 mm W × 800–1,000 mm D); double-chain booms cut wider and shallower (250–300 mm W × 500–700 mm D) to avoid torque overload, chain breakage, and lateral tipping.",
+    impact: "Always select Single Chain for depth-critical IS 1255 cables and Double Chain only for wide, shallower multi-duct or header trenches."
   },
   {
     term: "Rear-Rotary (Back-Rotary) PTO Power Weeder (186F Diesel)",

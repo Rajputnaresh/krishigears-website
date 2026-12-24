@@ -865,7 +865,8 @@ export default function Home() {
               { href: "/blog/high-pressure-washer-machine-commercial-car-tractor-wash-guide-india", title: "High Pressure Washer Guide", desc: "1550W–2800W induction washers for tractors, dairy & car wash" },
               { href: "/blog/petrol-chainsaw-lakdi-katne-ki-machine-india-buyers-guide-2026", title: "Petrol Chainsaw Buyers Guide", desc: "54.5cc–72cc lakdi katne ki machine & 18\"–24\" bar sizing" },
               { href: "/blog/thermal-fogging-machine-mosquito-poultry-agriculture-guide-india", title: "Thermal Fogging Machine Guide", desc: "Pulse-jet KG-FG180 vs cold ULV for mosquito & poultry control" },
-              { href: "/blog/portable-chain-trencher-india-kg-tr15d-solar-drip-cabling-guide", title: "Portable Chain Trencher (KG-TR15D)", desc: "455cc OHV diesel, 100–250mm × 1200mm solar & drip cabling" },
+              { href: "/blog/portable-chain-trencher-india-kg-tr15d-solar-drip-cabling-guide", title: "Portable Chain Trencher (KG-TR15D)", desc: "455cc OHV diesel, 120–300mm × 500–1,000mm solar & drip cabling" },
+              { href: "/blog/cable-trenching-machine-solar-epc-ofc-boq-is-1255-india", title: "Cable Trenching Machine (IS 1255 BOQ)", desc: "Solar DC/AC 0.75 m, 11 kV 0.90 m & DoT OFC 1.65 m contractor guide" },
               { href: "/blog/power-weeder-subsidy-west-bengal-matir-katha-wbfms-2026", title: "WB Matir Katha & SMAM Subsidy", desc: "WBFMS 2026 power weeder subsidy & 5% GST invoice checklist" },
             ].map((g) => (
               <Link key={g.href} href={g.href} className="border border-zinc-800 rounded-xl p-4 bg-zinc-900/40 hover:border-lime-500/60 transition block space-y-1">

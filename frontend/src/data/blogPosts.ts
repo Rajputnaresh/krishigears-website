@@ -3103,36 +3103,36 @@ A mechanized earth auger drills a uniform, deep post hole in under 45 seconds. K
     created_at: "2026-12-01T10:00:00Z",
     tags: ["Cable Trencher Machine", "KG-TR15D", "Solar EPC Trenching", "Drip Irrigation Trencher"],
     meta_title: "Chain Trencher KG-TR15D India Guide (2026)",
-    meta_description: "Compare KrishiGears KG-TR15D 15 HP 455cc diesel portable chain trencher (100-250mm x 1200mm) & JCB backhoes for solar cables, OFC & HDPE drip.",
-    content: `Solar EPC contractors, telecom OFC crews, and drip irrigation installers across India lose days of project time when excavating narrow 100mm to 250mm trenches with oversized JCB backhoes or slow manual labor. A JCB bucket disturbs excess soil, struggles between tight solar module rows, and multiplies backfilling labor.
+    meta_description: "Compare KrishiGears KG-TR15D 15 HP 455cc diesel portable chain trencher (120-300mm W x 500-1000mm D) vs JCB backhoes for solar cables, OFC & HDPE drip.",
+    content: `Solar EPC contractors, telecom OFC crews, and drip irrigation installers across India lose days of project time when excavating narrow 120mm to 300mm trenches with oversized JCB backhoes or slow manual labor. A JCB bucket disturbs excess soil, struggles between tight solar module rows, and multiplies backfilling labor.
 
 ## 1. KG-TR15D vs Backhoe Loader Comparison
 
-| Machine / Method | Engine / Power | Trench Width & Depth | Best Application | Retail Benchmark (Incl. GST) |
+| Machine / Method | Engine / Power | Trench Width & Depth | Best Application | Retail Benchmark (GST Invoice) |
 | :--- | :--- | :--- | :--- | :--- |
-| **KrishiGears KG-TR15D** | 15 HP (455cc OHV Diesel, Electric Start) | 100–250 mm width x up to 1,200 mm depth | Solar DC/AC cable alleys, OFC fiber, HDPE drip mainlines | Single Chain ₹3,50,000 / Double Chain ₹3,90,000 |
-| **JCB / Manual Crew** | 76 HP Backhoe / Manual | 450–600 mm+ excess spoil | Wide civil foundations only | High rental & restoration cost |
+| **KrishiGears KG-TR15D** | 15 HP (455cc OHV Diesel, 12V Electric Start) | SC: 120–200 mm W × 800–1,000 mm D · DC: 250–300 mm W × 500–600 mm D | Solar LV DC/AC cable alleys (IS 1255), private OFC fiber, HDPE drip mainlines | Single Chain ₹3,50,000 / Double Chain ₹3,90,000 |
+| **JCB / Manual Crew** | 76 HP Backhoe / Manual | 450–600 mm+ excess spoil | Wide civil foundations & rock | High rental & restoration cost |
 
 ## 2. Step-by-Step Site Deployment Checklist
 
 1. **Mark Conduit Alignment**: String-line the trench route along solar array corridors or drip sub-mains, ensuring overhead clearances and underground utility sweeps are marked.
-2. **Select Chain & Cutter Width**: Configure single-chain (100–150mm) for 2-inch HDPE and DC cable conduits, or double-chain (200–250mm) for armored AC cables and dual drainage lines.
-3. **Set Boom Depth & Creeper Feed**: Lower the tungsten-carbide chain boom gradually into the ground and maintain steady ground speed so spoil ejects cleanly along one side of the trench for fast backfilling.
+2. **Select Chain & Cutter Width**: Configure fixed-width single-chain (120–200 mm W × 800–1,000 mm D) for IS 1255 LV cables and 2–4 inch HDPE pipes, or double-chain (250–300 mm W × 500–600 mm D) for wider headers and dual ducts.
+3. **Set Boom Depth & Creeper Feed**: Lower the cutting-chain boom hydraulically into the ground and maintain steady ground speed so spoil ejects cleanly along one side of the trench for fast backfilling.
 
 ## Frequently Asked Questions (Solar & Drip Contractors)
 
 ### Q: Why choose KG-TR15D over a JCB backhoe for solar plant cable trenching?
-**Expert Resolution:** KG-TR15D cuts clean 100–250mm narrow trenches directly between installed solar mounting structures where heavy backhoes cannot enter, reducing backfill compaction time and spoil waste.
+**Expert Resolution:** KG-TR15D cuts clean 120–200 mm (SC) or 250–300 mm (DC) narrow trenches directly between installed solar mounting structures where heavy backhoes cannot enter, reducing backfill compaction time and spoil waste.
 
 ### Q: What is the difference between Single Chain and Double Chain KG-TR15D?
-**Expert Resolution:** Single Chain (₹3,50,000 benchmark) handles narrow cable and drip lateral trenches, while Double Chain (₹3,90,000 benchmark) provides wider clearance for larger HDPE mainlines and dual armored cables.
+**Expert Resolution:** Single Chain (₹3,50,000 benchmark) digs deeper and narrower (120×900, 150×900, 200×800, 200×1,000 mm) for LV cables and drip mainlines, while Double Chain (₹3,90,000 benchmark) digs wider and shallower (250×700, 300×500–600 mm) for dual armored ducts and wider headers.
 
 ### Q: Does KrishiGears supply trencher replacement chains and carbide teeth?
-**Expert Resolution:** Yes. Replacement digging chains, tungsten-carbide cutter teeth, and wear sprockets are procured per confirmed model order with GST invoicing and dispatch timing shared on quotation.
+**Expert Resolution:** Yes. Replacement digging chains, alternating left-middle-right (2+1+2) cutter blades, and wear sprockets are procured per confirmed model order with GST invoicing and dispatch timing shared on quotation.
 
 ---
 
-**Compare prices & specs:** see the [portable trencher price guide 2026 (KG-TR15D) on FarmingTools.in](https://farmingtools.in/pages/portable-trenchers) — price, digging depth, ₹/metre trenching costs and FAQ.
+**Compare prices & specs:** see the [portable trencher price guide 2026 (KG-TR15D) on FarmingTools.in](https://farmingtools.in/pages/portable-trenchers) — plus our [Cable Trenching Machine & IS 1255 BOQ Guide](/blog/cable-trenching-machine-solar-epc-ofc-boq-is-1255-india) and [Trencher Spares & Maintenance Guide](/blog/trencher-machine-spare-parts-chain-teeth-maintenance-guide-india).
 `
   },
   "commercial-stainless-steel-food-dehydrator-machine-india-guide": {
@@ -3798,6 +3798,206 @@ Browse all 59 models in [Brush Cutters on FarmingTools.in](https://farmingtools.
 
 ### Q: What is the safest way to use a brush cutter as a small grass cutting machine for home or farm?
 **Answer:** Use a nylon trimmer head (not steel blades) around stones, fencing, and concrete edges, wear eye/shin protection, and always keep the debris guard securely bolted.`
+  },
+  "cable-trenching-machine-solar-epc-ofc-boq-is-1255-india": {
+    slug: "cable-trenching-machine-solar-epc-ofc-boq-is-1255-india",
+    title: "Cable Trenching Machine for Solar EPC & OFC BOQs in India (2026): IS 1255 & DoT Standards",
+    excerpt: "Contractor and procurement head guide to sizing cable trenching machines for Indian solar parks and OFC projects using IS 1255 burial depths, sand bedding specs, and DoT/BharatNet boundaries.",
+    cover_image: "/images/catalog/hero-verified/tr15d-wheeled-front.webp",
+    created_at: "2026-12-24T21:30:00Z",
+    tags: ["Cable Trenching Machine", "IS 1255", "Solar EPC", "OFC Trenching", "KG-TR15D", "B2B Contractor"],
+    meta_title: "Cable Trenching Machine IS 1255 BOQ India",
+    meta_description: "EPC BOQ guide for cable trenching machines in India: IS 1255 LV 0.75 m, 11 kV 0.90 m, 22-33 kV 1.05 m & DoT OFC 1.65 m limits. KG-TR15D ₹3.50L–₹3.90L.",
+    content: `**Quick Answer:** For Indian solar EPC contractors, a **15 HP diesel wheeled cable trenching machine** (\`KrishiGears KG-TR15D\`, **₹3,50,000** Single Chain / **₹3,90,000** Double Chain retail benchmark) handles **IS 1255 LV (&le;1.1 kV) buried DC/AC cables (0.75 m depth to top of cable; ~0.83 m trench bottom including 75 mm sand bed)** cleanly inside solar-panel alleys. It is **not** sized for 22–33 kV HV corridors (1.05 m+) or DoT/BharatNet highway trunk OFC (1.65 m × 45 cm).
+
+## 1. BOQ Compliance Matrix: IS 1255, DoT/BharatNet & TNAU
+
+| Tender / Code | Depth to Top of Cable / Pipe | Est. Trench Bottom (Incl. Bedding) | 15 HP Portable Chain Trencher Fit |
+| :--- | :--- | :--- | :--- |
+| **IS 1255 LV / LT (&le;1.1 kV)** &amp; Solar DC | **0.75 m** (75 cm) | ~0.83 m (+75 mm sand) | **YES** — Single Chain 150×900 mm or 200×1,000 mm |
+| **IS 1255 MV (3.3–11 kV AC Export)** | **0.90 m** (90 cm) | ~0.98 m (+75 mm sand) | **Borderline** — 200×1,000 mm SC soft soil only |
+| **IS 1255 HV (22–33 kV)** | **1.05 m** (105 cm) | ~1.13 m (+75 mm sand) | **NO** — deploy excavator or heavy tractor rig |
+| **DoT / BharatNet OFC (Trunk Duct)** | **1.65 m** × 45 cm wide | 1.65 m+ | **NO** (rocky exception 30–50 cm needs written approval) |
+| **Private Campus / Farm / CCTV OFC** | 0.45–0.90 m (site spec) | 0.50–0.95 m | **YES** — Single Chain 120×900 mm or 150×900 mm |
+| **TNAU Drip Mainline / Sub-main** | **0.30–0.45 m** (0.75 m road cross) | 0.35–0.50 m | **YES** — Single Chain 120–150 mm |
+
+## 2. Standard Cable Trench Cross-Section (IS 1255 Checklist)
+
+1. **Excavate clean vertical slot:** Maintain straight bottom free of sharp stones and root stubs.
+2. **Place 75 mm sifted sand bedding:** Cushions LV/MV power cable insulation against soil stones.
+3. **Lay cable &amp; second 75 mm sand layer:** Follow manufacturer minimum bend radius; avoid stretching.
+4. **Install mechanical protection:** Place second-class bricks, RCC slabs, or stoneware tiles over the sand.
+5. **Add warning tape &amp; crossing sleeves:** Lay route-marker tape above protection layer and use GI/HDPE sleeves at road crossings.
+
+## 3. Fleet Pricing &amp; Procurement Terms
+
+- **KrishiGears KG-TR15D (15 HP / 455cc Diesel, Pneumatic Tyres, ~220 kg):** Single Chain **₹3,50,000** · Double Chain **₹3,90,000** (retail benchmarks; confirm B2B/bulk freight &amp; exact HSN/GST rate on written quotation).
+- **Mecstroke TR15D Alternative:** Single Chain **₹3,74,360** · Double Chain **₹3,91,510**.
+- **Built-in 12V battery, hydraulic boom lift, 360° rotatable handlebar**, and **11 free crate spare items** listed on manufacturer packing specs (confirm exact kit on quote).
+
+See live B2C retail specs at [Portable Trenchers on FarmingTools.in](https://farmingtools.in/pages/portable-trenchers), read the [FarmingTools Cable Trenching &amp; IS 1255 Guide](https://farmingtools.in/blogs/krishigears-farming-knowledge-hub/cable-trenching-machine-india-is-1255-solar-ofc-guide), or request a BOQ quote on [KG-TR15D B2B Desk](/products/kg-tr15d-trencher).
+
+## Frequently Asked Questions (Cable Trenching BOQ FAQ)
+
+### Q: Does a 150×900 mm single-chain trencher pass IS 1255 LV 1.1 kV inspection?
+**Expert Resolution:** Yes. IS 1255 requires 0.75 m depth from finished ground level to the top of the LV cable. Adding 75 mm of bottom sand bedding places trench excavation near 0.83 m, leaving practical clearance inside a 900 mm single-chain boom.
+
+### Q: Can a walk-behind cable trencher replace a tractor trencher on BharatNet highway tenders?
+**Expert Resolution:** No. Standard BharatNet/DoT open trenches require 1.65 m depth × 45 cm width in normal soil, which exceeds the structural reach of a 15 HP walk-behind unit. Reserve portable trenchers for solar alleys, campus fiber, agricultural drip, and last-mile drops.
+
+### Q: What documents does KrishiGears provide for EPC/contractor procurement?
+**Expert Resolution:** KrishiGears India Private Limited issues compliant GST tax invoices (GSTIN: 08AANCK2216L1ZA), confirmed configuration sheets (chain width/depth &amp; spare kit), standard 6-month OEM engine warranty terms (optional 1-year Gold Shield upgrade), and pan-India dispatch tracking from Jaipur.`
+  },
+  "what-is-a-chain-trencher-types-widths-soil-limits-contractors": {
+    slug: "what-is-a-chain-trencher-types-widths-soil-limits-contractors",
+    title: "What Is a Chain Trencher? Width-Depth Physics, Soil Limits & Types for Contractors (2026)",
+    excerpt: "Engineering primer on trenchers for Indian contractors: disambiguation, four trencher classes, fixed-width inverse width-depth physics, and realistic murum/clay soil limits.",
+    cover_image: "/images/catalog/hero-verified/tr15d-wheeled-side.webp",
+    created_at: "2026-12-24T21:35:00Z",
+    tags: ["What Is a Trencher", "Chain Trencher", "Trencher Width Depth", "Contractor Equipment", "Trench Cutter"],
+    meta_title: "What Is a Chain Trencher? Engineering Guide",
+    meta_description: "Engineering guide to trencher machines in India: 4 trencher types, 6-row fixed-width inverse depth matrix (120–300 mm × 500–1,000 mm) & soil limits.",
+    content: `**Quick Answer:** A **chain trencher** is a self-propelled or tractor-driven excavation machine fitted with a continuous toothed steel chain on an adjustable boom to cut narrow, flat-bottomed trenches (**120–300 mm wide** on 15 HP walk-behind models). For contractors specifying a tender or fleet purchase, remember two engineering truths: **(1) width is fixed per chain/boom setup while depth is adjustable**, and **(2) width and depth are inversely proportional** on a single-cylinder 15 HP frame.
+
+## 1. Six-Row Fixed-Width × Max-Depth Matrix (15 HP Class)
+
+| Fixed Trench Width | Max Adjustable Depth | Chain Configuration | Contractor Application |
+| :--- | :--- | :--- | :--- |
+| **120 mm** (12 cm) | **900 mm** (90 cm) | Single Chain | Drip sub-mains, narrow private OFC &amp; DC lines |
+| **150 mm** (15 cm) | **900 mm** (90 cm) | Single Chain | IS 1255 LV (&le;1.1 kV) solar cables, 50–110 mm HDPE |
+| **200 mm** (20 cm) | **800 mm** (80 cm) | Single Chain | Larger rural water pipelines &amp; ducts |
+| **200 mm** (20 cm) | **1,000 mm** (100 cm) | Single Chain | Deeper LV / borderline 11 kV in soft soil (verify boom) |
+| **250 mm** (25 cm) | **700 mm** (70 cm) | Double Chain | Dual cable ducts &amp; orchard drainage |
+| **300 mm** (30 cm) | **500 mm** (up to 600 mm*) | Double Chain | Wider shallow irrigation headers |
+
+*Supplier TR15D reference notes up to 600 mm on 300 mm double chain in light soil; manufacturer ratings conservatively specify 500 mm.*
+
+## 2. Why Width and Depth Cannot Both Be Maximized Simultaneously
+
+1. **Torque &amp; Cutting Resistance:** A 15 HP / 455cc single-cylinder diesel engine delivers finite shaft torque. Widening the cut multiplies soil volume lifted per chain revolution; running maximum width and maximum depth together stalls the engine, snaps chain links, and overloads the reducer gearbox.
+2. **Counterweight &amp; Lateral Stability:** At ~220 kg with **pneumatic rubber tyres** (no tractor ballast), excessive soil overturning resistance tilts the frame sideways and pulls it off line—creating operator safety hazards.
+
+## 3. Four Trencher Classes Compared (Plus Trench Cutter Note)
+
+- **Portable Walk-Behind Chain Trencher (7–15 HP):** Best for farms, orchards, solar rows, and campus utilities (we supply **KG-TR15D** &amp; **Mecstroke TR15D**).
+- **Tractor-Mounted PTO Chain Trencher (35–180 HP):** Open-corridor 1.2–2.0 m deep trunking (we do *not* sell PTO models).
+- **Wheel / Disc Trencher:** Hard asphalt or rock-shoulder micro-trenching.
+- **Civil Hydromill / Trench Cutter:** Heavy diaphragm-wall piling equipment for metro/dam foundations — distinct from agricultural/utility chain trenchers.
+
+## 4. Honest Soil Limits (Where to Stop and Use an Excavator)
+
+Loam, dry/moist clay, small roots, and weathered murum perform well with alternating **left-middle-right (2+1+2)** carbon-steel cutters. Solid granite/basalt rock or buried boulders exceed walk-behind capability (CPWD hard-rock benchmark: ₹2,047.30/m). Always perform a 10 m site trial before committing contractor completion timelines.
+
+See the retail buyer overview at [What Is a Trencher Machine? on FarmingTools.in](https://farmingtools.in/blogs/krishigears-farming-knowledge-hub/what-is-a-trencher-machine-types-uses-guide-india) or request specs on [KG-TR15D](/products/kg-tr15d-trencher).
+
+## Frequently Asked Questions (Chain Trencher Engineering FAQ)
+
+### Q: Why can't I switch trench width on the same boom in 5 minutes?
+**Expert Resolution:** On self-propelled 15 HP chain trenchers, each boom/chain assembly has a fixed cutting width (e.g., 150 mm SC or 300 mm DC). Only trench depth is hydraulically adjustable from 500 mm down to the boom's rated maximum.
+
+### Q: How do alternating left-middle-right cutters prevent stalling?
+**Expert Resolution:** Manufacturer chains assemble blades in alternating left (2 cutters), middle (1 cutter), and right (2 cutters) sets, distributing lateral shear load symmetrically and sweeping loose spoil toward the side-discharge auger.`
+  },
+  "trencher-machine-spare-parts-chain-teeth-maintenance-guide-india": {
+    slug: "trencher-machine-spare-parts-chain-teeth-maintenance-guide-india",
+    title: "Trencher Machine Spare Parts, Chain Teeth & Preventive Maintenance Guide (India 2026)",
+    excerpt: "B2B workshop, dealer & EPC fleet checklist covering the 11 free crate spare items included with TR15D chain trenchers, chain-tensioning checks, alternating cutter geometry & bulk spares quoting.",
+    cover_image: "/images/catalog/hero-verified/tr15d-wheeled-op.webp",
+    created_at: "2026-12-24T21:40:00Z",
+    tags: ["Trencher Spare Parts", "Trencher Chain Price", "Chain Trencher Maintenance", "KG-TR15D", "Dealer Spares"],
+    meta_title: "Trencher Spare Parts & Chain Guide India 2026",
+    meta_description: "TR15D chain trencher spare parts checklist: 11 included crate items, alternating 2+1+2 cutter sets, tensioning intervals & B2B bulk spares quotes.",
+    content: `**Quick Answer:** Every commercial **TR15D 15 HP chain trencher** ships with a manufacturer packing kit of **11 spare &amp; service items** (manual, tool kit, sprocket, filter, lift switch, steering cable, 2 chain connectors, 2 chain links, 2 V-belts, 4 nuts, and 4 screws — confirm exact contents on quotation). Contractors running multi-site solar or drip projects should pre-stock spare **cutter blades, connectors, V-belts, and oil/air filters** to prevent mid-project downtime.
+
+## 1. Included Manufacturer Spare Kit (11 Items Reference)
+
+| Spare / Kit Item | Qty | Wear / Service Role |
+| :--- | :--- | :--- |
+| English Operation Manual | 1 pc | Torque specs, safety &amp; startup checks |
+| Basic Tool Kit | 1 pc | Field chain-tension &amp; bolt adjustments |
+| Drive Sprocket | 1 pc | High-wear chain engagement gear |
+| Filter | 1 pc | Engine air/fuel intake protection in dusty trenches |
+| Hydraulic Lift Switch | 1 pc | Boom depth-control electrical switch |
+| Steering Cable | 1 pc | 360° handlebar turn linkage |
+| Chain Connectors (Master Links) | 2 pcs | Rapid field chain repair / re-linking |
+| Chain Links | 2 pcs | Boom chain replacement segments |
+| V-Belts | 2 pcs | Power-transfer consumable belt set |
+| Mounting Nuts | 4 pcs | Cutter &amp; guard replacement fasteners |
+| Mounting Screws / Bolts | 4 pcs | Cutter &amp; guard replacement fasteners |
+
+## 2. Cutter Geometry: Alternating Left-Middle-Right (2+1+2) Sets
+
+Whether configured as Single Chain or Double Chain, blades install alternately in **left (2 cutters), middle (1 cutter), and right (2 cutters)** assemblies. Replace worn cutters in matched opposing pairs rather than leaving one side dull—imbalanced drag pulls the wheeled chassis off the string-line and accelerates sprocket tooth wear.
+
+## 3. Daily &amp; 50-Hour Contractor Maintenance Schedule
+
+1. **Before Every Shift:** Inspect pneumatic tyre pressure, fuel/engine oil level, 12V battery terminals, safety guards, and chain sag (adjust slack per manual so chain doesn't whip off the boom nose).
+2. **After Every 100–200 m in Abrasive Soil:** Clear compacted clay from the side-discharge dumping auger and check cutter-bolt torque.
+3. **Every 50 Operating Hours:** Clean/service air filter (dust is the #1 455cc diesel killer), inspect V-belt glazing/tension, check hydraulic lift cylinder hoses for seepage, and inspect master-link clips.
+
+## 4. Ordering Replacement Trencher Chains &amp; Consumables (B2B)
+
+Because chain pitch, boom width, and sprocket splines vary across batches, send a **clear photo of your old chain link pitch, tooth width, and machine nameplate** to our Jaipur wholesale desk ([Bulk Order Desk](/bulk-order) or WhatsApp **+91 60060 78815**) before ordering. GST tax invoices (GSTIN: 08AANCK2216L1ZA) and dispatch lead times are confirmed in writing on every quote.
+
+Also see [Portable Trencher Price &amp; Specs Hub on FarmingTools.in](https://farmingtools.in/pages/portable-trenchers) and [168F/170F/GX35 General Fitment Guide](/spare-parts/168f-170f-gx35-fitment-guide).
+
+## Frequently Asked Questions (Trencher Spares &amp; Chain FAQ)
+
+### Q: How do I get the exact trencher machine chain price for my boom?
+**Expert Resolution:** Trencher chain pricing depends on fixed boom width (120, 150, 200, 250, or 300 mm), single vs double chain, boom length, and tooth spec. Share your model code and chain link pitch on WhatsApp (+91 60060 78815) for a confirmed GST quotation.
+
+### Q: Can individual worn blades be replaced without buying a whole new chain?
+**Expert Resolution:** Yes, individual cutters fastened with high-tensile bolts/nuts can be swapped when worn, provided the base roller chain links and pins remain within stretch limits.
+
+### Q: What warranty covers the KG-TR15D trencher engine and wear parts?
+**Expert Resolution:** Standard 6-month OEM engine warranty applies (paid 1-year Gold Shield upgrade available; confirm exact model terms on quotation). Wear consumables such as cutter teeth, V-belts, filters, and chains are normal maintenance items.`
+  },
+  "portable-chain-trencher-vs-tractor-mounted-pto-epc-fleet-guide": {
+    slug: "portable-chain-trencher-vs-tractor-mounted-pto-epc-fleet-guide",
+    title: "Portable Chain Trencher vs Tractor-Mounted PTO Trencher: EPC Fleet Capex Guide (2026)",
+    excerpt: "Objective fleet-planning comparison for Indian EPC contractors and rental operators: 15 HP walk-behind portable trencher (₹3.50L–₹3.92L) vs 7 HP mini vs 35–180 HP tractor-mounted PTO rigs.",
+    cover_image: "/images/catalog/hero-verified/tr15d-wheeled-field.webp",
+    created_at: "2026-12-24T21:45:00Z",
+    tags: ["Tractor Mounted Trencher", "Tractor Trencher Machine Price", "Portable vs Tractor Trencher", "EPC Fleet", "Mini Trencher"],
+    meta_title: "Portable vs Tractor Trencher EPC Fleet Guide",
+    meta_description: "EPC capex guide: 15 HP portable chain trencher (₹3.50L–₹3.92L, no tractor) vs tractor PTO trencher (₹3.25L–₹36L + creeper tractor) vs 7 HP mini.",
+    content: `**Quick Answer:** **KrishiGears supplies self-propelled walk-behind portable trenchers exclusively** (\`KG-TR15D\` **₹3,50,000–₹3,90,000**; \`Mecstroke TR15D\` **₹3,74,360–₹3,91,510**) — we do **not** manufacture or sell tractor-mounted PTO trenchers (such as Rudra or other third-party PTO rigs). For contractors choosing between asset classes, walk-behind 15 HP units win on **total deployed capex, solar-alley access, and pickup portability**, while PTO rigs belong on **open 1.2–2.0 m trunk corridors** where a creeper-gear tractor is already owned.
+
+## 1. Total Deployed Fleet Capex &amp; Access Matrix (India, 2026)
+
+| Fleet Parameter | 7 HP Mini Walk-Behind | 15 HP Portable (TR15D Class) | Tractor-Mounted (PTO Rig) |
+| :--- | :--- | :--- | :--- |
+| **Attachment / Machine Price** | ₹1.30–1.50 lakh | **₹3.50–3.92 lakh** | ₹3.25–6.00 L (heavy OFC ₹14–36 L)* |
+| **Carrier Tractor Required?** | No | **No (self-propelled, 12V start)** | **Yes — 35–180 HP creeper-gear tractor** |
+| **Trench Width × Depth** | ~100 mm W (light duty) | 120–300 mm W × 500–1,000 mm D | 150–800 mm W × 1,200–2,000 mm D |
+| **Transport Weight** | Lightweight | ~220 kg (light pickup ramp) | 1,230–1,430 kg+ (flatbed / tractor haul) |
+| **Min Row Clearance** | Narrow | Tight solar arrays &amp; orchards | Wide open straight corridors only |
+| **Speed (Soil-Dependent)** | Low / occasional | Up to ~100 m/hr | 150–300 m/hr |
+
+*Indicative Indian market listings surveyed Dec 2026. Tractor PTO rigs require slow creeper gears—standard tractor low gears run too fast and overload chain drives.*
+
+## 2. Three Clear Fleet Rules for Solar, Drip &amp; Utility Contractors
+
+1. **Choose 15 HP Portable (KG-TR15D)** when burying IS 1255 LV solar DC cables (0.75 m depth), drip mainlines (30–45 cm), and private campus OFC across scattered small-to-medium sites without owning a creeper tractor.
+2. **Choose a 7 HP Mini Trencher** only for occasional shallow lines on your own farm in soft soil — not continuous daily paid contracting.
+3. **Rent or Procure a Third-Party Tractor PTO Rig / Excavator** for highway BharatNet trunks (1.65 m deep × 45 cm wide), 22–33 kV HV corridors (1.05 m+), or multi-kilometre open pipelines in hard rock.
+
+## 3. Illustrative Contractor Payback (TN RKVY Benchmark)
+
+Using the official Tamil Nadu RKVY machine trenching benchmark (**₹23/m** vs **~₹47/m** manual labor), a **₹3,50,000** Single-Chain KG-TR15D grosses ~₹9,200/day equivalent at 400 m/day (~38 working days before diesel, operator, cutter wear &amp; maintenance) or ~19 days at 800 m/day. Verify actual output with a 10 m field test on target soil before bidding fixed-rate contracts.
+
+Compare retail specs on [Portable vs Mini vs Tractor Trencher on FarmingTools.in](https://farmingtools.in/blogs/krishigears-farming-knowledge-hub/portable-vs-mini-vs-tractor-mounted-trencher-india-2026) or request a contractor quote on [KG-TR15D](/products/kg-tr15d-trencher).
+
+## Frequently Asked Questions (EPC Fleet Comparison FAQ)
+
+### Q: Does KrishiGears sell Rudra or other tractor-mounted trenchers?
+**Expert Resolution:** No. Rudra and other tractor-mounted PTO trenchers belong to third-party manufacturers. KrishiGears deals exclusively in self-propelled walk-behind portable chain trenchers (KG-TR15D and Mecstroke TR15D).
+
+### Q: What is the biggest hidden cost of buying a tractor-mounted trencher attachment?
+**Expert Resolution:** The creeper-gear tractor requirement and mobilization logistics. If your fleet does not already own a 45–180 HP tractor with creeper gearing, total investment rises past ₹10–25 lakh before hauling attachments between sites.
+
+### Q: Are walk-behind chain trenchers covered by PMKSY or SMAM subsidy?
+**Expert Resolution:** PMKSY Per Drop More Crop covers drip/sprinkler hardware rather than standalone walk-behind chain trenchers. SMAM eligibility for walk-behind chain trenchers is unverified — check your state's approved DBT portal list in writing before budgeting subsidy.`
   },
 };
 

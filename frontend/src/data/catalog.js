@@ -1885,7 +1885,7 @@ const CURATED_PRODUCTS = [
       "Engine": "15 HP / 455cc Commercial 4-Stroke OHV Diesel (Electric Start)",
       "Excavation Speed": "1 to 3 Meters/Min (~60–100 Meters/Hour)",
       "Trench Dimensions": "Single Chain: 150 mm × 900 mm (12–20 cm configurable) · Double Chain: 300 mm × 500–600 mm (25–30 cm configurable)",
-      "Chain Teeth": "27 Tungsten Carbide Rock & Soil Cutters",
+      "Chain Teeth": "Carbon-steel chain with alternating left-middle-right (2+1+2) blades & cutters",
       "Drive System": "Self-Propelled Heavy-Duty Roller Chain Drive",
       "Applications": "Drip Irrigation, Optical Fiber & Electrical Conduits"
     },
@@ -1894,7 +1894,7 @@ const CURATED_PRODUCTS = [
       "10x faster than manual trenching crews",
       "High-tensile alloy digging chain with heat-treated sprockets",
       "PAN India delivery with verified GST tax invoice",
-      "12-month commercial warranty with OEM replacement chain spares"
+      "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + model-matched spare parts coordination"
     ],
     "applications": [
       "Agricultural drip sub-main pipeline installation",

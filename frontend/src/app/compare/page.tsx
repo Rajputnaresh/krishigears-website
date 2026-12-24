@@ -47,7 +47,7 @@ const COMPARISON_ROWS = [
     category: "Portable Self-Propelled Chain Trencher",
     krishigears: "KrishiGears KG-TR15D (15 HP / 455cc Diesel, Electric Start)",
     price: "₹3,50,000 (SC) / ₹3,90,000 (DC)",
-    advantage: "Dedicated 100–250mm x up to 1200mm solar cable, OFC & drip mainline trencher (~60–100 m/hr) with tungsten-carbide chain.",
+    advantage: "Dedicated 120–300 mm W × 500–1,000 mm D (chain-dependent; pneumatic tyres, ~60–100 m/hr) solar cable, OFC & drip mainline trencher.",
     href: "/products/kg-tr15d-trencher",
   },
   {

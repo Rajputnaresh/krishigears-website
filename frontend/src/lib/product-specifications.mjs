@@ -140,7 +140,7 @@ export const CATEGORY_FAQS = {
   "commercial-contractor-fleet": [
     {
       question: "What is the best portable chain trencher in India for solar cables and drip irrigation?",
-      answer: "The KrishiGears KG-TR15D 15 HP (455cc OHV Diesel, Electric Start) Self-Propelled Portable Chain Trencher is built for solar farm DC/AC cable trenching, optical fiber cable (OFC) laying, and HDPE drip irrigation mainlines up to 1200mm depth and 100–250mm width (single-chain ₹3,50,000; double-chain ₹3,90,000 retail benchmark)."
+      answer: "The KrishiGears KG-TR15D 15 HP (455cc OHV Diesel, Electric Start with 12V battery) Self-Propelled Portable Chain Trencher on pneumatic tyres is built for solar farm LV DC/AC cable trenching (IS 1255 0.75 m depth), campus/private OFC laying, and HDPE drip mainlines: 120–200×800–1,000 mm (Single Chain ₹3,50,000) or 250–300×500–700 mm (Double Chain ₹3,90,000 retail benchmark)."
     },
     {
       question: "How deep does the KrishiGears KG-EEA700 Solar Earthing Auger drill?",
