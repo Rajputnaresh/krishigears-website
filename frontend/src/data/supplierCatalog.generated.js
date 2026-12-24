@@ -7739,7 +7739,7 @@ export const SUPPLIER_PRODUCTS = [
 "slug": "kg-fj-600",
 "category": "power-weeders",
 "featured": false,
-"name": "KrishiGears KG-FJ-600 Power Weeders — Honda engine named in supplier title",
+"name": "KrishiGears KG-FJ-600 Power Weeders",
 "model": "KG-FJ-600",
 "badges": [
 "B2B Quote",
@@ -7749,12 +7749,10 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-fj-600-1.png"
 ],
 "specs": {
-"Detail": "Honda engine named in supplier title",
 "Model": "KG-FJ-600"
 },
 "features": [
-"KrishiGears KG-FJ-600 — Power Weeders — Honda engine named in supplier title",
-"Detail: Honda engine named in supplier title",
+"KrishiGears KG-FJ-600 — Power Weeders",
 "Model: KG-FJ-600",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
@@ -13208,12 +13206,10 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-kp-1050-1.jpg"
 ],
 "specs": {
-"Detail": "7.5 HP in one supplier title",
 "Model": "KG-KP-1050"
 },
 "features": [
 "KrishiGears KG-KP-1050 — AE",
-"Detail: 7.5 HP in one supplier title",
 "Model: KG-KP-1050",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
@@ -13372,7 +13368,7 @@ export const SUPPLIER_PRODUCTS = [
 "slug": "kg-gx-160",
 "category": "power-weeders",
 "featured": false,
-"name": "KrishiGears KG-GX-160 Power Weeders — 7.5 HP in supplier title",
+"name": "KrishiGears KG-GX-160 Power Weeders",
 "model": "KG-GX-160",
 "badges": [
 "B2B Quote",
@@ -13382,12 +13378,10 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-gx-160-1.png"
 ],
 "specs": {
-"Detail": "7.5 HP in supplier title",
 "Model": "KG-GX-160"
 },
 "features": [
-"KrishiGears KG-GX-160 — Power Weeders — 7.5 HP in supplier title",
-"Detail: 7.5 HP in supplier title",
+"KrishiGears KG-GX-160 — Power Weeders",
 "Model: KG-GX-160",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],

@@ -1007,7 +1007,7 @@ function ContactStrip() {
                 <button
                   type="button"
                   aria-label="1-Tap WhatsApp Quotation Desk"
-                  className="w-full min-h-[48px] border border-zinc-700 bg-zinc-900/90 hover:border-[#25D366] text-[#25D366] hover:bg-[#25D366]/10 font-bold py-3 rounded-md transition flex items-center justify-center gap-2 text-sm tracking-wide cursor-pointer active:scale-95"
+                  className="w-full min-h-[48px] border border-[#15803D] bg-[#15803D] hover:bg-[#166534] text-white font-bold py-3 rounded-md transition flex items-center justify-center gap-2 text-sm tracking-wide cursor-pointer active:scale-95"
                 >
                   <WhatsAppIcon className="h-4 w-4" /> {t('contact.whatsappDirect', '1-Tap WhatsApp Quotation Desk')}
                 </button>
@@ -1085,8 +1085,8 @@ function DistrictLocator() {
               {t('locator.subtitle', 'Check localized equipment fitment, crops supported, and fast delivery timelines for your farming hub.')}
             </p>
           </div>
-          <div className="flex flex-wrap sm:flex-nowrap gap-3 w-full md:w-auto">
-            <div className="relative flex-1 sm:w-64">
+          <div className="flex flex-col sm:flex-row sm:flex-wrap lg:flex-nowrap gap-3 w-full lg:w-auto min-w-0 max-w-full">
+            <div className="relative flex-1 min-w-0 sm:min-w-[220px] sm:max-w-xs">
               <Search className="absolute left-3.5 top-1/2 -translate-y-1/2 h-4 w-4 text-zinc-400" />
               <input
                 type="text"
@@ -1110,7 +1110,7 @@ function DistrictLocator() {
               value={selectedState}
               aria-label="Filter by State or Zone"
               onChange={(e) => setSelectedState(e.target.value)}
-              className="px-4 py-2.5 bg-zinc-950 border border-zinc-700 hover:border-lime-500/50 rounded-md text-sm font-semibold text-zinc-100 focus:outline-none focus:border-lime-500 transition-colors"
+              className="w-full sm:w-auto sm:max-w-[240px] min-w-0 px-4 py-2.5 bg-zinc-950 border border-zinc-700 hover:border-lime-500/50 rounded-md text-sm font-semibold text-zinc-100 focus:outline-none focus:border-lime-500 transition-colors"
             >
               <option value="All">{t('locator.allStates', 'All India States')}</option>
               <optgroup label="Active B2B Agri Zones">

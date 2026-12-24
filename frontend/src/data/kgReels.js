@@ -11,7 +11,7 @@ export const KG_REELS = [
     ],
     "shopify_handle": "krishigears-kg-7500-7hp-petrol-power-weeder",
     "cdn_url": "https://cdn.shopify.com/videos/c/vp/63b749b5372541069c43879300999ce1/63b749b5372541069c43879300999ce1.SD-480p-1.0Mbps-105527131.mp4",
-    "thumb_url": "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/kg7500-studio-left.jpg?v=1796109285"
+    "thumb_url": "/images/catalog/kg-7500.webp"
   },
   {
     "stem": "02-kg-186-back-rotary-diesel",

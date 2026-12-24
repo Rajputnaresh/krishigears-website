@@ -652,3 +652,19 @@ html.sunlight .hover\:text-lime-500:hover {
     }
 }
 
+
+/* GAP-042: Enforce tabular numerals on all prices, specs, and tables */
+table td, table th, .tabular-nums, .font-mono, [data-testid*="price"], [data-testid*="spec"] {
+  font-variant-numeric: tabular-nums;
+}
+/* GAP-042: WCAG AA sunlight contrast for Select placeholders and WhatsApp CTA */
+html.sunlight [data-placeholder], html.sunlight [data-placeholder] span {
+  color: #3F3F46 !important;
+}
+html.sunlight .bg-\[\#15803D\] {
+  background-color: #15803D !important;
+  color: #FFFFFF !important;
+}
+html.sunlight .bg-\[\#15803D\]:hover {
+  background-color: #166534 !important;
+}

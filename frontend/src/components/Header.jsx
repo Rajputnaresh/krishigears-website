@@ -93,35 +93,35 @@ export default function Header() {
       className="fixed top-0 inset-x-0 z-50 bg-black/80 backdrop-blur-2xl backdrop-saturate-[180%] border-b border-zinc-800/80 transition-colors"
     >
       {/* Global B2B Trust & Utility Bar */}
-      <div className="bg-zinc-950 border-b border-zinc-800/80 px-3 md:px-8 py-1.5 relative flex items-center justify-between text-xs text-zinc-300 min-h-[44px]">
+      <div className="bg-zinc-950 border-b border-zinc-800/80 px-2 sm:px-3 md:px-6 py-1.5 relative flex items-center justify-between gap-1.5 text-xs text-zinc-300 min-h-[44px] max-w-full overflow-x-clip">
         {/* Centered Trust Badges - clean on mobile */}
-        <div className="flex items-center gap-2 md:gap-4 overflow-hidden text-sm md:text-xs">
-          <span className="inline-flex items-center gap-1.5 text-lime-400 font-semibold truncate">
+        <div className="flex items-center gap-2 md:gap-4 min-w-0 text-[11px] sm:text-xs">
+          <span className="inline-flex items-center gap-1 text-lime-400 font-semibold shrink-0 whitespace-nowrap tabular-nums">
             <span className="w-1.5 h-1.5 rounded-full bg-lime-400 motion-safe:animate-pulse shrink-0" />
             GSTIN: <span className="font-mono text-zinc-100">{COMPANY.gst}</span>
           </span>
-          <span className="text-zinc-700 hidden sm:inline">|</span>
+          <span className="text-zinc-700 hidden md:inline">|</span>
           <a
             href="https://farmingtools.in"
             target="_blank"
             rel="noopener noreferrer"
-            className="text-lime-400 hover:text-lime-300 hover:underline font-semibold hidden sm:inline-flex items-center gap-1"
+            className="text-lime-400 hover:text-lime-300 hover:underline font-semibold hidden md:inline-flex items-center gap-1 shrink-0 whitespace-nowrap"
           >
             <span>🛒 Retail Store: FarmingTools.in</span>
             <span className="text-[10px]">↗</span>
           </a>
-          <span className="text-zinc-700 hidden md:inline">|</span>
-          <span className="text-zinc-300 hidden md:inline">Spares: availability and dispatch timing confirmed per order</span>
-          <span className="text-zinc-700 hidden lg:inline">|</span>
-          <span className="text-zinc-400 hidden lg:inline">Machinery: procured from suppliers per sale</span>
+          <span className="text-zinc-700 hidden xl:inline">|</span>
+          <span className="text-zinc-300 hidden xl:inline">Spares: availability and dispatch timing confirmed per order</span>
+          <span className="text-zinc-700 hidden 2xl:inline">|</span>
+          <span className="text-zinc-400 hidden 2xl:inline">Machinery: procured from suppliers per sale</span>
         </div>
 
         {/* Right Pinned: Language & Light/Dark Theme Controls */}
-        <div className="flex items-center gap-2 shrink-0 z-10">
+        <div className="flex items-center gap-1 sm:gap-2 shrink-0 z-10">
           <DropdownMenu>
             <DropdownMenuTrigger
               aria-label="Language Selector"
-              className="px-2.5 py-1.5 min-h-[44px] text-xs md:text-sm font-semibold text-zinc-300 hover:text-white flex items-center gap-1 rounded border border-zinc-800 hover:border-zinc-700 bg-zinc-900/60 outline-none focus-visible:ring-2 focus-visible:ring-lime-400 transition cursor-pointer"
+              className="px-1.5 sm:px-2.5 py-1.5 min-h-[44px] text-xs md:text-sm font-semibold text-zinc-300 hover:text-white flex items-center gap-1 rounded border border-zinc-800 hover:border-zinc-700 bg-zinc-900/60 outline-none focus-visible:ring-2 focus-visible:ring-lime-400 transition cursor-pointer"
             >
               <Globe className="h-3.5 w-3.5 text-lime-400" />
               <span>{i18n.language === "hi" ? "हिं" : i18n.language === "mr" ? "म" : "EN"}</span>
@@ -151,7 +151,7 @@ export default function Header() {
             onClick={toggleSunlight}
             title={sunlight ? "Switch to Dark Mode (डार्क मोड)" : "Switch to Light / Sunlight Mode (धूप मोड)"}
             aria-label={sunlight ? "Switch to Dark Mode" : "Switch to Light Mode"}
-            className={`px-2.5 py-1.5 min-h-[44px] text-xs md:text-sm font-semibold rounded flex items-center gap-1.5 transition border cursor-pointer ${
+            className={`px-2 sm:px-2.5 py-1.5 min-h-[44px] text-xs md:text-sm font-semibold rounded flex items-center gap-1 sm:gap-1.5 transition border cursor-pointer ${
               sunlight
                 ? "bg-amber-100 text-amber-950 border-amber-300 shadow-sm"
                 : "bg-zinc-900/60 text-zinc-300 border-zinc-800 hover:border-zinc-700 hover:text-white"
@@ -160,19 +160,19 @@ export default function Header() {
             {sunlight ? (
               <>
                 <Sun className="h-3.5 w-3.5 text-amber-600" />
-                <span className="text-xs font-bold text-amber-900">☀️ Light</span>
+                <span className="hidden sm:inline text-xs font-bold text-amber-900">☀️ Light</span>
               </>
             ) : (
               <>
                 <Moon className="h-3.5 w-3.5 text-zinc-400" />
-                <span className="text-xs font-bold text-zinc-400">🌙 Dark</span>
+                <span className="hidden sm:inline text-xs font-bold text-zinc-400">🌙 Dark</span>
               </>
             )}
           </button>
         </div>
       </div>
 
-      <div className="max-w-[1400px] mx-auto px-4 md:px-8 h-14 md:h-18 flex items-center justify-between gap-4">
+      <div className="max-w-[1400px] mx-auto px-3 sm:px-4 md:px-8 h-14 md:h-18 flex items-center justify-between gap-2 sm:gap-4 max-w-full overflow-x-clip">
         {/* Logo */}
         <Link href="/" data-testid="header-logo-link" className="flex items-center gap-2.5 shrink-0 group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-lime-400 rounded-md">
           <img src={LOGO_URL} alt="KrishiGears" width={44} height={44} className="h-9 w-9 md:h-11 md:w-11 rounded-full ring-1 ring-lime-500/40 group-hover:ring-lime-400 transition" />

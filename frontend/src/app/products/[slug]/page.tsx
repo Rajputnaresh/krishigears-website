@@ -9,7 +9,11 @@ export const dynamicParams = true;
 export const revalidate = 86400;
 
 export async function generateStaticParams() {
-  return [];
+  // Slugs verified against PRODUCTS in src/data/catalog.js (GAP-041). Unknown slugs are dropped below.
+  const flagship = ['kg-7500', 'kg-186-backrotary', 'kg-186br', 'kg-eea700-earthing-auger', 'kg-tr15d-trencher', 'kg-gx35lt'];
+  return flagship
+    .filter((slug) => PRODUCTS.some((p) => p.slug === slug))
+    .map((slug) => ({ slug }));
 }
 
 export async function generateMetadata({
