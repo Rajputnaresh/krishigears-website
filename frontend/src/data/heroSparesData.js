@@ -14,9 +14,9 @@ export const HERO_SPARES_MACHINES = [
     image: "/images/catalog/kg-186-backrotary.webp",
     engineSpec: "186FA Air-Cooled Diesel · 10 HP · PTO Gear Drive",
     parts: [
-      { id: 1, nameEn: "Recoil Starter Assembly", nameHi: "रिकॉइल स्टार्टर असेंबली", sku: "KG186-REC-01", fitment: "186FA Diesel / Heavy Pawl", dispatch: "2-4 days", x: 64, y: 34 },
-      { id: 2, nameEn: "High-Pressure Fuel Injector", nameHi: "डीजल फ्यूल इंजेक्टर नोजल", sku: "KG186-INJ-02", fitment: "186FA Direct Injection", dispatch: "2-4 days", x: 52, y: 28 },
-      { id: 3, nameEn: "Dual-Stage Oil Bath Air Filter", nameHi: "ऑयल बाथ एयर फिल्टर", sku: "KG186-AIR-03", fitment: "186FA 10HP Intake", dispatch: "2-4 days", x: 43, y: 22 },
+      { id: 1, nameEn: "Recoil Starter Assembly", nameHi: "रिकॉइल स्टार्टर असेंबली", sku: "KG186-REC-01", catalogSku: "L0506", genericRef: "DE-1012", fitment: "186FA Diesel / Heavy Pawl", dispatch: "2-4 days", x: 64, y: 34 },
+      { id: 2, nameEn: "High-Pressure Fuel Injector", nameHi: "डीजल फ्यूल इंजेक्टर नोजल", sku: "KG186-INJ-02", catalogSku: "L0564", genericRef: "DE-1071", fitment: "186FA Direct Injection", dispatch: "2-4 days", x: 52, y: 28 },
+      { id: 3, nameEn: "Dual-Stage Oil Bath Air Filter", nameHi: "ऑयल बाथ एयर फिल्टर", sku: "KG186-AIR-03", catalogSku: "L0670", genericRef: "DE-1178", fitment: "186FA 10HP Intake", dispatch: "2-4 days", x: 43, y: 22 },
       { id: 4, nameEn: "Multi-Plate Clutch Assembly", nameHi: "क्लच प्लेट असेंबली", sku: "KG186-CLT-04", fitment: "28mm Spline Main Shaft", dispatch: "2-4 days", x: 48, y: 50 },
       { id: 5, nameEn: "Rear PTO Gearbox Housing & Gears", nameHi: "रियर पीटीओ गियरबॉक्स सेट", sku: "KG186-GBX-05", fitment: "Cast Iron 2F+1R PTO", dispatch: "2-4 days", x: 32, y: 63 },
       { id: 6, nameEn: "Back Rotary Blade Set (24 Blades)", nameHi: "बैक रोटरी ब्लेड सेट (24 पीस)", sku: "KG186-BLD-06", fitment: "High-Carbon Forged L-Type", dispatch: "2-4 days", x: 24, y: 76 }
@@ -56,12 +56,12 @@ export const HERO_SPARES_MACHINES = [
     image: "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/krishigears-kg-eea700-deep-earthing-auger_bd4e258d-7a81-4fd7-9aa4-42a959d60850.jpg?v=1795271982",
     engineSpec: "170F 7 HP 4-Stroke · Heavy Reduction Gearbox · 20 Ft Reach",
     parts: [
-      { id: 1, nameEn: "170F 7 HP Recoil Starter", nameHi: "170F 7HP रिकॉइल स्टार्टर", sku: "EEA700-REC-01", fitment: "170F Petrol Engine", dispatch: "2-4 days", x: 56, y: 26 },
+      { id: 1, nameEn: "170F 7 HP Recoil Starter", nameHi: "170F 7HP रिकॉइल स्टार्टर", sku: "EEA700-REC-01", catalogSku: "L0477", genericRef: "GE-2053", fitment: "170F Petrol Engine", dispatch: "2-4 days", x: 56, y: 26 },
       { id: 2, nameEn: "Heavy Worm Reduction Gearbox", nameHi: "हेवी रिडक्शन गियरबॉक्स", sku: "EEA700-GBX-02", fitment: "30:1 High-Torque Output", dispatch: "2-4 days", x: 50, y: 42 },
       { id: 3, nameEn: "Tungsten Pilot Drill Bit (6 inch)", nameHi: "पायलट अर्थ ऑगर बिट (6 इंच)", sku: "EEA700-BIT-03", fitment: "20mm Pin Lock Shaft", dispatch: "2-4 days", x: 48, y: 78 },
       { id: 4, nameEn: "1-Meter Extension Rod + Lock Pin", nameHi: "1 मीटर एक्सटेंशन रॉड सेट", sku: "EEA700-ROD-04", fitment: "Heavy Wall Seamless Tube", dispatch: "2-4 days", x: 48, y: 60 },
       { id: 5, nameEn: "Manual Winch Lifting Cable (6mm)", nameHi: "विंच लिफ्टिंग स्टील वायर", sku: "EEA700-WNC-05", fitment: "Galvanized 7x19 Strand", dispatch: "2-4 days", x: 64, y: 50 },
-      { id: 6, nameEn: "170F Carburetor & Fuel Cock", nameHi: "170F कार्बोरेटर असेंबली", sku: "EEA700-CRB-06", fitment: "212cc 4-Stroke", dispatch: "2-4 days", x: 44, y: 28 }
+      { id: 6, nameEn: "170F Carburetor & Fuel Cock", nameHi: "170F कार्बोरेटर असेंबली", sku: "EEA700-CRB-06", catalogSku: "L0457", genericRef: "GE-2032", fitment: "212cc 4-Stroke", dispatch: "2-4 days", x: 44, y: 28 }
     ],
     triage: [
       { symptom: "Bit jams at 10–15 ft depth", checks: ["Lift bit every 2 ft to clear wet clay", "Inspect shear bolt on 20mm coupler", "Add 2L water to soften dry kankar layer"] },
@@ -101,7 +101,7 @@ export const HERO_SPARES_MACHINES = [
       { id: 1, nameEn: "Serrated Reaper Cutter Blade Set", nameHi: "रीपर कटर ब्लेड सेट", sku: "VAR2FP-BLD-01", fitment: "4-Foot Standard Pitch", dispatch: "2-4 days", x: 24, y: 72 },
       { id: 2, nameEn: "Crop Star-Wheel Conveyor Belt", nameHi: "फसल कन्वेयर बेल्ट (स्टार)", sku: "VAR2FP-CNV-02", fitment: "Reinforced Lugged Belt", dispatch: "2-4 days", x: 36, y: 58 },
       { id: 3, nameEn: "Cutter Bar Pitman Arm & Eccentric", nameHi: "कटर बार पिटमैन आर्म", sku: "VAR2FP-PIT-03", fitment: "Forged Bearing Cam", dispatch: "2-4 days", x: 30, y: 66 },
-      { id: 4, nameEn: "7 HP Petrol Engine Carburetor", nameHi: "7HP पेट्रोल कार्बोरेटर", sku: "VAR2FP-CRB-04", fitment: "170F 212cc", dispatch: "2-4 days", x: 64, y: 42 },
+      { id: 4, nameEn: "7 HP Petrol Engine Carburetor", nameHi: "7HP पेट्रोल कार्बोरेटर", sku: "VAR2FP-CRB-04", catalogSku: "L0457", genericRef: "GE-2032", fitment: "170F 212cc", dispatch: "2-4 days", x: 64, y: 42 },
       { id: 5, nameEn: "Main Drive V-Belt & Tension Pulley", nameHi: "मेन ड्राइव बेल्ट और पुली", sku: "VAR2FP-BLT-05", fitment: "Cutter + Wheel Drive", dispatch: "2-4 days", x: 54, y: 54 },
       { id: 6, nameEn: "Pneumatic Tractor-Grip Tyre (4.00-8)", nameHi: "रीपर रबर टायर (4.00-8)", sku: "VAR2FP-TYR-06", fitment: "Heavy Lug Tubed", dispatch: "2-4 days", x: 52, y: 72 }
     ],

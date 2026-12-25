@@ -341,10 +341,26 @@ export default function InteractiveSparesTriage() {
                     <span className="text-zinc-400">Fitment Spec</span>
                     <span className="font-semibold text-zinc-200">{activePart.fitment}</span>
                   </div>
+                  {activePart.catalogSku && (
+                    <div className="mt-2 flex items-center justify-between gap-2 border-t border-zinc-800 pt-2">
+                      <span className="text-zinc-400">Catalog SKU</span>
+                      <a
+                        href={`/spare-parts?q=${encodeURIComponent(activePart.catalogSku)}#generic-spares-directory`}
+                        className="font-mono font-bold text-emerald-400 underline hover:text-emerald-300"
+                      >
+                        {activePart.catalogSku}
+                        {activePart.genericRef ? ` (${activePart.genericRef})` : ""} → Photo &amp; Spec
+                      </a>
+                    </div>
+                  )}
                   <div className="mt-2 flex items-center justify-between gap-2 border-t border-zinc-800 pt-2">
                     <span className="text-zinc-400">Price &amp; ordering</span>
                     <a
-                      href={`${FARMINGTOOLS_SPARES_URL}#${activeMachine.id.toLowerCase()}`}
+                      href={
+                        activePart.catalogSku
+                          ? `${FARMINGTOOLS_SPARES_URL}?q=${encodeURIComponent(activePart.catalogSku)}`
+                          : `${FARMINGTOOLS_SPARES_URL}#${activeMachine.id.toLowerCase()}`
+                      }
                       target="_blank"
                       rel="noreferrer"
                       className="font-bold text-lime-400 underline"

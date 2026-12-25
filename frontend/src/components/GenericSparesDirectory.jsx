@@ -212,12 +212,56 @@ export default function GenericSparesDirectory({ location = "India" }) {
   const [basket, setBasket] = useState({});
   const [copied, setCopied] = useState(false);
   const [preview, setPreview] = useState(null);
+  const [pinInput, setPinInput] = useState("");
+  const [pinState, setPinState] = useState({ status: "idle", text: "" });
   const urlReadyRef = useRef(false);
+
+  async function lookupPincode(raw) {
+    const pin = String(raw || "").replace(/\D/g, "").slice(0, 6);
+    setPinInput(pin);
+    if (pin.length !== 6) {
+      setPinState({ status: "err", text: "Enter a valid 6-digit Indian pincode." });
+      return;
+    }
+    setPinState({ status: "loading", text: "Checking dispatch ETA…" });
+    try {
+      const res = await fetch(`https://erp.krishigears.in/api/public/pincode/${encodeURIComponent(pin)}`);
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const d = await res.json();
+      if (d.status !== "success" && !d.district && !d.state) throw new Error("not_found");
+      const loc = [d.district, d.state].filter(Boolean).join(", ") || `PIN ${pin}`;
+      const days = d.days ? `Est. ${d.days}` : "Transit confirmed on quote";
+      const hub = d.hub ? ` · ${d.hub}` : "";
+      if (d.isODA) {
+        setPinState({ status: "oda", text: `${loc} · ${days} · ODA zone (confirm freight on RFQ)` });
+      } else {
+        setPinState({ status: "ok", text: `${loc} · ${days}${hub} · Standard dispatch` });
+      }
+      try {
+        localStorage.setItem("kg_sp_pincode", pin);
+      } catch {
+        // ignore storage errors
+      }
+    } catch {
+      setPinState({ status: "err", text: `Could not verify ${pin} right now — confirm ETA on WhatsApp.` });
+    }
+  }
+
+  useEffect(() => {
+    try {
+      const saved = localStorage.getItem("kg_sp_pincode") || "";
+      if (/^\d{6}$/.test(saved)) {
+        lookupPincode(saved);
+      }
+    } catch {
+      // ignore storage errors
+    }
+  }, []);
 
   useEffect(() => {
     try {
       const sp = new URLSearchParams(window.location.search);
-      const qInit = (sp.get("q") || "").trim();
+      const qInit = (sp.get("q") || sp.get("kit") || sp.get("machine") || "").trim();
       const gInit = sp.get("g") ?? sp.get("sec");
       const nextFacets = {};
       for (const k of Object.keys(FACET_LABELS)) {
@@ -444,6 +488,49 @@ export default function GenericSparesDirectory({ location = "India" }) {
               )}
             </div>
           </div>
+
+          {/* Real 6-digit Pincode Dispatch Hub & ETA Check (via erp.krishigears.in/api/public/pincode) */}
+          <form
+            onSubmit={(e) => {
+              e.preventDefault();
+              lookupPincode(pinInput);
+            }}
+            className="flex flex-wrap items-center gap-2 border-t border-zinc-800 pt-3"
+          >
+            <span className="text-[11px] font-bold uppercase tracking-wider text-zinc-400">
+              Dispatch ETA:
+            </span>
+            <input
+              type="text"
+              inputMode="numeric"
+              maxLength={6}
+              value={pinInput}
+              onChange={(e) => setPinInput(e.target.value.replace(/\D/g, "").slice(0, 6))}
+              placeholder="6-digit pincode"
+              aria-label="Check dispatch ETA by 6-digit Indian pincode"
+              className="h-[38px] w-[144px] rounded-lg border border-zinc-700 bg-zinc-950 px-3 text-xs font-bold tracking-wider text-white placeholder:text-zinc-500 focus:border-lime-500 focus:outline-none tabular-nums"
+            />
+            <button
+              type="submit"
+              className="h-[38px] rounded-lg border border-emerald-600/60 bg-emerald-500/15 px-3 text-xs font-bold text-emerald-400 hover:bg-emerald-500/25"
+            >
+              Check ETA
+            </button>
+            {pinState.text && (
+              <span
+                aria-live="polite"
+                className={`text-xs font-semibold tabular-nums ${
+                  pinState.status === "ok"
+                    ? "text-emerald-400"
+                    : pinState.status === "oda"
+                    ? "text-amber-300"
+                    : "text-zinc-400"
+                }`}
+              >
+                {pinState.text}
+              </span>
+            )}
+          </form>
 
           {/* 20 Category Filter Chips (rendered statically for SSR SEO) */}
           <div className="flex flex-wrap gap-2" role="group" aria-label="Filter by machine category">
