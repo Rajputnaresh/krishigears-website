@@ -214,7 +214,7 @@ export default function GenericSparesDirectory({ location = "India" }) {
                     setFacetsSel((prev) => ({ ...prev, [fk]: val }));
                     setVisibleCount(PAGE_SIZE);
                   }}
-                  className="h-[44px] rounded-xl border border-zinc-700 bg-zinc-950 px-3 text-xs font-bold text-zinc-200 focus:border-lime-500 focus:outline-none"
+                  className="h-[44px] py-0 leading-normal appearance-none rounded-xl border border-zinc-700 bg-zinc-950 pl-3 pr-8 text-xs font-bold text-zinc-200 focus:border-lime-500 focus:outline-none bg-[url('data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2212%22%20height%3D%2212%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%2364748b%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m6%209%206%206%206-6%22%2F%3E%3C%2Fsvg%3E')] bg-no-repeat bg-[right_10px_center]"
                 >
                   <option value="">{FACET_LABELS[fk]}: All</option>
                   {(data?.facets?.[fk] || []).map(([val, cnt]) => (
@@ -366,7 +366,7 @@ export default function GenericSparesDirectory({ location = "India" }) {
                         {badges.map((b) => (
                           <span
                             key={b}
-                            className="rounded-full border border-emerald-500/30 bg-emerald-500/10 px-2 py-0.5 text-[10px] font-bold text-emerald-300"
+                            className="rounded-full border border-emerald-600/40 bg-emerald-500/15 px-2 py-0.5 text-[10px] font-bold text-emerald-700"
                           >
                             {b}
                           </span>
