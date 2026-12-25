@@ -5,6 +5,7 @@ import { Check, ArrowRight, MapPin, Wrench, Package, Phone } from "lucide-react"
 import { CATEGORIES, COMPANY, HERO_BG } from "@/data/catalog";
 import EnquiryDialog from "@/components/EnquiryDialog";
 import InteractiveSparesTriage from "@/components/InteractiveSparesTriage";
+import GenericSparesDirectory from "@/components/GenericSparesDirectory";
 import { trackWhatsAppClick } from "@/lib/analytics";
 import { CITY_STATE_MAP } from "@/data/cityStateMap";
 import { pickRandom } from "@/lib/random";
@@ -240,6 +241,9 @@ export default function SpareParts() {
           </div>
         </div>
       </section>
+
+      {/* Full 1,746-SKU Generic Spares Directory (quote-only, zero cost/dealer price leak) */}
+      <GenericSparesDirectory location={location} />
 
       {/* Internal Silo Links */}
       <section className="kg-section bg-surface-darker border-t border-zinc-800">
