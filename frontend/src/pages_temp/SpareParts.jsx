@@ -109,7 +109,7 @@ export default function SpareParts() {
           <h1 className="kg-h1 mt-4 text-balance max-w-3xl">
             {rawSlug
               ? `Power Weeder Spare Parts Dispatch for ${location}`
-              : "Power Weeder Spare Parts — National OEM Wholesale Hub"}
+              : "Generic Engine-Code Spare Parts — National Wholesale Hub"}
           </h1>
           <h2 className="text-xl text-zinc-300 mt-2 font-normal">
             {vernacularHeadline}

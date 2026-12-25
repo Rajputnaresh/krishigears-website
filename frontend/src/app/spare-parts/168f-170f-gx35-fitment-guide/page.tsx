@@ -50,7 +50,7 @@ const jsonLd = {
       "description": "Comprehensive engineering specifications, cross-compatibility matrices, diagnostic procedures, and measurement protocols for 168F, 170F, and GX35 agricultural engines.",
       "inLanguage": "en-IN",
       "datePublished": "2026-11-17T17:00:00+05:30",
-      "dateModified": "2026-11-17T17:00:00+05:30",
+      "dateModified": "2026-12-26T02:45:00+05:30",
       "author": {
         "@type": "Organization",
         "name": "KrishiGears Technical Desk",
@@ -69,24 +69,24 @@ const jsonLd = {
     {
       "@type": "ItemList",
       "@id": "https://krishigears.com/spare-parts/168f-170f-gx35-fitment-guide#parts-list",
-      "name": "15 Critical 168F, 170F and GX35 Engine Spare Assemblies",
+      "name": "15 Verified Generic 168F, 170F and GX35 Engine Spare Assemblies",
       "numberOfItems": 15,
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Recoil Starter Assembly 168F/170F (GE-2053)" },
-        { "@type": "ListItem", "position": 2, "name": "Starter Ratchet Cup 168F/170F (GE-2055)" },
-        { "@type": "ListItem", "position": 3, "name": "Carburetor Assembly 168F/170F (GE-2041)" },
-        { "@type": "ListItem", "position": 4, "name": "GX35 Diaphragm Carburetor (SP-GX35-CARB)" },
-        { "@type": "ListItem", "position": 5, "name": "Ignition Coil Assembly 168F/170F (GE-2035)" },
-        { "@type": "ListItem", "position": 6, "name": "Piston Assembly 170F 70mm STD (GE-2010)" },
-        { "@type": "ListItem", "position": 7, "name": "Piston Ring Set 170F 70mm STD (GE-2011)" },
-        { "@type": "ListItem", "position": 8, "name": "Connecting Rod Assembly 170F (GE-2009)" },
-        { "@type": "ListItem", "position": 9, "name": "Crankcase Oil Seal 25x41.25x6mm (GE-2058)" },
-        { "@type": "ListItem", "position": 10, "name": "Cylinder Head Gasket 170F 70mm (GE-2022)" },
-        { "@type": "ListItem", "position": 11, "name": "Rocker Arm Assembly 168F/170F (GE-2025)" },
-        { "@type": "ListItem", "position": 12, "name": "Muffler Exhaust Assembly 168F/170F (GE-2052)" },
-        { "@type": "ListItem", "position": 13, "name": "GX35 Centrifugal Clutch 78mm (SP-024)" },
-        { "@type": "ListItem", "position": 14, "name": "Brush Cutter Shaft 28mm 9T (SP-028)" },
-        { "@type": "ListItem", "position": 15, "name": "Gearcase Head 28mm 9T M10x1.25 LHT (SP-015)" }
+        { "@type": "ListItem", "position": 1, "name": "Recoil Starter Assembly 168F/170F (L0477 / GE-2053)" },
+        { "@type": "ListItem", "position": 2, "name": "Starter Cup 170F (L0446 / GE-2021)" },
+        { "@type": "ListItem", "position": 3, "name": "Carburetor Assembly 170F (L0457 / GE-2032)" },
+        { "@type": "ListItem", "position": 4, "name": "35cc / GX35 Carburetor (L0175 / P35-025)" },
+        { "@type": "ListItem", "position": 5, "name": "Ignition Coil 170F (L0472 / GE-2048)" },
+        { "@type": "ListItem", "position": 6, "name": "Piston Assembly 170F 70mm STD (L0435 / GE-2010)" },
+        { "@type": "ListItem", "position": 7, "name": "Piston Ring Set 170F 0.00 (L0479 / GE-2055)" },
+        { "@type": "ListItem", "position": 8, "name": "Connecting Rod Assembly 170F (L0434 / GE-2009)" },
+        { "@type": "ListItem", "position": 9, "name": "Crankcase Oil Seal 25x41.25x6mm (L0482 / GE-2058)" },
+        { "@type": "ListItem", "position": 10, "name": "Engine Gasket 170F (L0468 / GE-2044)" },
+        { "@type": "ListItem", "position": 11, "name": "Rocker Arm Assembly 170F (L0465 / GE-2041)" },
+        { "@type": "ListItem", "position": 12, "name": "Muffler with Air Deflector 170F (L0467 / GE-2043)" },
+        { "@type": "ListItem", "position": 13, "name": "35cc / GX35 Centrifugal Clutch (L0026 / SP-024)" },
+        { "@type": "ListItem", "position": 14, "name": "28mm Pipe with 9T Inner Shaft Complete (L0016 / SP-014)" },
+        { "@type": "ListItem", "position": 15, "name": "Gearcase Head 28mm 9T (L0001 / SP-001)" }
       ]
     }
   ]
@@ -116,7 +116,7 @@ export default function SparesFitmentGuidePage() {
             168F, 170F and GX35 Engine Spares and Fitment Authority Guide
           </h1>
           <p className="text-zinc-300 text-base sm:text-lg leading-relaxed max-w-4xl">
-            Finding the correct replacement parts for agricultural machinery in India is frequently complicated by identical-looking engine castings with completely different internal tolerances. A 168F petrol engine (196cc / 6.5 HP) and a 170F power weeder engine (208cc–212cc / 7.5 HP) share identical exterior bolt footprints for recoil starters and carburetors, but internal engine block components—specifically cylinder bores, pistons, and piston rings—are completely incompatible. Similarly, Honda-clone GX35 4-stroke brush cutters require specialized 28mm 9-spline drive couplings and dedicated 10W-30 engine oil sumps that differ entirely from common 2-stroke 43cc/52cc trimmers.
+            Finding the correct replacement parts for agricultural machinery in India is frequently complicated by identical-looking engine castings with completely different internal tolerances. A 168F petrol engine (196cc / 6.5 HP) and a 170F power weeder engine (208cc–212cc / 7.5 HP) share identical exterior bolt footprints for recoil starters and carburetors, but internal engine block components—specifically cylinder bores, pistons, and piston rings—are completely incompatible. Similarly, GX35-type 4-stroke brush cutters require specialized 28mm 9-spline drive couplings and dedicated 10W-30 engine oil sumps that differ entirely from common 2-stroke 43cc/52cc trimmers.
           </p>
           <p className="text-zinc-400 text-sm">
             Based on our systematic analysis of 359 engine spare parts search and maintenance query rows across India, striking-distance repair demand requires verified physical measurement and exact model matching.
@@ -243,7 +243,7 @@ export default function SparesFitmentGuidePage() {
             2. Complete 25-Component Interchangeability Matrix
           </h2>
           <p className="text-zinc-300 text-sm leading-relaxed">
-            The table below provides dimensional rules and cross-compatibility guidance across the 25 most frequently replaced assemblies in Indian workshops. Due to variations across manufacturing batches and generic OEM rebadgers, always verify critical dimensions before ordering.
+            The table below provides dimensional rules and cross-compatibility guidance across the 25 most frequently replaced generic assemblies in Indian workshops, linked directly to verified KrishiGears catalog SKUs. Always verify critical dimensions before ordering.
           </p>
 
           <div className="overflow-x-auto my-6 border border-zinc-800 rounded-lg" role="region" aria-label="25-Component Interchangeability Matrix" tabIndex={0}>
@@ -251,7 +251,7 @@ export default function SparesFitmentGuidePage() {
               <thead className="bg-zinc-800 text-zinc-200">
                 <tr>
                   <th scope="col" className="p-3 border-b border-zinc-700">Component Category</th>
-                  <th scope="col" className="p-3 border-b border-zinc-700">OEM Part Code</th>
+                  <th scope="col" className="p-3 border-b border-zinc-700">SKU / Generic Ref</th>
                   <th scope="col" className="p-3 border-b border-zinc-700">168F vs 170F Compatibility</th>
                   <th scope="col" className="p-3 border-b border-zinc-700">GX35 Compatibility</th>
                   <th scope="col" className="p-3 border-b border-zinc-700">Dimensional Rule &amp; Fitment Instruction</th>
@@ -260,175 +260,175 @@ export default function SparesFitmentGuidePage() {
               <tbody className="divide-y divide-zinc-800 text-zinc-300">
                 <tr>
                   <td className="p-3 font-semibold text-white">Recoil Starter Assembly<br/><span className="text-zinc-400 text-xs">डोरी स्टार्टर (Dori starter)</span></td>
-                  <td className="p-3"><code>GE-2053 / GE-2054</code></td>
+                  <td className="p-3"><Link href="/spare-parts?q=L0477#generic-spares-directory" className="text-lime-400 hover:underline"><code>L0477 (GE-2053)</code></Link> / <Link href="/spare-parts?q=L0478#generic-spares-directory" className="text-lime-400 hover:underline"><code>L0478 (GE-2054)</code></Link></td>
                   <td className="p-3"><span className="text-lime-400 font-medium">Interchangeable (Petrol)</span></td>
                   <td className="p-3"><span className="text-red-400 font-medium">Incompatible</span></td>
                   <td className="p-3">160mm 3-bolt circle on standard petrol 168F/170F. Verify housing diameter. Diesel 170F uses 195–205mm metal shroud.</td>
                 </tr>
                 <tr>
                   <td className="p-3 font-semibold text-white">Starter Ratchet Cup / Flange<br/><span className="text-zinc-400 text-xs">स्टार्टर कटोरी (Starter katori)</span></td>
-                  <td className="p-3"><code>GE-2055</code></td>
+                  <td className="p-3"><Link href="/spare-parts?q=L0446#generic-spares-directory" className="text-lime-400 hover:underline"><code>L0446 (GE-2021)</code></Link></td>
                   <td className="p-3"><span className="text-lime-400 font-medium">Interchangeable</span></td>
                   <td className="p-3"><span className="text-red-400 font-medium">Incompatible</span></td>
                   <td className="p-3">65mm outer flange, crankshaft nut fitment. Matches dual-pawl starter assemblies.</td>
                 </tr>
                 <tr>
                   <td className="p-3 font-semibold text-white">Carburetor Assembly<br/><span className="text-zinc-400 text-xs">कार्बोरेटर (Carbutor)</span></td>
-                  <td className="p-3"><code>GE-2041</code></td>
+                  <td className="p-3"><Link href="/spare-parts?q=L0457#generic-spares-directory" className="text-lime-400 hover:underline"><code>L0457 (GE-2032)</code></Link> / <Link href="/spare-parts?q=L0458#generic-spares-directory" className="text-lime-400 hover:underline"><code>L0458 (GE-2033)</code></Link></td>
                   <td className="p-3"><span className="text-lime-400 font-medium">Interchangeable</span></td>
                   <td className="p-3"><span className="text-red-400 font-medium">Incompatible</span></td>
                   <td className="p-3">42–43mm mounting stud CTC, 19mm bore. 170F factory jetting is 0.72–0.74mm vs 0.70mm on 168F. GX35 uses diaphragm carb.</td>
                 </tr>
                 <tr>
                   <td className="p-3 font-semibold text-white">GX35 Diaphragm Carburetor<br/><span className="text-zinc-400 text-xs">चिड़िया कार्बोरेटर (Chidiya carb)</span></td>
-                  <td className="p-3"><code>SP-GX35-CARB</code></td>
+                  <td className="p-3"><Link href="/spare-parts?q=L0175#generic-spares-directory" className="text-lime-400 hover:underline"><code>L0175 (P35-025)</code></Link></td>
                   <td className="p-3"><span className="text-red-400 font-medium">Incompatible</span></td>
                   <td className="p-3"><span className="text-lime-400 font-medium">Compatible</span></td>
-                  <td className="p-3">31mm mounting CTC with primer purge bulb. Dedicated to GX35 4-stroke trimmers.</td>
+                  <td className="p-3">31mm mounting CTC with primer purge bulb. Dedicated to 35cc / GX35 4-stroke trimmers.</td>
                 </tr>
                 <tr>
                   <td className="p-3 font-semibold text-white">Fuel Tank with Cap<br/><span className="text-zinc-400 text-xs">पेट्रोल टंकी (Fuel tanki)</span></td>
-                  <td className="p-3"><code>GE-2004 / GE-2007</code></td>
+                  <td className="p-3"><Link href="/spare-parts?q=L0429#generic-spares-directory" className="text-lime-400 hover:underline"><code>L0429 (GE-2004)</code></Link></td>
                   <td className="p-3"><span className="text-lime-400 font-medium">Interchangeable</span></td>
                   <td className="p-3"><span className="text-red-400 font-medium">Incompatible</span></td>
-                  <td className="p-3">3.6L capacity with bottom mounting brackets and M4.5 outlet. Fits standard horizontal frames.</td>
+                  <td className="p-3">3.6L capacity with bottom mounting brackets and M4.5 outlet. Fits standard horizontal frames. Cap-only: <Link href="/spare-parts?q=L0432#generic-spares-directory" className="text-lime-400 hover:underline">L0432</Link> (plastic) / <Link href="/spare-parts?q=L0476#generic-spares-directory" className="text-lime-400 hover:underline">L0476</Link> (metal).</td>
                 </tr>
                 <tr>
                   <td className="p-3 font-semibold text-white">Fuel Cock / Strainer Valve<br/><span className="text-zinc-400 text-xs">तेल चाबी (Fuel cock)</span></td>
-                  <td className="p-3"><code>GE-2067</code></td>
+                  <td className="p-3"><Link href="/spare-parts?q=L0491#generic-spares-directory" className="text-lime-400 hover:underline"><code>L0491 (GE-2067)</code></Link></td>
                   <td className="p-3"><span className="text-lime-400 font-medium">Interchangeable</span></td>
                   <td className="p-3"><span className="text-red-400 font-medium">Incompatible</span></td>
                   <td className="p-3">M10x1.25 tank thread with internal sediment bowl and brass mesh filter.</td>
                 </tr>
                 <tr>
                   <td className="p-3 font-semibold text-white">Ignition Coil Module<br/><span className="text-zinc-400 text-xs">करंट कॉइल (Current coil)</span></td>
-                  <td className="p-3"><code>GE-2035</code></td>
+                  <td className="p-3"><Link href="/spare-parts?q=L0472#generic-spares-directory" className="text-lime-400 hover:underline"><code>L0472 (GE-2048)</code></Link></td>
                   <td className="p-3"><span className="text-lime-400 font-medium">Interchangeable</span></td>
                   <td className="p-3"><span className="text-red-400 font-medium">Incompatible</span></td>
                   <td className="p-3">58mm bolt hole CTC. Set air gap to 0.35–0.45mm with brass feeler gauge against flywheel magnet.</td>
                 </tr>
                 <tr>
                   <td className="p-3 font-semibold text-white">Spark Plug (Standard)<br/><span className="text-zinc-400 text-xs">स्पार्क प्लग (Spark plug)</span></td>
-                  <td className="p-3"><code>F7TC / BP6ES</code></td>
+                  <td className="p-3"><Link href="/spare-parts?q=L0459#generic-spares-directory" className="text-lime-400 hover:underline"><code>L0459 (GE-2034)</code></Link> · <code>F7TC / BP6ES</code></td>
                   <td className="p-3"><span className="text-lime-400 font-medium">Interchangeable</span></td>
                   <td className="p-3"><span className="text-red-400 font-medium">Incompatible</span></td>
                   <td className="p-3">14mm thread, 19mm reach. Calibrate electrode gap to 0.70–0.80mm. Cannot fit 10mm mini heads.</td>
                 </tr>
                 <tr>
                   <td className="p-3 font-semibold text-white">Spark Plug Mini (GX35)<br/><span className="text-zinc-400 text-xs">छोटा प्लग (Chhota plug)</span></td>
-                  <td className="p-3"><code>CMR5H (NGK)</code></td>
+                  <td className="p-3"><Link href="/spare-parts?q=L0158#generic-spares-directory" className="text-lime-400 hover:underline"><code>L0158 (P35-008)</code></Link> · <code>CMR5H</code></td>
                   <td className="p-3"><span className="text-red-400 font-medium">Incompatible</span></td>
                   <td className="p-3"><span className="text-lime-400 font-medium">Compatible</span></td>
                   <td className="p-3">10mm thread, 12.7mm reach. Calibrate gap to 0.60–0.70mm. Do not overtighten in aluminum casting.</td>
                 </tr>
                 <tr>
-                  <td className="p-3 font-semibold text-white">Cylinder Bore &amp; Block<br/><span className="text-zinc-400 text-xs">इंजन ब्लॉक (Engine block)</span></td>
-                  <td className="p-3"><code>GE-2002</code></td>
+                  <td className="p-3 font-semibold text-white">Crankcase / Engine Block<br/><span className="text-zinc-400 text-xs">इंजन ब्लॉक (Engine block)</span></td>
+                  <td className="p-3"><Link href="/spare-parts?q=L0427#generic-spares-directory" className="text-lime-400 hover:underline"><code>L0427 (GE-2002)</code></Link></td>
                   <td className="p-3"><span className="text-amber-400 font-medium">Bore Different (68 vs 70mm)</span></td>
                   <td className="p-3"><span className="text-red-400 font-medium">Incompatible</span></td>
                   <td className="p-3">Incompatible internal dimensions. 168F bore is 68mm (196cc); 170F bore is 70mm (208–212cc).</td>
                 </tr>
                 <tr>
-                  <td className="p-3 font-semibold text-white">Piston Assembly (STD)<br/><span className="text-zinc-400 text-xs">पिस्टन (Piston)</span></td>
-                  <td className="p-3"><code>GE-2010</code></td>
+                  <td className="p-3 font-semibold text-white">Piston Assembly (STD / +0.5)<br/><span className="text-zinc-400 text-xs">पिस्टन (Piston)</span></td>
+                  <td className="p-3"><Link href="/spare-parts?q=L0435#generic-spares-directory" className="text-lime-400 hover:underline"><code>L0435 (GE-2010)</code></Link> / <Link href="/spare-parts?q=L0436#generic-spares-directory" className="text-lime-400 hover:underline"><code>L0436 (GE-2011)</code></Link></td>
                   <td className="p-3"><span className="text-red-400 font-medium">Incompatible</span></td>
                   <td className="p-3"><span className="text-red-400 font-medium">Incompatible</span></td>
-                  <td className="p-3">68mm (168F) vs 70mm (170F). Measure piston crown diameter with vernier caliper before ordering.</td>
+                  <td className="p-3">68mm (168F) vs 70mm (170F). L0435 is STD; L0436 is +0.50mm oversize. Measure piston crown with vernier caliper.</td>
                 </tr>
                 <tr>
-                  <td className="p-3 font-semibold text-white">Piston Ring Set (STD)<br/><span className="text-zinc-400 text-xs">रिंग सेट (Ring set)</span></td>
-                  <td className="p-3"><code>GE-2011</code></td>
+                  <td className="p-3 font-semibold text-white">Piston Ring Set (STD / +0.50)<br/><span className="text-zinc-400 text-xs">रिंग सेट (Ring set)</span></td>
+                  <td className="p-3"><Link href="/spare-parts?q=L0479#generic-spares-directory" className="text-lime-400 hover:underline"><code>L0479 (GE-2055)</code></Link> / <Link href="/spare-parts?q=L0480#generic-spares-directory" className="text-lime-400 hover:underline"><code>L0480 (GE-2056)</code></Link></td>
                   <td className="p-3"><span className="text-red-400 font-medium">Incompatible</span></td>
                   <td className="p-3"><span className="text-red-400 font-medium">Incompatible</span></td>
                   <td className="p-3">Must match bore exactly (68mm vs 70mm). Stagger ring end gaps at 120° intervals around piston.</td>
                 </tr>
                 <tr>
                   <td className="p-3 font-semibold text-white">Connecting Rod Assembly<br/><span className="text-zinc-400 text-xs">कनेक्टिंग रॉड (Connecting rod)</span></td>
-                  <td className="p-3"><code>GE-2009</code></td>
+                  <td className="p-3"><Link href="/spare-parts?q=L0434#generic-spares-directory" className="text-lime-400 hover:underline"><code>L0434 (GE-2009)</code></Link></td>
                   <td className="p-3"><span className="text-amber-400 font-medium">Verify Spec</span></td>
                   <td className="p-3"><span className="text-red-400 font-medium">Incompatible</span></td>
                   <td className="p-3">30mm crankpin journal diameter. 170F connecting rod features reinforced structural ribbing.</td>
                 </tr>
                 <tr>
                   <td className="p-3 font-semibold text-white">Crankcase Oil Seals<br/><span className="text-zinc-400 text-xs">ऑयल सील (Oil seal)</span></td>
-                  <td className="p-3"><code>GE-2058</code></td>
+                  <td className="p-3"><Link href="/spare-parts?q=L0482#generic-spares-directory" className="text-lime-400 hover:underline"><code>L0482 (GE-2058)</code></Link></td>
                   <td className="p-3"><span className="text-lime-400 font-medium">Interchangeable</span></td>
                   <td className="p-3"><span className="text-red-400 font-medium">Incompatible</span></td>
-                  <td className="p-3">25mm ID x 41.25mm OD x 6mm Width. Dual lip Viton construction fits standard horizontal shafts.</td>
+                  <td className="p-3">25mm ID x 41.25mm OD x 6mm Width. Dual lip construction fits standard horizontal shafts.</td>
                 </tr>
                 <tr>
-                  <td className="p-3 font-semibold text-white">Cylinder Head Gasket<br/><span className="text-zinc-400 text-xs">हेड पैकिंग (Head packing)</span></td>
-                  <td className="p-3"><code>GE-2022</code></td>
+                  <td className="p-3 font-semibold text-white">Engine / Head Gasket<br/><span className="text-zinc-400 text-xs">हेड पैकिंग (Head packing)</span></td>
+                  <td className="p-3"><Link href="/spare-parts?q=L0468#generic-spares-directory" className="text-lime-400 hover:underline"><code>L0468 (GE-2044)</code></Link></td>
                   <td className="p-3"><span className="text-red-400 font-medium">Incompatible</span></td>
                   <td className="p-3"><span className="text-red-400 font-medium">Incompatible</span></td>
                   <td className="p-3">Must match bore diameter. Installing a 68mm gasket on a 70mm block crushes fire ring.</td>
                 </tr>
                 <tr>
-                  <td className="p-3 font-semibold text-white">Complete Gasket Kit<br/><span className="text-zinc-400 text-xs">फुल पैकिंग किट (Full packing kit)</span></td>
-                  <td className="p-3"><code>GE-2023</code></td>
-                  <td className="p-3"><span className="text-amber-400 font-medium">Partial Overlap</span></td>
+                  <td className="p-3 font-semibold text-white">Valves, Springs &amp; Stem Seals<br/><span className="text-zinc-400 text-xs">वाल्व / सील (Valve set)</span></td>
+                  <td className="p-3"><Link href="/spare-parts?q=L0447#generic-spares-directory" className="text-lime-400 hover:underline"><code>L0447</code></Link> · <Link href="/spare-parts?q=L0448#generic-spares-directory" className="text-lime-400 hover:underline"><code>L0448</code></Link> · <Link href="/spare-parts?q=L0451#generic-spares-directory" className="text-lime-400 hover:underline"><code>L0451</code></Link></td>
+                  <td className="p-3"><span className="text-amber-400 font-medium">Verify Spec</span></td>
                   <td className="p-3"><span className="text-red-400 font-medium">Incompatible</span></td>
-                  <td className="p-3">Crankcase, carburetor insulator, and muffler gaskets match; head gasket differs by bore.</td>
+                  <td className="p-3">GE-2022 valve, GE-2023 valve spring, GE-2026 valve oil seal (170F OHV). Confirm full packing kit on WhatsApp before dispatch.</td>
                 </tr>
                 <tr>
                   <td className="p-3 font-semibold text-white">Rocker Arm Assembly<br/><span className="text-zinc-400 text-xs">रॉकर आर्म, चिड़िया (Rocker arm)</span></td>
-                  <td className="p-3"><code>GE-2025</code></td>
+                  <td className="p-3"><Link href="/spare-parts?q=L0465#generic-spares-directory" className="text-lime-400 hover:underline"><code>L0465 (GE-2041)</code></Link></td>
                   <td className="p-3"><span className="text-lime-400 font-medium">Interchangeable</span></td>
                   <td className="p-3"><span className="text-red-400 font-medium">Incompatible</span></td>
                   <td className="p-3">M8 pivot stud, stamped steel arms. Shared OHV geometry on standard 168F and 170F heads.</td>
                 </tr>
                 <tr>
                   <td className="p-3 font-semibold text-white">Push Rod Set<br/><span className="text-zinc-400 text-xs">पुश रॉड (Push rod)</span></td>
-                  <td className="p-3"><code>GE-2026</code></td>
+                  <td className="p-3"><Link href="/spare-parts?q=L0450#generic-spares-directory" className="text-lime-400 hover:underline"><code>L0450 (GE-2025)</code></Link></td>
                   <td className="p-3"><span className="text-lime-400 font-medium">Interchangeable</span></td>
                   <td className="p-3"><span className="text-red-400 font-medium">Incompatible</span></td>
                   <td className="p-3">140mm length hardened steel. Verify straightness on flat reference surface during reassembly.</td>
                 </tr>
                 <tr>
-                  <td className="p-3 font-semibold text-white">Muffler Exhaust Assembly<br/><span className="text-zinc-400 text-xs">साइलेंसर (Silencer)</span></td>
-                  <td className="p-3"><code>GE-2052</code></td>
+                  <td className="p-3 font-semibold text-white">Muffler with Air Deflector<br/><span className="text-zinc-400 text-xs">साइलेंसर (Silencer)</span></td>
+                  <td className="p-3"><Link href="/spare-parts?q=L0467#generic-spares-directory" className="text-lime-400 hover:underline"><code>L0467 (GE-2043)</code></Link></td>
                   <td className="p-3"><span className="text-lime-400 font-medium">Interchangeable</span></td>
                   <td className="p-3"><span className="text-red-400 font-medium">Incompatible</span></td>
                   <td className="p-3">45mm stud CTC with side exhaust port. Standard low-noise box muffler fits both engines.</td>
                 </tr>
                 <tr>
-                  <td className="p-3 font-semibold text-white">Centrifugal Clutch 78mm<br/><span className="text-zinc-400 text-xs">क्लच शू (Clutch shoe)</span></td>
-                  <td className="p-3"><code>SP-024 / P5235</code></td>
+                  <td className="p-3 font-semibold text-white">Centrifugal Clutch (35cc)<br/><span className="text-zinc-400 text-xs">क्लच शू (Clutch shoe)</span></td>
+                  <td className="p-3"><Link href="/spare-parts?q=L0026#generic-spares-directory" className="text-lime-400 hover:underline"><code>L0026 (SP-024)</code></Link> / <Link href="/spare-parts?q=L0176#generic-spares-directory" className="text-lime-400 hover:underline"><code>L0176 (P35-026)</code></Link></td>
                   <td className="p-3"><span className="text-red-400 font-medium">Incompatible</span></td>
                   <td className="p-3"><span className="text-lime-400 font-medium">Compatible</span></td>
-                  <td className="p-3">78mm shoe OD, 54mm bolt CTC. Aluminum clutch shoes with central tension spring for GX35 trimmers.</td>
+                  <td className="p-3">78mm shoe OD, 54mm bolt CTC. Aluminum clutch shoes with central tension spring for 35cc / GX35 trimmers.</td>
                 </tr>
                 <tr>
-                  <td className="p-3 font-semibold text-white">Drive Shaft Outer Tube<br/><span className="text-zinc-400 text-xs">28mm डंडा (Outer pipe)</span></td>
-                  <td className="p-3"><code>SP-028</code></td>
+                  <td className="p-3 font-semibold text-white">28mm Pipe &amp; 9T Complete Shaft<br/><span className="text-zinc-400 text-xs">28mm डंडा (Outer pipe)</span></td>
+                  <td className="p-3"><Link href="/spare-parts?q=L0016#generic-spares-directory" className="text-lime-400 hover:underline"><code>L0016 (SP-014)</code></Link> / <Link href="/spare-parts?q=L0030#generic-spares-directory" className="text-lime-400 hover:underline"><code>L0030 (SP-028)</code></Link></td>
                   <td className="p-3"><span className="text-red-400 font-medium">Incompatible</span></td>
                   <td className="p-3"><span className="text-lime-400 font-medium">Compatible</span></td>
-                  <td className="p-3">28mm OD aluminum pipe. Heavy-duty 4-stroke standard; measure with caliper to avoid 26mm mismatch.</td>
+                  <td className="p-3">28mm OD aluminum pipe with 9T inner shaft. Measure with caliper to avoid 26mm mismatch.</td>
                 </tr>
                 <tr>
                   <td className="p-3 font-semibold text-white">Inner Drive Shaft Core<br/><span className="text-zinc-400 text-xs">9-दांतेदार शाफ्ट (9T shaft)</span></td>
-                  <td className="p-3"><code>SP-029</code></td>
+                  <td className="p-3"><Link href="/spare-parts?q=L0015#generic-spares-directory" className="text-lime-400 hover:underline"><code>L0015 (SP-013)</code></Link></td>
                   <td className="p-3"><span className="text-red-400 font-medium">Incompatible</span></td>
                   <td className="p-3"><span className="text-lime-400 font-medium">Compatible</span></td>
-                  <td className="p-3">8mm solid steel, 9-spline (9T). Count spline teeth before ordering; budget trimmers use 7T or square.</td>
+                  <td className="p-3">8mm solid steel, 9-spline (9T) sidepack drive shaft. Count spline teeth before ordering; budget trimmers use 7T or square.</td>
                 </tr>
                 <tr>
-                  <td className="p-3 font-semibold text-white">Gearcase Head 28mm<br/><span className="text-zinc-400 text-xs">गियर हेड (Gear head)</span></td>
-                  <td className="p-3"><code>SP-015</code></td>
+                  <td className="p-3 font-semibold text-white">Gearcase Head 28mm 9T<br/><span className="text-zinc-400 text-xs">गियर हेड (Gear head)</span></td>
+                  <td className="p-3"><Link href="/spare-parts?q=L0001#generic-spares-directory" className="text-lime-400 hover:underline"><code>L0001 (SP-001)</code></Link></td>
                   <td className="p-3"><span className="text-red-400 font-medium">Incompatible</span></td>
                   <td className="p-3"><span className="text-lime-400 font-medium">Compatible</span></td>
                   <td className="p-3">28mm clamp, 9T spline, M10x1.25 LHT arbor. Bevel gear assembly with grease port for brush cutters.</td>
                 </tr>
                 <tr>
                   <td className="p-3 font-semibold text-white">Oil Alert Float Switch<br/><span className="text-zinc-400 text-xs">ऑयल सेंसर (Oil sensor)</span></td>
-                  <td className="p-3"><code>GE-2038</code></td>
+                  <td className="p-3"><Link href="/spare-parts?q=L0453#generic-spares-directory" className="text-lime-400 hover:underline"><code>L0453 (GE-2028)</code></Link></td>
                   <td className="p-3"><span className="text-lime-400 font-medium">Interchangeable</span></td>
                   <td className="p-3"><span className="text-red-400 font-medium">Incompatible</span></td>
                   <td className="p-3">Crankcase low-oil cutoff sensor unit shutting off ignition when oil falls below 0.35L threshold.</td>
                 </tr>
                 <tr>
                   <td className="p-3 font-semibold text-white">Throttle Cable &amp; Lever<br/><span className="text-zinc-400 text-xs">एक्सीलेटर मुट्ठा (Throttle lever)</span></td>
-                  <td className="p-3"><code>SP-026</code></td>
+                  <td className="p-3"><Link href="/spare-parts?q=L0028#generic-spares-directory" className="text-lime-400 hover:underline"><code>L0028 (SP-026)</code></Link></td>
                   <td className="p-3"><span className="text-red-400 font-medium">Incompatible</span></td>
                   <td className="p-3"><span className="text-lime-400 font-medium">Compatible</span></td>
                   <td className="p-3">19mm handlebar clamp with dual safety trigger and integrated run/stop toggle switch.</td>
@@ -509,7 +509,7 @@ export default function SparesFitmentGuidePage() {
                 <tr>
                   <td className="p-3 font-semibold text-white">Dense bluish smoke under throttle</td>
                   <td className="p-3">Worn piston rings or leaking valve stem seals burning crankcase oil.</td>
-                  <td className="p-3">Inspect cylinder wall for scoring; replace STD piston rings (GE-2011) or valve stem seals.</td>
+                  <td className="p-3">Inspect cylinder wall for scoring; replace STD piston rings (<Link href="/spare-parts?q=L0479#generic-spares-directory" className="text-lime-400 hover:underline">L0479 / GE-2055</Link>) or valve stem seals (<Link href="/spare-parts?q=L0451#generic-spares-directory" className="text-lime-400 hover:underline">L0451 / GE-2026</Link>).</td>
                 </tr>
                 <tr>
                   <td className="p-3 font-semibold text-white">Backfiring through carburetor intake</td>
@@ -519,7 +519,7 @@ export default function SparesFitmentGuidePage() {
                 <tr>
                   <td className="p-3 font-semibold text-white">Engine stalls when tines engage soil</td>
                   <td className="p-3">Clogged main carburetor jet, governor arm slip, or fouled oil-bath air filter.</td>
-                  <td className="p-3">Clean carburetor jet (GE-2041); recalibrate governor linkage; wash oil-bath foam in clean diesel.</td>
+                  <td className="p-3">Clean carburetor jet (<Link href="/spare-parts?q=L0457#generic-spares-directory" className="text-lime-400 hover:underline">L0457 / GE-2032</Link>); recalibrate governor linkage; wash oil-bath foam in clean diesel.</td>
                 </tr>
                 <tr>
                   <td className="p-3 font-semibold text-white">Recoil rope extremely hard to pull</td>
@@ -529,12 +529,12 @@ export default function SparesFitmentGuidePage() {
                 <tr>
                   <td className="p-3 font-semibold text-white">Recoil rope pulls freely without engaging</td>
                   <td className="p-3">Broken recoil starter pawl spring or rounded starter ratchet cup edges.</td>
-                  <td className="p-3">Replace recoil starter assembly (GE-2053) and starter cup (GE-2055).</td>
+                  <td className="p-3">Replace recoil starter assembly (<Link href="/spare-parts?q=L0477#generic-spares-directory" className="text-lime-400 hover:underline">L0477 / GE-2053</Link>) and starter cup (<Link href="/spare-parts?q=L0446#generic-spares-directory" className="text-lime-400 hover:underline">L0446 / GE-2021</Link>).</td>
                 </tr>
                 <tr>
                   <td className="p-3 font-semibold text-white">Severe vibration along trimmer shaft</td>
                   <td className="p-3">Bent inner drive shaft, worn rubber shaft dampers, or unbalanced blade.</td>
-                  <td className="p-3">Replace inner 9T steel shaft (SP-029) and verify blade arbor balance.</td>
+                  <td className="p-3">Replace inner 9T steel shaft (<Link href="/spare-parts?q=L0015#generic-spares-directory" className="text-lime-400 hover:underline">L0015 / SP-013</Link>) and verify blade arbor balance.</td>
                 </tr>
               </tbody>
             </table>
@@ -548,7 +548,7 @@ export default function SparesFitmentGuidePage() {
           </h2>
           <div className="p-5 rounded-lg border border-zinc-800 bg-zinc-900/30 text-zinc-300 text-sm space-y-3">
             <p>
-              The Honda-clone GX35 35.8cc mini 4-stroke engine operates under strict operating parameters distinct from 2-stroke trimmers:
+              The GX35-type 35.8cc mini 4-stroke engine operates under strict operating parameters distinct from 2-stroke trimmers:
             </p>
             <ul className="list-disc pl-5 space-y-1 text-xs sm:text-sm">
               <li><strong>Dedicated Oil Sump:</strong> Holds exactly 100 ml of SAE 10W-30 four-stroke engine oil. <em>Never mix 2T oil into the fuel tank.</em></li>
@@ -571,7 +571,7 @@ export default function SparesFitmentGuidePage() {
             <div className="text-sm font-semibold text-white">Required Intake Information:</div>
             <ol className="list-decimal pl-5 space-y-1 text-xs sm:text-sm text-zinc-300">
               <li>Stamped Engine Model &amp; Code (e.g. 168F, 170F, GX35)</li>
-              <li>Part Name / OEM Code from Schematics (e.g. Recoil Starter GE-2053, Piston STD GE-2010)</li>
+              <li>Part Name / Generic SKU (e.g. Recoil Starter L0477 / GE-2053, Piston STD L0435 / GE-2010)</li>
               <li>Physical Dimensions (Bore diameter, shaft outer tube diameter, spline tooth count)</li>
               <li>Photo of Old Defective Part (top view, mounting flanges, bolt hole spacing)</li>
               <li>Destination Delivery PIN Code (for freight logistics calculation)</li>

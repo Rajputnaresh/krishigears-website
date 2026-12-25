@@ -67,7 +67,7 @@ export default async function SparePartsPage({ params }: { params: Promise<{ slu
       <aside className="max-w-[1200px] mx-auto px-6 py-6 mb-6 rounded-xl border border-zinc-800 bg-zinc-950 flex flex-wrap items-center justify-between gap-4 text-sm text-zinc-300">
         <div>
           <span className="text-lime-400 font-bold">National Spares Catalogue ({districtName}):</span>{" "}
-          Browse all OEM &amp; aftermarket spare parts or verify 168F / 170F / GX35 shaft &amp; engine dimensions before ordering.
+          Browse all 1,746 universal generic engine-code spare parts or verify 168F / 170F / 186F / GX35 shaft &amp; engine dimensions before ordering.
         </div>
         <div className="flex flex-wrap gap-3">
           <Link href="/products/category/power-weeder-spare-parts" className="px-4 py-2 rounded-md bg-lime-500 text-black font-bold hover:bg-lime-400 transition">

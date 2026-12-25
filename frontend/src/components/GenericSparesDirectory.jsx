@@ -212,6 +212,49 @@ export default function GenericSparesDirectory({ location = "India" }) {
   const [basket, setBasket] = useState({});
   const [copied, setCopied] = useState(false);
   const [preview, setPreview] = useState(null);
+  const urlReadyRef = useRef(false);
+
+  useEffect(() => {
+    try {
+      const sp = new URLSearchParams(window.location.search);
+      const qInit = (sp.get("q") || "").trim();
+      const gInit = sp.get("g") ?? sp.get("sec");
+      const nextFacets = {};
+      for (const k of Object.keys(FACET_LABELS)) {
+        const val = (sp.get(k) || "").trim();
+        if (val) nextFacets[k] = val;
+      }
+      if (qInit) setQuery(qInit);
+      if (gInit !== null && gInit !== "" && !Number.isNaN(Number(gInit))) setSectionIdx(Number(gInit));
+      if (Object.keys(nextFacets).length > 0) setFacetsSel(nextFacets);
+      urlReadyRef.current = true;
+      if (qInit || gInit !== null || Object.keys(nextFacets).length > 0) {
+        const el = document.getElementById("generic-spares-directory");
+        if (el) el.scrollIntoView({ behavior: "auto", block: "start" });
+      }
+    } catch {
+      urlReadyRef.current = true;
+    }
+  }, []);
+
+  useEffect(() => {
+    if (!urlReadyRef.current || typeof window === "undefined" || !window.history?.replaceState) return;
+    try {
+      const sp = new URLSearchParams(window.location.search);
+      const qTrim = query.trim();
+      if (qTrim) sp.set("q", qTrim); else sp.delete("q");
+      if (sectionIdx >= 0) sp.set("g", String(sectionIdx)); else { sp.delete("g"); sp.delete("sec"); }
+      for (const k of Object.keys(FACET_LABELS)) {
+        const v = facetsSel[k];
+        if (v) sp.set(k, v); else sp.delete(k);
+      }
+      const qs = sp.toString();
+      const next = `${window.location.pathname}${qs ? `?${qs}` : ""}${window.location.hash || ""}`;
+      window.history.replaceState(null, "", next);
+    } catch {
+      // ignore history errors
+    }
+  }, [query, sectionIdx, facetsSel]);
 
   useEffect(() => {
     let alive = true;

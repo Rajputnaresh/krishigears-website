@@ -442,12 +442,12 @@ export default function ProductDetail() {
           </div>
         )}
 
-        {/* Compatible Attachments & OEM Spares */}
+        {/* Compatible Attachments & Generic Spares */}
         {compatibleSpares.length > 0 && (
           <div className="mt-16">
             <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
               <div>
-                <div className="kg-eyebrow">Genuine OEM Fitment</div>
+                <div className="kg-eyebrow">Engine-Code &amp; Attachment Fitment</div>
                 <h2 className="kg-h2 mt-3">
                   Compatible <span className="text-lime-500">Attachments & Spares.</span>
                 </h2>
