@@ -139,7 +139,7 @@ export default function InteractiveSparesTriage() {
             Exploded Spare Parts &amp; <span className="text-lime-400">DIY Check</span>
           </h2>
           <p className="mt-2 text-zinc-400 text-sm sm:text-base">
-            Select a KrishiGears machine, tap any assembly hotspot to confirm SKU fitment — prices and ordering are on FarmingTools.in — or run the 60-second pre-warranty field check.
+            Select a KrishiGears machine or filter by generic engine code (186F, 170F, 455cc Diesel) — aftermarket spares are supplied under generic engine-code compatibility (never misrepresented as third-party OEM), with prices and ordering on FarmingTools.in.
           </p>
         </div>
 
