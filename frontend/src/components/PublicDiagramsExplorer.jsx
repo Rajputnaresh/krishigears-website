@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { MessageCircle, ExternalLink, AlertCircle, CheckCircle2, QrCode } from "lucide-react";
 import { COMPANY } from "@/data/catalog";
+import AssemblySchematicSvg, { hasSchematicArt } from "@/components/AssemblySchematicSvg";
 
 const API_BASE = "https://erp.krishigears.in/api/public/spares";
 
@@ -91,8 +92,8 @@ export default function PublicDiagramsExplorer({ initialModel = "KG-186-BR" }) {
             <h2 className="kg-h2 text-white text-balance">
               {models.length || 20} Machine <span className="text-lime-400">Sub-Assembly Maps</span>
             </h2>
-            <p className="mt-2 text-sm text-zinc-400 leading-relaxed text-pretty">
-              Live quote-only BOM callouts ({totalHotspots || 136} indexed positions) synced from KrishiGears ERP — schematic line-art is being added. Green pins jump directly into the generic <span className="font-mono text-zinc-200">L-SKU</span> directory above without losing your RFQ list; amber/slate positions open WhatsApp verification.
+            <p className="mt-2 text-sm text-zinc-400 leading-relaxed max-w-[52ch] text-pretty">
+              Live quote-only BOM callouts ({totalHotspots || 136} positions) synced from KrishiGears ERP — exploded line-art live for the top 6 models. Green pins jump straight into the generic <span className="font-mono text-zinc-200">L-SKU</span> directory above without losing your RFQ list.
             </p>
           </div>
           {selectedCode && (
@@ -149,7 +150,9 @@ export default function PublicDiagramsExplorer({ initialModel = "KG-186-BR" }) {
             <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-zinc-300">
               <div className="font-bold text-white">
                 {activeDiagram ? `${activeDiagram.modelCode} — ${activeDiagram.assemblyName}` : `Loading ${selectedCode}…`}
-                <span className="ml-2 font-normal text-zinc-400">(Line art pending)</span>
+                {!hasSchematicArt(selectedCode) && (
+                  <span className="ml-2 font-normal text-zinc-400">(Line art pending)</span>
+                )}
               </div>
               <div className="flex items-center gap-3">
                 <span className="inline-flex items-center gap-1.5 text-emerald-300">
@@ -169,17 +172,19 @@ export default function PublicDiagramsExplorer({ initialModel = "KG-186-BR" }) {
                 backgroundSize: "10% 10%",
               }}
             >
+              {/* Clean exploded CAD line-art schematic for top 6 models */}
+              <AssemblySchematicSvg modelCode={selectedCode} />
               {/* Clean sub-assembly zones (labels sit above dashed frames so pins never overlap) */}
-              <div className="pointer-events-none hidden sm:block absolute left-[4%] top-[10%] h-[36%] w-[28%] rounded-xl border border-dashed border-zinc-700/70">
+              <div className="pointer-events-none hidden sm:block absolute left-[4%] top-[10%] h-[36%] w-[28%] rounded-xl border border-dashed border-zinc-700/50">
                 <span className="absolute -top-5 left-1 text-xs font-bold text-zinc-300 whitespace-nowrap">Engine</span>
               </div>
-              <div className="pointer-events-none hidden sm:block absolute left-[38%] top-[10%] h-[36%] w-[25%] rounded-xl border border-dashed border-zinc-700/70">
+              <div className="pointer-events-none hidden sm:block absolute left-[38%] top-[10%] h-[36%] w-[25%] rounded-xl border border-dashed border-zinc-700/50">
                 <span className="absolute -top-5 left-1 text-xs font-bold text-zinc-300 whitespace-nowrap">Drive</span>
               </div>
-              <div className="pointer-events-none hidden sm:block absolute left-[69%] top-[10%] h-[36%] w-[27%] rounded-xl border border-dashed border-zinc-700/70">
+              <div className="pointer-events-none hidden sm:block absolute left-[69%] top-[10%] h-[36%] w-[27%] rounded-xl border border-dashed border-zinc-700/50">
                 <span className="absolute -top-5 left-1 text-xs font-bold text-zinc-300 whitespace-nowrap">Working Unit</span>
               </div>
-              <div className="pointer-events-none hidden sm:block absolute left-[38%] top-[56%] h-[34%] w-[58%] rounded-xl border border-dashed border-zinc-700/70">
+              <div className="pointer-events-none hidden sm:block absolute left-[38%] top-[56%] h-[34%] w-[58%] rounded-xl border border-dashed border-zinc-700/50">
                 <span className="absolute -top-5 left-1 text-xs font-bold text-zinc-300 whitespace-nowrap">Controls &amp; Chassis</span>
               </div>
 

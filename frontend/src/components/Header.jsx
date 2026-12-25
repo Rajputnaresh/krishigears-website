@@ -259,7 +259,7 @@ export default function Header() {
               <DropdownMenuItem asChild>
                 <Link href="/compare" data-testid="nav-compare" className="text-sm text-zinc-300 hover:text-lime-400 cursor-pointer flex flex-col items-start py-2">
                   <span className="font-semibold text-white">Compare Machinery (2026)</span>
-                  <span className="text-xs text-zinc-400">KrishiGears vs Balwaan &amp; Neptune specs</span>
+                  <span className="text-xs text-zinc-400">Side-by-side specs &amp; engine-code compatibility</span>
                 </Link>
               </DropdownMenuItem>
               <div className="h-px bg-zinc-800/80 my-1" />
