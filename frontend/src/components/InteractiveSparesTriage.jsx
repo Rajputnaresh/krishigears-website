@@ -5,11 +5,14 @@ import { Wrench, ShoppingBag, MessageCircle, CheckSquare, Plus, Check, Copy, Mic
 import { HERO_SPARES_MACHINES, buildSparesWhatsAppUrl, FARMINGTOOLS_SPARES_URL } from "@/data/heroSparesData";
 
 function engineTagFor(machine) {
-  const spec = String(machine?.engineSpec || "").toUpperCase();
-  if (spec.includes("186F")) return "186F";
-  if (spec.includes("170F") || spec.includes("212CC")) return "170F";
-  if (spec.includes("455CC")) return "455cc Diesel";
-  if (spec.includes("PID") || spec.includes("SUS304")) return "Electric PID";
+  const hay = [
+    machine?.engineSpec || "",
+    ...(machine?.parts || []).map((p) => p?.fitment || ""),
+  ].join(" ").toUpperCase();
+  if (hay.includes("186F")) return "186F";
+  if (hay.includes("170F") || hay.includes("212CC")) return "170F";
+  if (hay.includes("455CC")) return "455cc Diesel";
+  if (hay.includes("PID") || hay.includes("SUS304")) return "Electric PID";
   return "Other";
 }
 
@@ -152,8 +155,8 @@ export default function InteractiveSparesTriage() {
                 type="search"
                 value={query}
                 onChange={(e) => applyQueryMatch(e.target.value)}
-                placeholder="Search model, engine code, SKU or Hindi/English part (e.g. 186F, recoil, ब्लेड)"
-                className="min-h-[44px] w-full rounded-xl border border-zinc-700 bg-zinc-950 pl-10 pr-3 text-sm text-white placeholder:text-zinc-500 focus:border-lime-500 focus:outline-none"
+                placeholder="Search SKU, engine or part (186F, recoil…)"
+                className="h-[44px] w-full rounded-xl border border-zinc-700 bg-zinc-950 pl-10 pr-3 text-sm text-white placeholder:text-zinc-500 focus:border-lime-500 focus:outline-none"
               />
             </div>
             <div className="flex flex-wrap items-center gap-2">
@@ -161,7 +164,7 @@ export default function InteractiveSparesTriage() {
                 aria-label="Voice language"
                 value={voiceLang}
                 onChange={(e) => setVoiceLang(e.target.value)}
-                className="min-h-[44px] rounded-xl border border-zinc-700 bg-zinc-950 px-2.5 text-xs font-bold text-zinc-200"
+                className="h-[44px] rounded-xl border border-zinc-700 bg-zinc-950 px-3 py-0 text-xs font-bold leading-none text-zinc-200"
               >
                 <option value="en-IN">EN</option>
                 <option value="hi-IN">हिन्दी</option>

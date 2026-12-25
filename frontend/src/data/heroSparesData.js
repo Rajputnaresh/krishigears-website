@@ -53,7 +53,7 @@ export const HERO_SPARES_MACHINES = [
     id: "KG-EEA700",
     name: "KrishiGears KG-EEA700 7 HP Deep Earthing Auger (20 Ft)",
     category: "Deep Earthing Bore Rig",
-    image: "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/krishigears-kg-eea700-deep-earthing-auger.jpg?v=1795255822",
+    image: "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/krishigears-kg-eea700-deep-earthing-auger_bd4e258d-7a81-4fd7-9aa4-42a959d60850.jpg?v=1795271982",
     engineSpec: "170F 7 HP 4-Stroke · Heavy Reduction Gearbox · 20 Ft Reach",
     parts: [
       { id: 1, nameEn: "170F 7 HP Recoil Starter", nameHi: "170F 7HP रिकॉइल स्टार्टर", sku: "EEA700-REC-01", fitment: "170F Petrol Engine", dispatch: "2-4 days", x: 56, y: 26 },
@@ -96,7 +96,7 @@ export const HERO_SPARES_MACHINES = [
     name: "Vardhman 2FP Self-Propelled Petrol Crop Reaper",
     category: "Self-Propelled Power Reaper",
     image: "/images/products/vardhman/vardhman-2fp.webp",
-    engineSpec: "7 HP Petrol · 4-Foot Cutter Bar · Dual Conveyor Belt",
+    engineSpec: "170F 7 HP Petrol · 4-Foot Cutter Bar · Dual Conveyor Belt",
     parts: [
       { id: 1, nameEn: "Serrated Reaper Cutter Blade Set", nameHi: "रीपर कटर ब्लेड सेट", sku: "VAR2FP-BLD-01", fitment: "4-Foot Standard Pitch", dispatch: "2-4 days", x: 24, y: 72 },
       { id: 2, nameEn: "Crop Star-Wheel Conveyor Belt", nameHi: "फसल कन्वेयर बेल्ट (स्टार)", sku: "VAR2FP-CNV-02", fitment: "Reinforced Lugged Belt", dispatch: "2-4 days", x: 36, y: 58 },
