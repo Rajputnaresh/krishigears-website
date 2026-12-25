@@ -10,7 +10,7 @@ import { CITY_STATE_MAP } from "@/data/cityStateMap";
 import { pickRandom } from "@/lib/random";
 
 const ALL_SPARE_CATEGORIES = [
-  { name: "Engine Core Components", icon: "⚙️", items: ["Piston & Ring Set (KG-/KG-)", "Cylinder Block Assembly", "Crankshaft with Bearings", "Camshaft Assembly", "Spark Plug (NGK BP6ES)", "Carburetor Assembly", "Fuel Injector Nozzle (Diesel)", "Flywheel", "Ignition Coil / Magneto"] },
+  { name: "Engine Core Components", icon: "⚙️", items: ["Piston & Ring Set (170F / 186F)", "Cylinder Block Assembly", "Crankshaft with Bearings", "Camshaft Assembly", "Spark Plug (NGK BP6ES)", "Carburetor Assembly", "Fuel Injector Nozzle (Diesel)", "Flywheel", "Ignition Coil / Magneto"] },
   { name: "Transmission & Drivetrain", icon: "🔗", items: ["Cast Iron Gearbox Housing", "Clutch Shoe Friction Pads (Heavy Duty)", "V-Belt (B-Section)", "Drive Shaft (Hexagonal)", "Tensioner Pulley Set", "Bearing Set (6203/6205/6206)", "Chain & Sprocket (Baby Weeder)", "Clutch Cable Assembly"] },
   { name: "Blades & Tillage Attachments", icon: "🔪", items: ["Dry Land Blades (L-Type, High Carbon)", "Wetland Paddy Blades (C-Type)", "Serrated Deep Tilling Blades", "Rotary Tiller Hub", "Blade Carrier Plate", "Skid Plate / Depth Bar", "Ridger Attachment", "Ditcher Plow"] },
   { name: "Consumables & Maintenance", icon: "🛢️", items: ["Air Filter Element (Foam/Paper)", "Fuel Filter (Inline/Tank)", "Engine Oil Filter", "Recoil Starter Rope (Nylon)", "Recoil Spring", "SAE 90 Gear Oil (1L)", "20W40 Engine Oil", "Carburetor Cleaning Kit"] },
@@ -134,7 +134,7 @@ export default function SpareParts() {
             <EnquiryDialog product={`Spare Parts Bulk Order in ${location}`} trigger={
               <button data-testid="parts-enquiry" className="border border-zinc-700 hover:border-lime-500 hover:text-lime-500 px-7 py-4 font-bold rounded-md">Submit RFQ / Bulk Order</button>
             } />
-            <a href={`https://api.whatsapp.com/send?phone=${COMPANY.whatsapp}&text=${encodeURIComponent(`Hi, I need power weeder spare parts in ${location}. Looking for: `)}&utm_source=website&utm_medium=whatsapp&utm_campaign=kg_catalog`} target="_blank" rel="noreferrer" aria-label={`WhatsApp Parts Counter for ${location}`} onClick={() => trackWhatsAppClick("spare_parts", slug)} className="border border-zinc-700 hover:border-lime-500 hover:text-lime-500 px-7 py-4 font-bold rounded-md">WhatsApp Parts Counter</a>
+            <a href={`https://api.whatsapp.com/send?phone=${COMPANY.whatsapp}&text=${encodeURIComponent(`Hi, I need power weeder spare parts in ${location}. Looking for: `)}&utm_source=website&utm_medium=whatsapp&utm_campaign=kg_catalog`} target="_blank" rel="noreferrer" aria-label={`WhatsApp Parts Counter for ${location}`} onClick={() => trackWhatsAppClick("spare_parts", citySlug || rawSlug || "india")} className="border border-zinc-700 hover:border-lime-500 hover:text-lime-500 px-7 py-4 font-bold rounded-md">WhatsApp Parts Counter</a>
           </div>
         </div>
       </section>
@@ -187,17 +187,75 @@ export default function SpareParts() {
 
       <InteractiveSparesTriage />
 
+      {/* Quote-Only B2B / Workshop / CHC Maintenance Kits (no public B2B pricing; retail on FarmingTools.in) */}
+      <section className="kg-section bg-black border-t border-zinc-800" data-testid="b2b-maintenance-kits">
+        <div className="max-w-[1200px] mx-auto space-y-6">
+          <div className="flex flex-wrap items-end justify-between gap-4">
+            <div className="max-w-2xl">
+              <div className="text-xs font-mono uppercase tracking-widest text-lime-400 font-bold mb-2">
+                Bulk / Workshop / CHC Procurement · Quote-Only
+              </div>
+              <h2 className="kg-h2 text-white">Generic Engine Maintenance Kits</h2>
+              <p className="mt-2 text-sm text-zinc-400">
+                Bundled 50-hr, 100-hr and seasonal service kits indexed strictly by engine code. Universal aftermarket parts supplied under generic compatibility — request a dealer/CHC wholesale quote below.
+              </p>
+            </div>
+            <a
+              href="https://farmingtools.in/pages/spare-parts"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="min-h-[44px] inline-flex items-center rounded-xl border border-zinc-700 px-4 py-2 text-xs font-bold text-lime-400 hover:border-lime-500"
+            >
+              Single-kit retail prices on FarmingTools.in →
+            </a>
+          </div>
+          <div className="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">
+            {[
+              { sku: "KG-KIT-186-50HR", eng: "186F", ivl: "50-Hr", title: "186F Diesel Weeder — 50-Hr Service Kit", items: "Air filter element, valve oil seal, recoil handle, gasket" },
+              { sku: "KG-KIT-186-OVERHAUL", eng: "186F", ivl: "100-Hr / Overhaul", title: "186F Diesel Weeder — Overhaul Kit", items: "186FA fuel injector, recoil starter, air element, gasket, piston ring" },
+              { sku: "KG-KIT-170-50HR", eng: "170F", ivl: "50-Hr", title: "170F Petrol Weeder — 50-Hr Service Kit", items: "Oil-bath air element, spark plug, gasket, crankcase seal, rope" },
+              { sku: "KG-KIT-BC520-SERVICE", eng: "52cc", ivl: "Seasonal", title: "52cc Brush Cutter — Seasonal Kit", items: "Air filter complete, easy recoil starter, primer bulb, 80T TCT blade" },
+              { sku: "KG-KIT-EA63-SERVICE", eng: "63cc", ivl: "Seasonal", title: "63cc Earth Auger — Seasonal Kit", items: "63cc recoil starter, carburetor, clutch, needle bearing" },
+              { sku: "KG-KIT-HTP30-OVERHAUL", eng: "HTP30", ivl: "Overhaul", title: "30mm HTP Sprayer — Seal & Valve Kit", items: "Valve assy, washer, piston/crank oil seals, grease ring, oil glass" },
+            ].map((k) => (
+              <div key={k.sku} className="rounded-2xl border border-zinc-800 bg-zinc-900 p-5 flex flex-col gap-3">
+                <div className="flex items-start justify-between gap-2">
+                  <span className="rounded-full border border-emerald-500/30 bg-emerald-500/10 px-2.5 py-0.5 font-mono text-[11px] font-bold text-emerald-300">
+                    {k.eng} · {k.ivl}
+                  </span>
+                  <span className="font-mono text-[11px] text-zinc-400">{k.sku}</span>
+                </div>
+                <h3 className="text-base font-extrabold text-white">{k.title}</h3>
+                <p className="text-xs text-zinc-400 leading-relaxed">{k.items}</p>
+                <a
+                  href={`https://wa.me/${COMPANY.whatsapp}?text=${encodeURIComponent(`Namaste KrishiGears B2B Parts Desk, please send a wholesale quote for ${k.sku} (${k.title}) for ${location}. Qty: `)}`}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="mt-auto inline-flex min-h-[44px] items-center justify-center rounded-xl bg-lime-500 px-4 text-xs font-extrabold text-black hover:bg-lime-400 transition"
+                >
+                  Request Wholesale Quote
+                </a>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* Internal Silo Links */}
       <section className="kg-section bg-surface-darker border-t border-zinc-800">
         <div className="max-w-[1200px] mx-auto text-center">
           <h2 className="kg-h3 mb-6 text-white">Other {location} Resources</h2>
           <div className="flex flex-wrap justify-center gap-4">
-            <Link href={`/power-weeders-in-${citySlug}`} className="px-6 py-3 border border-zinc-800 rounded-md hover:border-lime-500 hover:text-lime-500 transition text-sm">
-              Power Weeder Dealers in {location}
-            </Link>
-            <Link href={`/service/power-weeder-repair-service-in-${citySlug}`} className="px-6 py-3 border border-zinc-800 rounded-md hover:border-lime-500 hover:text-lime-500 transition text-sm">
-              Power Weeder Repair Service in {location}
-            </Link>
+            {citySlug ? (
+              <>
+                <Link href={`/power-weeders-in-${citySlug}`} className="px-6 py-3 border border-zinc-800 rounded-md hover:border-lime-500 hover:text-lime-500 transition text-sm">
+                  Power Weeder Dealers in {location}
+                </Link>
+                <Link href={`/service/power-weeder-repair-service-in-${citySlug}`} className="px-6 py-3 border border-zinc-800 rounded-md hover:border-lime-500 hover:text-lime-500 transition text-sm">
+                  Power Weeder Repair Service in {location}
+                </Link>
+              </>
+            ) : null}
             <Link href="/spare-parts/168f-170f-gx35-fitment-guide" className="px-6 py-3 border border-zinc-800 rounded-md hover:border-lime-500 hover:text-lime-500 transition text-sm">
               168F / 170F / GX35 Fitment Guide
             </Link>

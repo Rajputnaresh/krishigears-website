@@ -185,11 +185,11 @@ export default function Header() {
         </Link>
 
         {/* Desktop nav — strictly single-line whitespace-nowrap */}
-        <nav className="hidden lg:flex items-center gap-1 xl:gap-1.5 whitespace-nowrap">
+        <nav className="hidden lg:flex items-center gap-0.5 xl:gap-1 whitespace-nowrap">
           <Link
             href="/"
             data-testid="nav-home"
-            className="px-3 py-2 text-sm font-medium transition text-zinc-300 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-lime-400 rounded-md"
+            className="px-2 xl:px-3 py-2 text-sm font-medium transition text-zinc-300 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-lime-400 rounded-md"
           >
             {t('nav.home', 'Home')}
           </Link>
@@ -197,7 +197,7 @@ export default function Header() {
           <DropdownMenu>
             <DropdownMenuTrigger
               data-testid="nav-products-trigger"
-              className="px-3 py-2 text-sm font-medium text-zinc-300 hover:text-white flex items-center gap-1 outline-none focus-visible:ring-2 focus-visible:ring-lime-400 rounded-md"
+              className="px-2 xl:px-3 py-2 text-sm font-medium text-zinc-300 hover:text-white flex items-center gap-1 outline-none focus-visible:ring-2 focus-visible:ring-lime-400 rounded-md"
             >
               <span>{t('nav.products', 'Products')}</span>
               <ChevronDown className="h-3.5 w-3.5 text-lime-400" />
@@ -303,24 +303,24 @@ export default function Header() {
 
         {/* Desktop Actions — strictly single-line, uniform height (h-10) */}
         <div className="hidden lg:flex items-center gap-2.5 shrink-0 whitespace-nowrap">
-          {/* Direct Link to B2C Retail Storefront */}
+          {/* Direct Link to B2C Retail Storefront (already in top utility bar; show here at 2xl+ to prevent clipping at 1024-1440px) */}
           <a
             href="https://farmingtools.in"
             target="_blank"
             rel="noopener noreferrer"
             data-testid="nav-farmingtools-store"
-            className="h-10 px-3 flex items-center gap-1.5 text-xs font-bold text-sky-400 border border-sky-500/40 bg-sky-500/10 hover:bg-sky-500/20 hover:text-sky-300 rounded-md transition"
+            className="hidden 2xl:flex h-10 px-3 items-center gap-1.5 text-xs font-bold text-sky-400 border border-sky-500/40 bg-sky-500/10 hover:bg-sky-500/20 hover:text-sky-300 rounded-md transition"
             title="FarmingTools.in — Official Farmer B2C Retail Storefront"
           >
             <span>🛒 FarmingTools.in</span>
             <span className="text-[10px]">↗</span>
           </a>
 
-          {/* Direct Phone Dial (h-10) */}
+          {/* Direct Phone Dial (h-10; hide below xl to keep 1024-1279px unclipped) */}
           <a
             href={`tel:${COMPANY.phone.replace(/\s+/g, "")}`}
             onClick={() => trackPhoneClick("header_desktop")}
-            className="h-10 px-3.5 flex items-center gap-2 text-xs font-semibold text-zinc-300 hover:text-white transition rounded-md border border-zinc-800 hover:border-zinc-700 bg-zinc-950/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-lime-400"
+            className="hidden xl:flex h-10 px-3 items-center gap-1.5 text-xs font-semibold text-zinc-300 hover:text-white transition rounded-md border border-zinc-800 hover:border-zinc-700 bg-zinc-950/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-lime-400"
             title="Direct Machinery Support Desk"
           >
             <Phone className="h-3.5 w-3.5 text-lime-400 shrink-0" />
