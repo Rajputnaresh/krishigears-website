@@ -7,25 +7,23 @@ import WhatsAppIcon from "@/components/WhatsAppIcon";
 import WhatsAppLeadModal from "@/components/WhatsAppLeadModal";
 import { useTranslation } from "react-i18next";
 import { productCopyItems } from "@/lib/product-specifications.mjs";
-import { motion } from "framer-motion";
 
 export default function ProductCard({ product }) {
   const { t } = useTranslation();
   const category = CATEGORIES.find((c) => c.slug === product.category);
+  const isSparePart = product.category === "power-weeder-spare-parts";
 
   const badges = productCopyItems(product.badges);
 
   return (
-    <motion.div
+    <div
       data-testid={`product-card-${product.slug}`}
-      className="kg-card overflow-hidden flex flex-col relative group"
-      whileHover={{ y: -2 }}
-      transition={{ duration: 0.15, ease: "easeOut" }}
+      className="kg-card overflow-hidden flex flex-col relative group rounded-xl"
     >
       {/* Category and Badges Header */}
       <div className="absolute top-3 left-3 z-20 flex flex-wrap gap-1.5 max-w-[70%]">
         {category && (
-          <span className="text-[10px] font-bold tracking-wider uppercase bg-black/85 text-lime-400 px-2 py-0.5 rounded border border-lime-500/30 backdrop-blur-sm shadow-md">
+          <span className="text-xs font-bold tracking-wide bg-black/85 text-lime-400 px-2 py-0.5 rounded border border-lime-500/30 backdrop-blur-sm shadow-sm">
             {category.name}
           </span>
         )}
@@ -36,7 +34,7 @@ export default function ProductCard({ product }) {
           {badges.slice(0, 2).map((b) => (
             <span
               key={b}
-              className="text-[9px] font-bold bg-zinc-950/90 text-zinc-300 border border-zinc-800 px-1.5 py-0.5 rounded backdrop-blur-sm"
+              className="text-xs font-semibold bg-zinc-950/90 text-zinc-200 border border-zinc-700 px-2 py-0.5 rounded backdrop-blur-sm"
             >
               {b}
             </span>
@@ -55,7 +53,7 @@ export default function ProductCard({ product }) {
               data-testid={`product-card-whatsapp-${product.slug}`}
               title={`WhatsApp enquiry for ${product.name}`}
               aria-label={`WhatsApp enquiry for ${product.name}`}
-              className="h-12 w-12 min-h-[48px] min-w-[48px] grid place-items-center bg-whatsapp hover:bg-whatsapp-hover text-white rounded-full shadow-lg active:scale-98 transition-colors cursor-pointer"
+              className="h-12 w-12 min-h-[48px] min-w-[48px] grid place-items-center bg-whatsapp hover:bg-whatsapp-hover text-[#052E16] rounded-full shadow-lg active:scale-95 transition-colors cursor-pointer"
             >
               <WhatsAppIcon className="h-5 w-5" />
             </button>
@@ -66,22 +64,18 @@ export default function ProductCard({ product }) {
       {/* Primary Product Card Link (navigates to PDP) */}
       <Link
         href={`/products/${product.slug}`}
-        className="flex flex-col flex-1 focus:outline-none focus:ring-2 focus:ring-lime-500 rounded-t-lg"
+        className="flex flex-col flex-1 focus:outline-none focus-visible:ring-2 focus-visible:ring-lime-500 rounded-t-xl"
       >
-        <div className="aspect-[4/3] bg-zinc-900/40 border-b border-zinc-800/80 overflow-hidden relative group-hover:bg-zinc-850/60 transition-colors">
-          <div className="w-full h-full p-3 flex items-center justify-center">
-            <div className="w-full h-full rounded-md bg-zinc-950/70 p-2 flex items-center justify-center border border-zinc-800/40">
-              <Image
-                src={product.images[0]}
-                alt={product.name}
-                width={320}
-                height={240}
-                sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                className="max-h-full max-w-full object-contain"
-                loading="lazy"
-              />
-            </div>
-          </div>
+        <div className="aspect-[4/3] bg-zinc-900/40 border-b border-zinc-800/80 overflow-hidden relative group-hover:bg-zinc-800/40 transition-colors p-4 flex items-center justify-center">
+          <Image
+            src={product.images[0]}
+            alt={product.name}
+            width={320}
+            height={240}
+            sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+            className="max-h-full max-w-full object-contain"
+            loading="lazy"
+          />
         </div>
 
         <div className="p-5 flex-1 flex flex-col justify-between">
@@ -104,22 +98,22 @@ export default function ProductCard({ product }) {
             {/* Key Specs Pills */}
             <div className="mt-3 flex flex-wrap gap-1.5">
               {product.engine && (
-                <span className="text-[11px] font-medium text-zinc-300 bg-zinc-900/80 border border-zinc-800 px-2 py-0.5 rounded">
+                <span className="text-xs font-medium text-zinc-300 bg-zinc-900/80 border border-zinc-800 px-2 py-0.5 rounded">
                   {product.engine}
                 </span>
               )}
               {product.drive && (
-                <span className="text-[11px] font-medium text-zinc-300 bg-zinc-900/80 border border-zinc-800 px-2 py-0.5 rounded">
+                <span className="text-xs font-medium text-zinc-300 bg-zinc-900/80 border border-zinc-800 px-2 py-0.5 rounded">
                   {product.drive}
                 </span>
               )}
               {product.gear && (
-                <span className="text-[11px] font-medium text-zinc-300 bg-zinc-900/80 border border-zinc-800 px-2 py-0.5 rounded">
+                <span className="text-xs font-medium text-zinc-300 bg-zinc-900/80 border border-zinc-800 px-2 py-0.5 rounded">
                   {product.gear}
                 </span>
               )}
               {product.tillingWidth && (
-                <span className="text-[11px] font-medium text-zinc-300 bg-zinc-900/80 border border-zinc-800 px-2 py-0.5 rounded">
+                <span className="text-xs font-medium text-zinc-300 bg-zinc-900/80 border border-zinc-800 px-2 py-0.5 rounded">
                   Width: {product.tillingWidth}
                 </span>
               )}
@@ -133,11 +127,11 @@ export default function ProductCard({ product }) {
       {/* Card Action Footer (Sibling container — isolated from Link navigation) */}
       <div className="px-5 pb-5 pt-3 border-t border-zinc-800/80 flex items-center justify-between gap-2 bg-zinc-950/40">
         <div className="flex items-center gap-1.5 flex-wrap">
-          <span className="inline-flex items-center gap-1 text-xs font-bold tracking-[0.15em] uppercase text-lime-400 bg-lime-500/10 border border-lime-500/30 px-2 py-0.5 rounded">
+          <span className="inline-flex items-center gap-1 text-xs font-bold tracking-[0.12em] uppercase text-lime-400 bg-lime-500/10 border border-lime-500/30 px-2 py-0.5 rounded">
             {product.brand || "Catalogue model"}
           </span>
           <span className="text-xs font-semibold text-zinc-300 border border-zinc-700 bg-zinc-900 px-1.5 py-0.5 rounded">
-            {t('products.moq', 'MOQ: 2 Units')}
+            {isSparePart ? "Mixed-Carton RFQ" : t('products.moq', 'MOQ: 2 Units')}
           </span>
         </div>
 
@@ -148,9 +142,9 @@ export default function ProductCard({ product }) {
           className="text-xs font-bold text-lime-400 hover:text-lime-300 inline-flex items-center gap-1 group-hover:translate-x-0.5 transition-transform min-h-[44px] py-1 pl-2"
         >
           <span>{t('products.specsCta', 'Specs & Quote')}</span>
-          <ArrowRight className="h-3.5 w-3.5" />
+          <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
         </Link>
       </div>
-    </motion.div>
+    </div>
   );
 }

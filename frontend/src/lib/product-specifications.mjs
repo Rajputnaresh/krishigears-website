@@ -198,7 +198,7 @@ export const CATEGORY_FAQS = {
     },
     {
       question: "Are KrishiGears replacement spares compatible with other brand power weeders?",
-      answer: "Our engine and transmission spares adhere to standard 170F/177F petrol and 173F/186F diesel dimensional tolerances. Due to model variations across market weeders and OEM clone engines, customers should verify physical dimensions (shaft size, bolt spacing) prior to ordering."
+      answer: "Our engine and transmission spares adhere to standard 170F/177F petrol and 173F/186F diesel dimensional tolerances. Due to model variations across market weeders and standard engine families, customers should verify physical dimensions (shaft size, bolt spacing) prior to ordering."
     },
     {
       question: "What are the dispatch and delivery timelines for wholesale spare parts orders?",
@@ -218,7 +218,7 @@ export const WARRANTY_FAQS = [
   },
   {
     question: "Do you ship genuine spare parts PAN India?",
-    answer: "Yes. Genuine OEM-spec replacement spare parts are procured per verified order and dispatched via tracked surface cargo or Speed Post across India once availability and quotation are confirmed."
+    answer: "Yes. Generic engine-code replacement spare parts are procured per verified order and dispatched via tracked surface cargo or Speed Post across India once availability and quotation are confirmed."
   },
   {
     question: "Are KrishiGears products eligible for state DBT agriculture subsidies?",

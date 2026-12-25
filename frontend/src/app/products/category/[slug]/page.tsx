@@ -1,4 +1,4 @@
-import { productSpecifications, POWER_WEEDER_FAQS, CATEGORY_FAQS } from "@/lib/product-specifications.mjs";
+import { POWER_WEEDER_FAQS, CATEGORY_FAQS } from "@/lib/product-specifications.mjs";
 import { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { clampTitle, clampDescription } from "@/lib/seo-metadata";
@@ -85,6 +85,12 @@ export async function generateMetadata({
           alt: category.name,
         },
       ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description,
+      images: [category.image || "/images/products/weeder.webp"],
     },
   };
 }
@@ -183,7 +189,6 @@ export default async function CategoryDetailPage({
       </>
     );
   }
-  const isSpareParts = slug === "power-weeder-spare-parts";
   const category = CATEGORIES.find((c) => c.slug === slug);
 
   // Only two categories exist in the catalog. Without this, an unknown slug

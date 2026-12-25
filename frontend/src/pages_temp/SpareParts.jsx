@@ -1,10 +1,11 @@
 "use client";
 import Link from "next/link";
 import { useParams } from "next/navigation";
-import { Check, ArrowRight, MapPin, Wrench, Package, Phone } from "lucide-react";
-import { CATEGORIES, COMPANY, HERO_BG } from "@/data/catalog";
+import { Check, Package, Cog, Link2, Scissors, Droplets, SlidersHorizontal, Truck } from "lucide-react";
+import { COMPANY, HERO_BG } from "@/data/catalog";
 import EnquiryDialog from "@/components/EnquiryDialog";
 import InteractiveSparesTriage from "@/components/InteractiveSparesTriage";
+import MaintenanceKitsSection from "@/components/MaintenanceKitsSection";
 import GenericSparesDirectory from "@/components/GenericSparesDirectory";
 import PublicDiagramsExplorer from "@/components/PublicDiagramsExplorer";
 import { trackWhatsAppClick } from "@/lib/analytics";
@@ -12,12 +13,12 @@ import { CITY_STATE_MAP } from "@/data/cityStateMap";
 import { pickRandom } from "@/lib/random";
 
 const ALL_SPARE_CATEGORIES = [
-  { name: "Engine Core Components", icon: "⚙️", items: ["Piston & Ring Set (170F / 186F)", "Cylinder Block Assembly", "Crankshaft with Bearings", "Camshaft Assembly", "Spark Plug (NGK BP6ES)", "Carburetor Assembly", "Fuel Injector Nozzle (Diesel)", "Flywheel", "Ignition Coil / Magneto"] },
-  { name: "Transmission & Drivetrain", icon: "🔗", items: ["Cast Iron Gearbox Housing", "Clutch Shoe Friction Pads (Heavy Duty)", "V-Belt (B-Section)", "Drive Shaft (Hexagonal)", "Tensioner Pulley Set", "Bearing Set (6203/6205/6206)", "Chain & Sprocket (Baby Weeder)", "Clutch Cable Assembly"] },
-  { name: "Blades & Tillage Attachments", icon: "🔪", items: ["Dry Land Blades (L-Type, High Carbon)", "Wetland Paddy Blades (C-Type)", "Serrated Deep Tilling Blades", "Rotary Tiller Hub", "Blade Carrier Plate", "Skid Plate / Depth Bar", "Ridger Attachment", "Ditcher Plow"] },
-  { name: "Consumables & Maintenance", icon: "🛢️", items: ["Air Filter Element (Foam/Paper)", "Fuel Filter (Inline/Tank)", "Engine Oil Filter", "Recoil Starter Rope (Nylon)", "Recoil Spring", "SAE 90 Gear Oil (1L)", "20W40 Engine Oil", "Carburetor Cleaning Kit"] },
-  { name: "Controls & Handles", icon: "🕹️", items: ["Handlebar Assembly (Adjustable)", "Throttle Lever (Metal)", "Clutch Lever", "Gear Shift Lever", "Reverse Gear Lever", "Throttle Cable", "Clutch Cable", "Anti-Vibration Rubber Grips"] },
-  { name: "Wheels & Chassis", icon: "🚜", items: ["Rubber Wheels (4.00-8 Chevron)", "Iron Paddy Wheels (Cage)", "Transport Wheels", "Wheel Hub with Pins", "Axle Assembly", "Engine Mounting Plate", "Bumper Guard", "Fender / Mudguard (Left/Right)"] },
+  { name: "Engine Core Components", Icon: Cog, items: ["Piston & Ring Set (170F / 186F)", "Cylinder Block Assembly", "Crankshaft with Bearings", "Camshaft Assembly", "Spark Plug (NGK BP6ES)", "Carburetor Assembly", "Fuel Injector Nozzle (Diesel)", "Flywheel", "Ignition Coil / Magneto"] },
+  { name: "Transmission & Drivetrain", Icon: Link2, items: ["Cast Iron Gearbox Housing", "Clutch Shoe Friction Pads (Heavy Duty)", "V-Belt (B-Section)", "Drive Shaft (Hexagonal)", "Tensioner Pulley Set", "Bearing Set (6203/6205/6206)", "Chain & Sprocket (Baby Weeder)", "Clutch Cable Assembly"] },
+  { name: "Blades & Tillage Attachments", Icon: Scissors, items: ["Dry Land Blades (L-Type, High Carbon)", "Wetland Paddy Blades (C-Type)", "Serrated Deep Tilling Blades", "Rotary Tiller Hub", "Blade Carrier Plate", "Skid Plate / Depth Bar", "Ridger Attachment", "Ditcher Plow"] },
+  { name: "Consumables & Maintenance", Icon: Droplets, items: ["Air Filter Element (Foam/Paper)", "Fuel Filter (Inline/Tank)", "Engine Oil Filter", "Recoil Starter Rope (Nylon)", "Recoil Spring", "SAE 90 Gear Oil (1L)", "20W40 Engine Oil", "Carburetor Cleaning Kit"] },
+  { name: "Controls & Handles", Icon: SlidersHorizontal, items: ["Handlebar Assembly (Adjustable)", "Throttle Lever (Metal)", "Clutch Lever", "Gear Shift Lever", "Reverse Gear Lever", "Throttle Cable", "Clutch Cable", "Anti-Vibration Rubber Grips"] },
+  { name: "Wheels & Chassis", Icon: Truck, items: ["Rubber Wheels (4.00-8 Chevron)", "Iron Paddy Wheels (Cage)", "Transport Wheels", "Wheel Hub with Pins", "Axle Assembly", "Engine Mounting Plate", "Bumper Guard", "Fender / Mudguard (Left/Right)"] },
 ];
 
 const SERVICE_OFFERINGS = [
@@ -102,12 +103,11 @@ export default function SpareParts() {
 
       <section className="relative kg-section overflow-hidden">
         <div className="absolute inset-0">
-          <img src={HERO_BG} alt="" className="w-full h-full object-cover opacity-30" />
+          <img src={HERO_BG} alt="" width={1600} height={900} role="presentation" className="w-full h-full object-cover opacity-30" />
           <div className="absolute inset-0 bg-gradient-to-r from-black via-black/80 to-transparent"></div>
         </div>
-        <div className="max-w-[1200px] mx-auto relative">
-          <div className="kg-eyebrow">{COMPANY.name} · Spares & Attachments</div>
-          <h1 className="kg-h1 mt-4 text-balance max-w-3xl">
+        <div className="max-w-[1400px] mx-auto relative">
+          <h1 className="kg-h1 text-balance max-w-3xl">
             {rawSlug
               ? `Power Weeder Spare Parts Dispatch for ${location}`
               : "Generic Engine-Code Spare Parts — National Wholesale Hub"}
@@ -115,7 +115,7 @@ export default function SpareParts() {
           <h2 className="text-xl text-zinc-300 mt-2 font-normal">
             {vernacularHeadline}
           </h2>
-          <p className="text-zinc-200 mt-6 max-w-2xl leading-relaxed text-lg">
+          <p className="text-zinc-200 mt-6 max-w-[54ch] leading-relaxed text-lg text-pretty">
             Enquire for high-carbon blades, engine components, gearboxes, and
             maintenance kits for power weeders in {location}. Share your model plate and old part
             photos so our parts desk can confirm supplier fitment, availability, price and dispatch timing.
@@ -146,7 +146,7 @@ export default function SpareParts() {
           <div className="grid lg:grid-cols-12 gap-12">
             <div className="lg:col-span-4">
               <h2 className="kg-h2 mb-4">Spare Parts Sourcing for {location}</h2>
-              <p className="text-zinc-300 mb-8 leading-relaxed">
+              <p className="text-zinc-300 mb-8 leading-relaxed text-pretty">
                 KrishiGears holds no stock and procures spare parts per order.
                 Send your machine model plate, shaft dimensions and part photos so our desk can verify compatibility and confirm supplier availability.
               </p>
@@ -167,20 +167,23 @@ export default function SpareParts() {
             
             <div className="lg:col-span-8">
               <div className="grid sm:grid-cols-2 gap-6">
-                {dynamicCategories.map((cat) => (
+                {dynamicCategories.map((cat) => {
+                  const CatIcon = cat.Icon;
+                  return (
                   <div key={cat.name} className="border border-zinc-800 bg-black rounded-md overflow-hidden hover:border-zinc-600 transition-colors">
                     <div className="bg-zinc-900 px-5 py-3 border-b border-zinc-800 font-bold text-white flex items-center gap-2">
-                      <span>{cat.icon}</span> {cat.name}
+                      <CatIcon className="h-4 w-4 text-lime-400 shrink-0" aria-hidden="true" /> {cat.name}
                     </div>
                     <ul className="p-5 space-y-2">
                       {cat.items.map((item) => (
                         <li key={item} className="text-sm text-zinc-300 flex items-start gap-2">
-                          <span className="text-zinc-200 shrink-0">▪</span> {item}
+                          <span className="text-zinc-400 shrink-0" aria-hidden="true">·</span> {item}
                         </li>
                       ))}
                     </ul>
                   </div>
-                ))}
+                  );
+                })}
               </div>
             </div>
           </div>
@@ -189,59 +192,8 @@ export default function SpareParts() {
 
       <InteractiveSparesTriage />
 
-      {/* Quote-Only B2B / Workshop / CHC Maintenance Kits (no public B2B pricing; retail on FarmingTools.in) */}
-      <section className="kg-section bg-black border-t border-zinc-800" data-testid="b2b-maintenance-kits">
-        <div className="max-w-[1200px] mx-auto space-y-6">
-          <div className="flex flex-wrap items-end justify-between gap-4">
-            <div className="max-w-2xl">
-              <div className="text-xs font-mono uppercase tracking-widest text-lime-400 font-bold mb-2">
-                Bulk / Workshop / CHC Procurement · Quote-Only
-              </div>
-              <h2 className="kg-h2 text-white">Generic Engine Maintenance Kits</h2>
-              <p className="mt-2 text-sm text-zinc-400">
-                Bundled 50-hr, 100-hr and seasonal service kits indexed strictly by engine code. Universal aftermarket parts supplied under generic compatibility — request a dealer/CHC wholesale quote below.
-              </p>
-            </div>
-            <a
-              href="https://farmingtools.in/pages/spare-parts"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="min-h-[44px] inline-flex items-center rounded-xl border border-zinc-700 px-4 py-2 text-xs font-bold text-lime-400 hover:border-lime-500"
-            >
-              Single-kit retail prices on FarmingTools.in →
-            </a>
-          </div>
-          <div className="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">
-            {[
-              { sku: "KG-KIT-186-50HR", eng: "186F", ivl: "50-Hr", title: "186F Diesel Weeder — 50-Hr Service Kit", items: "Air filter element, valve oil seal, recoil handle, gasket" },
-              { sku: "KG-KIT-186-OVERHAUL", eng: "186F", ivl: "100-Hr / Overhaul", title: "186F Diesel Weeder — Overhaul Kit", items: "186FA fuel injector, recoil starter, air element, gasket, piston ring" },
-              { sku: "KG-KIT-170-50HR", eng: "170F", ivl: "50-Hr", title: "170F Petrol Weeder — 50-Hr Service Kit", items: "Oil-bath air element, spark plug, gasket, crankcase seal, rope" },
-              { sku: "KG-KIT-BC520-SERVICE", eng: "52cc", ivl: "Seasonal", title: "52cc Brush Cutter — Seasonal Kit", items: "Air filter complete, easy recoil starter, primer bulb, 80T TCT blade" },
-              { sku: "KG-KIT-EA63-SERVICE", eng: "63cc", ivl: "Seasonal", title: "63cc Earth Auger — Seasonal Kit", items: "63cc recoil starter, carburetor, clutch, needle bearing" },
-              { sku: "KG-KIT-HTP30-OVERHAUL", eng: "HTP30", ivl: "Overhaul", title: "30mm HTP Sprayer — Seal & Valve Kit", items: "Valve assy, washer, piston/crank oil seals, grease ring, oil glass" },
-            ].map((k) => (
-              <div key={k.sku} className="rounded-2xl border border-zinc-800 bg-zinc-900 p-5 flex flex-col gap-3">
-                <div className="flex items-start justify-between gap-2">
-                  <span className="rounded-full border border-emerald-500/30 bg-emerald-500/10 px-2.5 py-0.5 font-mono text-[11px] font-bold text-emerald-300">
-                    {k.eng} · {k.ivl}
-                  </span>
-                  <span className="font-mono text-[11px] text-zinc-400">{k.sku}</span>
-                </div>
-                <h3 className="text-base font-extrabold text-white">{k.title}</h3>
-                <p className="text-xs text-zinc-400 leading-relaxed">{k.items}</p>
-                <a
-                  href={`https://wa.me/${COMPANY.whatsapp}?text=${encodeURIComponent(`Namaste KrishiGears B2B Parts Desk, please send a wholesale quote for ${k.sku} (${k.title}) for ${location}. Qty: `)}`}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="mt-auto inline-flex min-h-[44px] items-center justify-center rounded-xl bg-lime-500 px-4 text-xs font-extrabold text-black hover:bg-lime-400 transition"
-                >
-                  Request Wholesale Quote
-                </a>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      {/* Quote-Only B2B / Workshop / CHC Maintenance Kits (shared with category page) */}
+      <MaintenanceKitsSection location={location} />
 
       {/* Full 1,746-SKU Generic Spares Directory (quote-only, zero cost/dealer price leak) */}
       <GenericSparesDirectory location={location} />

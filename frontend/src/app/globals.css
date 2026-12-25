@@ -73,6 +73,7 @@
 
     --color-whatsapp: #25D366;
     --color-whatsapp-hover: #1ebe57;
+    --color-whatsapp-ink: #052E16;
 
     --color-surface: #0F1010;
     --color-surface-elevated: #1F1F1F;
@@ -211,7 +212,7 @@
 }
 .kg-card:hover {
     @apply border-lime-500/60 -translate-y-1;
-    box-shadow: 0 12px 28px -6px rgba(163, 230, 53, 0.25);
+    box-shadow: 0 12px 24px -8px rgba(163, 230, 53, 0.2);
 }
 
 .lime-btn {
@@ -259,9 +260,9 @@ html.sunlight body {
 }
 
 html.sunlight .kg-card {
-    background-color: #FAFAFA !important;
-    border-color: #000000 !important;
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    background-color: #FFFFFF !important;
+    border-color: #CBD5E1 !important;
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06);
 }
 
 html.sunlight .bg-black,
@@ -272,7 +273,7 @@ html.sunlight .bg-black\/80,
 html.sunlight [data-testid="site-header"],
 html.sunlight .fixed.bottom-0 {
     background-color: #FFFFFF !important;
-    border-color: #000000 !important;
+    border-color: #CBD5E1 !important;
 }
 
 /* Invert dark hero gradient overlays into clean high-contrast light backdrop */
@@ -303,25 +304,25 @@ html.sunlight [data-testid="categories-section"] img {
 
 /* Commercial Contractor & Fleet Section in Sunlight Mode */
 html.sunlight [data-testid="commercial-contractor-section"] {
-    background-color: #FFFFFF !important;
-    border-color: #000000 !important;
+    background-color: #F8FAFC !important;
+    border-color: #CBD5E1 !important;
 }
 
 html.sunlight .kg-contractor-card {
-    background-color: #FAFAFA !important;
-    border-color: #000000 !important;
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06) !important;
+    background-color: #FFFFFF !important;
+    border-color: #CBD5E1 !important;
+    box-shadow: 0 1px 4px rgba(15, 23, 42, 0.06) !important;
 }
 
 html.sunlight .kg-contractor-img-box {
-    background-color: #F4F4F5 !important;
-    border-color: #D4D4D8 !important;
+    background-color: #F8FAFC !important;
+    border-color: #E2E8F0 !important;
 }
 
 html.sunlight [data-testid="floating-call-btn"] {
-    background-color: #F4F4F5 !important;
-    border-color: #000000 !important;
-    color: #18181B !important;
+    background-color: #F8FAFC !important;
+    border-color: #CBD5E1 !important;
+    color: #0F172A !important;
 }
 
 html.sunlight [class*="bg-zinc-950"],
@@ -365,7 +366,7 @@ html.sunlight .bg-black\/70,
 html.sunlight .bg-black\/60,
 html.sunlight .bg-black\/30 {
     background-color: #FFFFFF !important;
-    border-color: #000000 !important;
+    border-color: #CBD5E1 !important;
 }
 
 /* Secondary tags / crop pills inside white cards in Sunlight Mode */
@@ -375,17 +376,25 @@ html.sunlight .p-5 .bg-zinc-800,
 html.sunlight .rounded-xl .bg-zinc-900,
 html.sunlight .rounded-xl .bg-zinc-950,
 html.sunlight .rounded-xl .bg-zinc-800 {
-    background-color: #F4F4F5 !important;
-    border-color: #000000 !important;
-    color: #000000 !important;
+    background-color: #F8FAFC !important;
+    border-color: #CBD5E1 !important;
+    color: #0F172A !important;
 }
 
-/* High-contrast text tokens for light mode */
+/* High-contrast text tokens for light mode (exempt dark/saturated solid fills!) */
 html.sunlight .text-zinc-100,
 html.sunlight .text-zinc-200,
 html.sunlight .text-zinc-50,
-html.sunlight .text-white {
-    color: #09090B !important;
+html.sunlight .text-white:not(.bg-emerald-600):not(.bg-emerald-700):not(.bg-emerald-800):not(.bg-zinc-700):not(.bg-zinc-600):not(.bg-whatsapp):not([class*="bg-black/65"]):not([class*="!text-white"]) {
+    color: #0F172A !important;
+}
+
+html.sunlight .bg-emerald-600,
+html.sunlight .bg-emerald-700,
+html.sunlight .bg-emerald-800,
+html.sunlight .bg-zinc-700,
+html.sunlight .bg-zinc-600 {
+    color: #FFFFFF !important;
 }
 
 html.sunlight .text-zinc-300,
@@ -394,8 +403,7 @@ html.sunlight .text-slate-300,
 html.sunlight .text-zinc-400,
 html.sunlight .text-gray-400,
 html.sunlight .text-slate-400 {
-    color: #000000 !important;
-    font-weight: 600 !important;
+    color: #334155 !important;
 }
 
 html.sunlight .text-zinc-500,
@@ -404,8 +412,7 @@ html.sunlight .text-slate-500,
 html.sunlight .text-zinc-600,
 html.sunlight .text-gray-600,
 html.sunlight .text-slate-600 {
-    color: #000000 !important;
-    font-weight: 500 !important;
+    color: #475569 !important;
 }
 
 html.sunlight [class*="border-zinc-"],
@@ -423,7 +430,12 @@ html.sunlight .border-zinc-800\/70,
 html.sunlight .border-zinc-800\/60,
 html.sunlight .border-zinc-800\/40,
 html.sunlight .border-zinc-700\/80 {
-    border-color: #000000 !important;
+    border-color: #CBD5E1 !important;
+}
+
+html.sunlight .divide-zinc-800 > :not([hidden]) ~ :not([hidden]),
+html.sunlight .divide-zinc-850 > :not([hidden]) ~ :not([hidden]) {
+    border-color: #E2E8F0 !important;
 }
 
 /* Lime text and accents — darkened to deep forest green for 7:1+ outdoor contrast on white */
@@ -499,12 +511,19 @@ html.sunlight .bg-whatsapp {
     color: #FFFFFF !important;
 }
 
+/* Browser surfaces in Sunlight Mode */
+html.sunlight ::selection { background: #15803D; color: #FFFFFF; }
+html.sunlight ::-webkit-scrollbar-track { background: #F1F5F9; }
+html.sunlight ::-webkit-scrollbar-thumb { background: #94A3B8; border-radius: 6px; }
+html.sunlight ::-webkit-scrollbar-thumb:hover { background: #64748B; }
+html.sunlight :focus-visible { outline: 2px solid #15803D; outline-offset: 2px; }
+
 /* Badges in Sunlight Mode */
 html.sunlight .bg-black\/85,
 html.sunlight .bg-black\/80 {
     background-color: #FFFFFF !important;
-    border-color: #000000 !important;
-    color: #09090B !important;
+    border-color: #CBD5E1 !important;
+    color: #0F172A !important;
 }
 
 /* Inputs, Textareas, Selects in Sunlight Mode */
@@ -512,13 +531,14 @@ html.sunlight input,
 html.sunlight textarea,
 html.sunlight select {
     background-color: #FFFFFF !important;
-    color: #09090B !important;
-    border-color: #000000 !important;
+    color: #0F172A !important;
+    border-color: #94A3B8 !important;
+    caret-color: #15803D;
 }
 
 html.sunlight input::placeholder,
 html.sunlight textarea::placeholder {
-    color: #6B7280 !important;
+    color: #475569 !important;
 }
 
 /* Dropdown menus, Dialogs, Sheet drawers in Sunlight Mode */
@@ -526,8 +546,8 @@ html.sunlight [role="menu"],
 html.sunlight [role="dialog"],
 html.sunlight [data-slot="sheet-content"] {
     background-color: #FFFFFF !important;
-    color: #09090B !important;
-    border-color: #000000 !important;
+    color: #0F172A !important;
+    border-color: #CBD5E1 !important;
 }
 
 /* Google Translate Widget Overrides — seamless integration without banner */
@@ -560,19 +580,18 @@ body {
     display: none !important;
 }
 
-/* Fix Input Placeholders for extreme contrast */
+/* High-contrast input placeholders for Sunlight Mode */
 html.sunlight input::placeholder,
 html.sunlight textarea::placeholder {
-    color: #000000 !important;
-    opacity: 0.8 !important;
-    font-weight: 500 !important;
+    color: #475569 !important;
+    opacity: 1 !important;
+    font-weight: 400 !important;
 }
 
-html.sunlight input,
-html.sunlight textarea {
-    color: #000000 !important;
-    border-color: #000000 !important;
-    background-color: #FFFFFF !important;
+html.sunlight input:focus,
+html.sunlight textarea:focus,
+html.sunlight select:focus {
+    border-color: #15803D !important;
 }
 
 /* Fix gradients turning black over sunlight white backgrounds */
@@ -683,7 +702,7 @@ table td, table th, .tabular-nums, .font-mono, [data-testid*="price"], [data-tes
 }
 /* GAP-042: WCAG AA sunlight contrast for Select placeholders and WhatsApp CTA */
 html.sunlight [data-placeholder], html.sunlight [data-placeholder] span {
-  color: #3F3F46 !important;
+  color: #475569 !important;
 }
 html.sunlight .bg-\[\#15803D\] {
   background-color: #15803D !important;
@@ -691,4 +710,13 @@ html.sunlight .bg-\[\#15803D\] {
 }
 html.sunlight .bg-\[\#15803D\]:hover {
   background-color: #166534 !important;
+}
+html.sunlight .bg-emerald-700,
+html.sunlight .bg-emerald-700 span,
+html.sunlight .bg-emerald-700 svg {
+  color: #FFFFFF !important;
+}
+html.sunlight .bg-emerald-600,
+html.sunlight .bg-emerald-600 span {
+  color: #FFFFFF !important;
 }

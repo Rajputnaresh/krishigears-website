@@ -11,6 +11,7 @@ import WhatsAppIcon from "@/components/WhatsAppIcon";
 import PowerWeederGuide from "@/components/PowerWeederGuide";
 import GenericSparesDirectory from "@/components/GenericSparesDirectory";
 import PublicDiagramsExplorer from "@/components/PublicDiagramsExplorer";
+import MaintenanceKitsSection from "@/components/MaintenanceKitsSection";
 import { productSpecifications, POWER_WEEDER_FAQS, CATEGORY_FAQS } from "@/lib/product-specifications.mjs";
 import { trackWhatsAppClick } from "@/lib/analytics";
 
@@ -32,232 +33,243 @@ export default function CategoryPage() {
   const waMsg = encodeURIComponent(`Hello KrishiGears, I am interested in ${category.name} for bulk/dealer/institutional supply. Please share details.`);
   const supplySignals = ["Dealer supply", "Bulk procurement", "Institutional orders", "Service support"];
 
+  const isSparesRoute = slug === "power-weeder-spare-parts";
   return (
-    <div data-testid="category-page" className="kg-section">
-      <div className="max-w-[1400px] mx-auto">
-        <div className="flex items-center gap-2 text-xs text-zinc-400 mb-8">
-          <Link href="/" className="hover:text-lime-500">Home</Link>
-          <ChevronRight className="h-3 w-3" />
-          <Link href="/products" className="hover:text-lime-500">Products</Link>
-          <ChevronRight className="h-3 w-3" />
-          <span className="text-lime-500">{category.name}</span>
-        </div>
+    <div data-testid="category-page">
+      <div className="kg-section pb-12">
+        <div className="max-w-[1400px] mx-auto">
+          <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-xs text-zinc-400 mb-8">
+            <Link href="/" className="hover:text-lime-500">Home</Link>
+            <ChevronRight className="h-3 w-3" aria-hidden="true" />
+            <Link href="/products" className="hover:text-lime-500">Products</Link>
+            <ChevronRight className="h-3 w-3" aria-hidden="true" />
+            <span className="text-lime-500">{category.name}</span>
+          </nav>
 
-        <div className="grid lg:grid-cols-12 gap-10 items-center mb-12">
-          <div className="lg:col-span-7">
-            <div className="inline-flex items-center gap-3 mb-4">
-              <div className="h-12 w-12 grid place-items-center bg-lime-500/10 border border-lime-500/40 text-lime-500">
-                <Icon className="h-6 w-6" />
+          <div className="grid lg:grid-cols-12 gap-10 items-center mb-12">
+            <div className="lg:col-span-7">
+              <div className="flex items-center gap-3 mb-4">
+                <div className="h-12 w-12 shrink-0 grid place-items-center rounded-xl bg-lime-500/10 border border-lime-500/40 text-lime-500">
+                  <Icon className="h-6 w-6" aria-hidden="true" />
+                </div>
+                <h1 className="kg-h1 text-balance">{category.name}</h1>
               </div>
-              <div className="kg-eyebrow">Supply Category</div>
-            </div>
-            <h1 className="kg-h1">{category.name} Supply Category</h1>
-            <p className="text-zinc-300 mt-5 leading-relaxed max-w-xl">{category.short}</p>
-            <div className="mt-5 flex flex-wrap gap-2">
-              {supplySignals.map((signal) => (
-                <span key={signal} className="text-xs font-bold tracking-wider uppercase px-3 py-1.5 border border-zinc-800 text-zinc-200 bg-black/30">
-                  {signal}
-                </span>
-              ))}
-            </div>
-            <div className="mt-6 flex flex-wrap gap-3">
-              <EnquiryDialog product={category.name} trigger={
-                <button data-testid="cat-enquiry-btn" className="bg-lime-500 hover:bg-lime-400 text-black dark:text-black font-bold px-6 py-3.5 rounded-md">Bulk / Dealer Inquiry</button>
-              } />
-              <Link href="/become-a-dealer" data-testid="cat-dealer-btn" className="border border-zinc-700 hover:border-lime-500 hover:text-lime-500 px-6 py-3.5 font-bold rounded-md">
-                Become Dealer
-              </Link>
-              {slug === "power-weeder-spare-parts" && (
-                <>
-                  <a
-                    href="#generic-spares-directory"
-                    className="bg-emerald-700 hover:bg-emerald-800 !text-white font-bold px-6 py-3.5 rounded-md inline-flex items-center gap-2"
-                  >
-                    Browse 1,746 Generic Spares ↓
-                  </a>
-                  <a
-                    href="#assembly-diagrams"
-                    className="border border-emerald-600/60 hover:border-lime-500 hover:text-lime-400 px-5 py-3.5 font-bold rounded-md"
-                  >
-                    20 Machine Diagrams ↓
-                  </a>
-                  <Link
-                    href="/spare-parts/168f-170f-gx35-fitment-guide"
-                    className="border border-zinc-700 hover:border-lime-500 hover:text-lime-400 px-5 py-3.5 font-bold rounded-md"
-                  >
-                    168F / 170F Fitment Guide
+              <p className="text-zinc-300 mt-4 leading-relaxed max-w-[52ch] text-pretty">{category.short}</p>
+              <div className="mt-5 flex flex-wrap gap-2">
+                {supplySignals.map((signal) => (
+                  <span key={signal} className="text-xs font-bold tracking-wider uppercase px-3 py-1.5 rounded-full border border-zinc-800 text-zinc-200 bg-black/30">
+                    {signal}
+                  </span>
+                ))}
+              </div>
+              {isSparesRoute ? (
+                <div className="mt-6 space-y-3">
+                  <div className="flex flex-wrap gap-2.5">
+                    <a
+                      href="#generic-spares-directory"
+                      className="min-h-[44px] bg-emerald-700 hover:bg-emerald-800 !text-white text-sm font-bold px-4 py-3 rounded-md inline-flex items-center gap-1.5 whitespace-nowrap"
+                    >
+                      Browse 1,746 Generic Spares ↓
+                    </a>
+                    <a
+                      href="#assembly-diagrams"
+                      className="min-h-[44px] border border-zinc-700 hover:border-lime-500 hover:text-lime-400 text-sm px-4 py-3 font-bold rounded-md inline-flex items-center whitespace-nowrap"
+                    >
+                      20 Machine Maps ↓
+                    </a>
+                    <a
+                      href={`https://api.whatsapp.com/send?phone=${COMPANY.whatsapp}&text=${waMsg}&utm_source=website&utm_medium=whatsapp&utm_campaign=kg_catalog`}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`WhatsApp Enquiry for ${category.name}`}
+                      onClick={() => trackWhatsAppClick("category_page", slug)}
+                      data-testid="cat-whatsapp-btn"
+                      className="min-h-[44px] border border-zinc-700 hover:border-lime-500 hover:text-lime-500 text-sm px-4 py-3 font-bold rounded-md inline-flex items-center gap-1.5 whitespace-nowrap"
+                    >
+                      <WhatsAppIcon className="h-4 w-4 shrink-0" /> WhatsApp Parts Desk
+                    </a>
+                  </div>
+                  <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-xs font-bold text-zinc-300">
+                    <a href="#maintenance-kits" className="hover:text-lime-400 underline underline-offset-4">6 Maintenance Kits ↓</a>
+                    <Link href="/spare-parts/168f-170f-gx35-fitment-guide" className="hover:text-lime-400 underline underline-offset-4">168F / 170F Fitment Guide</Link>
+                    <EnquiryDialog product={category.name} trigger={
+                      <button type="button" data-testid="cat-enquiry-btn" className="hover:text-lime-400 underline underline-offset-4 cursor-pointer">Bulk / Dealer RFQ</button>
+                    } />
+                    <a href={farmingtoolsCategoryUrl(category.slug)} target="_blank" rel="noopener noreferrer" data-testid="cat-buy-online-btn" className="hover:text-lime-400 underline underline-offset-4">
+                      FarmingTools Retail ↗
+                    </a>
+                  </div>
+                </div>
+              ) : (
+                <div className="mt-6 flex flex-wrap gap-3">
+                  <EnquiryDialog product={category.name} trigger={
+                    <button data-testid="cat-enquiry-btn" className="min-h-[44px] bg-lime-500 hover:bg-lime-400 text-black font-bold px-6 py-3 rounded-md">Bulk / Dealer Inquiry</button>
+                  } />
+                  <Link href="/become-a-dealer" data-testid="cat-dealer-btn" className="min-h-[44px] border border-zinc-700 hover:border-lime-500 hover:text-lime-500 px-6 py-3 font-bold rounded-md inline-flex items-center">
+                    Become Dealer
                   </Link>
-                </>
+                  <a
+                    href={`https://api.whatsapp.com/send?phone=${COMPANY.whatsapp}&text=${waMsg}&utm_source=website&utm_medium=whatsapp&utm_campaign=kg_catalog`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`WhatsApp Enquiry for ${category.name}`}
+                    onClick={() => trackWhatsAppClick("category_page", slug)}
+                    data-testid="cat-whatsapp-btn"
+                    className="min-h-[44px] border border-zinc-700 hover:border-lime-500 hover:text-lime-500 px-6 py-3 font-bold rounded-md inline-flex items-center gap-2"
+                  >
+                    <WhatsAppIcon className="h-4 w-4" /> WhatsApp Enquiry
+                  </a>
+                  <div className="w-full flex flex-wrap gap-x-5 gap-y-2 text-xs font-bold text-zinc-300 pt-1">
+                    <Link href="/bulk-order" data-testid="cat-institutional-btn" className="hover:text-lime-400 underline underline-offset-4">Institutional Supply</Link>
+                    <a href={farmingtoolsCategoryUrl(category.slug)} target="_blank" rel="noopener noreferrer" data-testid="cat-buy-online-btn" className="hover:text-lime-400 underline underline-offset-4">
+                      FarmingTools Retail ↗
+                    </a>
+                  </div>
+                </div>
               )}
-              <Link href="/bulk-order" data-testid="cat-institutional-btn" className="border border-zinc-700 hover:border-lime-500 hover:text-lime-500 px-6 py-3.5 font-bold rounded-md">
-                Institutional Supply
-              </Link>
-              <a
-                href={farmingtoolsCategoryUrl(category.slug)}
-                target="_blank"
-                rel="noreferrer"
-                data-testid="cat-buy-online-btn"
-                className="border border-zinc-700 hover:border-lime-500 hover:text-lime-500 px-6 py-3.5 font-bold rounded-md"
-              >
-                Browse FarmingTools Retail Listings
-              </a>
-              <a
-                href={`https://api.whatsapp.com/send?phone=${COMPANY.whatsapp}&text=${waMsg}&utm_source=website&utm_medium=whatsapp&utm_campaign=kg_catalog`}
-                target="_blank"
-                rel="noreferrer"
-                aria-label={`WhatsApp Enquiry for ${category.name}`}
-                onClick={() => trackWhatsAppClick("category_page", slug)}
-                data-testid="cat-whatsapp-btn"
-                className="border border-zinc-700 hover:border-lime-500 hover:text-lime-500 px-6 py-3.5 font-bold rounded-md inline-flex items-center gap-2"
-              >
-                <WhatsAppIcon className="h-4 w-4"/> WhatsApp Enquiry
-              </a>
             </div>
-          </div>
-          <div className="lg:col-span-5">
-            <div className="aspect-[4/3] overflow-hidden border border-zinc-800/80 rounded-xl bg-zinc-900/40 p-3">
-              <div className="w-full h-full rounded-lg bg-zinc-950/70 p-4 flex items-center justify-center border border-zinc-800/50">
+            <div className="lg:col-span-5">
+              <div className="aspect-[4/3] overflow-hidden border border-zinc-800/80 rounded-xl bg-zinc-900/40 p-6 flex items-center justify-center">
                 <Image src={category.image} alt={category.name} width={640} height={480} sizes="(max-width: 1024px) 100vw, 42vw" className="w-full h-full object-contain" />
               </div>
             </div>
           </div>
+
+          <ModelsSection items={items} category={category} />
         </div>
+      </div>
 
-        <ModelsSection items={items} category={category} />
+      {isSparesRoute && (
+        <>
+          <GenericSparesDirectory location="India" />
+          <MaintenanceKitsSection location="India" />
+          <PublicDiagramsExplorer initialModel="KG-186-BR" />
+        </>
+      )}
 
-        {slug === "power-weeder-spare-parts" && (
-          <div className="mt-12 -mx-4 sm:-mx-6 md:-mx-12 lg:-mx-20">
-            <GenericSparesDirectory location="India" />
-            <PublicDiagramsExplorer initialModel="KG-186-BR" />
-          </div>
-        )}
-
-        {/* B2B Wholesale Commercial Guide & FAQ Section (>300 words SEO Content) */}
-        {slug === "power-weeders" ? <PowerWeederGuide items={items} /> : <div className="mt-16 pt-12 border-t border-zinc-800 space-y-12">
-          <div className="grid lg:grid-cols-12 gap-8 items-start">
-            <div className="lg:col-span-7 space-y-4">
-              <span className="text-xs font-bold text-lime-400 uppercase tracking-widest">
-                Procurement & Dealer Guide
-              </span>
-              <h2 className="text-2xl md:text-3xl font-display font-black text-white">
-                {category.name} Wholesale Supply & Dealership in India
-              </h2>
-              <p className="text-zinc-300 leading-relaxed text-sm">
-                KrishiGears supplies commercial-grade <strong className="text-white">{category.name}</strong> engineered specifically for intensive Indian agricultural soils and multi-crop farming operations. Every machine and component in our catalog adheres to strict commercial manufacturing guidelines, guaranteeing rated power output, reinforced housings, and precision metallurgy tailored for Indian operating conditions.
-              </p>
-              <p className="text-zinc-300 leading-relaxed text-sm">
-                Whether you are a machinery dealer, regional distributor or FPO, request a quotation confirming the supplied brand, configuration, price, warranty, availability, freight and dispatch timing before placing an order.
-              </p>
-            </div>
-            <div className="lg:col-span-5 bg-zinc-900/60 border border-zinc-800 rounded-lg p-6 space-y-4">
-              <h3 className="font-display font-bold text-white text-base flex items-center gap-2">
-                <span className="w-2 h-2 rounded-full bg-lime-400" />
-                Wholesale Dealer Advantages
-              </h3>
-              <ul className="space-y-2.5 text-xs text-zinc-300">
-                <li className="flex items-start gap-2">
-                  <span className="text-lime-400 font-bold">✓</span>
-                  <span><strong>Dealer Pricing:</strong> Request delivered cost and quantity-specific terms for the selected model.</span>
-                </li>
-                <li className="flex items-start gap-2">
-                  <span className="text-lime-400 font-bold">✓</span>
-                  <span><strong>Order Quantities:</strong> Confirm the required minimum order and procurement terms.</span>
-                </li>
-                <li className="flex items-start gap-2">
-                  <span className="text-lime-400 font-bold">✓</span>
-                  <span><strong>Full Tax Invoicing:</strong> 100% compliant GST invoices (HSN code verified) for input tax credit (ITC) and subsidies.</span>
-                </li>
-              </ul>
-            </div>
-          </div>
-
-          {/* State-by-State Agriculture Subsidy Eligibility Table - strictly for machinery categories eligible for farm subsidies */}
-          {["crop-reapers", "farm-machinery"].includes(slug) && (
-            <div className="border border-zinc-800 bg-zinc-950/60 rounded-xl p-6 md:p-8 space-y-4">
-              <div className="flex flex-col md:flex-row md:items-center justify-between gap-2">
-                <div>
-                  <span className="text-xs font-bold text-lime-400 uppercase tracking-widest">Government Subsidies</span>
-                  <h3 className="text-xl font-display font-bold text-white mt-1">State Subsidy Guidelines for {category.name} (DBT / SMAM)</h3>
-                </div>
-                <span className="text-xs font-mono text-zinc-400 bg-zinc-900 border border-zinc-800 px-3 py-1.5 rounded self-start md:self-auto">
-                  Verified B2B Specifications · GST Invoice
-                </span>
+      <div className="kg-section pt-12">
+        <div className="max-w-[1400px] mx-auto">
+          {/* B2B Wholesale Commercial Guide & FAQ Section (>300 words SEO Content) */}
+          {slug === "power-weeders" ? <PowerWeederGuide items={items} /> : <div className="pt-12 border-t border-zinc-800 space-y-12">
+            <div className="grid lg:grid-cols-12 gap-8 items-start">
+              <div className="lg:col-span-7 space-y-4">
+                <h2 className="text-2xl md:text-3xl font-display font-black text-white text-balance">
+                  {category.name} Wholesale Supply &amp; Dealership in India
+                </h2>
+                <p className="text-zinc-300 leading-relaxed text-sm max-w-[54ch] text-pretty">
+                  KrishiGears supplies commercial-grade <strong className="text-white">{category.name}</strong> suited for intensive Indian agricultural soils and multi-crop farming operations. Every machine and replacement component is indexed to standard dimensional specs for reinforced housings and dependable field service.
+                </p>
+                <p className="text-zinc-300 leading-relaxed text-sm max-w-[54ch] text-pretty">
+                  Whether you are a machinery dealer, regional distributor or FPO, request a quotation confirming supplied brand, configuration, price, warranty, availability, freight and dispatch timing before placing an order.
+                </p>
               </div>
-              <p className="text-xs text-zinc-300 leading-relaxed max-w-3xl">
-                Eligible KrishiGears agricultural power machinery models may qualify for direct beneficiary subsidies subject to current SMAM and state agriculture portal norms. Authorized dealers receive model-specific GST invoices, HSN specifications, and applicable test dossiers where available:
-              </p>
-              <div className="overflow-x-auto">
-                <table className="w-full text-left text-xs border-collapse">
-                  <thead>
-                    <tr className="border-b border-zinc-800 text-zinc-400 font-semibold bg-zinc-900/50">
-                      <th className="py-3 px-4">State / Portal</th>
-                      <th className="py-3 px-4">Scheme Name</th>
-                      <th className="py-3 px-4">Subsidy Percentage</th>
-                      <th className="py-3 px-4">Eligible Beneficiaries</th>
-                      <th className="py-3 px-4">Required Documents</th>
-                    </tr>
-                  </thead>
-                  <tbody className="divide-y divide-zinc-850 text-zinc-300">
-                    <tr className="hover:bg-zinc-900/30">
-                      <td className="py-3 px-4 font-bold text-white">Rajasthan (Raj Kisan Sathi)</td>
-                      <td className="py-3 px-4">Krishi Yantra Anudan Yojana</td>
-                      <td className="py-3 px-4 text-lime-400 font-semibold">40% – 50% (Up to ₹25,000)</td>
-                      <td className="py-3 px-4">Small, marginal, SC/ST, women farmers</td>
-                      <td className="py-3 px-4">GST invoice, Jamabandi, Aadhaar/Jan Aadhaar</td>
-                    </tr>
-                    <tr className="hover:bg-zinc-900/30">
-                      <td className="py-3 px-4 font-bold text-white">Madhya Pradesh (e-Krishi Yantra)</td>
-                      <td className="py-3 px-4">SMAM / Rashtriya Krishi Vikas Yojana</td>
-                      <td className="py-3 px-4 text-lime-400 font-semibold">40% – 50% DBT Grant</td>
-                      <td className="py-3 px-4">All registered landholding farmers</td>
-                      <td className="py-3 px-4">Approved Model Test Dossier (where eligible), B1 Khasra, Bank Passbook</td>
-                    </tr>
-                    <tr className="hover:bg-zinc-900/30">
-                      <td className="py-3 px-4 font-bold text-white">Maharashtra (MahaDBT)</td>
-                      <td className="py-3 px-4">Krishi Yantrikikaran Scheme</td>
-                      <td className="py-3 px-4 text-lime-400 font-semibold">Up to 50% (Fixed cap)</td>
-                      <td className="py-3 px-4">Individual farmers & FPOs</td>
-                      <td className="py-3 px-4">7/12 & 8A Extract, GST Bill, Caste Certificate</td>
-                    </tr>
-                    <tr className="hover:bg-zinc-900/30">
-                      <td className="py-3 px-4 font-bold text-white">Uttar Pradesh (UP Agriculture)</td>
-                      <td className="py-3 px-4">Yantra Anudan Scheme (E-Lottery)</td>
-                      <td className="py-3 px-4 text-lime-400 font-semibold">40% – 50% Token Grant</td>
-                      <td className="py-3 px-4">Pre-registered portal farmers</td>
-                      <td className="py-3 px-4">Dealer bill, serial verification, Bank DBT link</td>
-                    </tr>
-                  </tbody>
-                </table>
+              <div className="lg:col-span-5 bg-zinc-900/60 border border-zinc-800 rounded-lg p-6 space-y-4">
+                <h3 className="font-display font-bold text-white text-base flex items-center gap-2">
+                  <span className="w-2 h-2 rounded-full bg-lime-400" aria-hidden="true" />
+                  Wholesale Dealer Advantages
+                </h3>
+                <ul className="space-y-2.5 text-xs text-zinc-300">
+                  <li className="flex items-start gap-2">
+                    <span className="text-lime-400 font-bold" aria-hidden="true">✓</span>
+                    <span><strong>Dealer Pricing:</strong> Request delivered cost and quantity-specific terms for the selected model.</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <span className="text-lime-400 font-bold" aria-hidden="true">✓</span>
+                    <span><strong>Order Quantities:</strong> Confirm the required minimum order and procurement terms.</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <span className="text-lime-400 font-bold" aria-hidden="true">✓</span>
+                    <span><strong>Full Tax Invoicing:</strong> 100% compliant GST invoices (HSN code verified) for input tax credit (ITC) and subsidies.</span>
+                  </li>
+                </ul>
               </div>
             </div>
-          )}
 
-          {/* Category FAQs */}
-          <div className="bg-zinc-950 border border-zinc-800 rounded-xl p-6 md:p-8 space-y-6">
-            <div className="space-y-1">
-              <h3 className="text-xl md:text-2xl font-display font-bold text-white">
-                Frequently Asked Questions — {category.name} Price & Supply
-              </h3>
-              <p className="text-xs text-zinc-400">
-                Common dealer and institutional queries regarding procurement, pricing, and subsidy verification.
-              </p>
-            </div>
-
-            <div className="grid md:grid-cols-2 gap-6">
-              {(slug === "power-weeders" ? POWER_WEEDER_FAQS : (CATEGORY_FAQS[slug] || CATEGORY_FAQS["power-weeders"] || [])).map((faq, idx) => (
-                <div key={idx} className="border border-zinc-850 bg-zinc-900/30 rounded-lg p-5 space-y-2">
-                  <h4 className="font-bold text-sm text-white flex items-center gap-2">
-                    <span className="text-lime-400">Q:</span>
-                    {faq.question}
-                  </h4>
-                  <p className="text-xs text-zinc-300 leading-relaxed">
-                    {faq.answer}
-                  </p>
+            {/* State-by-State Agriculture Subsidy Eligibility Table */}
+            {["crop-reapers", "farm-machinery"].includes(slug) && (
+              <div className="border-t border-zinc-800 pt-8 space-y-4">
+                <div className="flex flex-col md:flex-row md:items-center justify-between gap-2">
+                  <h3 className="text-xl font-display font-bold text-white">State Subsidy Guidelines for {category.name} (DBT / SMAM)</h3>
+                  <span className="text-xs font-mono text-zinc-400 bg-zinc-900 border border-zinc-800 px-3 py-1.5 rounded self-start md:self-auto">
+                    Verified B2B Specifications · GST Invoice
+                  </span>
                 </div>
-              ))}
+                <p className="text-xs text-zinc-300 leading-relaxed max-w-[68ch]">
+                  Eligible KrishiGears agricultural power machinery models may qualify for direct beneficiary subsidies subject to current SMAM and state agriculture portal norms. Authorized dealers receive model-specific GST invoices, HSN specifications, and applicable test dossiers where available:
+                </p>
+                <div className="overflow-x-auto">
+                  <table className="w-full text-left text-xs border-collapse">
+                    <thead>
+                      <tr className="border-b border-zinc-800 text-zinc-400 font-semibold bg-zinc-900/50">
+                        <th className="py-3 px-4">State / Portal</th>
+                        <th className="py-3 px-4">Scheme Name</th>
+                        <th className="py-3 px-4">Subsidy Percentage</th>
+                        <th className="py-3 px-4">Eligible Beneficiaries</th>
+                        <th className="py-3 px-4">Required Documents</th>
+                      </tr>
+                    </thead>
+                    <tbody className="divide-y divide-zinc-800 text-zinc-300">
+                      <tr className="hover:bg-zinc-900/30">
+                        <td className="py-3 px-4 font-bold text-white">Rajasthan (Raj Kisan Sathi)</td>
+                        <td className="py-3 px-4">Krishi Yantra Anudan Yojana</td>
+                        <td className="py-3 px-4 text-lime-400 font-semibold">40% – 50% (Up to ₹25,000)</td>
+                        <td className="py-3 px-4">Small, marginal, SC/ST, women farmers</td>
+                        <td className="py-3 px-4">GST invoice, Jamabandi, Aadhaar/Jan Aadhaar</td>
+                      </tr>
+                      <tr className="hover:bg-zinc-900/30">
+                        <td className="py-3 px-4 font-bold text-white">Madhya Pradesh (e-Krishi Yantra)</td>
+                        <td className="py-3 px-4">SMAM / Rashtriya Krishi Vikas Yojana</td>
+                        <td className="py-3 px-4 text-lime-400 font-semibold">40% – 50% DBT Grant</td>
+                        <td className="py-3 px-4">All registered landholding farmers</td>
+                        <td className="py-3 px-4">Approved Model Test Dossier (where eligible), B1 Khasra, Bank Passbook</td>
+                      </tr>
+                      <tr className="hover:bg-zinc-900/30">
+                        <td className="py-3 px-4 font-bold text-white">Maharashtra (MahaDBT)</td>
+                        <td className="py-3 px-4">Krishi Yantrikikaran Scheme</td>
+                        <td className="py-3 px-4 text-lime-400 font-semibold">Up to 50% (Fixed cap)</td>
+                        <td className="py-3 px-4">Individual farmers &amp; FPOs</td>
+                        <td className="py-3 px-4">7/12 &amp; 8A Extract, GST Bill, Caste Certificate</td>
+                      </tr>
+                      <tr className="hover:bg-zinc-900/30">
+                        <td className="py-3 px-4 font-bold text-white">Uttar Pradesh (UP Agriculture)</td>
+                        <td className="py-3 px-4">Yantra Anudan Scheme (E-Lottery)</td>
+                        <td className="py-3 px-4 text-lime-400 font-semibold">40% – 50% Token Grant</td>
+                        <td className="py-3 px-4">Pre-registered portal farmers</td>
+                        <td className="py-3 px-4">Dealer bill, serial verification, Bank DBT link</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            )}
+
+            {/* Category FAQs (flat single-level cards to avoid nested borders) */}
+            <div className="border-t border-zinc-800 pt-10 space-y-6">
+              <div className="space-y-1">
+                <h3 className="text-xl md:text-2xl font-display font-bold text-white text-balance">
+                  Frequently Asked Questions — {category.name}
+                </h3>
+                <p className="text-xs text-zinc-400 max-w-[52ch] text-pretty">
+                  Common dealer and institutional queries regarding procurement, pricing, and dispatch verification.
+                </p>
+              </div>
+
+              <div className="grid md:grid-cols-2 gap-5">
+                {(slug === "power-weeders" ? POWER_WEEDER_FAQS : (CATEGORY_FAQS[slug] || CATEGORY_FAQS["power-weeders"] || [])).map((faq, idx) => (
+                  <div key={idx} className="border border-zinc-800 bg-zinc-900/40 rounded-xl p-5 space-y-2">
+                    <h4 className="font-bold text-sm text-white flex items-start gap-2">
+                      <span className="text-lime-400 shrink-0">Q:</span>
+                      <span>{faq.question}</span>
+                    </h4>
+                    <p className="text-xs text-zinc-300 leading-relaxed max-w-[52ch] text-pretty">
+                      {faq.answer}
+                    </p>
+                  </div>
+                ))}
+              </div>
             </div>
-          </div>
-        </div>}
+          </div>}
+        </div>
       </div>
     </div>
   );
@@ -279,14 +291,14 @@ function ModelsSection({ items, category }) {
 
   const updateUrl = (newSearch, newFuel, newHp, newTransmission = transmission, newRotary = rotary) => {
     if (typeof window === "undefined") return;
-    const params = new URLSearchParams();
-    if (newSearch.trim()) params.set("q", newSearch.trim());
-    if (newFuel !== "all") params.set("fuel", newFuel);
-    if (newHp !== "all") params.set("hp", newHp);
-    if (newTransmission !== "all") params.set("transmission", newTransmission);
-    if (newRotary !== "all") params.set("rotary", newRotary);
-    const qs = params.toString();
-    const newUrl = qs ? `${window.location.pathname}?${qs}` : window.location.pathname;
+    const nextParams = new URLSearchParams(window.location.search);
+    if (newSearch.trim()) nextParams.set("q", newSearch.trim()); else nextParams.delete("q");
+    if (newFuel !== "all") nextParams.set("fuel", newFuel); else nextParams.delete("fuel");
+    if (newHp !== "all") nextParams.set("hp", newHp); else nextParams.delete("hp");
+    if (newTransmission !== "all") nextParams.set("transmission", newTransmission); else nextParams.delete("transmission");
+    if (newRotary !== "all") nextParams.set("rotary", newRotary); else nextParams.delete("rotary");
+    const qs = nextParams.toString();
+    const newUrl = `${window.location.pathname}${qs ? `?${qs}` : ""}${window.location.hash || ""}`;
     window.history.replaceState(null, "", newUrl);
     window.dispatchEvent(new PopStateEvent("popstate"));
   };
@@ -318,6 +330,7 @@ function ModelsSection({ items, category }) {
   };
 
   const isSpareParts = category?.slug === "power-weeder-spare-parts";
+  const isDirectorySkuQuery = isSpareParts && /^L\d{4}$/i.test(search.trim());
 
   const filteredItems = useMemo(() => {
     if (!items) return [];
@@ -325,7 +338,7 @@ function ModelsSection({ items, category }) {
       const specs = productSpecifications(p);
       if (transmission !== "all" && !specs.some((s) => s.name === "Transmission" && s.value === transmission)) return false;
       if (rotary !== "all" && !specs.some((s) => s.name === "Rotary type" && s.value === rotary)) return false;
-      if (search.trim()) {
+      if (search.trim() && !isDirectorySkuQuery) {
         const q = search.toLowerCase();
         const matchName = p.name?.toLowerCase().includes(q);
         const matchModel = p.model?.toLowerCase().includes(q);
@@ -346,7 +359,7 @@ function ModelsSection({ items, category }) {
       }
       return true;
     });
-  }, [items, search, fuel, hpRange, transmission, rotary]);
+  }, [items, search, isDirectorySkuQuery, fuel, hpRange, transmission, rotary]);
 
   const hasActiveFilters = search.trim() !== "" || fuel !== "all" || hpRange !== "all" || transmission !== "all" || rotary !== "all";
 
@@ -354,9 +367,6 @@ function ModelsSection({ items, category }) {
     updateUrl("", "all", "all", "all", "all");
   };
 
-  if (items === null) {
-    return <div className="text-center text-zinc-400 py-12">Loading models…</div>;
-  }
   if (items.length === 0) {
     return (
       <div className="border border-zinc-800 bg-surface-dark p-10 text-center">
@@ -375,32 +385,35 @@ function ModelsSection({ items, category }) {
       <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-2 border-b border-zinc-800">
         <div>
           <h2 className="kg-h2" aria-live="polite">
-            Supply <span className="text-lime-500">Models</span> ({filteredItems.length}
+            {isSpareParts ? "Featured " : "Supply "}
+            <span className="text-lime-500">{isSpareParts ? "Listings" : "Models"}</span> ({filteredItems.length}
             {filteredItems.length !== items.length ? ` of ${items.length}` : ""})
           </h2>
           <p className="text-xs text-zinc-400 mt-1">
-            Catalogue models for specification comparison. Availability, price and dispatch require supplier confirmation.
+            {isSpareParts
+              ? "Highlighted spare-part SKUs. Search all 1,746 universal parts in the directory below."
+              : "Catalogue models for specification comparison. Availability, price and dispatch require supplier confirmation."}
           </p>
         </div>
 
         {/* Search input */}
         <div className="relative w-full md:w-72">
-          <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-zinc-400" />
+          <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-zinc-400" aria-hidden="true" />
           <input
             type="text"
             value={search}
             onChange={(e) => handleSearchChange(e.target.value)}
             aria-label="Search models or specifications"
-            placeholder="Search model or spec..."
-            className="w-full bg-zinc-900 border border-zinc-800 rounded-lg pl-9 pr-8 py-2 text-xs text-white placeholder-zinc-500 focus:outline-none focus:border-lime-500"
+            placeholder={isSpareParts ? "Filter featured listings..." : "Search model or spec..."}
+            className="w-full min-h-[44px] bg-zinc-900 border border-zinc-800 rounded-lg pl-9 pr-11 py-2 text-xs text-white placeholder-zinc-400 focus:outline-none focus:border-lime-500"
           />
           {search && (
             <button
               aria-label="Clear model search"
               onClick={() => handleSearchChange("")}
-              className="absolute right-2.5 top-1/2 -translate-y-1/2 text-zinc-400 hover:text-white"
+              className="absolute right-0 top-0 h-[44px] w-[44px] flex items-center justify-center text-zinc-400 hover:text-white"
             >
-              <X className="h-3.5 w-3.5" />
+              <X className="h-4 w-4" aria-hidden="true" />
             </button>
           )}
         </div>

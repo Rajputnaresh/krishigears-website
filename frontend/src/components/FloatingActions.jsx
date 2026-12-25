@@ -24,7 +24,7 @@ export default function FloatingActions() {
 
   return (
     <>
-      {/* Scroll to top button with Apple spring scale */}
+      {/* Scroll to top button (desktop only to avoid overlapping mobile cards) */}
       <AnimatePresence>
         {showTop && (
           <motion.button
@@ -35,9 +35,9 @@ export default function FloatingActions() {
             whileTap={{ scale: 0.92 }}
             onClick={scrollToTop}
             aria-label="Scroll back to top"
-            className="fixed bottom-20 left-4 md:left-auto md:bottom-24 md:right-6 z-40 h-10 w-10 grid place-items-center rounded-full bg-zinc-900/90 border border-zinc-700 text-lime-400 hover:text-white hover:bg-zinc-800 shadow-xl cursor-pointer"
+            className="hidden md:grid fixed bottom-24 right-6 z-40 h-11 w-11 place-items-center rounded-full bg-zinc-900/90 border border-zinc-700 text-lime-400 hover:text-white hover:bg-zinc-800 shadow-xl cursor-pointer"
           >
-            <ArrowUp className="h-4 w-4" />
+            <ArrowUp className="h-4 w-4" aria-hidden="true" />
           </motion.button>
         )}
       </AnimatePresence>
@@ -49,10 +49,10 @@ export default function FloatingActions() {
         trigger={
           <motion.button
             data-testid="floating-whatsapp-btn"
-            whileHover={{ scale: 1.08 }}
+            whileHover={{ scale: 1.06 }}
             whileTap={{ scale: 0.94 }}
             transition={{ type: "spring", stiffness: 450, damping: 25 }}
-            className="hidden md:grid fixed bottom-6 right-6 z-40 h-14 w-14 place-items-center rounded-full bg-whatsapp text-white shadow-2xl animate-pulse-lime cursor-pointer"
+            className="hidden md:grid fixed bottom-6 right-6 z-40 h-14 w-14 place-items-center rounded-full bg-whatsapp text-[#052E16] shadow-2xl cursor-pointer"
             aria-label="Instant WhatsApp Quote Desk"
           >
             <WhatsAppIcon className="h-7 w-7" />
@@ -61,14 +61,14 @@ export default function FloatingActions() {
       />
 
       {/* Mobile docked bottom action bar */}
-      <div className="md:hidden fixed bottom-0 left-0 right-0 z-50 bg-black/85 backdrop-blur-xl backdrop-saturate-[180%] border-t border-zinc-800/80 p-2.5 flex items-center gap-2">
+      <div className="md:hidden fixed bottom-0 left-0 right-0 z-50 bg-black/90 backdrop-blur-xl backdrop-saturate-[180%] border-t border-zinc-800/80 p-2.5 flex items-center gap-2">
         <a
           href={`tel:${COMPANY.phone.replace(/\s+/g, "")}`}
           onClick={() => trackPhoneClick("floating_button")}
           data-testid="floating-call-btn"
-          className="flex-1 flex items-center justify-center gap-2 py-3.5 min-h-[48px] bg-zinc-900 border border-zinc-700 text-zinc-100 font-bold text-xs rounded-md uppercase tracking-wider active:scale-95"
+          className="flex-1 flex items-center justify-center gap-2 py-3 min-h-[48px] bg-zinc-900 border border-zinc-700 text-zinc-100 font-bold text-xs rounded-md uppercase tracking-wider active:scale-95"
         >
-          <Phone className="h-4 w-4 text-lime-400" />
+          <Phone className="h-4 w-4 text-lime-400" aria-hidden="true" />
           <span>Call Desk</span>
         </a>
         <WhatsAppLeadModal
@@ -77,7 +77,7 @@ export default function FloatingActions() {
           trigger={
             <button
               data-testid="floating-whatsapp-mobile-btn"
-              className="flex-1 flex items-center justify-center gap-2 py-3.5 min-h-[48px] bg-emerald-600 hover:bg-emerald-500 text-white font-black text-xs rounded-md uppercase tracking-wider shadow-lg active:scale-95 cursor-pointer"
+              className="flex-1 flex items-center justify-center gap-2 py-3 min-h-[48px] bg-emerald-700 hover:bg-emerald-800 !text-white font-black text-xs rounded-md uppercase tracking-wider shadow-lg active:scale-95 cursor-pointer"
             >
               <WhatsAppIcon className="h-4 w-4 fill-white" />
               <span>WhatsApp Quote</span>

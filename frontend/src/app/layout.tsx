@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     default: "KrishiGears | B2B Farm Machinery, Trenchers & Spares India",
     template: "%s | KrishiGears",
   },
-  description: clampDescription("KrishiGears B2B catalog for Indian dealers, FPOs & agri-contractors: rear-rotary power weeders, 15 HP chain trenchers, 20-ft earthing rigs, crop reapers & genuine OEM spares."),
+  description: clampDescription("KrishiGears B2B catalog for Indian dealers, FPOs & agri-contractors: rear-rotary power weeders, 15 HP chain trenchers, 20-ft earthing rigs, crop reapers & generic engine-code spares."),
   alternates: {
     canonical: "https://krishigears.com",
     languages: {
@@ -43,21 +43,21 @@ export const metadata: Metadata = {
     locale: "en_IN",
     url: "https://krishigears.com",
     siteName: "KrishiGears",
-    title: "KrishiGears — B2B Farm Machinery & Genuine Spare Parts · PAN India",
-    description: "B2B agricultural machinery and spare parts enquiries for dealers, FPOs and contractors across India. Procured per sale; availability and dispatch timing require confirmation.",
+    title: "KrishiGears — B2B Farm Machinery & Generic Engine-Code Spares · PAN India",
+    description: "B2B agricultural machinery and generic engine-code spare parts enquiries for dealers, FPOs and contractors across India. Procured per sale; availability and dispatch timing require confirmation.",
     images: [
       {
         url: "/logo512.png",
         width: 512,
         height: 512,
-        alt: "KrishiGears B2B Farm Machinery & Genuine Spare Parts",
+        alt: "KrishiGears B2B Farm Machinery & Generic Engine-Code Spares",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "KrishiGears — B2B Farm Machinery & Genuine Spare Parts · PAN India",
-    description: "B2B agricultural machinery and spare parts enquiries for dealers, FPOs and contractors across India. Procured per sale; availability and dispatch timing require confirmation.",
+    title: "KrishiGears — B2B Farm Machinery & Generic Engine-Code Spares · PAN India",
+    description: "B2B agricultural machinery and generic engine-code spare parts enquiries for dealers, FPOs and contractors across India. Procured per sale; availability and dispatch timing require confirmation.",
     images: ["/logo512.png"],
   },
   icons: {
@@ -190,7 +190,7 @@ export default function RootLayout({
           </>
         ) : null}
       </head>
-      <body className="min-h-full flex flex-col pt-[86px] md:pt-[104px] bg-background text-foreground font-body">
+      <body className="min-h-full flex flex-col pt-[100px] md:pt-[116px] pb-24 md:pb-0 bg-background text-foreground font-body">
         <Providers>
           <GoogleAnalyticsTracker />
           <Header />

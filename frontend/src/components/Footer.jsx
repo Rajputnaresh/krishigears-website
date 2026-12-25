@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { Mail, Phone, MapPin, ShieldCheck } from "lucide-react";
+import { Mail, Phone, MapPin, ShieldCheck, ShoppingCart, ExternalLink } from "lucide-react";
 import { LOGO_URL, COMPANY, CATEGORIES } from "@/data/catalog";
 import { useTranslation } from "react-i18next";
 
@@ -51,11 +51,12 @@ export default function Footer() {
               <div className="text-sm tracking-[0.25em] text-zinc-400 uppercase">Farming Tools</div>
             </div>
           </div>
-          <p className="mt-4 text-zinc-300 leading-relaxed text-sm">
-            {t('footer.description', 'B2B agricultural machinery brand for dealer networks, distributor partners, institutional procurement, OEM programs and service-backed supply across India.')}
+          <p className="mt-4 text-zinc-300 leading-relaxed text-sm text-pretty max-w-[60ch]">
+            {t('footer.description', 'B2B agricultural machinery brand for dealer networks, distributor partners, institutional procurement, generic engine-code spares and service-backed supply across India.')}
           </p>
-          <p className="mt-2 text-zinc-400 text-xs leading-relaxed">
-            KrishiGears is the B2B machinery division of <strong>{COMPANY.legalName}</strong>. Retail farmer orders are fulfilled online via <a href="https://farmingtools.in" target="_blank" rel="noopener noreferrer" className="text-lime-400 font-semibold hover:underline">FarmingTools.in</a>.
+          <p className="mt-2 text-zinc-400 text-xs leading-relaxed text-pretty max-w-[60ch]">
+            KrishiGears is the B2B machinery division of <strong>{COMPANY.legalName}</strong>. Retail farmer orders ship via{" "}
+            <a href="https://farmingtools.in" target="_blank" rel="noopener noreferrer" className="text-lime-400 font-semibold hover:underline whitespace-nowrap">FarmingTools.in</a>.
           </p>
           <div className="mt-6 flex gap-3">
           {[
@@ -115,8 +116,9 @@ export default function Footer() {
                 rel="noopener noreferrer"
                 className="text-lime-400 hover:text-lime-300 font-semibold transition inline-flex items-center gap-1.5 text-xs"
               >
-                <span>🛒 Farmer Retail Store (COD)</span>
-                <span>↗</span>
+                <ShoppingCart className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+                <span>Farmer Retail Store (COD)</span>
+                <ExternalLink className="h-3 w-3 shrink-0" aria-hidden="true" />
               </a>
             </li>
           </ul>
@@ -199,9 +201,9 @@ export default function Footer() {
             </div>
             <div className="flex flex-wrap gap-x-4 gap-y-2 text-sm text-zinc-400">
               <Link href="/power-weeders-in-india" className="hover:text-lime-400">Power Weeder Dealer Network</Link>
-                            <a href="https://farmingtools.in/pages/portable-trenchers" target="_blank" rel="noopener" className="hover:text-lime-400">Portable Trencher Price &amp; Specs (2026)</a>
-              <a href="https://farmingtools.in/pages/honda-power-weeder-price-india-2026" target="_blank" rel="noopener" className="hover:text-lime-400">Honda Power Weeder Price &amp; Genuine Check (2026)</a>
-              <a href="https://farmingtools.in/blogs/krishigears-farming-knowledge-hub/honda-fj500-price-specs-2026" target="_blank" rel="noopener" className="hover:text-lime-400">Honda FJ500 Price &amp; Specs (2026)</a>
+              <a href="https://farmingtools.in/pages/portable-trenchers" target="_blank" rel="noopener noreferrer" className="hover:text-lime-400">Portable Trencher Price &amp; Specs (2026)</a>
+              <a href="https://farmingtools.in/pages/honda-power-weeder-price-india-2026" target="_blank" rel="noopener noreferrer" className="hover:text-lime-400">Honda Power Weeder Price &amp; Genuine Check (2026)</a>
+              <a href="https://farmingtools.in/blogs/krishigears-farming-knowledge-hub/honda-fj500-price-specs-2026" target="_blank" rel="noopener noreferrer" className="hover:text-lime-400">Honda FJ500 Price &amp; Specs (2026)</a>
               <Link href="/power-weeder-spare-parts-in-india" className="hover:text-lime-400">Power Weeder Spare Parts Supply</Link>
               <Link href="/spare-parts/168f-170f-gx35-fitment-guide" className="hover:text-lime-400">168F / 170F / GX35 Fitment Guide</Link>
               <Link href="/compare" className="hover:text-lime-400">KrishiGears Brand &amp; Model Comparison</Link>
@@ -231,18 +233,18 @@ export default function Footer() {
 
       {/* Corporate Entity & Operating Brands Disclosure (Razorpay / Compliance) */}
       <div className="border-t border-zinc-800 bg-zinc-950/70 py-4 px-6 md:px-12">
-        <div className="max-w-[1400px] mx-auto text-xs text-zinc-400 leading-relaxed flex flex-col md:flex-row justify-between items-start md:items-center gap-2">
-          <div>
+        <div className="max-w-[1400px] mx-auto text-xs text-zinc-400 leading-relaxed flex flex-col md:flex-row justify-between items-start md:items-center gap-3">
+          <div className="max-w-[72ch] text-pretty">
             <span className="font-semibold text-zinc-200">Corporate Identity &amp; Operating Brands:</span>{" "}
-            <strong>{COMPANY.legalName}</strong> (CIN: {COMPANY.cin} · GSTIN: {COMPANY.gst}) owns and operates both <strong>KrishiGears</strong> (B2B Machinery, Dealerships &amp; OEM Supply) and <strong>FarmingTools.in</strong> (Direct-to-Farmer Retail E-Commerce Storefront). All commercial invoices, payments via Razorpay, and warranties are legally issued under {COMPANY.legalName}.
+            <strong>{COMPANY.legalName}</strong> (CIN: {COMPANY.cin} · GSTIN: {COMPANY.gst}) owns and operates <strong>KrishiGears</strong> (B2B Machinery, Dealerships &amp; Generic Spares) and <strong>FarmingTools.in</strong> (Direct-to-Farmer Retail). All invoices, Razorpay payments, and warranties are issued under {COMPANY.legalName}.
           </div>
-          <div className="shrink-0 font-mono text-[11px] text-zinc-400 border border-zinc-800 px-2.5 py-1 rounded bg-zinc-900">
+          <div className="shrink-0 font-mono text-xs text-zinc-300 border border-zinc-800 px-2.5 py-1 rounded bg-zinc-900">
             Razorpay Merchant Verified
           </div>
         </div>
       </div>
 
-      <div className="border-t border-zinc-850">
+      <div className="border-t border-zinc-800">
         <div className="max-w-[1400px] mx-auto px-6 md:px-12 py-5 flex flex-col sm:flex-row items-center justify-between gap-3">
           <div className="text-sm text-zinc-400">© {new Date().getFullYear()} {COMPANY.legalName}. {t('footer.allRights', 'All rights reserved.')}</div>
           <nav aria-label="Legal & Policies" className="flex flex-wrap gap-x-5 gap-y-2 text-sm text-zinc-400">

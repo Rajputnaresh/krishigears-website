@@ -61,7 +61,7 @@ export default function BecomeDealer() {
           </p>
           <ul className="mt-8 space-y-3">
             {[
-              "Protected 15%–25% machine margins · up to 35% on genuine OEM spares",
+              "Protected 15%–25% machine margins · up to 35% on generic engine-code spares",
               "Zero dead-stock working capital: Micro-batch ordering from just 2 units",
               "Jaipur dispatch coordination on critical spares & belts per confirmed order",
               "Free in-crate 'First-Aid Spares Kit' (filters, cables, belt) with every unit",

@@ -327,11 +327,11 @@ export const CATEGORIES = [
   },
   {
     slug: "power-weeder-spare-parts",
-    name: "Genuine Spare Parts & Accessories",
+    name: "Universal & Engine-Code Spare Parts",
     icon: Wrench,
     image: COVER.crankshaft,
     featured: true,
-    short: "Model-verified replacement carburetors, recoil starters, crankshafts, piston rings, rotary tiller blades, and brush cutter blades.",
+    short: "1,746 universal aftermarket spares indexed by generic engine code (170F, 173F, 178F, 186F, GX35, 52cc, 63cc, HTP30), shaft size and spline count — quote-only B2B procurement.",
   },
   {
     slug: "commercial-contractor-fleet",

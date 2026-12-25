@@ -133,16 +133,13 @@ export default function InteractiveSparesTriage() {
       data-testid="interactive-spares-triage"
       className="kg-section bg-zinc-950 border-t border-zinc-800"
     >
-      <div className="max-w-[1200px] mx-auto space-y-8">
-        <div className="max-w-3xl">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-xs uppercase tracking-wider font-bold mb-3">
-            Interactive Assembly Finder & 60-Sec Field Triage
-          </div>
-          <h2 className="kg-h2 text-white">
+      <div className="max-w-[1400px] mx-auto space-y-8">
+        <div className="max-w-[54ch]">
+          <h2 className="kg-h2 text-white text-balance">
             Exploded Spare Parts &amp; <span className="text-lime-400">DIY Check</span>
           </h2>
-          <p className="mt-2 text-zinc-400 text-sm sm:text-base">
-            Select a KrishiGears machine or filter by generic engine code (186F, 170F, 455cc Diesel) — aftermarket spares are supplied under generic engine-code compatibility (never misrepresented as third-party OEM), with prices and ordering on FarmingTools.in.
+          <p className="mt-2 text-zinc-400 text-sm sm:text-base leading-relaxed text-pretty">
+            Select a KrishiGears machine or filter by generic engine code (186F, 170F, 455cc Diesel) — aftermarket spares are supplied under generic compatibility, with retail prices on FarmingTools.in.
           </p>
         </div>
 
@@ -176,7 +173,7 @@ export default function InteractiveSparesTriage() {
                     onClick={() => setVoiceLang(opt.code)}
                     className={`h-[34px] rounded-lg px-2.5 text-xs font-bold transition ${
                       voiceLang === opt.code
-                        ? "bg-[#15803D] text-white"
+                        ? "bg-[#15803D] !text-white"
                         : "text-zinc-300 hover:bg-zinc-800"
                     }`}
                   >
@@ -201,23 +198,23 @@ export default function InteractiveSparesTriage() {
                   `Namaste KrishiGears Parts Desk, I am sending a photo of my machine nameplate / broken part (${activeMachine.id}) to confirm exact spare fitment.`
                 )}
                 target="_blank"
-                rel="noreferrer"
-                className="inline-flex min-h-[44px] items-center gap-1.5 rounded-xl bg-[#15803D] px-3.5 text-xs font-bold text-white hover:bg-[#166534]"
+                rel="noopener noreferrer"
+                className="inline-flex min-h-[44px] items-center gap-1.5 rounded-xl bg-[#15803D] px-3.5 text-xs font-bold !text-white hover:bg-[#166534]"
               >
-                <Camera className="h-4 w-4" />
+                <Camera className="h-4 w-4" aria-hidden="true" />
                 Send Photo on WhatsApp
               </a>
             </div>
           </div>
           {voiceNote ? <p className="text-xs text-amber-300">{voiceNote}</p> : null}
           <div className="flex flex-wrap items-center gap-2">
-            <span className="text-[11px] font-bold uppercase tracking-wider text-zinc-400">Engine Code:</span>
+            <span className="text-xs font-bold uppercase tracking-wider text-zinc-400">Engine Code:</span>
             {ENGINE_FILTERS.map((tag) => (
               <button
                 key={tag}
                 type="button"
                 onClick={() => setEngineFilter(tag)}
-                className={`min-h-[36px] rounded-full border px-3 text-xs font-bold transition ${
+                className={`min-h-[44px] rounded-full border px-3.5 text-xs font-bold transition ${
                   engineFilter === tag
                     ? "border-emerald-400 bg-emerald-500/20 text-emerald-300"
                     : "border-zinc-700 bg-zinc-950 text-zinc-300 hover:border-zinc-500"
@@ -244,7 +241,7 @@ export default function InteractiveSparesTriage() {
                     : "border-zinc-800 bg-zinc-900 text-zinc-200 hover:border-lime-500"
                 }`}
               >
-                <span className="font-mono mr-1.5 opacity-80">{m.id}</span>
+                <span className="font-mono mr-1.5">{m.id}</span>
                 <span>{m.category}</span>
               </button>
             );
@@ -256,7 +253,7 @@ export default function InteractiveSparesTriage() {
           <div className="rounded-2xl border border-zinc-800 bg-zinc-900 p-5 lg:col-span-7">
             <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
               <div>
-                <div className="font-mono text-[11px] font-bold uppercase tracking-wider text-lime-400">
+                <div className="font-mono text-xs font-bold uppercase tracking-wider text-lime-400">
                   {activeMachine.category}
                 </div>
                 <h3 className="text-lg font-extrabold text-white sm:text-xl">
@@ -264,15 +261,17 @@ export default function InteractiveSparesTriage() {
                 </h3>
                 <p className="text-xs text-zinc-400">{activeMachine.engineSpec}</p>
               </div>
-              <span className="rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3 py-1 text-[11px] font-bold text-emerald-300">
+              <span className="rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3 py-1 text-xs font-bold text-emerald-300">
                 Tap numbered hotspot
               </span>
             </div>
 
-            <div className="relative aspect-[4/3] w-full overflow-hidden rounded-xl border border-zinc-700 bg-white">
+            <div className="relative aspect-[4/3] w-full overflow-hidden rounded-xl bg-white">
               <img
                 src={activeMachine.image}
                 alt={activeMachine.name}
+                width={640}
+                height={480}
                 className="h-full w-full object-contain p-4"
               />
               {activeMachine.parts.map((part) => {
@@ -284,9 +283,9 @@ export default function InteractiveSparesTriage() {
                     onClick={() => setActivePartId(part.id)}
                     style={{ left: `${part.x}%`, top: `${part.y}%` }}
                     aria-label={`${part.id}: ${part.nameEn}`}
-                    className={`absolute -translate-x-1/2 -translate-y-1/2 flex h-9 w-9 items-center justify-center rounded-full border-2 font-mono text-xs font-extrabold shadow-md transition ${
+                    className={`absolute -translate-x-1/2 -translate-y-1/2 flex h-11 w-11 items-center justify-center rounded-full border-2 font-mono text-xs font-extrabold shadow-md transition ${
                       selected
-                        ? "z-20 scale-110 border-white bg-[#15803D] text-white ring-4 ring-[#15803D]/30"
+                        ? "z-20 scale-110 border-white bg-[#15803D] !text-white ring-4 ring-[#15803D]/30"
                         : "z-10 border-[#0F172A] bg-white text-[#0F172A] hover:bg-[#ECFDF5]"
                     }`}
                   >
@@ -323,10 +322,10 @@ export default function InteractiveSparesTriage() {
             {activePart && (
               <div className="rounded-2xl border border-zinc-800 bg-zinc-900 p-5 text-white">
                 <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
-                  <span className="rounded-full border border-emerald-500/30 bg-emerald-500/10 px-2.5 py-1 font-mono text-[11px] font-bold text-emerald-300">
+                  <span className="rounded-full border border-emerald-500/30 bg-emerald-500/10 px-2.5 py-1 font-mono text-xs font-bold text-emerald-300">
                     Assembly #{activePart.id} · {activePart.sku}
                   </span>
-                  <span className="rounded-full border border-zinc-700 bg-zinc-950 px-2.5 py-1 text-[11px] font-semibold text-zinc-300">
+                  <span className="rounded-full border border-zinc-700 bg-zinc-950 px-2.5 py-1 text-xs font-semibold text-zinc-300">
                     Dispatches in {activePart.dispatch}
                   </span>
                 </div>
@@ -336,21 +335,22 @@ export default function InteractiveSparesTriage() {
                   {activePart.nameHi}
                 </div>
 
-                <div className="mt-4 rounded-xl border border-zinc-800 bg-zinc-950 p-3.5 text-xs">
-                  <div className="flex items-center justify-between">
+                <div className="mt-4 border-t border-zinc-800 pt-3.5 text-xs">
+                  <div className="flex items-center justify-between gap-2">
                     <span className="text-zinc-400">Fitment Spec</span>
-                    <span className="font-semibold text-zinc-200">{activePart.fitment}</span>
+                    <span className="font-semibold text-zinc-200 text-right">{activePart.fitment}</span>
                   </div>
                   {activePart.catalogSku && (
                     <div className="mt-2 flex items-center justify-between gap-2 border-t border-zinc-800 pt-2">
                       <span className="text-zinc-400">Catalog SKU</span>
-                      <a
-                        href={`/spare-parts?q=${encodeURIComponent(activePart.catalogSku)}#generic-spares-directory`}
-                        className="font-mono font-bold text-emerald-400 underline hover:text-emerald-300"
+                      <button
+                        type="button"
+                        onClick={() => window.dispatchEvent(new CustomEvent("kg:select-spare", { detail: { q: activePart.catalogSku } }))}
+                        className="font-mono font-bold text-emerald-400 underline hover:text-emerald-300 cursor-pointer"
                       >
                         {activePart.catalogSku}
                         {activePart.genericRef ? ` (${activePart.genericRef})` : ""} → Photo &amp; Spec
-                      </a>
+                      </button>
                     </div>
                   )}
                   <div className="mt-2 flex items-center justify-between gap-2 border-t border-zinc-800 pt-2">
@@ -362,7 +362,7 @@ export default function InteractiveSparesTriage() {
                           : `${FARMINGTOOLS_SPARES_URL}#${activeMachine.id.toLowerCase()}`
                       }
                       target="_blank"
-                      rel="noreferrer"
+                      rel="noopener noreferrer"
                       className="font-bold text-lime-400 underline"
                     >
                       View price on FarmingTools.in →
@@ -376,10 +376,10 @@ export default function InteractiveSparesTriage() {
                       `Hello KrishiGears Parts Desk, I need ${activePart.nameEn} (SKU: ${activePart.sku}) for ${activeMachine.name}. Please share the current price and confirm fitment & dispatch.`
                     )}
                     target="_blank"
-                    rel="noreferrer"
-                    className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-xl bg-[#15803D] px-4 py-2.5 text-xs font-bold text-white hover:bg-[#166534]"
+                    rel="noopener noreferrer"
+                    className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-xl bg-[#15803D] px-4 py-2.5 text-xs font-bold !text-white hover:bg-[#166534]"
                   >
-                    <MessageCircle className="h-4 w-4" />
+                    <MessageCircle className="h-4 w-4" aria-hidden="true" />
                     Order on WhatsApp
                   </a>
 
@@ -441,10 +441,10 @@ export default function InteractiveSparesTriage() {
                     <a
                       href={buildSparesWhatsAppUrl(kitQuoteText)}
                       target="_blank"
-                      rel="noreferrer"
-                      className="inline-flex min-h-[44px] items-center justify-center gap-1.5 rounded-xl bg-[#15803D] px-3 text-xs font-bold text-white hover:bg-[#166534]"
+                      rel="noopener noreferrer"
+                      className="inline-flex min-h-[44px] items-center justify-center gap-1.5 rounded-xl bg-[#15803D] px-3 text-xs font-bold !text-white hover:bg-[#166534]"
                     >
-                      <MessageCircle className="h-3.5 w-3.5" />
+                      <MessageCircle className="h-3.5 w-3.5" aria-hidden="true" />
                       Send Kit Order
                     </a>
                   </div>
@@ -484,7 +484,7 @@ export default function InteractiveSparesTriage() {
                 onClick={() => setActiveSymptomIdx(idx)}
                 className={`min-h-[44px] rounded-xl border px-3.5 py-1.5 text-xs font-bold transition ${
                   idx === activeSymptomIdx
-                    ? "border-[#92400E] bg-[#92400E] text-white"
+                    ? "border-[#92400E] bg-[#92400E] !text-white"
                     : "border-[#FDE68A] bg-white text-[#92400E] hover:border-[#92400E]"
                 }`}
               >

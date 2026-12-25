@@ -1,8 +1,8 @@
 "use client";
 import { useState, useEffect } from "react";
 import Link from "next/link";
-import { useRouter, usePathname } from "next/navigation";
-import { Menu, X, Phone, ChevronDown, ChevronRight, Globe, Headphones, Sun, Moon } from "lucide-react";
+import { usePathname } from "next/navigation";
+import { Menu, X, Phone, ChevronDown, ChevronRight, Globe, Sun, Moon, ShoppingCart, ExternalLink, ShieldCheck } from "lucide-react";
 import { useTranslation } from "react-i18next";
 import WhatsAppIcon from "@/components/WhatsAppIcon";
 import WhatsAppLeadModal from "@/components/WhatsAppLeadModal";
@@ -11,7 +11,7 @@ import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import {
   DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuTrigger
 } from "@/components/ui/dropdown-menu";
-import { trackWhatsAppClick, trackPhoneClick } from "@/lib/analytics";
+import { trackPhoneClick } from "@/lib/analytics";
 
 const NAV = [
   { to: "/", labelKey: "nav.home" },
@@ -27,21 +27,24 @@ const NAV = [
 
 export default function Header() {
   const { t, i18n } = useTranslation();
-  const navigate = useRouter();
   const location = { pathname: usePathname(), search: "" };
   const [open, setOpen] = useState(false);
-  const [sunlight, setSunlight] = useState(false);
+  const [sunlight, setSunlight] = useState(true);
 
   useEffect(() => {
-    const isSun = localStorage.getItem("kg_sunlight_mode") === "true";
-    if (isSun) {
-      setSunlight(true);
+    const htmlIsSunlight = document.documentElement.classList.contains("sunlight");
+    const savedDark = localStorage.getItem("kg_dark_mode") === "true" || localStorage.getItem("kg_sunlight_mode") === "false";
+    const resolvedSun = savedDark ? false : htmlIsSunlight || localStorage.getItem("kg_sunlight_mode") !== "false";
+    if (resolvedSun) {
       document.documentElement.classList.add("sunlight");
       document.documentElement.classList.remove("dark");
+    } else {
+      document.documentElement.classList.remove("sunlight");
+      document.documentElement.classList.add("dark");
     }
+    setSunlight(resolvedSun);
 
     const savedLng = localStorage.getItem("i18nextLng");
-    // Check if googtrans cookie is set
     const match = document.cookie.match(/googtrans=\/en\/([a-z]{2})/i);
     const activeLng = (match && match[1]) || savedLng;
 
@@ -57,10 +60,12 @@ export default function Header() {
       document.documentElement.classList.add("sunlight");
       document.documentElement.classList.remove("dark");
       localStorage.setItem("kg_sunlight_mode", "true");
+      localStorage.setItem("kg_dark_mode", "false");
     } else {
       document.documentElement.classList.remove("sunlight");
       document.documentElement.classList.add("dark");
       localStorage.setItem("kg_sunlight_mode", "false");
+      localStorage.setItem("kg_dark_mode", "true");
     }
   };
 
@@ -82,7 +87,7 @@ export default function Header() {
         // Trigger page refresh if combo wasn't loaded yet to activate translation
         window.location.reload();
       }
-    } catch (e) {
+    } catch {
       // ignore localstorage/cookie errors
     }
   };
@@ -95,9 +100,9 @@ export default function Header() {
       {/* Global B2B Trust & Utility Bar */}
       <div className="bg-zinc-950 border-b border-zinc-800/80 px-2 sm:px-3 md:px-6 py-1.5 relative flex items-center justify-between gap-1.5 text-xs text-zinc-300 min-h-[44px] max-w-full overflow-x-clip">
         {/* Centered Trust Badges - clean on mobile */}
-        <div className="flex items-center gap-2 md:gap-4 min-w-0 text-[11px] sm:text-xs">
-          <span className="inline-flex items-center gap-1 text-lime-400 font-semibold shrink-0 whitespace-nowrap tabular-nums">
-            <span className="w-1.5 h-1.5 rounded-full bg-lime-400 motion-safe:animate-pulse shrink-0" />
+        <div className="flex items-center gap-2 md:gap-4 min-w-0 text-xs">
+          <span className="inline-flex items-center gap-1.5 text-lime-400 font-semibold shrink-0 whitespace-nowrap tabular-nums">
+            <ShieldCheck className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
             GSTIN: <span className="font-mono text-zinc-100">{COMPANY.gst}</span>
           </span>
           <span className="text-zinc-700 hidden md:inline">|</span>
@@ -105,10 +110,11 @@ export default function Header() {
             href="https://farmingtools.in"
             target="_blank"
             rel="noopener noreferrer"
-            className="text-lime-400 hover:text-lime-300 hover:underline font-semibold hidden md:inline-flex items-center gap-1 shrink-0 whitespace-nowrap"
+            className="text-lime-400 hover:text-lime-300 hover:underline font-semibold hidden md:inline-flex items-center gap-1.5 shrink-0 whitespace-nowrap"
           >
-            <span>🛒 Retail Store: FarmingTools.in</span>
-            <span className="text-[10px]">↗</span>
+            <ShoppingCart className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+            <span>Retail Store: FarmingTools.in</span>
+            <ExternalLink className="h-3 w-3 shrink-0" aria-hidden="true" />
           </a>
           <span className="text-zinc-700 hidden xl:inline">|</span>
           <span className="text-zinc-300 hidden xl:inline">Spares: availability and dispatch timing confirmed per order</span>
@@ -148,31 +154,33 @@ export default function Header() {
 
           {/* Theme Toggle: Light / Dark Mode Button */}
           <button
+            type="button"
             onClick={toggleSunlight}
-            title={sunlight ? "Switch to Dark Mode (डार्क मोड)" : "Switch to Light / Sunlight Mode (धूप मोड)"}
-            aria-label={sunlight ? "Switch to Dark Mode" : "Switch to Light Mode"}
-            className={`px-2 sm:px-2.5 py-1.5 min-h-[44px] text-xs md:text-sm font-semibold rounded flex items-center gap-1 sm:gap-1.5 transition border cursor-pointer ${
+            aria-pressed={sunlight}
+            title={sunlight ? "Switch to Dark Mode" : "Switch to Light Mode"}
+            aria-label={sunlight ? "Light mode active. Switch to Dark Mode" : "Dark mode active. Switch to Light Mode"}
+            className={`px-2 sm:px-2.5 py-1.5 min-h-[44px] min-w-[44px] text-xs font-semibold rounded flex items-center justify-center gap-1.5 transition border cursor-pointer ${
               sunlight
                 ? "bg-amber-100 text-amber-950 border-amber-300 shadow-sm"
-                : "bg-zinc-900/60 text-zinc-300 border-zinc-800 hover:border-zinc-700 hover:text-white"
+                : "bg-zinc-900/60 text-zinc-200 border-zinc-800 hover:border-zinc-700 hover:text-white"
             }`}
           >
             {sunlight ? (
               <>
-                <Sun className="h-3.5 w-3.5 text-amber-600" />
-                <span className="hidden sm:inline text-xs font-bold text-amber-900">☀️ Light</span>
+                <Sun className="h-3.5 w-3.5 text-amber-700" aria-hidden="true" />
+                <span className="hidden sm:inline font-bold text-amber-950">Light</span>
               </>
             ) : (
               <>
-                <Moon className="h-3.5 w-3.5 text-zinc-400" />
-                <span className="hidden sm:inline text-xs font-bold text-zinc-400">🌙 Dark</span>
+                <Moon className="h-3.5 w-3.5 text-zinc-300" aria-hidden="true" />
+                <span className="hidden sm:inline font-bold text-zinc-200">Dark</span>
               </>
             )}
           </button>
         </div>
       </div>
 
-      <div className="max-w-[1400px] mx-auto px-3 sm:px-4 md:px-8 h-14 md:h-18 flex items-center justify-between gap-2 sm:gap-4 max-w-full overflow-x-clip">
+      <div className="max-w-[1400px] mx-auto px-3 sm:px-4 md:px-8 h-14 md:h-[72px] flex items-center justify-between gap-2 sm:gap-4 max-w-full overflow-x-clip">
         {/* Logo */}
         <Link href="/" data-testid="header-logo-link" className="flex items-center gap-2.5 shrink-0 group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-lime-400 rounded-md">
           <img src={LOGO_URL} alt="KrishiGears" width={44} height={44} className="h-9 w-9 md:h-11 md:w-11 rounded-full ring-1 ring-lime-500/40 group-hover:ring-lime-400 transition" />
@@ -180,7 +188,7 @@ export default function Header() {
             <div className="font-display font-black text-base md:text-lg tracking-tight text-white">
               KRISHI<span className="text-lime-500">GEARS</span>
             </div>
-            <div className="text-[8px] md:text-xs tracking-[0.25em] text-zinc-400 uppercase hidden sm:block">Farming Tools</div>
+            <div className="text-xs tracking-[0.2em] text-zinc-400 uppercase hidden sm:block">Farming Tools</div>
           </div>
         </Link>
 
@@ -251,34 +259,34 @@ export default function Header() {
               <DropdownMenuItem asChild>
                 <Link href="/compare" data-testid="nav-compare" className="text-sm text-zinc-300 hover:text-lime-400 cursor-pointer flex flex-col items-start py-2">
                   <span className="font-semibold text-white">Compare Machinery (2026)</span>
-                  <span className="text-[11px] text-zinc-400">KrishiGears vs Balwaan &amp; Neptune specs</span>
+                  <span className="text-xs text-zinc-400">KrishiGears vs Balwaan &amp; Neptune specs</span>
                 </Link>
               </DropdownMenuItem>
               <div className="h-px bg-zinc-800/80 my-1" />
               <DropdownMenuItem asChild>
                 <Link href="/locations" data-testid="nav-locations" className="text-sm text-zinc-300 hover:text-lime-400 cursor-pointer flex flex-col items-start py-2">
                   <span className="font-semibold text-white">740 District Directory</span>
-                  <span className="text-[11px] text-zinc-400">All-India delivery & regional hubs</span>
+                  <span className="text-xs text-zinc-400">All-India delivery & regional hubs</span>
                 </Link>
               </DropdownMenuItem>
               <div className="h-px bg-zinc-800/80 my-1" />
               <DropdownMenuItem asChild>
                 <Link href="/blog" data-testid="nav-blog" className="text-sm text-zinc-300 hover:text-lime-400 cursor-pointer flex flex-col items-start py-2">
                   <span className="font-semibold text-white">Knowledge Hub</span>
-                  <span className="text-[11px] text-zinc-400">Troubleshooting & field service</span>
+                  <span className="text-xs text-zinc-400">Troubleshooting & field service</span>
                 </Link>
               </DropdownMenuItem>
               <DropdownMenuItem asChild>
                 <Link href="/glossary" data-testid="nav-glossary" className="text-sm text-zinc-300 hover:text-lime-400 cursor-pointer flex flex-col items-start py-2">
                   <span className="font-semibold text-white">Technical Glossary</span>
-                  <span className="text-[11px] text-zinc-400">Machinery specs, PTO &amp; subsidy terms</span>
+                  <span className="text-xs text-zinc-400">Machinery specs, PTO &amp; subsidy terms</span>
                 </Link>
               </DropdownMenuItem>
               <div className="h-px bg-zinc-800/80 my-1" />
               <DropdownMenuItem asChild>
                 <Link href="/warranty-and-support" data-testid="nav-warranty" className="text-sm text-zinc-300 hover:text-lime-400 cursor-pointer flex flex-col items-start py-2">
                   <span className="font-semibold text-white">Warranty & Support</span>
-                  <span className="text-[11px] text-zinc-400">Claims registration & parts support</span>
+                  <span className="text-xs text-zinc-400">Claims registration & parts support</span>
                 </Link>
               </DropdownMenuItem>
             </DropdownMenuContent>
@@ -312,8 +320,9 @@ export default function Header() {
             className="hidden 2xl:flex h-10 px-3 items-center gap-1.5 text-xs font-bold text-sky-400 border border-sky-500/40 bg-sky-500/10 hover:bg-sky-500/20 hover:text-sky-300 rounded-md transition"
             title="FarmingTools.in — Official Farmer B2C Retail Storefront"
           >
-            <span>🛒 FarmingTools.in</span>
-            <span className="text-[10px]">↗</span>
+            <ShoppingCart className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+            <span>FarmingTools.in</span>
+            <ExternalLink className="h-3 w-3 shrink-0" aria-hidden="true" />
           </a>
 
           {/* Direct Phone Dial (h-10; hide below xl to keep 1024-1279px unclipped) */}
@@ -382,9 +391,9 @@ export default function Header() {
               <div className="p-3.5 mb-2 rounded-lg bg-sky-500/10 border border-sky-500/30 text-xs">
                 <div className="font-bold text-sky-400 flex items-center justify-between">
                   <span>Farmer Retail Storefront</span>
-                  <span className="text-[10px] uppercase font-mono px-1.5 py-0.5 rounded bg-sky-500/20 text-sky-300">B2C Retail</span>
+                  <span className="text-xs uppercase font-mono px-1.5 py-0.5 rounded bg-sky-500/20 text-sky-300">B2C Retail</span>
                 </div>
-                <p className="text-zinc-300 text-[11px] mt-1.5 leading-relaxed">
+                <p className="text-zinc-300 text-xs mt-1.5 leading-relaxed">
                   Individual farmers &amp; consumers can purchase agricultural machines &amp; spare parts directly online.
                 </p>
                 <a

@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { Lock } from "lucide-react";
 import { toast } from "sonner";
 import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogDescription, DialogTrigger } from "@/components/ui/dialog";
 import { Input } from "@/components/ui/input";
@@ -20,13 +21,19 @@ export default function WhatsAppLeadModal({
   const [requirement, setRequirement] = useState(defaultProduct);
   const [phone, setPhone] = useState("");
   const [submitting, setSubmitting] = useState(false);
+  const [saveFailed, setSaveFailed] = useState(false);
+
+  const buildWaUrl = () => {
+    const fullMessage = `नमस्ते KrishiGears, मुझे ${district ? `${district} (ज़िला) के लिए ` : ""}${requirement} की फ़ैक्ट्री थोक दर / डीलरशिप कोटेशन चाहिए। [Phone: ${phone || "WhatsApp Direct"}]`;
+    return `https://api.whatsapp.com/send?phone=${COMPANY.whatsapp}&text=${encodeURIComponent(fullMessage)}&utm_source=website&utm_medium=whatsapp_modal&utm_campaign=kg_catalog`;
+  };
 
   const handleLaunchWhatsApp = async (e) => {
     e.preventDefault();
     setSubmitting(true);
+    setSaveFailed(false);
 
-    const fullMessage = `नमस्ते KrishiGears, मुझे ${district ? `${district} (ज़िला) के लिए ` : ""}${requirement} की फ़ैक्ट्री थोक दर / डीलरशिप कोटेशन चाहिए। [Phone: ${phone || "WhatsApp Direct"}]`;
-    const waUrl = `https://api.whatsapp.com/send?phone=${COMPANY.whatsapp}&text=${encodeURIComponent(fullMessage)}&utm_source=website&utm_medium=whatsapp_modal&utm_campaign=kg_catalog`;
+    const waUrl = buildWaUrl();
 
     // Save the contact before handing off to the separate Business app.
     try {
@@ -35,7 +42,8 @@ export default function WhatsAppLeadModal({
         message: `WhatsApp request from ${source}`,
       });
     } catch {
-      toast.error("Could not save your enquiry. Please retry; your details are still here.");
+      toast.error("Could not save your enquiry. Retry or open WhatsApp directly below.");
+      setSaveFailed(true);
       setSubmitting(false);
       return;
     }
@@ -110,14 +118,26 @@ export default function WhatsAppLeadModal({
           <button
             type="submit"
             disabled={submitting}
-            className="w-full mt-2 py-3.5 bg-whatsapp hover:bg-whatsapp-hover text-white font-bold rounded-md flex items-center justify-center gap-2 text-sm shadow-xl active:scale-95 transition"
+            className="w-full min-h-[48px] mt-2 py-3.5 bg-whatsapp hover:bg-whatsapp-hover text-[#052E16] font-bold rounded-md flex items-center justify-center gap-2 text-sm shadow-xl active:scale-95 transition"
           >
             <WhatsAppIcon className="h-5 w-5" />
-            <span>व्हाट्सएप पर रेट देखें / Continue to WhatsApp</span>
+            <span>{submitting ? "Opening…" : "व्हाट्सएप पर रेट देखें / Continue to WhatsApp"}</span>
           </button>
 
-          <p className="text-xs text-zinc-400 text-center">
-            🔒 KrishiGears Verified Factory Desk · No spam · Instant reply within 15 mins
+          {saveFailed && (
+            <a
+              href={buildWaUrl()}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="w-full min-h-[44px] inline-flex items-center justify-center rounded-md border border-zinc-700 px-3 text-xs font-bold text-lime-400 hover:border-lime-500"
+            >
+              Network slow? Open WhatsApp directly →
+            </a>
+          )}
+
+          <p className="text-xs text-zinc-400 text-center inline-flex items-center justify-center gap-1.5 w-full">
+            <Lock className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+            <span>KrishiGears Verified Factory Desk · No spam</span>
           </p>
         </form>
       </DialogContent>

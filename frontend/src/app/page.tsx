@@ -521,7 +521,7 @@ export default function Home() {
                 <ul className="text-xs text-zinc-300 space-y-2.5 mb-6">
                   <li className="flex items-center gap-2">
                     <CheckCircle2 className="h-4 w-4 text-lime-400 shrink-0" />
-                    <span><strong>15 HP Powertrain:</strong> 420cc heavy-duty 4-stroke commercial engine</span>
+                    <span><strong>15 HP Powertrain:</strong> 455cc 4-stroke OHV diesel engine (12V electric self-start)</span>
                   </li>
                   <li className="flex items-center gap-2">
                     <CheckCircle2 className="h-4 w-4 text-lime-400 shrink-0" />
