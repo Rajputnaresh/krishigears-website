@@ -6,6 +6,7 @@ import { CATEGORIES, COMPANY, HERO_BG } from "@/data/catalog";
 import EnquiryDialog from "@/components/EnquiryDialog";
 import InteractiveSparesTriage from "@/components/InteractiveSparesTriage";
 import GenericSparesDirectory from "@/components/GenericSparesDirectory";
+import PublicDiagramsExplorer from "@/components/PublicDiagramsExplorer";
 import { trackWhatsAppClick } from "@/lib/analytics";
 import { CITY_STATE_MAP } from "@/data/cityStateMap";
 import { pickRandom } from "@/lib/random";
@@ -244,6 +245,9 @@ export default function SpareParts() {
 
       {/* Full 1,746-SKU Generic Spares Directory (quote-only, zero cost/dealer price leak) */}
       <GenericSparesDirectory location={location} />
+
+      {/* Live 20-Model Assembly Diagrams synced from ERP (read-only, zero prices) */}
+      <PublicDiagramsExplorer />
 
       {/* Internal Silo Links */}
       <section className="kg-section bg-surface-darker border-t border-zinc-800">

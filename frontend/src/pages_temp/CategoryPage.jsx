@@ -10,6 +10,7 @@ import ProductCard from "@/components/ProductCard";
 import WhatsAppIcon from "@/components/WhatsAppIcon";
 import PowerWeederGuide from "@/components/PowerWeederGuide";
 import GenericSparesDirectory from "@/components/GenericSparesDirectory";
+import PublicDiagramsExplorer from "@/components/PublicDiagramsExplorer";
 import { productSpecifications, POWER_WEEDER_FAQS, CATEGORY_FAQS } from "@/lib/product-specifications.mjs";
 import { trackWhatsAppClick } from "@/lib/analytics";
 
@@ -67,12 +68,26 @@ export default function CategoryPage() {
                 Become Dealer
               </Link>
               {slug === "power-weeder-spare-parts" && (
-                <a
-                  href="#generic-spares-directory"
-                  className="bg-emerald-700 hover:bg-emerald-800 !text-white font-bold px-6 py-3.5 rounded-md inline-flex items-center gap-2"
-                >
-                  Browse 1,746 Generic Spares ↓
-                </a>
+                <>
+                  <a
+                    href="#generic-spares-directory"
+                    className="bg-emerald-700 hover:bg-emerald-800 !text-white font-bold px-6 py-3.5 rounded-md inline-flex items-center gap-2"
+                  >
+                    Browse 1,746 Generic Spares ↓
+                  </a>
+                  <a
+                    href="#assembly-diagrams"
+                    className="border border-emerald-600/60 hover:border-lime-500 hover:text-lime-400 px-5 py-3.5 font-bold rounded-md"
+                  >
+                    20 Machine Diagrams ↓
+                  </a>
+                  <Link
+                    href="/spare-parts/168f-170f-gx35-fitment-guide"
+                    className="border border-zinc-700 hover:border-lime-500 hover:text-lime-400 px-5 py-3.5 font-bold rounded-md"
+                  >
+                    168F / 170F Fitment Guide
+                  </Link>
+                </>
               )}
               <Link href="/bulk-order" data-testid="cat-institutional-btn" className="border border-zinc-700 hover:border-lime-500 hover:text-lime-500 px-6 py-3.5 font-bold rounded-md">
                 Institutional Supply
@@ -113,6 +128,7 @@ export default function CategoryPage() {
         {slug === "power-weeder-spare-parts" && (
           <div className="mt-12 -mx-4 sm:-mx-6 md:-mx-12 lg:-mx-20">
             <GenericSparesDirectory location="India" />
+            <PublicDiagramsExplorer initialModel="KG-186-BR" />
           </div>
         )}
 
