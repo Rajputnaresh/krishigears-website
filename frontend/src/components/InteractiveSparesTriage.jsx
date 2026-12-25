@@ -160,16 +160,30 @@ export default function InteractiveSparesTriage() {
               />
             </div>
             <div className="flex flex-wrap items-center gap-2">
-              <select
+              <div
+                role="group"
                 aria-label="Voice language"
-                value={voiceLang}
-                onChange={(e) => setVoiceLang(e.target.value)}
-                className="h-[44px] rounded-xl border border-zinc-700 bg-zinc-950 px-3 py-0 text-xs font-bold leading-none text-zinc-200"
+                className="inline-flex h-[44px] items-center rounded-xl border border-zinc-700 bg-zinc-950 p-1 gap-0.5"
               >
-                <option value="en-IN">EN</option>
-                <option value="hi-IN">हिन्दी</option>
-                <option value="mr-IN">मराठी</option>
-              </select>
+                {[
+                  { code: "en-IN", label: "EN" },
+                  { code: "hi-IN", label: "हिं" },
+                  { code: "mr-IN", label: "मर" },
+                ].map((opt) => (
+                  <button
+                    key={opt.code}
+                    type="button"
+                    onClick={() => setVoiceLang(opt.code)}
+                    className={`h-[34px] rounded-lg px-2.5 text-xs font-bold transition ${
+                      voiceLang === opt.code
+                        ? "bg-[#15803D] text-white"
+                        : "text-zinc-300 hover:bg-zinc-800"
+                    }`}
+                  >
+                    {opt.label}
+                  </button>
+                ))}
+              </div>
               <button
                 type="button"
                 onClick={startVoiceSearch}
