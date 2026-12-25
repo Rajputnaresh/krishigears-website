@@ -54,7 +54,7 @@ export async function generateMetadata({
     : slug === "commercial-contractor-fleet"
     ? "KrishiGears contractor fleet: KG-TR15D 15 HP portable chain trencher (₹3,50,000), KG-EEA700 20-ft earthing rig & SUS304 commercial dehydrators."
     : isSpareParts
-    ? "Wholesale genuine OEM power weeder and tiller spare parts: carburetors, recoil starters, Viton oil seals & gearboxes. Mixed MOQ, order-per-sale procurement."
+    ? "Search 1,746 universal generic power weeder, brush cutter & tiller spare parts (1,447 verified photos, 6 kits). Quote-only B2B procurement, GST billed."
     : `B2B supply of KrishiGears ${category.name} for Indian dealers, FPOs & contractors. Model-verified specs, GST invoicing & dealer margin support on quotation.`;
   const description = clampDescription(rawDescription, 155);
 

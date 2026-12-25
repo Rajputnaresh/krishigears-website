@@ -9,6 +9,7 @@ import EnquiryDialog from "@/components/EnquiryDialog";
 import ProductCard from "@/components/ProductCard";
 import WhatsAppIcon from "@/components/WhatsAppIcon";
 import PowerWeederGuide from "@/components/PowerWeederGuide";
+import GenericSparesDirectory from "@/components/GenericSparesDirectory";
 import { productSpecifications, POWER_WEEDER_FAQS, CATEGORY_FAQS } from "@/lib/product-specifications.mjs";
 import { trackWhatsAppClick } from "@/lib/analytics";
 
@@ -65,6 +66,14 @@ export default function CategoryPage() {
               <Link href="/become-a-dealer" data-testid="cat-dealer-btn" className="border border-zinc-700 hover:border-lime-500 hover:text-lime-500 px-6 py-3.5 font-bold rounded-md">
                 Become Dealer
               </Link>
+              {slug === "power-weeder-spare-parts" && (
+                <a
+                  href="#generic-spares-directory"
+                  className="bg-emerald-700 hover:bg-emerald-800 !text-white font-bold px-6 py-3.5 rounded-md inline-flex items-center gap-2"
+                >
+                  Browse 1,746 Generic Spares ↓
+                </a>
+              )}
               <Link href="/bulk-order" data-testid="cat-institutional-btn" className="border border-zinc-700 hover:border-lime-500 hover:text-lime-500 px-6 py-3.5 font-bold rounded-md">
                 Institutional Supply
               </Link>
@@ -100,6 +109,12 @@ export default function CategoryPage() {
         </div>
 
         <ModelsSection items={items} category={category} />
+
+        {slug === "power-weeder-spare-parts" && (
+          <div className="mt-12 -mx-4 sm:-mx-6 md:-mx-12 lg:-mx-20">
+            <GenericSparesDirectory location="India" />
+          </div>
+        )}
 
         {/* B2B Wholesale Commercial Guide & FAQ Section (>300 words SEO Content) */}
         {slug === "power-weeders" ? <PowerWeederGuide items={items} /> : <div className="mt-16 pt-12 border-t border-zinc-800 space-y-12">
@@ -375,7 +390,8 @@ function ModelsSection({ items, category }) {
         </div>
       </div>
 
-      {/* Filter Chips Bar */}
+      {/* Filter Chips Bar (only shown when filters exist for this category) */}
+      {(!isSpareParts || hasActiveFilters) && (
       <div className="bg-zinc-900/40 border border-zinc-800/80 rounded-xl p-4 flex flex-wrap items-center justify-between gap-4">
         <div className="flex flex-wrap items-center gap-3">
           <span className="text-xs font-semibold text-zinc-400 flex items-center gap-1.5 mr-1">
@@ -455,6 +471,7 @@ function ModelsSection({ items, category }) {
           </button>
         )}
       </div>
+      )}
 
       {/* Results Grid */}
       {filteredItems.length === 0 ? (

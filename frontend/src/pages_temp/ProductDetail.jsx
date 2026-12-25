@@ -463,7 +463,7 @@ export default function ProductDetail() {
                     <div className="aspect-square bg-zinc-950/80 rounded-md p-3 flex items-center justify-center border border-zinc-800/40 mb-3 overflow-hidden">
                       <Image width={320} height={320} src={spare.images?.[0] || "/images/products/weeder.webp"} alt={spare.name} loading="lazy" className="w-full h-full object-contain group-hover:scale-105 transition" />
                     </div>
-                    <div className="text-[10px] uppercase font-bold text-lime-400 mb-1">{spare.category === "power-weeder-spare-parts" ? "OEM Spare Part" : "Attachment"}</div>
+                    <div className="text-[10px] uppercase font-bold text-lime-400 mb-1">{spare.category === "power-weeder-spare-parts" ? "Spare Part (Generic)" : "Attachment"}</div>
                     <h3 className="font-bold text-sm text-zinc-100 group-hover:text-lime-400 line-clamp-2 leading-tight">{spare.name}</h3>
                   </Link>
                   <div className="mt-4 pt-3 border-t border-zinc-800 flex items-center justify-between">
