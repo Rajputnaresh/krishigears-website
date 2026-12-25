@@ -35,7 +35,7 @@ export default function FloatingActions() {
             whileTap={{ scale: 0.92 }}
             onClick={scrollToTop}
             aria-label="Scroll back to top"
-            className="fixed bottom-24 md:bottom-24 right-5 z-40 h-10 w-10 grid place-items-center rounded-full bg-zinc-900/90 border border-zinc-700 text-lime-400 hover:text-white hover:bg-zinc-800 shadow-xl cursor-pointer"
+            className="fixed bottom-20 left-4 md:left-auto md:bottom-24 md:right-6 z-40 h-10 w-10 grid place-items-center rounded-full bg-zinc-900/90 border border-zinc-700 text-lime-400 hover:text-white hover:bg-zinc-800 shadow-xl cursor-pointer"
           >
             <ArrowUp className="h-4 w-4" />
           </motion.button>

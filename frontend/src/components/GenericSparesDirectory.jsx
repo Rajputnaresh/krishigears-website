@@ -1,7 +1,18 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
-import { Search, Plus, Check, Copy, MessageCircle, X, Layers } from "lucide-react";
+import { useEffect, useMemo, useRef, useState } from "react";
+import {
+  Search,
+  Plus,
+  Check,
+  Copy,
+  MessageCircle,
+  X,
+  Layers,
+  ChevronDown,
+  Wrench,
+  ZoomIn,
+} from "lucide-react";
 import { COMPANY } from "@/data/catalog";
 
 const PAGE_SIZE = 40;
@@ -31,11 +42,19 @@ const STATIC_SECTIONS = [
 ];
 
 const FACET_LABELS = {
-  engine_code: "Engine Code",
-  shaft_mm: "Shaft (mm)",
-  splines: "Splines (T)",
-  cc: "Displacement (cc)",
-  port_in: "Port (in)",
+  engine_code: "Engine",
+  shaft_mm: "Shaft",
+  splines: "Splines",
+  cc: "CC",
+  port_in: "Port",
+};
+
+const FACET_SUFFIX = {
+  engine_code: "",
+  shaft_mm: "mm",
+  splines: "T",
+  cc: "cc",
+  port_in: '"',
 };
 
 function formatSpecBadges(attrs) {
@@ -49,15 +68,150 @@ function formatSpecBadges(attrs) {
   return badges;
 }
 
+function FilterDropdown({ label, value, options, suffix = "", openKey, myKey, setOpenKey, onSelect }) {
+  const wrapRef = useRef(null);
+  const isOpen = openKey === myKey;
+
+  useEffect(() => {
+    if (!isOpen) return;
+    function onDocClick(e) {
+      if (wrapRef.current && !wrapRef.current.contains(e.target)) setOpenKey("");
+    }
+    function onKey(e) {
+      if (e.key === "Escape") setOpenKey("");
+    }
+    document.addEventListener("mousedown", onDocClick);
+    document.addEventListener("keydown", onKey);
+    return () => {
+      document.removeEventListener("mousedown", onDocClick);
+      document.removeEventListener("keydown", onKey);
+    };
+  }, [isOpen, setOpenKey]);
+
+  const activeText = value ? `${label}: ${value}${suffix}` : `${label}: All`;
+
+  return (
+    <div ref={wrapRef} className="relative">
+      <button
+        type="button"
+        aria-haspopup="listbox"
+        aria-expanded={isOpen}
+        onClick={() => setOpenKey(isOpen ? "" : myKey)}
+        className={`h-[44px] inline-flex items-center justify-between gap-2 rounded-xl border px-3.5 text-xs font-bold whitespace-nowrap transition ${
+          value
+            ? "border-emerald-600/60 bg-emerald-500/15 text-emerald-700"
+            : "border-zinc-700 bg-zinc-950 text-zinc-200 hover:border-lime-500"
+        }`}
+      >
+        <span>{activeText}</span>
+        <ChevronDown className={`h-3.5 w-3.5 shrink-0 transition-transform ${isOpen ? "rotate-180" : ""}`} />
+      </button>
+      {isOpen && (
+        <ul
+          role="listbox"
+          aria-label={label}
+          className="absolute left-0 top-[calc(100%+6px)] z-30 max-h-64 min-w-[190px] overflow-y-auto rounded-xl border border-zinc-700 bg-zinc-950 p-1.5 shadow-2xl"
+        >
+          <li>
+            <button
+              type="button"
+              role="option"
+              aria-selected={!value}
+              onClick={() => {
+                onSelect("");
+                setOpenKey("");
+              }}
+              className={`flex w-full items-center justify-between rounded-lg px-3 py-2 text-left text-xs font-bold ${
+                !value ? "bg-emerald-500/15 text-emerald-700" : "text-zinc-200 hover:bg-zinc-900"
+              }`}
+            >
+              <span>All {label}</span>
+              {!value && <Check className="h-3.5 w-3.5" />}
+            </button>
+          </li>
+          {options.map(([val, cnt]) => {
+            const active = value === val;
+            return (
+              <li key={val}>
+                <button
+                  type="button"
+                  role="option"
+                  aria-selected={active}
+                  onClick={() => {
+                    onSelect(val);
+                    setOpenKey("");
+                  }}
+                  className={`flex w-full items-center justify-between gap-3 rounded-lg px-3 py-2 text-left text-xs font-semibold tabular-nums ${
+                    active ? "bg-emerald-500/15 text-emerald-700 font-bold" : "text-zinc-200 hover:bg-zinc-900"
+                  }`}
+                >
+                  <span>
+                    {val}
+                    {suffix}
+                  </span>
+                  <span className="text-[11px] opacity-70">{cnt}</span>
+                </button>
+              </li>
+            );
+          })}
+        </ul>
+      )}
+    </div>
+  );
+}
+
+function PartThumb({ row, secName, onPreview }) {
+  const [failed, setFailed] = useState(false);
+  const hasPhoto = row.m === 1 && !failed;
+  const imgUrl = `/images/spares/${row.s}.webp`;
+
+  if (!hasPhoto) {
+    return (
+      <div
+        title="Photo verified on WhatsApp before dispatch"
+        className="flex h-16 w-16 shrink-0 flex-col items-center justify-center rounded-xl border border-zinc-700 bg-zinc-950 text-zinc-400"
+      >
+        <Wrench className="h-4 w-4 opacity-70" />
+        <span className="mt-1 text-[9px] font-bold uppercase tracking-tight opacity-70">WA Photo</span>
+      </div>
+    );
+  }
+
+  return (
+    <button
+      type="button"
+      onClick={() => onPreview({ ...row, secName, imgUrl })}
+      aria-label={`Zoom photo of ${row.s} ${row.n}`}
+      className="group relative flex h-16 w-16 shrink-0 items-center justify-center overflow-hidden rounded-xl border border-zinc-300 bg-white p-1 transition hover:border-emerald-600 focus:outline-none"
+    >
+      <img
+        src={imgUrl}
+        alt={`${row.n} (${row.s})`}
+        width={64}
+        height={64}
+        loading="lazy"
+        decoding="async"
+        onError={() => setFailed(true)}
+        className="h-full w-full object-contain"
+      />
+      <span className="absolute bottom-0.5 right-0.5 rounded bg-black/65 p-0.5 text-white opacity-0 transition group-hover:opacity-100">
+        <ZoomIn className="h-2.5 w-2.5" />
+      </span>
+    </button>
+  );
+}
+
 export default function GenericSparesDirectory({ location = "India" }) {
   const [data, setData] = useState(null);
   const [error, setError] = useState("");
   const [query, setQuery] = useState("");
   const [sectionIdx, setSectionIdx] = useState(-1);
   const [facetsSel, setFacetsSel] = useState({});
+  const [openDropdown, setOpenDropdown] = useState("");
   const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
   const [basket, setBasket] = useState({});
   const [copied, setCopied] = useState(false);
+  const [preview, setPreview] = useState(null);
 
   useEffect(() => {
     let alive = true;
@@ -76,6 +230,15 @@ export default function GenericSparesDirectory({ location = "India" }) {
       alive = false;
     };
   }, []);
+
+  useEffect(() => {
+    if (!preview) return;
+    function onKey(e) {
+      if (e.key === "Escape") setPreview(null);
+    }
+    document.addEventListener("keydown", onKey);
+    return () => document.removeEventListener("keydown", onKey);
+  }, [preview]);
 
   const sections = data?.sections || STATIC_SECTIONS;
 
@@ -126,6 +289,7 @@ export default function GenericSparesDirectory({ location = "India" }) {
     setQuery("");
     setSectionIdx(-1);
     setFacetsSel({});
+    setOpenDropdown("");
     setVisibleCount(PAGE_SIZE);
   }
 
@@ -166,7 +330,13 @@ export default function GenericSparesDirectory({ location = "India" }) {
               Search All <span className="text-lime-400">1,746</span> Universal Spare Parts
             </h2>
             <p className="mt-2 text-sm text-zinc-400 leading-relaxed">
-              Indexed by KrishiGears part code (<span className="font-mono text-zinc-200">L0001–L1746</span>), reference code, engine family and shaft size. Aftermarket parts are supplied strictly under generic / engine-code compatibility (never misrepresented as third-party OEM). B2B wholesale pricing is quote-only; for single-piece retail estimates visit{" "}
+              Indexed by KrishiGears part code (<span className="font-mono text-zinc-200">L0001–L1746</span>), reference code, engine family and shaft size.{" "}
+              {data?.imgCount ? (
+                <span className="tabular-nums">{data.imgCount.toLocaleString("en-IN")} verified clean part photos</span>
+              ) : (
+                "Verified clean part photos"
+              )}{" "}
+              included; watermarked or unverified items show &ldquo;WA Photo&rdquo; so our desk confirms exact parts before dispatch. B2B pricing is quote-only; for single-piece retail estimates visit{" "}
               <a
                 href="https://farmingtools.in/pages/spare-parts"
                 target="_blank"
@@ -186,11 +356,11 @@ export default function GenericSparesDirectory({ location = "India" }) {
           </div>
         </div>
 
-        {/* Search + Spec Facets */}
+        {/* Search + Custom Pill Facet Dropdowns (zero native <select> quirk) */}
         <div className="rounded-2xl border border-zinc-800 bg-zinc-900 p-4 space-y-4">
-          <div className="grid grid-cols-1 gap-3 lg:grid-cols-12">
-            <div className="relative lg:col-span-5">
-              <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-zinc-400" />
+          <div className="flex flex-col gap-3 lg:flex-row lg:items-center">
+            <div className="relative flex-1 min-w-0">
+              <Search className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-zinc-400" />
               <input
                 type="search"
                 value={query}
@@ -203,26 +373,22 @@ export default function GenericSparesDirectory({ location = "India" }) {
                 className="h-[44px] w-full rounded-xl border border-zinc-700 bg-zinc-950 pl-10 pr-3 text-sm text-white placeholder:text-zinc-500 focus:border-lime-500 focus:outline-none"
               />
             </div>
-            <div className="lg:col-span-7 flex flex-wrap gap-2">
+            <div className="flex flex-wrap items-center gap-2">
               {facetKeys.map((fk) => (
-                <select
+                <FilterDropdown
                   key={fk}
-                  aria-label={`Filter by ${FACET_LABELS[fk]}`}
+                  myKey={fk}
+                  label={FACET_LABELS[fk]}
+                  suffix={FACET_SUFFIX[fk]}
                   value={facetsSel[fk] || ""}
-                  onChange={(e) => {
-                    const val = e.target.value;
+                  options={data?.facets?.[fk] || []}
+                  openKey={openDropdown}
+                  setOpenKey={setOpenDropdown}
+                  onSelect={(val) => {
                     setFacetsSel((prev) => ({ ...prev, [fk]: val }));
                     setVisibleCount(PAGE_SIZE);
                   }}
-                  className="h-[44px] py-0 leading-normal appearance-none rounded-xl border border-zinc-700 bg-zinc-950 pl-3 pr-8 text-xs font-bold text-zinc-200 focus:border-lime-500 focus:outline-none bg-[url('data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2212%22%20height%3D%2212%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%2364748b%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m6%209%206%206%206-6%22%2F%3E%3C%2Fsvg%3E')] bg-no-repeat bg-[right_10px_center]"
-                >
-                  <option value="">{FACET_LABELS[fk]}: All</option>
-                  {(data?.facets?.[fk] || []).map(([val, cnt]) => (
-                    <option key={val} value={val}>
-                      {val} ({cnt})
-                    </option>
-                  ))}
-                </select>
+                />
               ))}
               {(query || sectionIdx >= 0 || Object.values(facetsSel).some(Boolean)) && (
                 <button
@@ -274,9 +440,9 @@ export default function GenericSparesDirectory({ location = "India" }) {
 
         {/* Multi-SKU B2B RFQ Basket */}
         {selectedItems.length > 0 && (
-          <div className="rounded-2xl border border-lime-500/40 bg-emerald-950/40 p-4 flex flex-wrap items-center justify-between gap-3">
+          <div className="rounded-2xl border border-emerald-500/40 bg-emerald-950/40 p-4 flex flex-wrap items-center justify-between gap-3">
             <div className="text-sm text-zinc-100">
-              <strong className="text-lime-400 tabular-nums">{selectedItems.length}</strong>{" "}
+              <strong className="text-emerald-400 tabular-nums">{selectedItems.length}</strong>{" "}
               part{selectedItems.length === 1 ? "" : "s"} in RFQ list:{" "}
               <span className="font-mono text-xs text-zinc-300">
                 {selectedItems.slice(0, 5).map((x) => x.s).join(", ")}
@@ -289,21 +455,21 @@ export default function GenericSparesDirectory({ location = "India" }) {
                 onClick={copyRfq}
                 className="min-h-[44px] inline-flex items-center gap-1.5 rounded-xl border border-zinc-600 bg-zinc-900 px-3.5 text-xs font-bold text-zinc-100 hover:border-lime-500"
               >
-                {copied ? <Check className="h-4 w-4 text-lime-400" /> : <Copy className="h-4 w-4" />}
+                {copied ? <Check className="h-4 w-4 text-emerald-400" /> : <Copy className="h-4 w-4" />}
                 {copied ? "Copied List" : "Copy RFQ List"}
               </button>
               <a
                 href={`https://wa.me/${COMPANY.whatsapp}?text=${encodeURIComponent(rfqText)}`}
                 target="_blank"
                 rel="noreferrer"
-                className="min-h-[44px] inline-flex items-center gap-1.5 rounded-xl bg-lime-500 px-4 text-xs font-extrabold text-black hover:bg-lime-400"
+                className="min-h-[44px] inline-flex items-center gap-1.5 rounded-xl bg-emerald-700 px-4 text-xs font-extrabold !text-white hover:bg-emerald-800"
               >
                 <MessageCircle className="h-4 w-4" /> Send Bulk RFQ on WhatsApp
               </a>
               <button
                 type="button"
                 onClick={() => setBasket({})}
-                className="min-h-[44px] inline-flex items-center rounded-xl border border-zinc-700 px-3 text-xs font-bold text-zinc-300 hover:border-zinc-500"
+                className="min-h-[44px] inline-flex items-center rounded-xl border border-zinc-700 bg-zinc-900 px-3 text-xs font-bold text-zinc-300 hover:border-zinc-500"
               >
                 Clear
               </button>
@@ -327,7 +493,7 @@ export default function GenericSparesDirectory({ location = "India" }) {
               href={`https://wa.me/${COMPANY.whatsapp}?text=${encodeURIComponent(`Namaste KrishiGears B2B Parts Desk, I could not find "${query}" in the 1,746-SKU directory. Sending nameplate/part photo.`)}`}
               target="_blank"
               rel="noreferrer"
-              className="inline-flex min-h-[44px] items-center rounded-xl bg-lime-500 px-5 text-xs font-extrabold text-black hover:bg-lime-400"
+              className="inline-flex min-h-[44px] items-center rounded-xl bg-emerald-700 px-5 text-xs font-extrabold !text-white hover:bg-emerald-800"
             >
               Send Part Photo on WhatsApp →
             </a>
@@ -338,25 +504,27 @@ export default function GenericSparesDirectory({ location = "India" }) {
               {shown.map((r) => {
                 const picked = Boolean(basket[r.s]);
                 const badges = formatSpecBadges(r.e);
+                const secName = sections[r.g]?.[0] || "";
                 return (
                   <div
                     key={r.s}
-                    className={`rounded-xl border p-4 flex items-start justify-between gap-3 transition ${
+                    className={`rounded-xl border p-3.5 flex items-start gap-3 transition ${
                       picked
-                        ? "border-lime-500/70 bg-emerald-950/25"
+                        ? "border-emerald-500/70 bg-emerald-950/25"
                         : "border-zinc-800 bg-zinc-900/70 hover:border-zinc-600"
                     }`}
                   >
-                    <div className="min-w-0 space-y-1.5">
-                      <div className="flex flex-wrap items-center gap-2">
+                    <PartThumb row={r} secName={secName} onPreview={setPreview} />
+                    <div className="min-w-0 flex-1 space-y-1.5">
+                      <div className="flex flex-wrap items-center gap-1.5">
                         <span className="font-mono text-xs font-bold text-lime-400">{r.s}</span>
                         {r.c ? (
                           <span className="rounded bg-zinc-800 px-1.5 py-0.5 font-mono text-[11px] text-zinc-300">
                             {r.c}
                           </span>
                         ) : null}
-                        <span className="text-[11px] text-zinc-400 truncate">
-                          {sections[r.g]?.[0] || ""}
+                        <span className="text-[11px] text-zinc-400 truncate max-w-full">
+                          {secName}
                         </span>
                       </div>
                       <h3 className="text-sm font-bold text-white leading-snug break-words">
@@ -371,17 +539,17 @@ export default function GenericSparesDirectory({ location = "India" }) {
                             {b}
                           </span>
                         ))}
-                        <span className="text-[11px] text-zinc-400">Quote-only · Generic compatible</span>
+                        <span className="text-[11px] text-zinc-400">Quote-only</span>
                       </div>
                     </div>
                     <button
                       type="button"
                       onClick={() => toggleBasket(r)}
                       aria-label={picked ? `Remove ${r.s} from RFQ list` : `Add ${r.s} to RFQ list`}
-                      className={`shrink-0 min-h-[44px] min-w-[44px] inline-flex items-center justify-center gap-1 rounded-xl border px-3 text-xs font-bold transition ${
+                      className={`shrink-0 self-center min-h-[44px] min-w-[44px] inline-flex items-center justify-center gap-1 rounded-xl border px-3 text-xs font-bold transition ${
                         picked
-                          ? "border-lime-500 bg-lime-500 text-black"
-                          : "border-zinc-700 bg-zinc-950 text-zinc-200 hover:border-lime-500 hover:text-lime-400"
+                          ? "border-emerald-700 bg-emerald-700 !text-white"
+                          : "border-zinc-700 bg-zinc-950 text-zinc-200 hover:border-emerald-600 hover:text-emerald-700"
                       }`}
                     >
                       {picked ? <Check className="h-4 w-4" /> : <Plus className="h-4 w-4" />}
@@ -410,6 +578,56 @@ export default function GenericSparesDirectory({ location = "India" }) {
           Public catalog codes carry zero dealer/cost pricing. Confirm machine nameplate photo, shaft/bore dimensions, availability, HSN/GST and freight on WhatsApp before ordering.
         </p>
       </div>
+
+      {/* Lightbox photo preview modal */}
+      {preview && (
+        <div
+          role="dialog"
+          aria-modal="true"
+          aria-label={`${preview.s} photo preview`}
+          onClick={() => setPreview(null)}
+          className="fixed inset-0 z-[70] flex items-center justify-center bg-black/70 p-4 backdrop-blur-sm"
+        >
+          <div
+            onClick={(e) => e.stopPropagation()}
+            className="w-full max-w-sm rounded-2xl border border-zinc-700 bg-zinc-950 p-5 space-y-4 shadow-2xl"
+          >
+            <div className="flex items-start justify-between gap-2">
+              <div className="min-w-0">
+                <div className="flex items-center gap-2 font-mono text-xs font-bold text-emerald-400">
+                  <span>{preview.s}</span>
+                  {preview.c ? <span className="rounded bg-zinc-800 px-1.5 py-0.5 text-zinc-200">{preview.c}</span> : null}
+                </div>
+                <h3 className="mt-1 text-base font-extrabold text-white leading-snug">{preview.n}</h3>
+                <p className="text-xs text-zinc-400">{preview.secName}</p>
+              </div>
+              <button
+                type="button"
+                aria-label="Close preview"
+                onClick={() => setPreview(null)}
+                className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-zinc-700 text-zinc-200 hover:border-emerald-600"
+              >
+                <X className="h-4 w-4" />
+              </button>
+            </div>
+            <div className="flex aspect-square items-center justify-center rounded-xl border border-zinc-300 bg-white p-4">
+              <img
+                src={preview.imgUrl}
+                alt={preview.n}
+                className="max-h-full max-w-full object-contain"
+              />
+            </div>
+            <a
+              href={`https://wa.me/${COMPANY.whatsapp}?text=${encodeURIComponent(`Namaste KrishiGears B2B Parts Desk, please confirm fitment & wholesale quote for ${preview.s}${preview.c ? ` (${preview.c})` : ""} — ${preview.n}.`)}`}
+              target="_blank"
+              rel="noreferrer"
+              className="flex min-h-[44px] w-full items-center justify-center gap-2 rounded-xl bg-emerald-700 px-4 text-xs font-extrabold !text-white hover:bg-emerald-800"
+            >
+              <MessageCircle className="h-4 w-4" /> Confirm Fitment &amp; Quote on WhatsApp
+            </a>
+          </div>
+        </div>
+      )}
     </section>
   );
 }
