@@ -1,12 +1,43 @@
 "use client";
 
 import { useState } from "react";
-import { Wrench, ShoppingBag, MessageCircle, CheckSquare, Plus, Check, Copy } from "lucide-react";
+import { Wrench, ShoppingBag, MessageCircle, CheckSquare, Plus, Check, Copy, Mic, Camera, Search } from "lucide-react";
 import { HERO_SPARES_MACHINES, buildSparesWhatsAppUrl, FARMINGTOOLS_SPARES_URL } from "@/data/heroSparesData";
+
+function engineTagFor(machine) {
+  const spec = String(machine?.engineSpec || "").toUpperCase();
+  if (spec.includes("186F")) return "186F";
+  if (spec.includes("170F") || spec.includes("212CC")) return "170F";
+  if (spec.includes("455CC")) return "455cc Diesel";
+  if (spec.includes("PID") || spec.includes("SUS304")) return "Electric PID";
+  return "Other";
+}
+
+const ENGINE_FILTERS = ["All", "186F", "170F", "455cc Diesel", "Electric PID"];
 
 export default function InteractiveSparesTriage() {
   const [selectedId, setSelectedId] = useState(HERO_SPARES_MACHINES[0].id);
-  const activeMachine = HERO_SPARES_MACHINES.find((m) => m.id === selectedId) || HERO_SPARES_MACHINES[0];
+  const [engineFilter, setEngineFilter] = useState("All");
+  const [query, setQuery] = useState("");
+  const [voiceLang, setVoiceLang] = useState("en-IN");
+  const [listening, setListening] = useState(false);
+  const [voiceNote, setVoiceNote] = useState("");
+
+  const visibleMachines = HERO_SPARES_MACHINES.filter((m) => {
+    if (engineFilter !== "All" && engineTagFor(m) !== engineFilter) return false;
+    const q = query.trim().toLowerCase();
+    if (!q) return true;
+    const hay = [
+      m.id, m.name, m.category, m.engineSpec,
+      ...m.parts.flatMap((p) => [p.sku, p.nameEn, p.nameHi, p.fitment]),
+    ].join(" ").toLowerCase();
+    return hay.includes(q);
+  });
+
+  const activeMachine =
+    visibleMachines.find((m) => m.id === selectedId) ||
+    visibleMachines[0] ||
+    HERO_SPARES_MACHINES[0];
 
   const [activePartId, setActivePartId] = useState(activeMachine.parts[0]?.id || 1);
   const [kitSkus, setKitSkus] = useState([]);
@@ -16,6 +47,55 @@ export default function InteractiveSparesTriage() {
   const activePart = activeMachine.parts.find((p) => p.id === activePartId) || activeMachine.parts[0];
   const activeTriage = activeMachine.triage[activeSymptomIdx] || activeMachine.triage[0];
   const kitItems = activeMachine.parts.filter((p) => kitSkus.includes(p.sku));
+
+  function applyQueryMatch(text) {
+    const clean = String(text || "").trim();
+    setQuery(clean);
+    if (!clean) return;
+    const q = clean.toLowerCase();
+    const matchedMachine = HERO_SPARES_MACHINES.find((m) =>
+      [m.id, m.name, m.engineSpec, ...m.parts.flatMap((p) => [p.sku, p.nameEn, p.nameHi])]
+        .join(" ").toLowerCase().includes(q)
+    );
+    if (matchedMachine) {
+      setEngineFilter("All");
+      setSelectedId(matchedMachine.id);
+      const matchedPart = matchedMachine.parts.find((p) =>
+        [p.sku, p.nameEn, p.nameHi, p.fitment].join(" ").toLowerCase().includes(q)
+      );
+      setActivePartId(matchedPart ? matchedPart.id : (matchedMachine.parts[0]?.id || 1));
+    }
+  }
+
+  function startVoiceSearch() {
+    const SR = typeof window !== "undefined" && (window.SpeechRecognition || window.webkitSpeechRecognition);
+    if (!SR) {
+      setVoiceNote("Voice search is not supported in this browser — type a SKU/part or send a WhatsApp voice note.");
+      return;
+    }
+    setVoiceNote("");
+    try {
+      const rec = new SR();
+      rec.lang = voiceLang;
+      rec.interimResults = false;
+      rec.maxAlternatives = 1;
+      setListening(true);
+      rec.onresult = (e) => {
+        const transcript = e?.results?.[0]?.[0]?.transcript || "";
+        applyQueryMatch(transcript);
+        setListening(false);
+      };
+      rec.onerror = () => {
+        setListening(false);
+        setVoiceNote("Could not capture voice — please try again or use WhatsApp.");
+      };
+      rec.onend = () => setListening(false);
+      rec.start();
+    } catch {
+      setListening(false);
+      setVoiceNote("Could not start microphone — use WhatsApp photo/voice intake.");
+    }
+  }
 
   function handleMachineChange(id) {
     const next = HERO_SPARES_MACHINES.find((m) => m.id === id);
@@ -63,9 +143,78 @@ export default function InteractiveSparesTriage() {
           </p>
         </div>
 
+        {/* Voice / Text Search + Engine-Code Filter + 1-Tap Photo Intake */}
+        <div className="rounded-2xl border border-zinc-800 bg-zinc-900 p-4 space-y-3">
+          <div className="flex flex-col gap-2.5 md:flex-row md:items-center">
+            <div className="relative flex-1">
+              <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-zinc-400" />
+              <input
+                type="search"
+                value={query}
+                onChange={(e) => applyQueryMatch(e.target.value)}
+                placeholder="Search model, engine code, SKU or Hindi/English part (e.g. 186F, recoil, ब्लेड)"
+                className="min-h-[44px] w-full rounded-xl border border-zinc-700 bg-zinc-950 pl-10 pr-3 text-sm text-white placeholder:text-zinc-500 focus:border-lime-500 focus:outline-none"
+              />
+            </div>
+            <div className="flex flex-wrap items-center gap-2">
+              <select
+                aria-label="Voice language"
+                value={voiceLang}
+                onChange={(e) => setVoiceLang(e.target.value)}
+                className="min-h-[44px] rounded-xl border border-zinc-700 bg-zinc-950 px-2.5 text-xs font-bold text-zinc-200"
+              >
+                <option value="en-IN">EN</option>
+                <option value="hi-IN">हिन्दी</option>
+                <option value="mr-IN">मराठी</option>
+              </select>
+              <button
+                type="button"
+                onClick={startVoiceSearch}
+                className={`inline-flex min-h-[44px] items-center gap-1.5 rounded-xl border px-3.5 text-xs font-bold transition ${
+                  listening
+                    ? "border-lime-400 bg-lime-500 text-black"
+                    : "border-zinc-700 bg-zinc-950 text-zinc-200 hover:border-lime-500"
+                }`}
+              >
+                <Mic className="h-4 w-4" />
+                {listening ? "Listening…" : "Speak Part"}
+              </button>
+              <a
+                href={buildSparesWhatsAppUrl(
+                  `Namaste KrishiGears Parts Desk, I am sending a photo of my machine nameplate / broken part (${activeMachine.id}) to confirm exact spare fitment.`
+                )}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex min-h-[44px] items-center gap-1.5 rounded-xl bg-[#15803D] px-3.5 text-xs font-bold text-white hover:bg-[#166534]"
+              >
+                <Camera className="h-4 w-4" />
+                Send Photo on WhatsApp
+              </a>
+            </div>
+          </div>
+          {voiceNote ? <p className="text-xs text-amber-300">{voiceNote}</p> : null}
+          <div className="flex flex-wrap items-center gap-2">
+            <span className="text-[11px] font-bold uppercase tracking-wider text-zinc-400">Engine Code:</span>
+            {ENGINE_FILTERS.map((tag) => (
+              <button
+                key={tag}
+                type="button"
+                onClick={() => setEngineFilter(tag)}
+                className={`min-h-[36px] rounded-full border px-3 text-xs font-bold transition ${
+                  engineFilter === tag
+                    ? "border-emerald-400 bg-emerald-500/20 text-emerald-300"
+                    : "border-zinc-700 bg-zinc-950 text-zinc-300 hover:border-zinc-500"
+                }`}
+              >
+                {tag}
+              </button>
+            ))}
+          </div>
+        </div>
+
         {/* Machine Selector */}
         <div className="flex flex-wrap gap-2">
-          {HERO_SPARES_MACHINES.map((m) => {
+          {(visibleMachines.length ? visibleMachines : HERO_SPARES_MACHINES).map((m) => {
             const isActive = m.id === activeMachine.id;
             return (
               <button
