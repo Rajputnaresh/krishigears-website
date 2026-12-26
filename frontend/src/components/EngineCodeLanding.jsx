@@ -140,7 +140,7 @@ export default function EngineCodeLanding({ slug }) {
           <div className="lg:col-span-7 space-y-4">
             <h2 className="kg-h2 text-white text-balance">Fitment Checks Before Ordering</h2>
             <p className="text-sm text-zinc-300 leading-relaxed max-w-[52ch] text-pretty">
-              KrishiGears procures spares per verified order with zero held stock. Share your machine nameplate and old part photo against these four checks to avoid returns.
+              Every spare part order is verified against your machine nameplate and old part photo before dispatch. Check these four details to ensure an exact fit.
             </p>
             <div className="overflow-x-auto rounded-xl border border-zinc-800 bg-black">
               <table className="w-full text-left text-xs">

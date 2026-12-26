@@ -24,7 +24,7 @@ const ALL_SPARE_CATEGORIES = [
 
 const SERVICE_OFFERINGS = [
   "Fitment checked against your machine model plate and old part photos",
-  "Procured per order from verified suppliers — no held stock",
+  "Dispatched against confirmed order with pre-dispatch quality check",
   "Wholesale quotation for local dealers, mechanics & FPOs",
   "Compatible 170F / 173F / 177F / 178F engine & transmission parts",
   "High-carbon rotary blades matched to shaft size and soil type",
