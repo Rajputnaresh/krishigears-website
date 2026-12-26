@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Cancellation Policy",
-  description: "Official cancellation policy for agricultural machinery orders, token bookings, and shipments by KRISHIGEARS INDIA PRIVATE LIMITED.",
+  title: "Order Cancellation & Token Deposit Policy | KrishiGears",
+  description: "Cancellation policy for KrishiGears & FarmingTools.in machinery orders: non-refundable booking token on change of mind, excess balance refunds, and transit rules.",
   alternates: { canonical: "https://krishigears.com/cancellation-policy" }
 };
 
@@ -11,7 +11,7 @@ export default function CancellationPolicyPage() {
   return (
     <article className="mx-auto max-w-3xl px-6 py-12 text-foreground">
       <h1 className="text-3xl font-bold tracking-tight">Order Cancellation Policy</h1>
-      <p className="mt-3 text-sm text-zinc-400">Last updated: 28 October 2026</p>
+      <p className="mt-3 text-sm text-zinc-400">Last updated: 26 December 2026</p>
 
       <section className="mt-8 space-y-3">
         <h2 className="text-xl font-semibold">1. Cancellation Scope &amp; Eligibility</h2>
@@ -21,15 +21,18 @@ export default function CancellationPolicyPage() {
       </section>
 
       <section className="mt-8 space-y-3">
-        <h2 className="text-xl font-semibold">2. Pre-Dispatch Order Cancellation (By Buyer)</h2>
+        <h2 className="text-xl font-semibold">2. Pre-Dispatch Order Cancellation (By Buyer &mdash; Non-Refundable Token)</h2>
         <p className="leading-relaxed text-zinc-300">
-          Customers may cancel their agricultural machinery booking at any time prior to dispatch from the assigned partner OEM depot and before the formal Lorry Receipt (Bilty) is generated.
+          Because agricultural machinery is procured, checked, and prepared per confirmed order, <strong>the booking / token amount paid to confirm an order is strictly non-refundable</strong> if the buyer cancels due to a <strong>change of mind</strong>, delay in paying the remaining balance, or refusal of delivery.
         </p>
         <div className="rounded-xl border border-zinc-800 bg-zinc-900/60 p-4 text-sm text-zinc-300 space-y-2">
-          <div><strong>• Cancellation Window:</strong> Typically within <strong>24 to 48 hours</strong> of placing the order, or until the factory dispatch confirmation notification is issued.</div>
-          <div><strong>• Refund of Advance:</strong> When cancelled within this pre-dispatch window, <strong>100% of the advance deposit (e.g. ₹2,500)</strong> is refunded with zero cancellation fees or administrative penalties.</div>
-          <div><strong>• Settlement Timeline:</strong> Refunds are initiated within <strong>2 business days</strong> and returned via the original payment source (Razorpay online settlement / bank transfer) within <strong>5 to 7 business days</strong>.</div>
+          <div><strong>• Booking / Token Amount:</strong> <strong>Non-refundable</strong> on buyer change-of-mind cancellation to cover order procurement, booking allocation, and handling costs.</div>
+          <div><strong>• Excess Balance Paid:</strong> Any balance amount paid <em>over and above</em> the booking / token amount (less actual two-way freight incurred, if already dispatched) is refunded to the original payment method.</div>
+          <div><strong>• Settlement Timeline (Eligible Refunds):</strong> Approved refunds are initiated within <strong>2 business days</strong> and credited via the original payment source (Razorpay / bank transfer) within <strong>5 to 7 business days</strong>.</div>
         </div>
+        <p className="leading-relaxed text-zinc-300 text-sm">
+          <strong>Important Exception:</strong> This non-refundable token rule does <strong>not</strong> apply if KrishiGears cancels or cannot supply the confirmed model, ships the wrong model, or delivers a unit with verified transit damage or DOA manufacturing defect reported within 48 hours with the required video proof.
+        </p>
       </section>
 
       <section className="mt-8 space-y-3">
@@ -50,10 +53,10 @@ export default function CancellationPolicyPage() {
       <section className="mt-8 space-y-3">
         <h2 className="text-xl font-semibold">4. Post-Dispatch Cancellation (In-Transit Shipments)</h2>
         <p className="leading-relaxed text-zinc-300">
-          Once machinery has been crated, loaded onto commercial transport (V-Trans / TCI Freight / Delhivery), and a Bilty number has been assigned, an order cannot be cancelled while in active transit.
+          Once machinery has been crated, loaded onto commercial transport (V-Trans / TCI Freight / Delhivery), and a Bilty number has been assigned, an order cannot be cancelled while in active transit and change-of-mind returns are not accepted.
         </p>
         <p className="leading-relaxed text-zinc-300">
-          If a buyer refuses to take delivery at the designated destination transport hub without legitimate manufacturing or transit damage cause, the actual round-trip freight charges incurred by the logistics carrier will be deducted from any refund.
+          If a buyer refuses to take delivery at the designated destination transport hub without legitimate wrong-item, manufacturing-defect, or verified transit-damage cause, the <strong>booking / token amount remains non-refundable</strong> and actual round-trip freight charges incurred by the logistics carrier are deducted from any excess balance refund.
         </p>
       </section>
 

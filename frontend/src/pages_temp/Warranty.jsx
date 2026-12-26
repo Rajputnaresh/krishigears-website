@@ -18,25 +18,26 @@ export default function Warranty() {
     <div data-testid="warranty-page">
       <section className="kg-section">
         <div className="max-w-[1200px] mx-auto">
-          <div className="kg-eyebrow">Warranty & Support</div>
-          <h1 className="kg-h1 mt-4 text-balance">Your machine. <span className="text-lime-500">Our promise.</span></h1>
-          <p className="text-zinc-300 mt-6 max-w-2xl leading-relaxed">
-            Every KrishiGears product is backed by manufacturer warranty, authorized service network and dedicated customer care. Here's everything you need to know about claiming support.
+          <div className="kg-eyebrow">Warranty, Cancellation &amp; Transit Policy</div>
+          <h1 className="kg-h1 mt-4 text-balance">Agricultural Machinery Warranty, <span className="text-lime-500">Cancellation &amp; Transit Policy.</span></h1>
+          <p className="text-zinc-300 mt-4 text-xs font-mono">Last updated: 26 December 2026 · KRISHIGEARS INDIA PRIVATE LIMITED · CIN: U46539RJ2026PTC117758 · GSTIN: 08AANCK2216L1ZA</p>
+          <p className="text-zinc-300 mt-5 max-w-3xl leading-relaxed">
+            <strong>Quick Summary:</strong> KrishiGears and authorized supplier-brand machines bought directly from KRISHIGEARS INDIA PRIVATE LIMITED carry a <strong>1-Year Standard Service Warranty</strong> (free remote video diagnosis and waived repair labour for 12 months from GST invoice date, plus OEM-approved back-to-back core manufacturing-defect parts). Wear parts, consumables, non-defect parts, and two-way warranty-service freight are payable by the customer. <strong>Generic / unbranded &amp; engine-code items carry no warranty.</strong> No 2nd-year or extended warranty plan is offered. <strong>Booking / token amounts are non-refundable on change-of-mind cancellations</strong>, and dispatched machinery is not eligible for change-of-mind returns. Verified in-transit breakage is resolved by direct replacement-part dispatch using pre-dispatch and 48-hour unboxing video proof.
           </p>
         </div>
       </section>
 
       <section className="kg-section bg-surface-darker border-y border-zinc-900 -mt-8">
         <div className="max-w-[1200px] mx-auto">
-          <h2 className="sr-only">Warranty Pillars &amp; Service Guarantees</h2>
+          <h2 className="sr-only">Warranty Pillars, Cancellation &amp; Transit Terms</h2>
           <div className="grid md:grid-cols-3 gap-5">
             {[
-              { i: ShieldCheck, t: "Manufacturer Warranty", d: "6 to 12 months on every machine, covering manufacturing defects." },
-              { i: Wrench, t: "Authorized Service", d: "Repairs through our authorized service centre network across 28+ states." },
-              { i: FileCheck, t: "Genuine Spare Parts", d: "Only OEM-grade spare parts, procured per verified order and dispatched PAN India." },
-              { i: Clock, t: "Fast Resolution", d: "Warranty queries acknowledged within 24 hours of submission." },
-              { i: Headphones, t: "Dedicated Support", d: `Email: ${COMPANY.support} · Phone & WhatsApp support desk.`, link: `mailto:${COMPANY.support}` },
-              { i: Phone, t: "Call Support", d: COMPANY.phone, link: `tel:${COMPANY.phone.replace(/\s+/g, "")}` },
+              { i: ShieldCheck, t: "Year-1 Service Warranty", d: "12 months free remote video diagnosis & waived repair labour on KrishiGears & authorized-brand machines. Core manufacturing-defect parts covered strictly back-to-back where OEM-approved. Wear parts, consumables & two-way warranty freight paid by customer." },
+              { i: Wrench, t: "Generic Items & No Year-2 Plan", d: "Generic / unbranded & engine-code items carry no warranty (sold as-is after pre-dispatch verification). No 2nd-year or extended warranty plan is offered." },
+              { i: FileCheck, t: "Non-Refundable Token (Change of Mind)", d: "For buyer change-of-mind cancellations, balance-payment delay, or delivery refusal, the booking / token amount is non-refundable. No change-of-mind returns after dispatch. Does not apply if KrishiGears cancels or cannot supply." },
+              { i: Clock, t: "Damaged in Transit (48-Hr Video)", d: "Genuine physical breakage in transport: we dispatch the broken replacement part directly (no part or standard courier charge) once verified against BOTH our pre-dispatch video AND an unedited 48-hr unboxing video showing packaging, damage & engine plate / serial number. Mark visible damage on LR/Bilty before signing." },
+              { i: Headphones, t: "3-Step Claim & Conditions", d: "WhatsApp GST invoice #, engine plate/serial photo & fault/unboxing video (first response 1–2 business days). Video triage first; physical RMA hub escalation only if remote repair fails. First buyer only; manual limits & proper fuel/oil apply. Excludes consumables, misuse, impact/water/fire/voltage, unauthorized repair & consequential loss.", link: `mailto:${COMPANY.support}` },
+              { i: Phone, t: "Call / WhatsApp Support", d: `${COMPANY.phone} · ${COMPANY.support}`, link: `tel:${COMPANY.phone.replace(/\s+/g, "")}` },
             ].map((b) => {
               const I = b.i;
               return (

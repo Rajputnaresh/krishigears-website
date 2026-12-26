@@ -3,17 +3,17 @@ import Page from "@/pages_temp/Warranty.jsx";
 import { WARRANTY_FAQS } from "@/lib/product-specifications.mjs";
 
 export const metadata: Metadata = {
-  title: "Machinery Warranty & Spares Policy",
-  description: "Review KrishiGears standard 12-month machinery warranty, generic engine-code spare parts dispatch support, technical service helpline, and claim procedures.",
+  title: "Warranty, Returns, Cancellation & Transit Policy | KrishiGears",
+  description: "KrishiGears India 1-year farm machinery service warranty, non-refundable token cancellation terms, 48-hour transit damage part replacement, and claim steps.",
   alternates: {
     canonical: "https://krishigears.com/warranty-and-support",
   },
   openGraph: {
-    title: "KrishiGears 12-Month Warranty & Service Policy",
-    description: "Our commitment to quality: model-verified specifications, genuine spare parts, and comprehensive dealer warranty support.",
+    title: "Warranty, Returns, Cancellation & Transit Policy | KrishiGears",
+    description: "1-year service warranty (free remote video diagnosis & repair labour; OEM-approved core defect parts back-to-back), non-refundable token on change of mind, and 48-hour transit damage video claims.",
     url: "https://krishigears.com/warranty-and-support",
     siteName: "KrishiGears",
-    images: [{ url: "/images/products/weeder.webp", width: 800, height: 600, alt: "KrishiGears 12-Month Warranty & Service Policy" }],
+    images: [{ url: "/images/products/weeder.webp", width: 800, height: 600, alt: "KrishiGears Warranty, Cancellation & Transit Policy" }],
   },
 };
 

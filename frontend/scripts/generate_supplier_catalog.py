@@ -484,7 +484,7 @@ def build_entries(snapshot: list[dict]) -> tuple[list[dict], dict[str, str]]:
             "images": images,
             "specs": specs,
             "features": features,
-            "warranty": "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+            "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
             "hsn": hsn,
             "gst": gst,
             "product_type": ptype,

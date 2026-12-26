@@ -184,7 +184,7 @@ export const CATEGORY_FAQS = {
     },
     {
       question: "What warranty coverage is included on farm machinery?",
-      answer: "All machinery includes a 12-month manufacturer warranty on the engine block and gearbox, backed by technical video assistance and genuine replacement parts availability."
+      answer: "KrishiGears & authorized-brand machines bought directly from KRISHIGEARS INDIA PRIVATE LIMITED carry a 1-Year Standard Service Warranty (free remote video diagnosis & waived repair labour for 12 months; OEM manufacturing-defect core parts covered back-to-back where approved; wear parts, consumables & two-way warranty freight payable by customer). Generic / unbranded & engine-code items carry no warranty. No 2nd-year or extended warranty plan is offered."
     }
   ],
   "power-weeder-spare-parts": [
@@ -209,28 +209,36 @@ export const CATEGORY_FAQS = {
 
 export const WARRANTY_FAQS = [
   {
-    question: "What warranty does KrishiGears offer on its products?",
-    answer: "All KrishiGears machines come with the manufacturer standard warranty — typically 6 to 12 months depending on the product category. Warranty covers manufacturing defects only; consumables, blades, belts, and normal wear-and-tear are excluded."
+    question: "What does the KrishiGears 1-year agricultural machinery warranty cover?",
+    answer: "For KrishiGears and authorized supplier-brand machines bought directly from KRISHIGEARS INDIA PRIVATE LIMITED, the 1-Year Standard Service Warranty covers free remote video diagnostics and waived repair labour for 12 months from the GST invoice date. Manufacturing-defect core parts (e.g., engine block, crankshaft, piston, cylinder head, gearbox casting) are covered strictly back-to-back where approved by the OEM under the model's stated term."
   },
   {
-    question: "How do I claim a warranty repair?",
-    answer: "Contact our technical support helpline or WhatsApp (+91 60060 78815) with your GST invoice and a short diagnostic video showing the issue. Our engineering team arranges spare parts dispatch or guides you to the nearest authorized technician."
+    question: "Are spare parts, blades, chains, and warranty-repair transport covered?",
+    answer: "No. Wear parts, consumables (chains, cutters, blades, tines, filters, belts, seals, spark plugs, injectors, carbon brushes, hoses, batteries, tyres, oils), non-OEM-defect parts, local mechanic fees (if chosen), and two-way warranty-repair freight are paid by the customer."
   },
   {
-    question: "Do you ship genuine spare parts PAN India?",
-    answer: "Yes. Generic engine-code replacement spare parts are procured per verified order and dispatched via tracked surface cargo or Speed Post across India once availability and quotation are confirmed."
+    question: "What if my farm machine arrives damaged in transit?",
+    answer: "If genuine physical breakage occurred during transport (not cosmetic crate scuffs or normal wear), KrishiGears dispatches the broken replacement part directly (part-only dispatch; no part or standard courier charge once verified) provided both (1) a pre-dispatch video confirms the unit was intact before shipping and (2) you submit an unedited continuous unboxing video within 48 hours of delivery to +91 60060 78815 clearly showing outer packaging, shipping label/LR, exact breakage, and the engine plate / serial number. Mark visible outer damage on the LR/Bilty before signing."
   },
   {
-    question: "Are KrishiGears products eligible for state DBT agriculture subsidies?",
-    answer: "Subsidy eligibility depends on the exact machine model, state portal criteria, and required test documentation where applicable under SMAM and state schemes (Rajasthan, Maharashtra, MP, UP, Bihar, Karnataka). Contact us with your target model before applying."
+    question: "Is the booking / token amount refundable if I change my mind?",
+    answer: "No. If a buyer cancels due to a change of mind, delays balance payment, or refuses delivery, the booking / token amount is non-refundable. Dispatched machinery is not eligible for change-of-mind returns. This does not apply if KrishiGears cancels or cannot supply the confirmed model, ships the wrong item, or delivers a unit with verified transit damage or DOA defect reported within 48 hours with unboxing video proof. Any excess balance paid over the token amount (less actual freight incurred, if dispatched) is refunded in 5–7 business days via original payment method."
   },
   {
-    question: "Do you sell to FPOs, contractors and institutions?",
-    answer: "Yes. We serve Farmer Producer Organizations (FPOs), custom hiring centers (CHCs), contractors, and agri-input retail dealers with institutional wholesale pricing, formal quotations, and compliant GST invoices."
+    question: "Do generic or unbranded farming machines carry a warranty?",
+    answer: "No. Generic, unbranded, and engine-code spares are sold as-is after pre-dispatch verification, with no warranty."
   },
   {
-    question: "What payment options are available for machinery and spares?",
-    answer: "UPI, NEFT/RTGS, bank transfer, and authorized dealer credit terms. We do not accept cash for orders above ₹2 lakh as per income tax norms."
+    question: "Does KrishiGears offer a 2nd-year or Gold Shield extended warranty?",
+    answer: "No. KrishiGears does not offer a 2nd-year or Gold Shield extended warranty plan."
+  },
+  {
+    question: "How do I file a warranty claim and what exclusions apply?",
+    answer: "WhatsApp your GST invoice #, engine plate / serial number photo, and fault video to +91 60060 78815 (or email support@krishigears.com). First response: 1–2 business days. Remote video triage happens first; physical RMA hub escalation applies only if remote repair fails (customer pays two-way freight; labour waived). Excludes consumables, overloading, impact, dry-running, water/fire/voltage surge, rust, unauthorized disassembly, wrong fuel/oil, incompatible parts, crop loss, downtime, and consequential loss."
+  },
+  {
+    question: "Do you ship spare parts PAN India and provide GST invoices?",
+    answer: "Yes. Generic engine-code replacement spare parts are procured per verified order and dispatched across India with official GST invoices (GSTIN: 08AANCK2216L1ZA). Subsidy eligibility depends on the exact machine model and current state DBT/SMAM norms."
   }
 ];
 

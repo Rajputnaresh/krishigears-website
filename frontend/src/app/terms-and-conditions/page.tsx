@@ -11,7 +11,7 @@ export default function TermsAndConditionsPage() {
   return (
     <article className="mx-auto max-w-3xl px-6 py-12 text-foreground">
       <h1 className="text-3xl font-bold tracking-tight">Terms and Conditions</h1>
-      <p className="mt-3 text-sm text-zinc-400">Last updated: 28 October 2026</p>
+      <p className="mt-3 text-sm text-zinc-400">Last updated: 26 December 2026</p>
 
       <section className="mt-8 space-y-3">
         <h2 className="text-xl font-semibold">1. Corporate Identity &amp; Operating Brands</h2>
@@ -78,27 +78,33 @@ export default function TermsAndConditionsPage() {
       </section>
 
       <section className="mt-8 space-y-3">
-        <h2 className="text-xl font-semibold">6. Warranty &amp; After-Sales Support</h2>
+        <h2 className="text-xl font-semibold">6. Warranty, Transit Damage &amp; After-Sales Support</h2>
         <p className="leading-relaxed text-zinc-300">
-          KrishiGears machinery comes with a standard 1-year manufacturer warranty against manufacturing defects on the engine and primary gearbox assembly. Consumables (such as rotary blades, tines, rubber drive belts, engine oil, and filters) subject to normal operational wear and tear are not covered under warranty. Warranty claims require proof of purchase and video evidence of the defect.
+          <strong>KrishiGears &amp; Authorized-Brand Machines</strong> (purchased directly from KRISHIGEARS INDIA PRIVATE LIMITED) carry a <strong>1-Year Standard Service Warranty</strong> (12 months from the GST invoice date): <strong>free remote video diagnosis and waived repair labour</strong> at our RMA-designated service hub. Core manufacturing-defect parts (e.g., engine block, crankshaft, piston, cylinder head, gearbox casting) are covered strictly <strong>back-to-back where approved by the OEM</strong> under the model&rsquo;s stated term. Wear parts, consumables, non-defect parts, local mechanic fees (if chosen), and two-way warranty-service freight (at the buyer&rsquo;s risk) are payable by the customer. <strong>Generic / unbranded and engine-code items carry no warranty</strong> (sold as-is after pre-dispatch verification). <strong>No 2nd-year or extended warranty plan is offered.</strong>
+        </p>
+        <p className="leading-relaxed text-zinc-300">
+          <strong>Damaged in Transit (Mandatory Video Proof &mdash; Part-Only Dispatch):</strong> Where genuine physical damage or breakage occurred during transport (not cosmetic crate scuffs, normal wear and tear, or post-unpacking damage), KrishiGears will dispatch the broken replacement part directly (part-only dispatch; no part or standard courier charge once verified) provided <strong>both</strong> (1) a <strong>pre-dispatch video</strong> confirms the unit was intact before shipping and (2) the buyer submits an <strong>unedited continuous unboxing video within 48 hours of delivery</strong> clearly showing the sealed outer crate/packaging, shipping label/LR, exact breakage, and <strong>engine plate / serial nameplate</strong>. Buyers should also mark visible outer damage on the LR/Bilty before signing to support carrier recovery. Concealed internal damage inside an intact crate is assessed strictly via the 48-hour unboxing video.
+        </p>
+        <p className="leading-relaxed text-zinc-300">
+          <strong>Conditions &amp; Exclusions:</strong> Valid GST invoice (08AANCK2216L1ZA), intact original engine plate/serial number, first buyer only (non-transferable), and operation within manual limits and recommended fuel/oil grades. Excludes consumables/wear parts (chains, cutters, blades, tines, trimmer heads, V-belts, oil seals, filters, spark plugs, injectors, carbon brushes, hoses, batteries, tyres, lubricants), overloading, rock/foreign-object impact, dry-running, water/submersion, fire, voltage surge, rust/improper storage, unauthorized disassembly/modification, and damage directly caused by wrong fuel/oil or incompatible aftermarket parts. Claims start via WhatsApp (+91 60060 78815) or email (support@krishigears.com); physical units ship only to the RMA-designated service hub after remote triage. Full terms: <Link href="/warranty-and-support" className="underline underline-offset-4 text-lime-400">Warranty &amp; Support Policy</Link>.
         </p>
       </section>
 
       <section className="mt-8 space-y-3">
-        <h2 className="text-xl font-semibold">7. Cancellations and Refunds</h2>
+        <h2 className="text-xl font-semibold">7. Cancellations, Token Amount &amp; Refunds</h2>
         <p className="leading-relaxed text-zinc-300">
           Our cancellation and refund policies are published as dedicated pages and form an integral part of these Terms:
         </p>
         <ul className="list-disc pl-5 space-y-1 text-zinc-300">
-          <li><Link href="/cancellation-policy" className="underline underline-offset-4 text-lime-400">Cancellation Policy</Link>: Pre-dispatch order cancellations are eligible for a 100% refund of the booking advance.</li>
-          <li><Link href="/refund-policy" className="underline underline-offset-4 text-lime-400">Refund and Return Policy</Link>: Details on eligibility, refund timelines (5–7 business days via original payment method), and return procedures.</li>
+          <li><Link href="/cancellation-policy" className="underline underline-offset-4 text-lime-400">Cancellation Policy</Link>: For buyer change-of-mind cancellations, balance-payment delay, or delivery refusal, the <strong>booking / token amount is non-refundable</strong>. This does not apply if KrishiGears cancels or cannot supply the confirmed item.</li>
+          <li><Link href="/refund-policy" className="underline underline-offset-4 text-lime-400">Refund and Return Policy</Link>: No change-of-mind returns after dispatch on heavy machinery; verified wrong-item, transit-damage, or DOA defect claims within 48 hours and excess-balance refunds (5&ndash;7 business days via original payment method).</li>
         </ul>
       </section>
 
       <section className="mt-8 space-y-3">
         <h2 className="text-xl font-semibold">8. Limitation of Liability</h2>
         <p className="leading-relaxed text-zinc-300">
-          To the maximum extent permitted by applicable Indian law, KRISHIGEARS INDIA PRIVATE LIMITED shall not be liable for any indirect, incidental, punitive, or consequential damages resulting from the use or inability to use the equipment, crop yield fluctuations, or unauthorized machine modifications. Total liability under any claim shall not exceed the net price paid by the customer for the specific product.
+          To the maximum extent permitted by applicable Indian law, KRISHIGEARS INDIA PRIVATE LIMITED shall not be liable for any indirect, incidental, punitive, or consequential damages resulting from the use or inability to use the equipment, crop yield fluctuations, machine downtime, labour hire, or unauthorized machine modifications. Total aggregate liability under any claim shall not exceed the GST invoice value paid by the customer for the specific order. Subject to mandatory rights under the Consumer Protection Act, 2019 where applicable.
         </p>
       </section>
 

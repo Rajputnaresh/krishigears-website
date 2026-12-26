@@ -383,7 +383,7 @@ const baseBenefits = (extra = []) => [
   "Commercial field-duty durability & GST tax invoice",
   ...extra,
 ];
-const warrantyStd = "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.";
+const warrantyStd = "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.";
 const warranty6 = "6 months manufacturer warranty + KrishiGears after-sales service network.";
 
 // ----------- PRODUCT CATALOG -----------
@@ -483,7 +483,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5
   },
@@ -527,7 +527,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5
   },
@@ -571,7 +571,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5
   },
@@ -616,7 +616,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5
   },
@@ -659,7 +659,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5,
     "video": "https://www.youtube.com/watch?v=MB_yQ1EkmUo"
@@ -704,7 +704,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5,
     "video": "https://www.youtube.com/watch?v=tW62bIWnJwc"
@@ -749,7 +749,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5
   },
@@ -789,7 +789,7 @@ const CURATED_PRODUCTS = [
       "High-carbon and heat-treated metallurgy for extended operating life",
       "Genuine replacement spare parts procured per order"
     ],
-    "warranty": "3 months replacement on manufacturing defects",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8407",
     "gst": 18
   },
@@ -829,7 +829,7 @@ const CURATED_PRODUCTS = [
       "High-carbon and heat-treated metallurgy for extended operating life",
       "Genuine replacement spare parts procured per order"
     ],
-    "warranty": "3 months replacement on manufacturing defects",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8407",
     "gst": 18
   },
@@ -868,7 +868,7 @@ const CURATED_PRODUCTS = [
       "High-carbon and heat-treated metallurgy for extended operating life",
       "Genuine replacement spare parts procured per order"
     ],
-    "warranty": "3 months replacement on manufacturing defects",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8407",
     "gst": 18
   },
@@ -965,7 +965,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "https://cdn.shopify.com/videos/c/vp/330b48a6a9c84f8d9edde43a859346a7/330b48a6a9c84f8d9edde43a859346a7.SD-480p-1.0Mbps-105528414.mp4",
     "hsn": "8432",
     "gst": 5
@@ -1000,7 +1000,7 @@ const CURATED_PRODUCTS = [
       "Independent rear PTO drive isolates rotary blades from driving wheels to prevent bucking and soil compaction",
       "10 HP high-torque diesel engine provides immense lugging power through unworked hardpan and sugarcane trash",
       "Reverse and neutral PTO safety lockouts prevent accidental reverse engagement while blades are spinning",
-      "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) with verified Pan-India dispatch through KrishiGears"
+      "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply."
     ],
     "description": "The X1 Power X1-186BR is a premier 10 HP diesel back-rotary power weeder engineered specifically for commercial sugarcane farmers and agricultural contractors facing heavy clay or black cotton soils. Unlike standard front-tine tillers that buck and cause severe operator fatigue, the X1-186BR powers forward on heavy tractor-tread wheels while its rear-mounted rotary tines pulverize weeds and aerate soil at high RPM.",
     "whatsInTheBox": [
@@ -1021,7 +1021,7 @@ const CURATED_PRODUCTS = [
       "10 HP diesel torque delivers 2.5 to 3 acres per day output",
       "Sub-Mission on Agricultural Mechanization (SMAM) DBT subsidy compliant"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) with genuine spare parts support.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "https://cdn.shopify.com/videos/c/vp/b5f9aad52a464610ad9a470946ddfc74/b5f9aad52a464610ad9a470946ddfc74.SD-480p-1.0Mbps-105527201.mp4",
     "hsn": "8432",
     "gst": 5
@@ -1079,7 +1079,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": null,
     "hsn": "8432",
     "gst": 5
@@ -1137,7 +1137,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": null,
     "hsn": "8432",
     "gst": 5
@@ -1196,7 +1196,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": null,
     "hsn": "8432",
     "gst": 5
@@ -1254,7 +1254,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": null,
     "hsn": "8432",
     "gst": 5
@@ -1317,7 +1317,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": null,
     "hsn": "8432",
     "gst": 5
@@ -1380,7 +1380,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": null,
     "hsn": "8432",
     "gst": 5
@@ -1438,7 +1438,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": null,
     "hsn": "8432",
     "gst": 5
@@ -1498,7 +1498,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": null,
     "hsn": "8432",
     "gst": 5
@@ -1558,7 +1558,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": null,
     "hsn": "8432",
     "gst": 5
@@ -1619,7 +1619,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": null,
     "hsn": "8432",
     "gst": 5
@@ -1680,7 +1680,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": null,
     "hsn": "8432",
     "gst": 5
@@ -1738,7 +1738,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": null,
     "hsn": "8432",
     "gst": 5
@@ -1796,7 +1796,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": null,
     "hsn": "8432",
     "gst": 5
@@ -1854,7 +1854,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "https://cdn.shopify.com/videos/c/vp/92d4a0aeb3a94cdfb31cd7297bfabb82/92d4a0aeb3a94cdfb31cd7297bfabb82.SD-480p-1.2Mbps-105527851.mp4",
     "hsn": "8432",
     "gst": 5
@@ -1894,7 +1894,7 @@ const CURATED_PRODUCTS = [
       "10x faster than manual trenching crews",
       "High-tensile alloy digging chain with heat-treated sprockets",
       "PAN India delivery with verified GST tax invoice",
-      "Standard 6-month OEM engine warranty (paid 1-year Gold Shield upgrade available) + model-matched spare parts coordination"
+      "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply."
     ],
     "applications": [
       "Agricultural drip sub-main pipeline installation",
@@ -1907,7 +1907,7 @@ const CURATED_PRODUCTS = [
       "Clean 150–300mm trench profile (500–900mm depth depending on single or double chain) prevents pipe crushing and backfill waste",
       "Self-propelled operation allows single-operator deployment"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears PAN-India spare parts support.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "https://cdn.shopify.com/videos/c/vp/c88fa597305747af88b62207d3882524/c88fa597305747af88b62207d3882524.SD-480p-1.2Mbps-105528577.mp4",
     "hsn": "8432",
     "gst": 18
@@ -1956,7 +1956,7 @@ const CURATED_PRODUCTS = [
       "Replaces backhoe excavation and manual laborers for earthing hole creation",
       "Fits inside standard utility vehicles and pick-ups for easy site transit"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears PAN-India spare parts support.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "https://cdn.shopify.com/videos/c/vp/40866bb705394dca89771602423feb21/40866bb705394dca89771602423feb21.SD-480p-1.0Mbps-105527241.mp4",
     "hsn": "8430",
     "gst": 18
@@ -2007,7 +2007,7 @@ const CURATED_PRODUCTS = [
       "Eliminates dust, insect, and bird contamination inherent in open-air sun drying",
       "Low operating cost: draws approx. 1.2 units of electricity per operating hour"
     ],
-    "warranty": "Standard 6-month OEM warranty (confirm terms per model on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears heating element and thermostat support.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "https://cdn.shopify.com/videos/c/vp/9e7fa4ef1bba4fa588db3863a8d8bfa5/9e7fa4ef1bba4fa588db3863a8d8bfa5.SD-480p-0.9Mbps-103907844.mp4",
     "hsn": "8419",
     "gst": 18
@@ -2052,7 +2052,7 @@ const CURATED_PRODUCTS = [
       "Bores 300+ holes per day with a two-person crew",
       "Eliminates manual digging fatigue in rocky and compacted clays"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears replacement parts support.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "https://cdn.shopify.com/videos/c/vp/0579288e52a34547b7aa1449649c7e77/0579288e52a34547b7aa1449649c7e77.SD-480p-1.0Mbps-105529630.mp4",
     "hsn": "8432",
     "gst": 12
@@ -2110,7 +2110,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "https://cdn.shopify.com/videos/c/vp/b5f9aad52a464610ad9a470946ddfc74/b5f9aad52a464610ad9a470946ddfc74.SD-480p-1.0Mbps-105527201.mp4",
     "hsn": "8432",
     "gst": 5
@@ -2168,7 +2168,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": null,
     "hsn": "8432",
     "gst": 5
@@ -2225,7 +2225,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": null,
     "hsn": "8432",
     "gst": 5
@@ -2282,7 +2282,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": null,
     "hsn": "8432",
     "gst": 5
@@ -2336,7 +2336,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "https://cdn.shopify.com/videos/c/vp/17fda9d5e3474e1cbfbaa7819b647a79/17fda9d5e3474e1cbfbaa7819b647a79.SD-480p-1.0Mbps-105529300.mp4",
     "hsn": "8432",
     "gst": 5
@@ -2388,7 +2388,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5
   },
@@ -2439,7 +2439,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5
   },
@@ -2490,7 +2490,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5
   },
@@ -2541,7 +2541,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5
   },
@@ -2591,7 +2591,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5
   },
@@ -2642,7 +2642,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5
   },
@@ -2693,7 +2693,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5
   },
@@ -2744,7 +2744,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5
   },
@@ -2795,7 +2795,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5
   },
@@ -2846,7 +2846,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5
   },
@@ -2896,7 +2896,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5
   },
@@ -2946,7 +2946,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5
   },
@@ -2997,7 +2997,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5
   },
@@ -3048,7 +3048,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5
   },
@@ -3099,7 +3099,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5
   },
@@ -3150,7 +3150,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5
   },
@@ -3201,7 +3201,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5
   },
@@ -3252,7 +3252,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5
   },
@@ -3303,7 +3303,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5
   },
@@ -3354,7 +3354,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5
   },
@@ -3405,7 +3405,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5
   },
@@ -3452,7 +3452,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5
   },
@@ -3503,7 +3503,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5
   },
@@ -3554,7 +3554,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5
   },
@@ -3605,7 +3605,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5
   },
@@ -3656,7 +3656,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5
   },
@@ -3706,7 +3706,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5
   },
@@ -3757,7 +3757,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5
   },
@@ -3807,7 +3807,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5
   },
@@ -3857,7 +3857,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5
   },
@@ -3908,7 +3908,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5
   },
@@ -3959,7 +3959,7 @@ const CURATED_PRODUCTS = [
       "Interchangeable blade attachments (2T, 3T, 80T carbide, tap-n-go)",
       "Ergonomic backpack / shoulder harness reduces operator fatigue"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8467",
     "gst": 18
   },
@@ -4010,7 +4010,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5
   },
@@ -4059,7 +4059,7 @@ const CURATED_PRODUCTS = [
       "Inertia-activated chain brake for operator safety",
       "Automated chain lubrication system"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8467",
     "gst": 18
   },
@@ -4110,7 +4110,7 @@ const CURATED_PRODUCTS = [
       "Heavy-gauge steel cutting deck engineered for rugged continuous operation",
       "High-capacity grass collector reduces manual bagging toil"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "",
     "hsn": "8433",
     "gst": 5
@@ -4161,7 +4161,7 @@ const CURATED_PRODUCTS = [
       "High-torque gear reduction for stony & hard-crust soils",
       "Dual-operator safety handle bars with emergency throttle stop"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5
   },
@@ -4211,7 +4211,7 @@ const CURATED_PRODUCTS = [
       "Corrosion-resistant aluminium pump casing",
       "Compact carry frame for easy field mobility"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8413",
     "gst": 18
   },
@@ -4261,7 +4261,7 @@ const CURATED_PRODUCTS = [
       "Interchangeable blade attachments (2T, 3T, 80T carbide, tap-n-go)",
       "Ergonomic backpack / shoulder harness reduces operator fatigue"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "",
     "hsn": "8433",
     "gst": 5
@@ -4313,7 +4313,7 @@ const CURATED_PRODUCTS = [
       "Heavy-gauge steel cutting deck engineered for rugged continuous operation",
       "High-capacity grass collector reduces manual bagging toil"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8433",
     "gst": 5
   },
@@ -4364,7 +4364,7 @@ const CURATED_PRODUCTS = [
       "Heavy-gauge steel cutting deck engineered for rugged continuous operation",
       "High-capacity grass collector reduces manual bagging toil"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8433",
     "gst": 5
   },
@@ -4415,7 +4415,7 @@ const CURATED_PRODUCTS = [
       "Heavy-gauge steel cutting deck engineered for rugged continuous operation",
       "High-capacity grass collector reduces manual bagging toil"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8433",
     "gst": 5
   },
@@ -4465,7 +4465,7 @@ const CURATED_PRODUCTS = [
       "Tempered high-carbon cutting blades for uniform fodder size",
       "Heavy-duty vibration-free steel frame"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8436",
     "gst": 5
   },
@@ -4510,7 +4510,7 @@ const CURATED_PRODUCTS = [
       "High-carbon and heat-treated metallurgy for extended operating life",
       "Genuine replacement spare parts procured per order"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8467",
     "gst": 18
   },
@@ -4559,7 +4559,7 @@ const CURATED_PRODUCTS = [
       "High-carbon and heat-treated metallurgy for extended operating life",
       "Genuine replacement spare parts procured per order"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "",
     "hsn": "8407",
     "gst": 18
@@ -4610,7 +4610,7 @@ const CURATED_PRODUCTS = [
       "High-carbon and heat-treated metallurgy for extended operating life",
       "Genuine replacement spare parts procured per order"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "",
     "hsn": "8407",
     "gst": 18
@@ -4660,7 +4660,7 @@ const CURATED_PRODUCTS = [
       "High-carbon and heat-treated metallurgy for extended operating life",
       "Genuine replacement spare parts procured per order"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "",
     "hsn": "8467",
     "gst": 18
@@ -4709,7 +4709,7 @@ const CURATED_PRODUCTS = [
       "High-carbon and heat-treated metallurgy for extended operating life",
       "Genuine replacement spare parts procured per order"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "",
     "hsn": "8467",
     "gst": 18
@@ -4760,7 +4760,7 @@ const CURATED_PRODUCTS = [
       "High-carbon and heat-treated metallurgy for extended operating life",
       "Genuine replacement spare parts procured per order"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "",
     "hsn": "8407",
     "gst": 18
@@ -4810,7 +4810,7 @@ const CURATED_PRODUCTS = [
       "High-carbon and heat-treated metallurgy for extended operating life",
       "Genuine replacement spare parts procured per order"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "",
     "hsn": "8467",
     "gst": 18
@@ -4861,7 +4861,7 @@ const CURATED_PRODUCTS = [
       "High-carbon and heat-treated metallurgy for extended operating life",
       "Genuine replacement spare parts procured per order"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "",
     "hsn": "8202",
     "gst": 18
@@ -4911,7 +4911,7 @@ const CURATED_PRODUCTS = [
       "High-carbon and heat-treated metallurgy for extended operating life",
       "Genuine replacement spare parts procured per order"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "",
     "hsn": "8202",
     "gst": 18
@@ -4961,7 +4961,7 @@ const CURATED_PRODUCTS = [
       "High-carbon and heat-treated metallurgy for extended operating life",
       "Genuine replacement spare parts procured per order"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "",
     "hsn": "8202",
     "gst": 18
@@ -5011,7 +5011,7 @@ const CURATED_PRODUCTS = [
       "High-carbon and heat-treated metallurgy for extended operating life",
       "Genuine replacement spare parts procured per order"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "",
     "hsn": "8202",
     "gst": 18
@@ -5062,7 +5062,7 @@ const CURATED_PRODUCTS = [
       "Heavy-gauge steel cutting deck engineered for rugged continuous operation",
       "High-capacity grass collector reduces manual bagging toil"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8433",
     "gst": 5
   },
@@ -5112,7 +5112,7 @@ const CURATED_PRODUCTS = [
       "Heavy-gauge steel cutting deck engineered for rugged continuous operation",
       "High-capacity grass collector reduces manual bagging toil"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8433",
     "gst": 5
   },
@@ -5163,7 +5163,7 @@ const CURATED_PRODUCTS = [
       "Heavy-gauge steel cutting deck engineered for rugged continuous operation",
       "High-capacity grass collector reduces manual bagging toil"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8433",
     "gst": 5
   },
@@ -5214,7 +5214,7 @@ const CURATED_PRODUCTS = [
       "Heavy-gauge steel cutting deck engineered for rugged continuous operation",
       "High-capacity grass collector reduces manual bagging toil"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8433",
     "gst": 5
   },
@@ -5265,7 +5265,7 @@ const CURATED_PRODUCTS = [
       "Heavy-gauge steel cutting deck engineered for rugged continuous operation",
       "High-capacity grass collector reduces manual bagging toil"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8433",
     "gst": 5
   },
@@ -5316,7 +5316,7 @@ const CURATED_PRODUCTS = [
       "Heavy-gauge steel cutting deck engineered for rugged continuous operation",
       "High-capacity grass collector reduces manual bagging toil"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8433",
     "gst": 5
   },
@@ -5367,7 +5367,7 @@ const CURATED_PRODUCTS = [
       "Heavy-gauge steel cutting deck engineered for rugged continuous operation",
       "High-capacity grass collector reduces manual bagging toil"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8433",
     "gst": 5
   },
@@ -5418,7 +5418,7 @@ const CURATED_PRODUCTS = [
       "Heavy-gauge steel cutting deck engineered for rugged continuous operation",
       "High-capacity grass collector reduces manual bagging toil"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8433",
     "gst": 5
   },
@@ -5469,7 +5469,7 @@ const CURATED_PRODUCTS = [
       "Heavy-gauge steel cutting deck engineered for rugged continuous operation",
       "High-capacity grass collector reduces manual bagging toil"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8433",
     "gst": 5
   },
@@ -5519,7 +5519,7 @@ const CURATED_PRODUCTS = [
       "Heavy-gauge steel cutting deck engineered for rugged continuous operation",
       "High-capacity grass collector reduces manual bagging toil"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8433",
     "gst": 5
   },
@@ -5570,7 +5570,7 @@ const CURATED_PRODUCTS = [
       "Heavy-gauge steel cutting deck engineered for rugged continuous operation",
       "High-capacity grass collector reduces manual bagging toil"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "",
     "hsn": "8433",
     "gst": 5
@@ -5620,7 +5620,7 @@ const CURATED_PRODUCTS = [
       "Heavy-gauge steel cutting deck engineered for rugged continuous operation",
       "High-capacity grass collector reduces manual bagging toil"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8433",
     "gst": 5
   },
@@ -5671,7 +5671,7 @@ const CURATED_PRODUCTS = [
       "Heavy-gauge steel cutting deck engineered for rugged continuous operation",
       "High-capacity grass collector reduces manual bagging toil"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "",
     "hsn": "8433",
     "gst": 5
@@ -5723,7 +5723,7 @@ const CURATED_PRODUCTS = [
       "Heavy-gauge steel cutting deck engineered for rugged continuous operation",
       "High-capacity grass collector reduces manual bagging toil"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8433",
     "gst": 5
   },
@@ -5774,7 +5774,7 @@ const CURATED_PRODUCTS = [
       "Heavy-gauge steel cutting deck engineered for rugged continuous operation",
       "High-capacity grass collector reduces manual bagging toil"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8433",
     "gst": 5
   },
@@ -5825,7 +5825,7 @@ const CURATED_PRODUCTS = [
       "Heavy-gauge steel cutting deck engineered for rugged continuous operation",
       "High-capacity grass collector reduces manual bagging toil"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8433",
     "gst": 5
   },
@@ -5876,7 +5876,7 @@ const CURATED_PRODUCTS = [
       "Heavy-gauge steel cutting deck engineered for rugged continuous operation",
       "High-capacity grass collector reduces manual bagging toil"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "",
     "hsn": "8433",
     "gst": 5
@@ -5928,7 +5928,7 @@ const CURATED_PRODUCTS = [
       "Heavy-gauge steel cutting deck engineered for rugged continuous operation",
       "High-capacity grass collector reduces manual bagging toil"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "",
     "hsn": "8433",
     "gst": 5
@@ -5980,7 +5980,7 @@ const CURATED_PRODUCTS = [
       "Heavy-gauge steel cutting deck engineered for rugged continuous operation",
       "High-capacity grass collector reduces manual bagging toil"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "",
     "hsn": "8433",
     "gst": 5
@@ -6032,7 +6032,7 @@ const CURATED_PRODUCTS = [
       "Heavy-gauge steel cutting deck engineered for rugged continuous operation",
       "High-capacity grass collector reduces manual bagging toil"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "",
     "hsn": "8433",
     "gst": 5
@@ -6084,7 +6084,7 @@ const CURATED_PRODUCTS = [
       "Heavy-gauge steel cutting deck engineered for rugged continuous operation",
       "High-capacity grass collector reduces manual bagging toil"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "",
     "hsn": "8433",
     "gst": 5
@@ -6136,7 +6136,7 @@ const CURATED_PRODUCTS = [
       "Heavy-gauge steel cutting deck engineered for rugged continuous operation",
       "High-capacity grass collector reduces manual bagging toil"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "",
     "hsn": "8433",
     "gst": 5
@@ -6188,7 +6188,7 @@ const CURATED_PRODUCTS = [
       "Heavy-gauge steel cutting deck engineered for rugged continuous operation",
       "High-capacity grass collector reduces manual bagging toil"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8433",
     "gst": 5
   },
@@ -6239,7 +6239,7 @@ const CURATED_PRODUCTS = [
       "Heavy-gauge steel cutting deck engineered for rugged continuous operation",
       "High-capacity grass collector reduces manual bagging toil"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8433",
     "gst": 5
   },
@@ -6289,7 +6289,7 @@ const CURATED_PRODUCTS = [
       "Direct factory wholesale pricing with GST billing",
       "Readily available OEM replacement spare parts"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5
   },
@@ -6339,7 +6339,7 @@ const CURATED_PRODUCTS = [
       "Heavy-gauge steel cutting deck engineered for rugged continuous operation",
       "High-capacity grass collector reduces manual bagging toil"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8433",
     "gst": 5
   },
@@ -6390,7 +6390,7 @@ const CURATED_PRODUCTS = [
       "Heavy-gauge steel cutting deck engineered for rugged continuous operation",
       "High-capacity grass collector reduces manual bagging toil"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "",
     "hsn": "8433",
     "gst": 5
@@ -6442,7 +6442,7 @@ const CURATED_PRODUCTS = [
       "Heavy-gauge steel cutting deck engineered for rugged continuous operation",
       "High-capacity grass collector reduces manual bagging toil"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8433",
     "gst": 5
   },
@@ -6493,7 +6493,7 @@ const CURATED_PRODUCTS = [
       "Heavy-gauge steel cutting deck engineered for rugged continuous operation",
       "High-capacity grass collector reduces manual bagging toil"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "",
     "hsn": "8433",
     "gst": 5
@@ -6545,7 +6545,7 @@ const CURATED_PRODUCTS = [
       "Interchangeable blade attachments (2T, 3T, 80T carbide, tap-n-go)",
       "Ergonomic backpack / shoulder harness reduces operator fatigue"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8467",
     "gst": 18
   },
@@ -6592,7 +6592,7 @@ const CURATED_PRODUCTS = [
       "Heavy-gauge steel cutting deck engineered for rugged continuous operation",
       "High-capacity grass collector reduces manual bagging toil"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8433",
     "gst": 5
   },
@@ -6643,7 +6643,7 @@ const CURATED_PRODUCTS = [
       "Heavy-gauge steel cutting deck engineered for rugged continuous operation",
       "High-capacity grass collector reduces manual bagging toil"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8433",
     "gst": 5
   },
@@ -6694,7 +6694,7 @@ const CURATED_PRODUCTS = [
       "Heavy-gauge steel cutting deck engineered for rugged continuous operation",
       "High-capacity grass collector reduces manual bagging toil"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "",
     "hsn": "8433",
     "gst": 5
@@ -6746,7 +6746,7 @@ const CURATED_PRODUCTS = [
       "Heavy-gauge steel cutting deck engineered for rugged continuous operation",
       "High-capacity grass collector reduces manual bagging toil"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "",
     "hsn": "8433",
     "gst": 5
@@ -6798,7 +6798,7 @@ const CURATED_PRODUCTS = [
       "Heavy-gauge steel cutting deck engineered for rugged continuous operation",
       "High-capacity grass collector reduces manual bagging toil"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8433",
     "gst": 5
   },
@@ -6849,7 +6849,7 @@ const CURATED_PRODUCTS = [
       "Interchangeable blade attachments (2T, 3T, 80T carbide, tap-n-go)",
       "Ergonomic backpack / shoulder harness reduces operator fatigue"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8467",
     "gst": 18
   },
@@ -6900,7 +6900,7 @@ const CURATED_PRODUCTS = [
       "Heavy-gauge steel cutting deck engineered for rugged continuous operation",
       "High-capacity grass collector reduces manual bagging toil"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8433",
     "gst": 5
   },
@@ -6951,7 +6951,7 @@ const CURATED_PRODUCTS = [
       "Heavy-gauge steel cutting deck engineered for rugged continuous operation",
       "High-capacity grass collector reduces manual bagging toil"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8433",
     "gst": 5
   },
@@ -7002,7 +7002,7 @@ const CURATED_PRODUCTS = [
       "Heavy-gauge steel cutting deck engineered for rugged continuous operation",
       "High-capacity grass collector reduces manual bagging toil"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8433",
     "gst": 5
   },
@@ -7053,7 +7053,7 @@ const CURATED_PRODUCTS = [
       "Interchangeable blade attachments (2T, 3T, 80T carbide, tap-n-go)",
       "Ergonomic backpack / shoulder harness reduces operator fatigue"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8467",
     "gst": 18
   },
@@ -7104,7 +7104,7 @@ const CURATED_PRODUCTS = [
       "Interchangeable blade attachments (2T, 3T, 80T carbide, tap-n-go)",
       "Ergonomic backpack / shoulder harness reduces operator fatigue"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8467",
     "gst": 18
   },
@@ -7155,7 +7155,7 @@ const CURATED_PRODUCTS = [
       "Interchangeable blade attachments (2T, 3T, 80T carbide, tap-n-go)",
       "Ergonomic backpack / shoulder harness reduces operator fatigue"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8467",
     "gst": 18
   },
@@ -7206,7 +7206,7 @@ const CURATED_PRODUCTS = [
       "Interchangeable blade attachments (2T, 3T, 80T carbide, tap-n-go)",
       "Ergonomic backpack / shoulder harness reduces operator fatigue"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8467",
     "gst": 18
   },
@@ -7256,7 +7256,7 @@ const CURATED_PRODUCTS = [
       "Interchangeable blade attachments (2T, 3T, 80T carbide, tap-n-go)",
       "Ergonomic backpack / shoulder harness reduces operator fatigue"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8467",
     "gst": 18
   },
@@ -7307,7 +7307,7 @@ const CURATED_PRODUCTS = [
       "Interchangeable blade attachments (2T, 3T, 80T carbide, tap-n-go)",
       "Ergonomic backpack / shoulder harness reduces operator fatigue"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8467",
     "gst": 18
   },
@@ -7358,7 +7358,7 @@ const CURATED_PRODUCTS = [
       "Interchangeable blade attachments (2T, 3T, 80T carbide, tap-n-go)",
       "Ergonomic backpack / shoulder harness reduces operator fatigue"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "",
     "hsn": "8467",
     "gst": 18
@@ -7410,7 +7410,7 @@ const CURATED_PRODUCTS = [
       "Interchangeable blade attachments (2T, 3T, 80T carbide, tap-n-go)",
       "Ergonomic backpack / shoulder harness reduces operator fatigue"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "",
     "hsn": "8467",
     "gst": 18
@@ -7462,7 +7462,7 @@ const CURATED_PRODUCTS = [
       "Interchangeable blade attachments (2T, 3T, 80T carbide, tap-n-go)",
       "Ergonomic backpack / shoulder harness reduces operator fatigue"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8467",
     "gst": 18
   },
@@ -7513,7 +7513,7 @@ const CURATED_PRODUCTS = [
       "Interchangeable blade attachments (2T, 3T, 80T carbide, tap-n-go)",
       "Ergonomic backpack / shoulder harness reduces operator fatigue"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "",
     "hsn": "8467",
     "gst": 18
@@ -7565,7 +7565,7 @@ const CURATED_PRODUCTS = [
       "Interchangeable blade attachments (2T, 3T, 80T carbide, tap-n-go)",
       "Ergonomic backpack / shoulder harness reduces operator fatigue"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8467",
     "gst": 18
   },
@@ -7616,7 +7616,7 @@ const CURATED_PRODUCTS = [
       "Interchangeable blade attachments (2T, 3T, 80T carbide, tap-n-go)",
       "Ergonomic backpack / shoulder harness reduces operator fatigue"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8467",
     "gst": 18
   },
@@ -7667,7 +7667,7 @@ const CURATED_PRODUCTS = [
       "Interchangeable blade attachments (2T, 3T, 80T carbide, tap-n-go)",
       "Ergonomic backpack / shoulder harness reduces operator fatigue"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8467",
     "gst": 18
   },
@@ -7718,7 +7718,7 @@ const CURATED_PRODUCTS = [
       "Interchangeable blade attachments (2T, 3T, 80T carbide, tap-n-go)",
       "Ergonomic backpack / shoulder harness reduces operator fatigue"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8467",
     "gst": 18
   },
@@ -7765,7 +7765,7 @@ const CURATED_PRODUCTS = [
       "Interchangeable blade attachments (2T, 3T, 80T carbide, tap-n-go)",
       "Ergonomic backpack / shoulder harness reduces operator fatigue"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "",
     "hsn": "8467",
     "gst": 18
@@ -7812,7 +7812,7 @@ const CURATED_PRODUCTS = [
       "Interchangeable blade attachments (2T, 3T, 80T carbide, tap-n-go)",
       "Ergonomic backpack / shoulder harness reduces operator fatigue"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8467",
     "gst": 18
   },
@@ -7863,7 +7863,7 @@ const CURATED_PRODUCTS = [
       "Interchangeable blade attachments (2T, 3T, 80T carbide, tap-n-go)",
       "Ergonomic backpack / shoulder harness reduces operator fatigue"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8467",
     "gst": 18
   },
@@ -7914,7 +7914,7 @@ const CURATED_PRODUCTS = [
       "Interchangeable blade attachments (2T, 3T, 80T carbide, tap-n-go)",
       "Ergonomic backpack / shoulder harness reduces operator fatigue"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8467",
     "gst": 18
   },
@@ -7961,7 +7961,7 @@ const CURATED_PRODUCTS = [
       "Interchangeable blade attachments (2T, 3T, 80T carbide, tap-n-go)",
       "Ergonomic backpack / shoulder harness reduces operator fatigue"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8467",
     "gst": 18
   },
@@ -8008,7 +8008,7 @@ const CURATED_PRODUCTS = [
       "Interchangeable blade attachments (2T, 3T, 80T carbide, tap-n-go)",
       "Ergonomic backpack / shoulder harness reduces operator fatigue"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8467",
     "gst": 18
   },
@@ -8056,7 +8056,7 @@ const CURATED_PRODUCTS = [
       "Interchangeable blade attachments (2T, 3T, 80T carbide, tap-n-go)",
       "Ergonomic backpack / shoulder harness reduces operator fatigue"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8467",
     "gst": 18
   },
@@ -8114,7 +8114,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5,
     "video": "https://www.youtube.com/watch?v=VsoCx32SJl8"
@@ -8173,7 +8173,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5,
     "video": "https://www.youtube.com/watch?v=VsoCx32SJl8"
@@ -8227,7 +8227,7 @@ const CURATED_PRODUCTS = [
       "Harvests up to 1 acre in under 2 hours",
       "Significant reduction in harvesting labor costs during peak season"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8433",
     "gst": 5,
     "priceNotice": "Indicative base price: confirmed quotation subject to cutter bar width and tractor/engine mounting specs."
@@ -8281,7 +8281,7 @@ const CURATED_PRODUCTS = [
       "Harvests up to 1 acre in under 2 hours",
       "Significant reduction in harvesting labor costs during peak season"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8433",
     "gst": 5,
     "priceNotice": "Indicative base price: confirmed quotation subject to cutter bar width and tractor/engine mounting specs."
@@ -8335,7 +8335,7 @@ const CURATED_PRODUCTS = [
       "Harvests up to 1 acre in under 2 hours",
       "Significant reduction in harvesting labor costs during peak season"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8433",
     "gst": 5,
     "priceNotice": "Indicative base price: confirmed quotation subject to cutter bar width and tractor/engine mounting specs."
@@ -8390,7 +8390,7 @@ const CURATED_PRODUCTS = [
       "Harvests up to 1 acre in under 2 hours",
       "Significant reduction in harvesting labor costs during peak season"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8433",
     "gst": 5,
     "priceNotice": "Indicative base price: confirmed quotation subject to cutter bar width and tractor/engine mounting specs."
@@ -8447,7 +8447,7 @@ const CURATED_PRODUCTS = [
       "Harvests up to 1 acre in under 2 hours",
       "Significant reduction in harvesting labor costs during peak season"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8433",
     "gst": 5,
     "priceNotice": "Indicative base price: confirmed quotation subject to cutter bar width and tractor/engine mounting specs."
@@ -8507,7 +8507,7 @@ const CURATED_PRODUCTS = [
       "Harvests up to 1 acre in under 2 hours",
       "Significant reduction in harvesting labor costs during peak season"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8433",
     "gst": 5,
     "priceNotice": "Indicative base price: confirmed quotation subject to cutter bar width and tractor/engine mounting specs."
@@ -8567,7 +8567,7 @@ const CURATED_PRODUCTS = [
       "Harvests up to 1 acre in under 2 hours",
       "Significant reduction in harvesting labor costs during peak season"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8433",
     "gst": 5,
     "priceNotice": "Indicative base price: confirmed quotation subject to cutter bar width and tractor/engine mounting specs."
@@ -8630,7 +8630,7 @@ const CURATED_PRODUCTS = [
       "Harvests up to 1 acre in under 2 hours",
       "Significant reduction in harvesting labor costs during peak season"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8433",
     "gst": 5,
     "priceNotice": "Indicative base price: confirmed quotation subject to cutter bar width and tractor/engine mounting specs."
@@ -8691,7 +8691,7 @@ const CURATED_PRODUCTS = [
       "Harvests up to 1 acre in under 2 hours",
       "Significant reduction in harvesting labor costs during peak season"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8433",
     "gst": 5,
     "priceNotice": "Indicative base price: confirmed quotation subject to cutter bar width and tractor/engine mounting specs."
@@ -8756,7 +8756,7 @@ const CURATED_PRODUCTS = [
       "Harvests up to 1 acre in under 2 hours",
       "Significant reduction in harvesting labor costs during peak season"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8433",
     "gst": 5,
     "priceNotice": "Indicative base price: confirmed quotation subject to cutter bar width and tractor/engine mounting specs."
@@ -8810,7 +8810,7 @@ const CURATED_PRODUCTS = [
       "Clean cutting mechanism eliminates shattering and grain loss during harvest",
       "Protected dealer margins with full GST invoice and institutional financing support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears dealer after-sales support.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8433",
     "gst": 5
   },
@@ -8863,7 +8863,7 @@ const CURATED_PRODUCTS = [
       "Robust cutting blade engineered for hard crop stems and low-cut soybean harvesting",
       "Wholesale quotation support with fast door-step logistics across India"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears dealer after-sales support.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8433",
     "gst": 5
   },
@@ -8911,7 +8911,7 @@ const CURATED_PRODUCTS = [
       "Quick field deployment with zero setup time",
       "Wholesale supply with dealer territorial exclusivity options"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears dealer after-sales support.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8433",
     "gst": 5
   },
@@ -8961,7 +8961,7 @@ const CURATED_PRODUCTS = [
       "Optional ride-on seat allows operators to harvest 8-10 acres a day without physical fatigue",
       "Direct factory supply with genuine OEM conveyor belts and blade sets"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears dealer after-sales support.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8433",
     "gst": 5
   },
@@ -9022,7 +9022,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5,
     "video": "https://www.youtube.com/watch?v=nkRqMu6Vg9c"
@@ -9083,7 +9083,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5,
     "video": "https://www.youtube.com/watch?v=PhpDKwwD8P0"
@@ -9143,7 +9143,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5,
     "video": "https://www.youtube.com/watch?v=rcK9SEWUIgg"
@@ -9205,7 +9205,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5,
     "video": "https://www.youtube.com/watch?v=4D9oSwaOMds"
@@ -9268,7 +9268,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5,
     "video": "https://www.youtube.com/watch?v=Jq3QhvR6vQo"
@@ -9330,7 +9330,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5,
     "video": "https://www.youtube.com/watch?v=GLFbhme3q-o"
@@ -9387,7 +9387,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5,
     "video": "https://www.youtube.com/watch?v=MsESNW2Lw9o"
@@ -9445,7 +9445,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5,
     "video": "https://www.youtube.com/watch?v=wT2guo2vykk"
@@ -9503,7 +9503,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5,
     "video": "https://www.youtube.com/watch?v=yHplBY2aolo"
@@ -9555,7 +9555,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5,
     "video": "https://www.youtube.com/watch?v=269ibONKkDk"
@@ -9608,7 +9608,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5,
     "video": "https://www.youtube.com/watch?v=ir6SxHbADeY"
@@ -9669,7 +9669,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5,
     "video": "https://www.youtube.com/watch?v=L1lMBoAhZZ0"
@@ -9730,7 +9730,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5
   },
@@ -9790,7 +9790,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5,
     "video": "https://www.youtube.com/watch?v=3caFNOGZp6w"
@@ -9852,7 +9852,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5
   },
@@ -9910,7 +9910,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5,
     "video": "https://www.youtube.com/watch?v=W0nOdMcamCE"
@@ -9970,7 +9970,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5,
     "video": "https://www.youtube.com/watch?v=1H2wY6Tf1YQ"
@@ -10029,7 +10029,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5
   },
@@ -10081,7 +10081,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5,
     "video": "https://www.youtube.com/watch?v=T9FhEhaZngo"
@@ -10139,7 +10139,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5
   },
@@ -10200,7 +10200,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5
   },
@@ -10262,7 +10262,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5,
     "video": "https://www.youtube.com/watch?v=yHplBY2aolo"
@@ -10325,7 +10325,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5,
     "video": "https://www.youtube.com/watch?v=Kxh0zchNuMw"
@@ -10385,7 +10385,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5
   },
@@ -10449,7 +10449,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5
   },
@@ -10510,7 +10510,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5
   },
@@ -10571,7 +10571,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5
   },
@@ -10632,7 +10632,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5,
     "video": "https://www.youtube.com/watch?v=L1lMBoAhZZ0"
@@ -10696,7 +10696,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5,
     "video": "https://www.youtube.com/watch?v=ir6SxHbADeY"
@@ -10758,7 +10758,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5
   },
@@ -10819,7 +10819,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5
   },
@@ -10878,7 +10878,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5,
     "video": "https://www.youtube.com/watch?v=3gjU1Ybtb10"
@@ -10937,7 +10937,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5,
     "video": "https://www.youtube.com/watch?v=2Yp4xsMhtkQ"
@@ -10997,7 +10997,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5,
     "video": "https://www.youtube.com/watch?v=72bSCq8HP0M"
@@ -11046,7 +11046,7 @@ const CURATED_PRODUCTS = [
       "Direct factory wholesale pricing with GST billing",
       "Readily available OEM replacement spare parts"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8433",
     "gst": 5
   },
@@ -11097,7 +11097,7 @@ const CURATED_PRODUCTS = [
       "Direct factory wholesale pricing with GST billing",
       "Readily available OEM replacement spare parts"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8433",
     "gst": 5
   },
@@ -11149,7 +11149,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5,
     "video": "https://www.youtube.com/watch?v=2eT-PCl364E"
@@ -11202,7 +11202,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5,
     "video": "https://www.youtube.com/watch?v=LMiOYEk-LsM"
@@ -11255,7 +11255,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5,
     "video": "https://www.youtube.com/watch?v=VD0wYkgW8K0"
@@ -11312,7 +11312,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5,
     "video": "https://www.youtube.com/watch?v=yHplBY2aolo"
@@ -11369,7 +11369,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5,
     "video": "https://www.youtube.com/watch?v=ir6SxHbADeY"
@@ -11427,7 +11427,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5
   },
@@ -11483,7 +11483,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5
   },
@@ -11539,7 +11539,7 @@ const CURATED_PRODUCTS = [
       "High-torque de-weeding and soil aeration in tough Indian soils",
       "Heavy-duty commercial drivetrain built for Indian soil & model-verified spare parts support"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears after-sales service network.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5
   },
@@ -11568,9 +11568,9 @@ const CURATED_PRODUCTS = [
       "Engine: 7.5 HP 212cc 4-Stroke OHV Petrol",
       "Cutting Width: 120 cm (4 Feet) Front Sickle Bar",
       "Speed: 1.0-1.5 Acres/Hr | Cut Height: 30-50 mm",
-      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+      "1-Year Standard Service Warranty (free repair labour; parts & two-way freight chargeable) + WhatsApp Video Technician (+91 60060 78815)"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears PAN-India spare parts support.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "https://cdn.shopify.com/videos/c/vp/167594bdc23b4c38acf97bd85f683ccf/167594bdc23b4c38acf97bd85f683ccf.SD-480p-1.2Mbps-105527285.mp4",
     "hsn": "8432",
     "gst": 5,
@@ -11601,9 +11601,9 @@ const CURATED_PRODUCTS = [
       "Motor: 4.5 HP Copper Industrial Motor (3-Phase)",
       "Throughput: 180-500 kg/hr Paddy Rice & Flour",
       "Dual Function: Rice Dehusking + Spice/Grain Grinding",
-      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+      "1-Year Standard Service Warranty (free repair labour; parts & two-way freight chargeable) + WhatsApp Video Technician (+91 60060 78815)"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears PAN-India spare parts support.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "https://cdn.shopify.com/videos/c/vp/bd0eb93961134804acc4b3156d91b475/bd0eb93961134804acc4b3156d91b475.SD-480p-1.0Mbps-105527356.mp4",
     "hsn": "8437",
     "gst": 18,
@@ -11634,9 +11634,9 @@ const CURATED_PRODUCTS = [
       "Motor: 5 HP Heavy-Duty Commercial Grinder",
       "Applications: Turmeric, Chilli, Coriander, Besan",
       "Fine-Mesh Pulverizing Chamber | Commercial Build",
-      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+      "1-Year Standard Service Warranty (free repair labour; parts & two-way freight chargeable) + WhatsApp Video Technician (+91 60060 78815)"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears PAN-India spare parts support.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "https://cdn.shopify.com/videos/c/vp/30838ac261884fb7ba6cb7bf606db862/30838ac261884fb7ba6cb7bf606db862.SD-480p-1.0Mbps-105527392.mp4",
     "hsn": "8437",
     "gst": 18,
@@ -11670,9 +11670,9 @@ const CURATED_PRODUCTS = [
       "Tank Capacity: 100 Litre Heavy-Duty Chemical Tank",
       "Mobility: Heavy Trolley Frame with Field Wheels",
       "Spray Reach: High-Pressure Brass HTP Pump + Hose",
-      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+      "1-Year Standard Service Warranty (free repair labour; parts & two-way freight chargeable) + WhatsApp Video Technician (+91 60060 78815)"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears PAN-India spare parts support.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "https://cdn.shopify.com/videos/c/vp/239649dd8e54401b9ef5e5c7784dd2e6/239649dd8e54401b9ef5e5c7784dd2e6.SD-480p-1.0Mbps-105527425.mp4",
     "hsn": "8424",
     "gst": 18,
@@ -11703,9 +11703,9 @@ const CURATED_PRODUCTS = [
       "Chemical Tank: 6.0 Litres Twin-Tube Discharge",
       "Fogging Output: 20-40 Litres/Hour Coverage",
       "Fuel: Regular Petrol | Electronic Ignition",
-      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+      "1-Year Standard Service Warranty (free repair labour; parts & two-way freight chargeable) + WhatsApp Video Technician (+91 60060 78815)"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears PAN-India spare parts support.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "https://cdn.shopify.com/videos/c/vp/14a40385b6e04adf86f659b35301c2f8/14a40385b6e04adf86f659b35301c2f8.SD-480p-1.0Mbps-105527470.mp4",
     "hsn": "8432",
     "gst": 18,
@@ -11737,9 +11737,9 @@ const CURATED_PRODUCTS = [
       "Engine: 63cc 2-Stroke Air-Cooled Petrol (3.0 HP)",
       "Shaft: 20mm Universal Pin-Lock Output Shaft",
       "Compatible Bits: 4\", 6\", 8\", 10\" & 12\" Spiral Bits",
-      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+      "1-Year Standard Service Warranty (free repair labour; parts & two-way freight chargeable) + WhatsApp Video Technician (+91 60060 78815)"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears PAN-India spare parts support.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "https://cdn.shopify.com/videos/c/vp/ec74beb778504b7fb45dbf72cc2852a2/ec74beb778504b7fb45dbf72cc2852a2.SD-480p-1.0Mbps-105527510.mp4",
     "hsn": "8432",
     "gst": 5,
@@ -11770,9 +11770,9 @@ const CURATED_PRODUCTS = [
       "Engine: 72cc 2-Stroke Air-Cooled Petrol (4.5 HP)",
       "Guide Bar: 24-Inch Hardened Sprocket-Nose Bar",
       "Oiling: Automatic Adjustable Worm-Gear Bar Oiler",
-      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+      "1-Year Standard Service Warranty (free repair labour; parts & two-way freight chargeable) + WhatsApp Video Technician (+91 60060 78815)"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears PAN-India spare parts support.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "https://cdn.shopify.com/videos/c/vp/cda2dd7b297840bfa79eeb375773de84/cda2dd7b297840bfa79eeb375773de84.SD-480p-0.9Mbps-103908048.mp4",
     "hsn": "8432",
     "gst": 18,
@@ -11804,9 +11804,9 @@ const CURATED_PRODUCTS = [
       "Engine: 212cc 4-Stroke Petrol (7.5 HP) | Aluminum Volute",
       "Port Size: 3-Inch Suction & Outlet with Couplers",
       "Head / Lift: 7m Suction Lift | 22-28m Delivery Head",
-      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+      "1-Year Standard Service Warranty (free repair labour; parts & two-way freight chargeable) + WhatsApp Video Technician (+91 60060 78815)"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears PAN-India spare parts support.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "https://cdn.shopify.com/videos/c/vp/0ed746a3959944cebe2691048834d68f/0ed746a3959944cebe2691048834d68f.SD-480p-1.2Mbps-105527555.mp4",
     "hsn": "8413",
     "gst": 18,
@@ -11837,9 +11837,9 @@ const CURATED_PRODUCTS = [
       "Engine: 47.9cc 4-Stroke Pure Petrol (No Oil Mixing)",
       "Shaft: 28mm Heavy-Duty 9-Spline Straight Shaft",
       "Includes: 80T Paddy Blade, 3T Blade, Nylon Head",
-      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+      "1-Year Standard Service Warranty (free repair labour; parts & two-way freight chargeable) + WhatsApp Video Technician (+91 60060 78815)"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears PAN-India spare parts support.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "https://cdn.shopify.com/videos/c/vp/cb2dda7019cf42a1b55f3da841241958/cb2dda7019cf42a1b55f3da841241958.SD-480p-1.0Mbps-105527590.mp4",
     "hsn": "8432",
     "gst": 5,
@@ -11871,9 +11871,9 @@ const CURATED_PRODUCTS = [
       "Engine: 35.8cc 4-Stroke Petrol (1.5 HP) | 10W-30 Sump",
       "Tank: 25 Litres High-Density Chemical Tank",
       "Pump: Heavy Brass Pump (20-30 kg/cm² Pressure)",
-      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+      "1-Year Standard Service Warranty (free repair labour; parts & two-way freight chargeable) + WhatsApp Video Technician (+91 60060 78815)"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears PAN-India spare parts support.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "https://cdn.shopify.com/videos/c/vp/3cddc9ec85ec414597e86d81f9859a98/3cddc9ec85ec414597e86d81f9859a98.SD-480p-1.0Mbps-105527633.mp4",
     "hsn": "8424",
     "gst": 18,
@@ -11907,9 +11907,9 @@ const CURATED_PRODUCTS = [
       "Motor: 2 HP Copper-Winding Single-Phase Electric",
       "Output: 600 to 1,000 kg/hr Green & Dry Fodder",
       "Blades: 4 High-Carbon Tempered Alloy Steel Blades",
-      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+      "1-Year Standard Service Warranty (free repair labour; parts & two-way freight chargeable) + WhatsApp Video Technician (+91 60060 78815)"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears PAN-India spare parts support.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "https://cdn.shopify.com/videos/c/vp/3c3db7c4c4d74f8f982d0afefbaef5bd/3c3db7c4c4d74f8f982d0afefbaef5bd.SD-480p-1.0Mbps-105527654.mp4",
     "hsn": "8437",
     "gst": 18,
@@ -11940,9 +11940,9 @@ const CURATED_PRODUCTS = [
       "Engine: 212cc 4-Stroke Air-Cooled OHV Petrol",
       "Power: 7.5 HP @ 3600 RPM | Direct Gear Drive",
       "Cultivation: 24-42 in Width | 4-8 in Depth",
-      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+      "1-Year Standard Service Warranty (free repair labour; parts & two-way freight chargeable) + WhatsApp Video Technician (+91 60060 78815)"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears PAN-India spare parts support.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "https://cdn.shopify.com/videos/c/vp/ca75835c192d41b898af5a87a89eab66/ca75835c192d41b898af5a87a89eab66.SD-480p-1.0Mbps-105527783.mp4",
     "hsn": "8432",
     "gst": 5,
@@ -11973,9 +11973,9 @@ const CURATED_PRODUCTS = [
       "Engine: 52cc 2-Stroke Petrol (2.2 HP) | 25:1 Mix",
       "Carry: Balanced Sidepack + Double Shoulder Harness",
       "Shaft: 28mm Heavy-Duty 9-Spline Straight Shaft",
-      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+      "1-Year Standard Service Warranty (free repair labour; parts & two-way freight chargeable) + WhatsApp Video Technician (+91 60060 78815)"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears PAN-India spare parts support.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "https://cdn.shopify.com/videos/c/vp/1f2954784ce84bfc9dc9bcd0393e42cc/1f2954784ce84bfc9dc9bcd0393e42cc.SD-480p-1.0Mbps-105528651.mp4",
     "hsn": "8432",
     "gst": 5,
@@ -12006,9 +12006,9 @@ const CURATED_PRODUCTS = [
       "Engine: 7.5 HP 212cc 4-Stroke OHV Petrol",
       "Cutting Width: 120 cm (4 Feet) Front Sickle Bar",
       "Speed: 1.0-1.5 Acres/Hr | Cut Height: 30-50 mm",
-      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+      "1-Year Standard Service Warranty (free repair labour; parts & two-way freight chargeable) + WhatsApp Video Technician (+91 60060 78815)"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears PAN-India spare parts support.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "https://cdn.shopify.com/videos/c/vp/c37cc5a96e8e4f4fb53cec24d51d7aad/c37cc5a96e8e4f4fb53cec24d51d7aad.SD-480p-1.2Mbps-105527818.mp4",
     "hsn": "8432",
     "gst": 5,
@@ -12039,9 +12039,9 @@ const CURATED_PRODUCTS = [
       "Engine: 68cc 2-Stroke Petrol (2.8 HP) | 25:1 Mix",
       "Carry: Ergonomic Padded Backpack Frame",
       "Shaft: 28mm Heavy-Duty 9-Spline Straight Shaft",
-      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+      "1-Year Standard Service Warranty (free repair labour; parts & two-way freight chargeable) + WhatsApp Video Technician (+91 60060 78815)"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears PAN-India spare parts support.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "https://cdn.shopify.com/videos/c/vp/ac6c32990d674b8789bd4990c4edf230/ac6c32990d674b8789bd4990c4edf230.SD-480p-1.0Mbps-105527909.mp4",
     "hsn": "8432",
     "gst": 5,
@@ -12072,9 +12072,9 @@ const CURATED_PRODUCTS = [
       "Diameter: 150 mm (6 Inches) | Length: ~800 mm",
       "Flighting: Dual Spiral High-Carbon Steel Blade",
       "Tip: Replaceable Carbide Pilot Point",
-      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+      "1-Year Standard Service Warranty (free repair labour; parts & two-way freight chargeable) + WhatsApp Video Technician (+91 60060 78815)"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears PAN-India spare parts support.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "https://cdn.shopify.com/videos/c/vp/97f3c1aaf9a245e687bb01e47995ab9d/97f3c1aaf9a245e687bb01e47995ab9d.SD-480p-1.0Mbps-105527951.mp4",
     "hsn": "8432",
     "gst": 5,
@@ -12105,9 +12105,9 @@ const CURATED_PRODUCTS = [
       "Length: 100 Meters | Inner Diameter: 8.5 mm",
       "Build: 5-Layer PVC + Double Polyester Braiding",
       "Pressure: 45 Bar Working | 120+ Bar Burst Rated",
-      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+      "1-Year Standard Service Warranty (free repair labour; parts & two-way freight chargeable) + WhatsApp Video Technician (+91 60060 78815)"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears PAN-India spare parts support.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "https://cdn.shopify.com/videos/c/vp/59f9995715b64155b67b38e71d52dd42/59f9995715b64155b67b38e71d52dd42.SD-480p-1.0Mbps-105527982.mp4",
     "hsn": "8424",
     "gst": 18,
@@ -12138,9 +12138,9 @@ const CURATED_PRODUCTS = [
       "Length: 50 Meters | Inner Diameter: 8.5 mm",
       "Build: 5-Layer PVC + Double Polyester Braiding",
       "Pressure: 45 Bar Working | 120+ Bar Burst Rated",
-      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+      "1-Year Standard Service Warranty (free repair labour; parts & two-way freight chargeable) + WhatsApp Video Technician (+91 60060 78815)"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears PAN-India spare parts support.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "https://cdn.shopify.com/videos/c/vp/266e659744f9446c9ff3e5a9a1e920b5/266e659744f9446c9ff3e5a9a1e920b5.SD-480p-1.0Mbps-105528043.mp4",
     "hsn": "8424",
     "gst": 18,
@@ -12171,9 +12171,9 @@ const CURATED_PRODUCTS = [
       "Gauge: 3.0 mm Square Sharp-Edge Co-Polymer",
       "Length: 50 Meters Continuous Commercial Coil",
       "Compatibility: All Universal Tap-N-Go & 4-Line Heads",
-      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+      "1-Year Standard Service Warranty (free repair labour; parts & two-way freight chargeable) + WhatsApp Video Technician (+91 60060 78815)"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears PAN-India spare parts support.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "https://cdn.shopify.com/videos/c/vp/1b282adde70c47a4bd544919934060cd/1b282adde70c47a4bd544919934060cd.SD-480p-1.0Mbps-105528065.mp4",
     "hsn": "8432",
     "gst": 5,
@@ -12204,9 +12204,9 @@ const CURATED_PRODUCTS = [
       "Engine: 52cc 2-Stroke Air-Cooled Petrol (2.2 HP)",
       "Port: 2-Inch Threaded Flange + Couplers & Clamp",
       "Lift / Head: 7m Suction | 22-28m Delivery Head",
-      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+      "1-Year Standard Service Warranty (free repair labour; parts & two-way freight chargeable) + WhatsApp Video Technician (+91 60060 78815)"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears PAN-India spare parts support.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "https://cdn.shopify.com/videos/c/vp/44ec215dd1834d6a89fb8dec268696bd/44ec215dd1834d6a89fb8dec268696bd.SD-480p-1.0Mbps-105528117.mp4",
     "hsn": "8413",
     "gst": 18,
@@ -12237,9 +12237,9 @@ const CURATED_PRODUCTS = [
       "Engine: 35.8cc 4-Stroke Air-Cooled Petrol (1.5 HP)",
       "Port: 1.5-Inch Threaded Flange + Couplers & Clamp",
       "Lift / Head: 7m Suction | 22-28m Delivery Head",
-      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+      "1-Year Standard Service Warranty (free repair labour; parts & two-way freight chargeable) + WhatsApp Video Technician (+91 60060 78815)"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears PAN-India spare parts support.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "https://cdn.shopify.com/videos/c/vp/136c01f2b9754df58574606831080689/136c01f2b9754df58574606831080689.SD-480p-1.0Mbps-105528187.mp4",
     "hsn": "8413",
     "gst": 18,
@@ -12273,9 +12273,9 @@ const CURATED_PRODUCTS = [
       "Engine: 25.4cc 2-Stroke Petrol (1.0 HP) | 25:1 Mix",
       "Airflow: Up to 650 m3/hr High-Speed Jet Nozzle",
       "Design: Balanced One-Hand Compact Blower",
-      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+      "1-Year Standard Service Warranty (free repair labour; parts & two-way freight chargeable) + WhatsApp Video Technician (+91 60060 78815)"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears PAN-India spare parts support.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "https://cdn.shopify.com/videos/c/vp/cb7f591d2b314f5b9ba31e294544c891/cb7f591d2b314f5b9ba31e294544c891.SD-480p-1.2Mbps-105528222.mp4",
     "hsn": "8432",
     "gst": 18,
@@ -12309,9 +12309,9 @@ const CURATED_PRODUCTS = [
       "Engine: 75.6cc 2-Stroke Petrol (4.2 HP) | 25:1 Mix",
       "Airflow: Up to 1800 m3/hr High-Velocity Nozzle",
       "Harness: Cushioned Commercial Backpack Frame",
-      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+      "1-Year Standard Service Warranty (free repair labour; parts & two-way freight chargeable) + WhatsApp Video Technician (+91 60060 78815)"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears PAN-India spare parts support.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "https://cdn.shopify.com/videos/c/vp/96d1a70ef0f1440f9e6f90cf1f48e8a0/96d1a70ef0f1440f9e6f90cf1f48e8a0.SD-480p-1.2Mbps-105528265.mp4",
     "hsn": "8432",
     "gst": 18,
@@ -12342,9 +12342,9 @@ const CURATED_PRODUCTS = [
       "Engine: 196cc 4-Stroke OHV Petrol (5.5 HP)",
       "Deck: 20-21 in Steel | Height: 25-75 mm Lever",
       "Modes: 4-in-1 (60L Bag, Side, Mulch, Rear Eject)",
-      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+      "1-Year Standard Service Warranty (free repair labour; parts & two-way freight chargeable) + WhatsApp Video Technician (+91 60060 78815)"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears PAN-India spare parts support.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "https://cdn.shopify.com/videos/c/vp/1f29c95e64984930b09ecc5e9d5892c4/1f29c95e64984930b09ecc5e9d5892c4.SD-480p-0.9Mbps-103908746.mp4",
     "hsn": "8432",
     "gst": 18,
@@ -12375,9 +12375,9 @@ const CURATED_PRODUCTS = [
       "Engine: 212cc 4-Stroke OHV Petrol (7.5 HP @ 3600 RPM)",
       "Transmission: Direct Gear Drive (2F + 1R + N)",
       "Cultivation: 24-42 in Width | 4-8 in Depth",
-      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+      "1-Year Standard Service Warranty (free repair labour; parts & two-way freight chargeable) + WhatsApp Video Technician (+91 60060 78815)"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears PAN-India spare parts support.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "https://cdn.shopify.com/videos/c/vp/f52002da9332400abf0f0bbca06773f9/f52002da9332400abf0f0bbca06773f9.SD-480p-1.0Mbps-105528689.mp4",
     "hsn": "8432",
     "gst": 5,
@@ -12408,9 +12408,9 @@ const CURATED_PRODUCTS = [
       "Engine: 196cc 4-Stroke OHV Petrol (5.5 HP)",
       "Drive: Self-Propelled Rear-Wheel Drive",
       "Deck: 20-21 in Steel | 60L Rear Grass Bag",
-      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+      "1-Year Standard Service Warranty (free repair labour; parts & two-way freight chargeable) + WhatsApp Video Technician (+91 60060 78815)"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears PAN-India spare parts support.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "https://cdn.shopify.com/videos/c/vp/82753b38d3524a61a8d058bf09e3e5a2/82753b38d3524a61a8d058bf09e3e5a2.SD-480p-0.9Mbps-103908792.mp4",
     "hsn": "8432",
     "gst": 18,
@@ -12441,9 +12441,9 @@ const CURATED_PRODUCTS = [
       "Engine: 22.5-23cc 2-Stroke Petrol (1.0 HP)",
       "Blade: 600 mm (24\") Double-Sided Steel Cutter",
       "Handle: 180-Degree Multi-Angle Swivel Grip",
-      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+      "1-Year Standard Service Warranty (free repair labour; parts & two-way freight chargeable) + WhatsApp Video Technician (+91 60060 78815)"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears PAN-India spare parts support.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "https://cdn.shopify.com/videos/c/vp/86746345452c46768bc10dc88c8a7ece/86746345452c46768bc10dc88c8a7ece.SD-480p-1.0Mbps-105528323.mp4",
     "hsn": "8432",
     "gst": 18,
@@ -12474,9 +12474,9 @@ const CURATED_PRODUCTS = [
       "Engine: 406cc 4-Stroke Direct-Injection Diesel",
       "Power: 9 HP | Heavy-Duty Recoil + Decompressor",
       "Gearbox: Cast-Iron All-Gear (2F + 1R + PTO)",
-      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+      "1-Year Standard Service Warranty (free repair labour; parts & two-way freight chargeable) + WhatsApp Video Technician (+91 60060 78815)"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears PAN-India spare parts support.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "https://cdn.shopify.com/videos/c/vp/97cbbf57ed8742cba3f1f0c5f35493e1/97cbbf57ed8742cba3f1f0c5f35493e1.SD-480p-1.0Mbps-105528515.mp4",
     "hsn": "8432",
     "gst": 5,
@@ -12507,9 +12507,9 @@ const CURATED_PRODUCTS = [
       "Motor: 3.0 HP Copper Motor (220V Single-Phase)",
       "Throughput: 30-80 kg/hr Fine Flour & Spices",
       "Chamber: Food-Grade SS-304 + Heavy Sieve Set",
-      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+      "1-Year Standard Service Warranty (free repair labour; parts & two-way freight chargeable) + WhatsApp Video Technician (+91 60060 78815)"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears PAN-India spare parts support.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "https://cdn.shopify.com/videos/c/vp/afa3d77123bb4ebda6c2407595dc1d60/afa3d77123bb4ebda6c2407595dc1d60.SD-480p-1.0Mbps-105528543.mp4",
     "hsn": "8437",
     "gst": 18,
@@ -12540,9 +12540,9 @@ const CURATED_PRODUCTS = [
       "Motor: 3.0 HP Copper Motor (220V Single-Phase)",
       "Throughput: 30-80 kg/hr Fine Flour & Spices",
       "Chamber: Food-Grade SS-304 + Heavy Sieve Mesh",
-      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+      "1-Year Standard Service Warranty (free repair labour; parts & two-way freight chargeable) + WhatsApp Video Technician (+91 60060 78815)"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears PAN-India spare parts support.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "https://cdn.shopify.com/videos/c/vp/65d280f046a34f9ca106ca4fd28b6321/65d280f046a34f9ca106ca4fd28b6321.SD-480p-1.0Mbps-105528756.mp4",
     "hsn": "8437",
     "gst": 18,
@@ -12573,9 +12573,9 @@ const CURATED_PRODUCTS = [
       "Motor: 25 HP Copper Industrial Motor (3-Phase)",
       "Capacity: 1000-1200 kg/hr Paddy Processing",
       "Build: Hardened Emery/Steel Screen + Dual Blower",
-      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+      "1-Year Standard Service Warranty (free repair labour; parts & two-way freight chargeable) + WhatsApp Video Technician (+91 60060 78815)"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears PAN-India spare parts support.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "https://cdn.shopify.com/videos/c/vp/09cdb51477524a09aa1aea2e418f32bd/09cdb51477524a09aa1aea2e418f32bd.SD-480p-1.0Mbps-105528877.mp4",
     "hsn": "8437",
     "gst": 18,
@@ -12606,9 +12606,9 @@ const CURATED_PRODUCTS = [
       "Motor: 7.5 HP Copper Industrial Motor (3-Phase)",
       "Capacity: 180-500 kg/hr Paddy Rice Milling",
       "Build: Emery/Iron Hulling Screen + Dual Blower",
-      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+      "1-Year Standard Service Warranty (free repair labour; parts & two-way freight chargeable) + WhatsApp Video Technician (+91 60060 78815)"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears PAN-India spare parts support.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "https://cdn.shopify.com/videos/c/vp/0e932c6b32e04a4f897e209cbc2a51ba/0e932c6b32e04a4f897e209cbc2a51ba.SD-480p-1.0Mbps-105528923.mp4",
     "hsn": "8432",
     "gst": 18,
@@ -12639,9 +12639,9 @@ const CURATED_PRODUCTS = [
       "Motor: 5.0 HP Copper Motor (220V Single-Phase)",
       "Capacity: 180-500 kg/hr Paddy Rice Milling",
       "Build: Hardened Emery/Steel Screen + Dual Blower",
-      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+      "1-Year Standard Service Warranty (free repair labour; parts & two-way freight chargeable) + WhatsApp Video Technician (+91 60060 78815)"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears PAN-India spare parts support.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "https://cdn.shopify.com/videos/c/vp/57c1eeb3828442ee81f1e6a9f6f6980f/57c1eeb3828442ee81f1e6a9f6f6980f.SD-480p-1.0Mbps-105528980.mp4",
     "hsn": "8432",
     "gst": 18,
@@ -12672,9 +12672,9 @@ const CURATED_PRODUCTS = [
       "Motor: 5.0 HP Copper Motor (220V Single-Phase)",
       "Capacity: 180-500 kg/hr Paddy Rice Milling",
       "Build: Hardened Emery/Steel Screen + Dual Blower",
-      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+      "1-Year Standard Service Warranty (free repair labour; parts & two-way freight chargeable) + WhatsApp Video Technician (+91 60060 78815)"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears PAN-India spare parts support.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "https://cdn.shopify.com/videos/c/vp/8ca24951a1ce4b8eb9bb6126ab745698/8ca24951a1ce4b8eb9bb6126ab745698.SD-480p-1.0Mbps-105529060.mp4",
     "hsn": "8432",
     "gst": 18,
@@ -12705,9 +12705,9 @@ const CURATED_PRODUCTS = [
       "Engine: 296cc 4-Stroke Diesel (6 HP)",
       "Gearbox: All-Gear Cast-Iron (2F + 1R + PTO)",
       "Tilling: 550-900 mm Width | 24 Blade Set",
-      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+      "1-Year Standard Service Warranty (free repair labour; parts & two-way freight chargeable) + WhatsApp Video Technician (+91 60060 78815)"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears PAN-India spare parts support.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "https://cdn.shopify.com/videos/c/vp/cf155c7c34b74e8ebbfdce91fd8ee8dc/cf155c7c34b74e8ebbfdce91fd8ee8dc.SD-480p-1.0Mbps-105529132.mp4",
     "hsn": "8432",
     "gst": 5,
@@ -12738,9 +12738,9 @@ const CURATED_PRODUCTS = [
       "Engine: 406cc 4-Stroke Diesel (9 HP)",
       "Start: 12V Electric Key Start + Recoil",
       "Gearbox: All-Gear Cast-Iron (2F + 1R + PTO)",
-      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+      "1-Year Standard Service Warranty (free repair labour; parts & two-way freight chargeable) + WhatsApp Video Technician (+91 60060 78815)"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears PAN-India spare parts support.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "https://cdn.shopify.com/videos/c/vp/8dd97e9305ef49ab8be84f2d084914d5/8dd97e9305ef49ab8be84f2d084914d5.SD-480p-1.0Mbps-105529176.mp4",
     "hsn": "8432",
     "gst": 5,
@@ -12772,9 +12772,9 @@ const CURATED_PRODUCTS = [
       "Motor: 3.0 HP Copper Motor (220V Single-Phase)",
       "Capacity: 180-500 kg/hr Paddy Rice Milling",
       "Build: Hardened Emery/Steel Screen + Dual Blower",
-      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+      "1-Year Standard Service Warranty (free repair labour; parts & two-way freight chargeable) + WhatsApp Video Technician (+91 60060 78815)"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears PAN-India spare parts support.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "https://cdn.shopify.com/videos/c/vp/4296ac26f63c4387a1e0e2ef46326be1/4296ac26f63c4387a1e0e2ef46326be1.SD-480p-1.0Mbps-105529242.mp4",
     "hsn": "8437",
     "gst": 18,
@@ -12805,9 +12805,9 @@ const CURATED_PRODUCTS = [
       "Engine: 26cc 2-Stroke Petrol (1.2 HP) | 25:1 Mix",
       "Tank: 25 Litres High-Density Knapsack Tank",
       "Pump: Brass Pressure Pump (20-30 kg/cm2)",
-      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+      "1-Year Standard Service Warranty (free repair labour; parts & two-way freight chargeable) + WhatsApp Video Technician (+91 60060 78815)"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears PAN-India spare parts support.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "https://cdn.shopify.com/videos/c/vp/bb3ce187a52547c1a9d7800e377fda66/bb3ce187a52547c1a9d7800e377fda66.SD-480p-1.0Mbps-105529358.mp4",
     "hsn": "8424",
     "gst": 18,
@@ -12838,9 +12838,9 @@ const CURATED_PRODUCTS = [
       "Engine: 35.8cc 4-Stroke Petrol (1.5 HP)",
       "Tank: 25 Litres High-Density Knapsack Tank",
       "Pump: Brass Pressure Pump (20-30 kg/cm2)",
-      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+      "1-Year Standard Service Warranty (free repair labour; parts & two-way freight chargeable) + WhatsApp Video Technician (+91 60060 78815)"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears PAN-India spare parts support.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "https://cdn.shopify.com/videos/c/vp/4b7f27e64ed746218414eaff06cb04fb/4b7f27e64ed746218414eaff06cb04fb.SD-480p-1.0Mbps-105529425.mp4",
     "hsn": "8424",
     "gst": 18,
@@ -12871,9 +12871,9 @@ const CURATED_PRODUCTS = [
       "Motor: 2800W (3.8 HP) Pure Copper Induction",
       "Pressure: 180-220 Bar Max with Pressure Gauge",
       "Flow: 9-13 L/Min | Auto Total-Stop Trigger",
-      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+      "1-Year Standard Service Warranty (free repair labour; parts & two-way freight chargeable) + WhatsApp Video Technician (+91 60060 78815)"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears PAN-India spare parts support.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "https://cdn.shopify.com/videos/c/vp/7e747456496d4df8a6c816edaab16636/7e747456496d4df8a6c816edaab16636.SD-480p-1.0Mbps-105529460.mp4",
     "hsn": "8424",
     "gst": 18,
@@ -12904,9 +12904,9 @@ const CURATED_PRODUCTS = [
       "Motor: 2200W (3.0 HP) Pure Copper Induction",
       "Pressure: 150-170 Bar Max with Pressure Gauge",
       "Flow: 9-13 L/Min | Auto Total-Stop Trigger",
-      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+      "1-Year Standard Service Warranty (free repair labour; parts & two-way freight chargeable) + WhatsApp Video Technician (+91 60060 78815)"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears PAN-India spare parts support.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "https://cdn.shopify.com/videos/c/vp/6c53ab81a49e4538bf27dfbed9f541ef/6c53ab81a49e4538bf27dfbed9f541ef.SD-480p-1.0Mbps-105529516.mp4",
     "hsn": "8424",
     "gst": 18,
@@ -12938,9 +12938,9 @@ const CURATED_PRODUCTS = [
       "Motor: 1600W (2.1 HP) Pure Copper Induction",
       "Pressure: 120-140 Bar Max with Pressure Gauge",
       "Flow: 9-13 L/Min | Auto Total-Stop Trigger",
-      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+      "1-Year Standard Service Warranty (free repair labour; parts & two-way freight chargeable) + WhatsApp Video Technician (+91 60060 78815)"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears PAN-India spare parts support.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "https://cdn.shopify.com/videos/c/vp/c62aba0e8825402b977694bc79984dfc/c62aba0e8825402b977694bc79984dfc.SD-480p-1.0Mbps-105529564.mp4",
     "hsn": "8424",
     "gst": 18,
@@ -12971,9 +12971,9 @@ const CURATED_PRODUCTS = [
       "Engine: 65cc 2-Stroke Petrol (3.8 HP)",
       "Bar & Chain: 22-Inch Hardened Sprocket-Nose",
       "Oiler: Automatic Adjustable Worm-Gear Oiler",
-      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+      "1-Year Standard Service Warranty (free repair labour; parts & two-way freight chargeable) + WhatsApp Video Technician (+91 60060 78815)"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears PAN-India spare parts support.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "https://cdn.shopify.com/videos/c/vp/c5b4f26e795b41ae8c878c9fd3cca978/c5b4f26e795b41ae8c878c9fd3cca978.SD-480p-0.9Mbps-103925010.mp4",
     "hsn": "8432",
     "gst": 18,
@@ -13004,9 +13004,9 @@ const CURATED_PRODUCTS = [
       "Engine: 58cc 2-Stroke Petrol (3.4 HP)",
       "Bar & Chain: 22-Inch Hardened Sprocket-Nose",
       "Oiler: Automatic Adjustable Worm-Gear Oiler",
-      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+      "1-Year Standard Service Warranty (free repair labour; parts & two-way freight chargeable) + WhatsApp Video Technician (+91 60060 78815)"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears PAN-India spare parts support.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "https://cdn.shopify.com/videos/c/vp/d682d27ce4964f7f8af7ad954e255f29/d682d27ce4964f7f8af7ad954e255f29.SD-480p-0.9Mbps-103925053.mp4",
     "hsn": "8432",
     "gst": 18,
@@ -13037,9 +13037,9 @@ const CURATED_PRODUCTS = [
       "Engine: 58cc 2-Stroke Petrol (3.4 HP)",
       "Bar & Chain: 22-Inch Hardened Sprocket-Nose",
       "Oiler: Automatic Adjustable Worm-Gear Oiler",
-      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+      "1-Year Standard Service Warranty (free repair labour; parts & two-way freight chargeable) + WhatsApp Video Technician (+91 60060 78815)"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears PAN-India spare parts support.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "https://cdn.shopify.com/videos/c/vp/a133463936824617a2951e346f06e5d7/a133463936824617a2951e346f06e5d7.SD-480p-0.9Mbps-103925111.mp4",
     "hsn": "8432",
     "gst": 18,
@@ -13070,9 +13070,9 @@ const CURATED_PRODUCTS = [
       "Engine: 54.5cc 2-Stroke Petrol (3.1 HP)",
       "Bar & Chain: 20-Inch Hardened Sprocket-Nose",
       "Oiler: Automatic Adjustable Worm-Gear Oiler",
-      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+      "1-Year Standard Service Warranty (free repair labour; parts & two-way freight chargeable) + WhatsApp Video Technician (+91 60060 78815)"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears PAN-India spare parts support.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "https://cdn.shopify.com/videos/c/vp/af769dd935d84fe0984e8ae9dd3d81f4/af769dd935d84fe0984e8ae9dd3d81f4.SD-480p-0.9Mbps-103925160.mp4",
     "hsn": "8432",
     "gst": 18,
@@ -13103,9 +13103,9 @@ const CURATED_PRODUCTS = [
       "Engine: 212cc 4-Stroke OHV Petrol (6.0 HP)",
       "Drive: Self-Propelled Rear-Wheel Drive",
       "Deck: 20-21 in Steel | 60L Rear Grass Bag",
-      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+      "1-Year Standard Service Warranty (free repair labour; parts & two-way freight chargeable) + WhatsApp Video Technician (+91 60060 78815)"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears PAN-India spare parts support.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "https://cdn.shopify.com/videos/c/vp/c52bf8c7eba2448abeb4b9d8eb7a26f9/c52bf8c7eba2448abeb4b9d8eb7a26f9.SD-480p-0.9Mbps-103925190.mp4",
     "hsn": "8432",
     "gst": 18,
@@ -13137,9 +13137,9 @@ const CURATED_PRODUCTS = [
       "Engine: 98cc 4-Stroke Petrol (2.5 HP)",
       "Port: 1.5-Inch Threaded Flange + Couplers",
       "Lift / Head: 7m Suction | 22-28m Delivery Head",
-      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+      "1-Year Standard Service Warranty (free repair labour; parts & two-way freight chargeable) + WhatsApp Video Technician (+91 60060 78815)"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears PAN-India spare parts support.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "https://cdn.shopify.com/videos/c/vp/2440a553fdb34e1388b98bb8ae2b40b9/2440a553fdb34e1388b98bb8ae2b40b9.SD-480p-1.2Mbps-105529660.mp4",
     "hsn": "8413",
     "gst": 18,
@@ -13171,9 +13171,9 @@ const CURATED_PRODUCTS = [
       "Engine: 35cc 2-Stroke Petrol (1.5 HP)",
       "Port: 1-Inch Threaded Flange + Couplers",
       "Lift / Head: 7m Suction | 22-28m Delivery Head",
-      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+      "1-Year Standard Service Warranty (free repair labour; parts & two-way freight chargeable) + WhatsApp Video Technician (+91 60060 78815)"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears PAN-India spare parts support.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "https://cdn.shopify.com/videos/c/vp/9163ea89d596490ca0bd5cabb81483dd/9163ea89d596490ca0bd5cabb81483dd.SD-480p-1.0Mbps-105529699.mp4",
     "hsn": "8413",
     "gst": 18,
@@ -13205,9 +13205,9 @@ const CURATED_PRODUCTS = [
       "Engine: 52cc 2-Stroke Petrol (2.2 HP)",
       "Working: 300-450 mm Width | 75-125 mm Depth",
       "Drive: Centrifugal Clutch + Worm Gear",
-      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+      "1-Year Standard Service Warranty (free repair labour; parts & two-way freight chargeable) + WhatsApp Video Technician (+91 60060 78815)"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears PAN-India spare parts support.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "https://cdn.shopify.com/videos/c/vp/1b47d15d0aaa4f16ad1638d836049e85/1b47d15d0aaa4f16ad1638d836049e85.SD-480p-1.2Mbps-105529719.mp4",
     "hsn": "8432",
     "gst": 5,
@@ -13239,9 +13239,9 @@ const CURATED_PRODUCTS = [
       "Type: Heavy Triple-Plunger 22mm HTP Pump",
       "Flow & Pressure: 18-25 LPM | 20-45 kg/cm2",
       "Power Required: 2 - 3 HP Motor or Engine",
-      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+      "1-Year Standard Service Warranty (free repair labour; parts & two-way freight chargeable) + WhatsApp Video Technician (+91 60060 78815)"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears PAN-India spare parts support.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "https://cdn.shopify.com/videos/c/vp/3744f276aa4e48d69739cdde4145416e/3744f276aa4e48d69739cdde4145416e.SD-480p-1.0Mbps-105529752.mp4",
     "hsn": "8424",
     "gst": 18,
@@ -13273,9 +13273,9 @@ const CURATED_PRODUCTS = [
       "Type: Heavy Triple-Plunger 30mm HTP Pump",
       "Flow & Pressure: 30-40 LPM | 20-45 kg/cm2",
       "Power Required: 3 - 5 HP Motor or Engine",
-      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+      "1-Year Standard Service Warranty (free repair labour; parts & two-way freight chargeable) + WhatsApp Video Technician (+91 60060 78815)"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears PAN-India spare parts support.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "https://cdn.shopify.com/videos/c/vp/aab5ca2734824dae82a57d7c70fcbb2c/aab5ca2734824dae82a57d7c70fcbb2c.SD-480p-1.0Mbps-105529801.mp4",
     "hsn": "8424",
     "gst": 18,
@@ -13307,9 +13307,9 @@ const CURATED_PRODUCTS = [
       "Type: Heavy Triple-Plunger 22mm HTP Pump",
       "Flow & Pressure: 18-25 LPM | 20-45 kg/cm2",
       "Power Required: 2 - 3 HP Motor or Engine",
-      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+      "1-Year Standard Service Warranty (free repair labour; parts & two-way freight chargeable) + WhatsApp Video Technician (+91 60060 78815)"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears PAN-India spare parts support.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "https://cdn.shopify.com/videos/c/vp/3e6c1d07b97e44f99e47b9915205b856/3e6c1d07b97e44f99e47b9915205b856.SD-480p-1.0Mbps-105529842.mp4",
     "hsn": "8424",
     "gst": 18,
@@ -13341,9 +13341,9 @@ const CURATED_PRODUCTS = [
       "Type: Heavy Triple-Plunger 30mm HTP Pump",
       "Flow & Pressure: 30-40 LPM | 20-45 kg/cm2",
       "Power Required: 3 - 5 HP Motor or Engine",
-      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+      "1-Year Standard Service Warranty (free repair labour; parts & two-way freight chargeable) + WhatsApp Video Technician (+91 60060 78815)"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears PAN-India spare parts support.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "https://cdn.shopify.com/videos/c/vp/ed15e2b909fb45d38a1355de04bbde13/ed15e2b909fb45d38a1355de04bbde13.SD-480p-1.0Mbps-105529928.mp4",
     "hsn": "8424",
     "gst": 18,
@@ -13375,9 +13375,9 @@ const CURATED_PRODUCTS = [
       "Engine: 35.8cc 4-Stroke Petrol (1.5 HP)",
       "Tank: 25 Litres High-Density Knapsack Tank",
       "Pump: Brass Pressure Pump (20-30 kg/cm2)",
-      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+      "1-Year Standard Service Warranty (free repair labour; parts & two-way freight chargeable) + WhatsApp Video Technician (+91 60060 78815)"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears PAN-India spare parts support.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "https://cdn.shopify.com/videos/c/vp/e00264b5840d4513b72f86473d5a986c/e00264b5840d4513b72f86473d5a986c.SD-480p-1.0Mbps-105529962.mp4",
     "hsn": "8424",
     "gst": 18,
@@ -13408,9 +13408,9 @@ const CURATED_PRODUCTS = [
       "Engine: 26cc 2-Stroke Petrol (1.2 HP) | 25:1 Mix",
       "Tank: 25 Litres High-Density Knapsack Tank",
       "Pump: Brass Pressure Pump (20-30 kg/cm2)",
-      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+      "1-Year Standard Service Warranty (free repair labour; parts & two-way freight chargeable) + WhatsApp Video Technician (+91 60060 78815)"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears PAN-India spare parts support.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "https://cdn.shopify.com/videos/c/vp/5f0924b0bf8f4df9b544d4426e2fb54c/5f0924b0bf8f4df9b544d4426e2fb54c.SD-480p-1.0Mbps-105530003.mp4",
     "hsn": "8424",
     "gst": 18,
@@ -13441,9 +13441,9 @@ const CURATED_PRODUCTS = [
       "Engine: 35.8cc 4-Stroke Petrol (1.5 HP)",
       "Style: Balanced Sidepack + Double Harness",
       "Shaft: 28mm Heavy-Duty 9-Spline Drive Shaft",
-      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+      "1-Year Standard Service Warranty (free repair labour; parts & two-way freight chargeable) + WhatsApp Video Technician (+91 60060 78815)"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears PAN-India spare parts support.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "https://cdn.shopify.com/videos/c/vp/0cf501164063471099c2cdd3cdd40511/0cf501164063471099c2cdd3cdd40511.SD-480p-1.0Mbps-105530065.mp4",
     "hsn": "8432",
     "gst": 5,
@@ -13474,9 +13474,9 @@ const CURATED_PRODUCTS = [
       "Engine: 52cc 2-Stroke Petrol (2.2 HP) | 25:1 Mix",
       "Style: Ergonomic Padded Backpack Frame",
       "Shaft: 28mm Heavy-Duty 9-Spline Drive Shaft",
-      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+      "1-Year Standard Service Warranty (free repair labour; parts & two-way freight chargeable) + WhatsApp Video Technician (+91 60060 78815)"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears PAN-India spare parts support.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "https://cdn.shopify.com/videos/c/vp/4abd99051550452b8e7491a6819c011c/4abd99051550452b8e7491a6819c011c.SD-480p-1.2Mbps-105530086.mp4",
     "hsn": "8432",
     "gst": 5,
@@ -13507,9 +13507,9 @@ const CURATED_PRODUCTS = [
       "Engine: 43cc 2-Stroke Petrol (1.7 HP) | 25:1 Mix",
       "Style: Balanced Sidepack + Double Harness",
       "Shaft: 28mm Heavy-Duty 9-Spline Drive Shaft",
-      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+      "1-Year Standard Service Warranty (free repair labour; parts & two-way freight chargeable) + WhatsApp Video Technician (+91 60060 78815)"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears PAN-India spare parts support.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "https://cdn.shopify.com/videos/c/vp/35dbb7024b9a401a9adb848b333ba52a/35dbb7024b9a401a9adb848b333ba52a.SD-480p-1.0Mbps-105530133.mp4",
     "hsn": "8432",
     "gst": 5,
@@ -13540,9 +13540,9 @@ const CURATED_PRODUCTS = [
       "Engine: 35.8cc 4-Stroke Petrol (1.5 HP)",
       "Style: Balanced Sidepack + Double Harness",
       "Shaft: 28mm Heavy-Duty 9-Spline Drive Shaft",
-      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+      "1-Year Standard Service Warranty (free repair labour; parts & two-way freight chargeable) + WhatsApp Video Technician (+91 60060 78815)"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears PAN-India spare parts support.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "https://cdn.shopify.com/videos/c/vp/9c250d16e2db441381da86b7f841672f/9c250d16e2db441381da86b7f841672f.SD-480p-1.0Mbps-105530190.mp4",
     "hsn": "8432",
     "gst": 5,
@@ -13575,9 +13575,9 @@ const CURATED_PRODUCTS = [
       "Motor: 1550W (2.0 HP) Pure Copper Induction",
       "Pressure: 120-140 Bar Max with Pressure Gauge",
       "Flow: 9-13 L/Min | Auto Total-Stop Trigger",
-      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+      "1-Year Standard Service Warranty (free repair labour; parts & two-way freight chargeable) + WhatsApp Video Technician (+91 60060 78815)"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears PAN-India spare parts support.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "https://cdn.shopify.com/videos/c/vp/aac1dee9f30245ada614e4c09bf64de1/aac1dee9f30245ada614e4c09bf64de1.SD-480p-1.0Mbps-105530232.mp4",
     "hsn": "8424",
     "gst": 18,
@@ -13608,9 +13608,9 @@ const CURATED_PRODUCTS = [
       "Motor: 1600W (2.1 HP) Pure Copper Induction",
       "Pressure: 120-140 Bar Max with Pressure Gauge",
       "Flow: 9-13 L/Min | Auto Total-Stop Trigger",
-      "1-Year Post-Sales Service Support + WhatsApp Video Technician (+91 60060 78815)"
+      "1-Year Standard Service Warranty (free repair labour; parts & two-way freight chargeable) + WhatsApp Video Technician (+91 60060 78815)"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) + KrishiGears PAN-India spare parts support.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "https://cdn.shopify.com/videos/c/vp/d00f58c2e5f541058076c6e880a0c45d/d00f58c2e5f541058076c6e880a0c45d.SD-480p-1.0Mbps-105530281.mp4",
     "hsn": "8424",
     "gst": 18,
@@ -13649,7 +13649,7 @@ const CURATED_PRODUCTS = [
     ],
     "applications": ["Sugarcane inter-row weeding", "Cotton & orchard cultivation", "Hard dryland preparation"],
     "benefits": ["Balanced rear-tine traction", "Low operator fatigue", "PAN-India spare parts support"],
-    "warranty": "Manufacturer warranty per brand terms + KrishiGears PAN-India spare parts support.",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8432",
     "gst": 5
   },
@@ -13692,7 +13692,7 @@ const CURATED_PRODUCTS = [
       "Extends produce shelf life and unlocks higher value-added pricing",
       "Hygienic enclosed drying vs open-sun contamination"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) (confirm terms per exact model on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8419",
     "gst": 18
   },
@@ -13735,7 +13735,7 @@ const CURATED_PRODUCTS = [
       "Extends produce shelf life and unlocks higher value-added pricing",
       "Hygienic enclosed drying vs open-sun contamination"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) (confirm terms per exact model on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8419",
     "gst": 18
   },
@@ -13778,7 +13778,7 @@ const CURATED_PRODUCTS = [
       "Extends produce shelf life and unlocks higher value-added pricing",
       "Hygienic enclosed drying vs open-sun contamination"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) (confirm terms per exact model on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8419",
     "gst": 18
   },
@@ -13821,7 +13821,7 @@ const CURATED_PRODUCTS = [
       "Extends produce shelf life and unlocks higher value-added pricing",
       "Hygienic enclosed drying vs open-sun contamination"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) (confirm terms per exact model on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8419",
     "gst": 18
   },
@@ -13864,7 +13864,7 @@ const CURATED_PRODUCTS = [
       "Extends produce shelf life and unlocks higher value-added pricing",
       "Hygienic enclosed drying vs open-sun contamination"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) (confirm terms per exact model on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8419",
     "gst": 18
   },
@@ -13907,7 +13907,7 @@ const CURATED_PRODUCTS = [
       "Extends produce shelf life and unlocks higher value-added pricing",
       "Hygienic enclosed drying vs open-sun contamination"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) (confirm terms per exact model on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8419",
     "gst": 18
   },
@@ -13951,7 +13951,7 @@ const CURATED_PRODUCTS = [
       "Reduces manual lifting fatigue and speeds dispatch loading",
       "Verified 25% gross margin retail floor with bulk dealer pricing on RFQ"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) (confirm terms per model on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8427",
     "gst": 18
   },
@@ -13996,7 +13996,7 @@ const CURATED_PRODUCTS = [
       "Reduces manual lifting fatigue and speeds dispatch loading",
       "Verified 25% gross margin retail floor with bulk dealer pricing on RFQ"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) (confirm terms per model on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8427",
     "gst": 18
   },
@@ -14041,7 +14041,7 @@ const CURATED_PRODUCTS = [
       "Reduces manual lifting fatigue and speeds dispatch loading",
       "Verified 25% gross margin retail floor with bulk dealer pricing on RFQ"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) (confirm terms per model on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8427",
     "gst": 18
   },
@@ -14084,7 +14084,7 @@ const CURATED_PRODUCTS = [
       "Reduces manual lifting fatigue and speeds dispatch loading",
       "Verified 25% gross margin retail floor with bulk dealer pricing on RFQ"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) (confirm terms per model on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8427",
     "gst": 18
   },
@@ -14126,7 +14126,7 @@ const CURATED_PRODUCTS = [
       "Reduces manual lifting fatigue and speeds dispatch loading",
       "Verified 25% gross margin retail floor with bulk dealer pricing on RFQ"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) (confirm terms per model on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8427",
     "gst": 18
   },
@@ -14170,7 +14170,7 @@ const CURATED_PRODUCTS = [
       "Reduces manual lifting fatigue and speeds dispatch loading",
       "Verified 25% gross margin retail floor with bulk dealer pricing on RFQ"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) (confirm terms per model on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8427",
     "gst": 18
   },
@@ -14215,7 +14215,7 @@ const CURATED_PRODUCTS = [
       "Reduces manual lifting fatigue and speeds dispatch loading",
       "Verified 25% gross margin retail floor with bulk dealer pricing on RFQ"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) (confirm terms per model on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8427",
     "gst": 18
   },
@@ -14260,7 +14260,7 @@ const CURATED_PRODUCTS = [
       "Reduces manual lifting fatigue and speeds dispatch loading",
       "Verified 25% gross margin retail floor with bulk dealer pricing on RFQ"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) (confirm terms per model on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8427",
     "gst": 18
   },
@@ -14303,7 +14303,7 @@ const CURATED_PRODUCTS = [
       "Reduces manual lifting fatigue and speeds dispatch loading",
       "Verified 25% gross margin retail floor with bulk dealer pricing on RFQ"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) (confirm terms per model on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8427",
     "gst": 18
   },
@@ -14347,7 +14347,7 @@ const CURATED_PRODUCTS = [
       "Reduces manual lifting fatigue and speeds dispatch loading",
       "Verified 25% gross margin retail floor with bulk dealer pricing on RFQ"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) (confirm terms per model on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8427",
     "gst": 18
   },
@@ -14389,7 +14389,7 @@ const CURATED_PRODUCTS = [
       "Reduces manual lifting fatigue and speeds dispatch loading",
       "Verified 25% gross margin retail floor with bulk dealer pricing on RFQ"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) (confirm terms per model on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8427",
     "gst": 18
   },
@@ -14431,7 +14431,7 @@ const CURATED_PRODUCTS = [
       "Reduces manual lifting fatigue and speeds dispatch loading",
       "Verified 25% gross margin retail floor with bulk dealer pricing on RFQ"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) (confirm terms per model on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8427",
     "gst": 18
   },
@@ -14473,7 +14473,7 @@ const CURATED_PRODUCTS = [
       "Reduces manual lifting fatigue and speeds dispatch loading",
       "Verified 25% gross margin retail floor with bulk dealer pricing on RFQ"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) (confirm terms per model on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8427",
     "gst": 18
   },
@@ -14515,7 +14515,7 @@ const CURATED_PRODUCTS = [
       "Reduces manual lifting fatigue and speeds dispatch loading",
       "Verified 25% gross margin retail floor with bulk dealer pricing on RFQ"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) (confirm terms per model on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8427",
     "gst": 18
   },
@@ -14557,7 +14557,7 @@ const CURATED_PRODUCTS = [
       "Reduces manual lifting fatigue and speeds dispatch loading",
       "Verified 25% gross margin retail floor with bulk dealer pricing on RFQ"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) (confirm terms per model on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8427",
     "gst": 18
   },
@@ -14601,7 +14601,7 @@ const CURATED_PRODUCTS = [
       "Reduces manual lifting fatigue and speeds dispatch loading",
       "Verified 25% gross margin retail floor with bulk dealer pricing on RFQ"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) (confirm terms per model on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8427",
     "gst": 18
   },
@@ -14644,7 +14644,7 @@ const CURATED_PRODUCTS = [
       "Reduces manual lifting fatigue and speeds dispatch loading",
       "Verified 25% gross margin retail floor with bulk dealer pricing on RFQ"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) (confirm terms per model on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8427",
     "gst": 18
   },
@@ -14687,7 +14687,7 @@ const CURATED_PRODUCTS = [
       "Reduces manual lifting fatigue and speeds dispatch loading",
       "Verified 25% gross margin retail floor with bulk dealer pricing on RFQ"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) (confirm terms per model on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8427",
     "gst": 18
   },
@@ -14732,7 +14732,7 @@ const CURATED_PRODUCTS = [
       "Reduces manual lifting fatigue and speeds dispatch loading",
       "Verified 25% gross margin retail floor with bulk dealer pricing on RFQ"
     ],
-    "warranty": "Standard 6-month OEM engine warranty (confirm exact model terms on quotation; paid 1-year Gold Shield upgrade available) (confirm terms per model on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8427",
     "gst": 18
   },
@@ -14781,7 +14781,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -14830,7 +14830,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -14879,7 +14879,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -14926,7 +14926,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -14975,7 +14975,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -15019,7 +15019,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -15065,7 +15065,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -15112,7 +15112,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -15160,7 +15160,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -15204,7 +15204,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -15248,7 +15248,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -15292,7 +15292,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -15337,7 +15337,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -15383,7 +15383,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -15430,7 +15430,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -15477,7 +15477,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -15524,7 +15524,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -15571,7 +15571,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -15617,7 +15617,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -15661,7 +15661,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -15705,7 +15705,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -15749,7 +15749,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -15793,7 +15793,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -15837,7 +15837,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -15881,7 +15881,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -15926,7 +15926,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -15970,7 +15970,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -16014,7 +16014,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -16058,7 +16058,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -16102,7 +16102,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -16147,7 +16147,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -16193,7 +16193,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -16239,7 +16239,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -16283,7 +16283,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -16327,7 +16327,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -16374,7 +16374,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -16418,7 +16418,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -16462,7 +16462,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -16506,7 +16506,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -16551,7 +16551,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -16595,7 +16595,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -16639,7 +16639,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -16683,7 +16683,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -16728,7 +16728,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -16775,7 +16775,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -16819,7 +16819,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -16864,7 +16864,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -16909,7 +16909,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -16956,7 +16956,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -17003,7 +17003,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -17049,7 +17049,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -17097,7 +17097,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -17141,7 +17141,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -17185,7 +17185,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -17229,7 +17229,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -17273,7 +17273,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -17317,7 +17317,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -17361,7 +17361,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -17406,7 +17406,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -17451,7 +17451,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -17495,7 +17495,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -17542,7 +17542,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -17590,7 +17590,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -17635,7 +17635,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -17682,7 +17682,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -17729,7 +17729,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -17778,7 +17778,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -17822,7 +17822,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -17868,7 +17868,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -17912,7 +17912,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -17957,7 +17957,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -18001,7 +18001,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -18048,7 +18048,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -18092,7 +18092,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -18136,7 +18136,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -18180,7 +18180,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -18224,7 +18224,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -18269,7 +18269,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -18314,7 +18314,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -18358,7 +18358,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -18404,7 +18404,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -18448,7 +18448,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -18492,7 +18492,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -18536,7 +18536,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -18580,7 +18580,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -18624,7 +18624,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -18668,7 +18668,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -18712,7 +18712,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -18759,7 +18759,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -18806,7 +18806,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -18850,7 +18850,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -18895,7 +18895,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   },
@@ -18944,7 +18944,7 @@ const CURATED_PRODUCTS = [
       "High daily throughput with consistent commercial output",
       "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
     ],
-    "warranty": "12 months ex-works warranty (confirm exact model specs on quotation).",
+    "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
     "gst": 18
   }
