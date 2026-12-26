@@ -33,14 +33,15 @@ export default function BrochuresPage() {
       <section className="rounded-2xl border border-lime-500/50 bg-lime-500/10 p-6 md:p-7 flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
         <div className="space-y-1 max-w-2xl">
           <div className="text-xs font-mono font-bold uppercase tracking-wider text-lime-400">
-            All-In-One Master Catalog · 6 Pages · 899 KB WhatsApp PDF
+            All-In-One Master Catalog · 30 Pages · 12 Chapters · 4.0 MB PDF
           </div>
           <h2 className="font-display text-2xl font-black text-white">
             KrishiGears Complete Product Catalog 2026
           </h2>
           <p className="text-sm text-zinc-200">
-            Every verified category in one shareable PDF — trenchers, dehydrators, reapers, power weeders, brush cutters,
-            earth augers, chainsaws, tea harvesters, chippers, chaff cutters &amp; material handling equipment. No prices printed.
+            Full category-wise specification book combining all 10 verified photo brochure chapters (trenchers, dehydrators,
+            weeders, reapers, brush cutters, augers, chainsaws, tea harvesters, chippers, chaff cutters &amp; MHE) with all
+            93 commercial food processing lines (222 SKUs) and additional active KrishiGears models. No prices printed.
           </p>
         </div>
         <a
