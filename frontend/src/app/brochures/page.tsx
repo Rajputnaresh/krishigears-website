@@ -30,6 +30,30 @@ export default function BrochuresPage() {
         </p>
       </header>
 
+      <section className="rounded-2xl border border-lime-500/50 bg-lime-500/10 p-6 md:p-7 flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+        <div className="space-y-1 max-w-2xl">
+          <div className="text-xs font-mono font-bold uppercase tracking-wider text-lime-400">
+            All-In-One Master Catalog · 6 Pages · 899 KB WhatsApp PDF
+          </div>
+          <h2 className="font-display text-2xl font-black text-white">
+            KrishiGears Complete Product Catalog 2026
+          </h2>
+          <p className="text-sm text-zinc-200">
+            Every verified category in one shareable PDF — trenchers, dehydrators, reapers, power weeders, brush cutters,
+            earth augers, chainsaws, tea harvesters, chippers, chaff cutters &amp; material handling equipment. No prices printed.
+          </p>
+        </div>
+        <a
+          href="/brochures/krishigears-complete-catalog-2026.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-flex min-h-[46px] shrink-0 items-center justify-center gap-2 rounded-xl bg-lime-500 hover:bg-lime-400 px-6 py-3 text-sm font-extrabold text-black whitespace-nowrap transition"
+        >
+          <FileDown className="h-4 w-4 shrink-0" aria-hidden="true" />
+          Download Master PDF
+        </a>
+      </section>
+
       <section className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
         {VERIFIED_BROCHURES.map((b) => {
           const waHref = `https://api.whatsapp.com/send?phone=${COMPANY.whatsapp}&text=${encodeURIComponent(
