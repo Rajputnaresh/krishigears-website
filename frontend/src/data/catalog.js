@@ -951,7 +951,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -1065,7 +1065,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -1123,7 +1123,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -1182,7 +1182,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -1240,7 +1240,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -1303,7 +1303,7 @@ const CURATED_PRODUCTS = [
       "Commercial-duty agricultural machinery supplied with GST invoice",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -1366,7 +1366,7 @@ const CURATED_PRODUCTS = [
       "Commercial-duty agricultural machinery supplied with GST invoice",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -1424,7 +1424,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -1484,7 +1484,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -1544,7 +1544,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -1605,7 +1605,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -1666,7 +1666,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -1724,7 +1724,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -1782,7 +1782,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -1840,7 +1840,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -2096,7 +2096,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -2154,7 +2154,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -2211,7 +2211,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -2268,7 +2268,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -2322,7 +2322,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -2374,7 +2374,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -2425,7 +2425,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -2476,7 +2476,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -2527,7 +2527,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -2577,7 +2577,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -2628,7 +2628,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -2679,7 +2679,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -2730,7 +2730,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -2781,7 +2781,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -2832,7 +2832,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -2882,7 +2882,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -2932,7 +2932,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -2983,7 +2983,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -3034,7 +3034,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -3085,7 +3085,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -3136,7 +3136,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -3187,7 +3187,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -3238,7 +3238,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -3289,7 +3289,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -3340,7 +3340,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -3391,7 +3391,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -3438,7 +3438,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -3489,7 +3489,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -3540,7 +3540,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -3591,7 +3591,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -3642,7 +3642,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -3692,7 +3692,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -3743,7 +3743,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -3793,7 +3793,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -3843,7 +3843,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -3894,7 +3894,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -3945,7 +3945,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -3996,7 +3996,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -4046,7 +4046,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -4096,7 +4096,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -4148,7 +4148,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -4198,7 +4198,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -4247,7 +4247,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -4299,7 +4299,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -4350,7 +4350,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -4401,7 +4401,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -4452,7 +4452,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -4498,7 +4498,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -4547,7 +4547,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -4598,7 +4598,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -4648,7 +4648,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -4697,7 +4697,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -4748,7 +4748,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -4798,7 +4798,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -4849,7 +4849,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -4899,7 +4899,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -4949,7 +4949,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -4999,7 +4999,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -5048,7 +5048,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -5098,7 +5098,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -5149,7 +5149,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -5200,7 +5200,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -5251,7 +5251,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -5302,7 +5302,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -5353,7 +5353,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -5404,7 +5404,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -5455,7 +5455,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -5505,7 +5505,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -5556,7 +5556,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -5606,7 +5606,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -5657,7 +5657,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -5709,7 +5709,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -5760,7 +5760,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -5811,7 +5811,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -5862,7 +5862,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -5914,7 +5914,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -5966,7 +5966,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -6018,7 +6018,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -6070,7 +6070,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -6122,7 +6122,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -6174,7 +6174,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -6225,7 +6225,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -6276,7 +6276,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -6325,7 +6325,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -6376,7 +6376,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -6428,7 +6428,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -6479,7 +6479,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -6531,7 +6531,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -6578,7 +6578,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -6629,7 +6629,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -6680,7 +6680,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -6732,7 +6732,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -6784,7 +6784,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -6835,7 +6835,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -6886,7 +6886,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -6937,7 +6937,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -6988,7 +6988,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -7039,7 +7039,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -7090,7 +7090,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -7141,7 +7141,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -7192,7 +7192,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -7242,7 +7242,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -7293,7 +7293,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -7344,7 +7344,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -7396,7 +7396,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -7448,7 +7448,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -7499,7 +7499,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -7551,7 +7551,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -7602,7 +7602,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -7653,7 +7653,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -7704,7 +7704,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -7751,7 +7751,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -7798,7 +7798,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -7849,7 +7849,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -7900,7 +7900,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -7947,7 +7947,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -7994,7 +7994,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -8042,7 +8042,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -8100,7 +8100,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -8159,7 +8159,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -8213,7 +8213,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -8267,7 +8267,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -8321,7 +8321,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -8376,7 +8376,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -8433,7 +8433,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -8493,7 +8493,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -8553,7 +8553,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -8616,7 +8616,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -8677,7 +8677,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -8742,7 +8742,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -9008,7 +9008,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -9069,7 +9069,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -9129,7 +9129,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -9191,7 +9191,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -9254,7 +9254,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -9316,7 +9316,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -9373,7 +9373,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -9431,7 +9431,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -9489,7 +9489,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -9541,7 +9541,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -9594,7 +9594,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -9655,7 +9655,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -9716,7 +9716,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -9776,7 +9776,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -9838,7 +9838,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -9896,7 +9896,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -9956,7 +9956,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -10015,7 +10015,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -10067,7 +10067,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -10125,7 +10125,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -10186,7 +10186,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -10248,7 +10248,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -10311,7 +10311,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -10371,7 +10371,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -10435,7 +10435,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -10496,7 +10496,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -10557,7 +10557,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -10618,7 +10618,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -10682,7 +10682,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -10744,7 +10744,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -10805,7 +10805,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -10864,7 +10864,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -10923,7 +10923,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -10983,7 +10983,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -11033,7 +11033,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -11084,7 +11084,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -11135,7 +11135,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -11188,7 +11188,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -11241,7 +11241,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -11298,7 +11298,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -11355,7 +11355,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -11413,7 +11413,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -11469,7 +11469,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -11525,7 +11525,7 @@ const CURATED_PRODUCTS = [
       "Genuine KrishiGears commercial agricultural machinery",
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
-      "PAN India direct drop-ship dispatch from KrishiGears Express Network",
+      "PAN-India insured dispatch from KrishiGears Express Network",
       "Genuine OEM-spec replacement spare parts procured per order"
     ],
     "applications": [
@@ -18992,7 +18992,7 @@ export const TRUST_BADGES = [
   },
   {
     "icon": "zap",
-    "label": "Order-Per-Sale Direct Spare Sourcing"
+    "label": "PAN-India Dispatch Direct Spare Sourcing"
   },
   {
     "icon": "handshake",

@@ -235,7 +235,7 @@ export default function ProductDetail() {
 
                   </div>
                   <p className="text-xs text-zinc-400 mt-1">
-                    Machines are ordered per confirmed sale. Confirm the supplied brand, availability, price, attachments, warranty, freight and dispatch timing in your quotation.
+                    Machines are dispatched against confirmed order. Confirm the supplied brand, availability, price, attachments, warranty, freight and dispatch timing in your quotation.
                   </p>
                 </div>
                 <div className="sm:text-right shrink-0 border-t sm:border-t-0 sm:border-l border-zinc-800 pt-3 sm:pt-0 sm:pl-5">

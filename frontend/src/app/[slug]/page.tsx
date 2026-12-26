@@ -670,7 +670,7 @@ export default async function LocationCategoryPage({ params }: { params: Promise
               {isSpareParts ? (
                 <>Are you a farm machinery mechanic, service center, or retail spare parts shop in {locationName}? Get direct factory pricing, mixed-carton minimum orders starting from ₹15,000, and verified supplier dispatch coordination with 100% GST input tax credit.</>
               ) : (
-                <>We are actively appointing machinery dealers, spare parts retailers, and service stockists in {locationName} and surrounding tehsils. Benefit from wholesale pricing, protected territory margins, and order-per-sale spare parts procurement support.</>
+                <>We are actively appointing machinery dealers, spare parts retailers, and service stockists in {locationName} and surrounding tehsils. Benefit from wholesale pricing, protected territory margins, and confirmed-order dispatch spare parts procurement support.</>
               )}
             </p>
             <div className="mt-6 flex flex-wrap gap-3">

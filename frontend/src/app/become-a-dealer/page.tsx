@@ -4,7 +4,7 @@ import { DEALER_FAQS } from "@/lib/product-specifications.mjs";
 
 export const metadata: Metadata = {
   title: "Power Weeder Dealership: Apply PAN India",
-  description: "Apply for a KrishiGears dealership: 15%-25% machine margins, up to 35% on OEM spares, 2-unit MOQ, zero dead-stock, and order-per-sale procurement support.",
+  description: "Apply for a KrishiGears dealership: 15%-25% machine margins, up to 35% on OEM spares, 2-unit MOQ, zero dead-stock, and confirmed-order dispatch procurement support.",
   keywords: [
     "power weeder dealership kaise le",
     "power weeder dealership",
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "Power Weeder Dealership Kaise Le",
-    description: "Start a certified farm machinery dealership. 15-25% machine margins, up to 35% on OEM spares, protected territory & order-per-sale spare parts procurement support.",
+    description: "Start a certified farm machinery dealership. 15-25% machine margins, up to 35% on OEM spares, protected territory & confirmed-order dispatch spare parts procurement support.",
     url: "https://krishigears.com/become-a-dealer",
     siteName: "KrishiGears",
     images: [{ url: "/images/products/weeder.webp", width: 800, height: 600, alt: "KrishiGears Dealership" }],

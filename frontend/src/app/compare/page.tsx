@@ -69,7 +69,7 @@ const COMPARE_FAQS = [
     a: "Many Indian power weeders and brush cutters share dimensional engine/shaft families (168F/170F petrol, 173F/178F/186F diesel, 35.8cc GX35, 52cc 2-stroke). Because production batches vary across brands, send your engine model plate and shaft spline/hex measurements via our 168F/170F/GX35 Fitment Guide before ordering so we verify compatibility.",
   },
   {
-    q: "How does KrishiGears differ from generic marketplace resellers and drop-ship aggregators?",
+    q: "How does KrishiGears differ from generic marketplace resellers and direct-dispatch aggregators?",
     a: "KrishiGears India Private Limited operates both the B2B wholesale desk (krishigears.com, starting at 2-unit dealer MOQs) and B2C direct storefront (farmingtools.in) with compliant GST invoices (5% HSN 8432 / 18% HSN 8467), transparent model-verified specifications, and live WhatsApp technician assembly support (+91 60060 78815).",
   },
   {

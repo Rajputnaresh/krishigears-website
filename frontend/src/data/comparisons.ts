@@ -49,7 +49,7 @@ export const COMPARISON_PAGES: ComparisonPageData[] = [
     disclaimer:
       "Independent technical comparison and spare-parts transition guide. KrishiGears India Private Limited is not affiliated with Balwaan and does not sell discontinued Balwaan units. Compare exact engine specs, nameplate ratings, and shaft measurements before ordering.",
     rows: [
-      { criterion: "Availability & Support", legacyOrAlternative: "Discontinued on KrishiGears / FarmingTools.in", krishigears: "Active order-per-sale supply with live WhatsApp video onboarding" },
+      { criterion: "Availability & Support", legacyOrAlternative: "Discontinued on KrishiGears / FarmingTools.in", krishigears: "Active confirmed-order dispatch supply with live WhatsApp video onboarding" },
       { criterion: "Petrol Inter-Row Class (170F)", legacyOrAlternative: "Standard 7 HP class front-tine weeder", krishigears: "KrishiGears KG-7500 (7.5 HP / 212cc 170F OHV, gear drive)" },
       { criterion: "Heavy Black Soil / Sugarcane", legacyOrAlternative: "Front-tine models can bounce on hard clay", krishigears: "KrishiGears KG-186-BR (10 HP diesel rear-rotary PTO)" },
       { criterion: "Spare Parts Continuity", legacyOrAlternative: "Verify hex shaft (23/24/26/32mm) & bolt pitch", krishigears: "Dimension-verified 168F / 170F / 173F / 186F spares desk" },
@@ -104,7 +104,7 @@ export const COMPARISON_PAGES: ComparisonPageData[] = [
     disclaimer:
       "Independent transition and spares guide. KrishiGears India Private Limited is not affiliated with Neptune and does not sell discontinued Neptune machines. Third-party partner models are labelled truthfully under their real manufacturer brand.",
     rows: [
-      { criterion: "Availability at KrishiGears", legacyOrAlternative: "Discontinued on both sites", krishigears: "Active order-per-sale supply across knapsack, battery, HTP & boom" },
+      { criterion: "Availability at KrishiGears", legacyOrAlternative: "Discontinued on both sites", krishigears: "Active confirmed-order dispatch supply across knapsack, battery, HTP & boom" },
       { criterion: "Pump Class Comparison", legacyOrAlternative: "22mm / 30mm piston & 12V battery class", krishigears: "Verified 22/30 HTP piston pumps, dual-motor battery & 4-stroke portable" },
       { criterion: "Hoses & Spare Parts", legacyOrAlternative: "Requires thread/bore match", krishigears: "8.5mm 5-layer high-pressure hoses, brass guns, nozzles & valve kits" },
       { criterion: "Support & Invoicing", legacyOrAlternative: "Depends on marketplace seller", krishigears: "GST invoice + live WhatsApp video help (+91 60060 78815)" },

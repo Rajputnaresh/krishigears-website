@@ -78,7 +78,7 @@ Wholesale buyers, dealer stockists, and agricultural service technicians can req
 ## 3. Why Partner with KrishiGears?
 
 - **FMTTI Compliance:** Machines tested to Central Farm Machinery Training & Testing Institute standards for state DBT subsidies.
-- **Zero Locked Stock (Dropship Option):** Direct factory-to-dealer dispatch coordinated per confirmed order.
+- **Zero Locked Stock (Direct-dispatch Option):** Direct factory-to-dealer dispatch coordinated per confirmed order.
 - **Fitment-Checked Spares:** Model-matched replacement spares procured to prevent seasonal machine downtime.
 
 To apply for an authorized district dealership, visit our [Dealer Application Portal](/become-a-dealer) or contact our wholesale desk directly at **+91 60060 78815** / **sales@krishigears.com**.
@@ -1778,7 +1778,7 @@ For agricultural workshops, mechanics, and equipment dealers across India, maint
 
 - **Surface Hardening:** Cultivator tines, auger tips, and drive shafts must carry induction hardening (HRC 48–52) to resist abrasion in quartz and gravel soils.
 - **Viton Seals:** Use double-lip Viton oil seals on rotor output shafts to withstand high soil friction and prevent oil contamination.
-- **Model-Verified Fitment:** KrishiGears sources dimension-checked spare parts order-per-sale for 168F/170F (7.5 HP petrol), 173F/178F/186F (diesel), and 33cc–68cc 2-stroke / GX35 4-stroke equipment after verifying your machine model plate and shaft size ([see 168F/170F/GX35 fitment guide](/spare-parts/168f-170f-gx35-fitment-guide)).
+- **Model-Verified Fitment:** KrishiGears sources dimension-checked spare parts confirmed-order dispatch for 168F/170F (7.5 HP petrol), 173F/178F/186F (diesel), and 33cc–68cc 2-stroke / GX35 4-stroke equipment after verifying your machine model plate and shaft size ([see 168F/170F/GX35 fitment guide](/spare-parts/168f-170f-gx35-fitment-guide)).
 
 ## Frequently Asked Field Questions & Expert Answers
 
@@ -2486,7 +2486,7 @@ Subsidy eligibility depends on the specific model's active state portal listing 
 - **Verified Chassis & Engine Serials:** Perfectly matching GST invoice documentation.
 - **Commercial Test Report Copy:** Readily recognized by Block Agricultural Extension Officers.
 - **Factory Protected Warranty:** 1-year engine and gearbox manufacturer warranty.
-- **Parts Support:** Order-per-sale procurement of genuine OEM-spec components via verified supplier networks.
+- **Parts Support:** Confirmed-order dispatch procurement of genuine OEM-spec components via verified supplier networks.
 
 Contact KrishiGears sales or your local authorized dealer for an official proforma quotation and test certificate pack.
 
@@ -2533,7 +2533,7 @@ Subsidy eligibility depends on the specific model's active state portal listing 
 - **Verified Chassis & Engine Serials:** Perfectly matching GST invoice documentation.
 - **Commercial Test Report Copy:** Readily recognized by Block Agricultural Extension Officers.
 - **Factory Protected Warranty:** 1-year engine and gearbox manufacturer warranty.
-- **Parts Support:** Order-per-sale procurement of genuine OEM-spec components via verified supplier networks.
+- **Parts Support:** Confirmed-order dispatch procurement of genuine OEM-spec components via verified supplier networks.
 
 Contact KrishiGears sales or your local authorized dealer for an official proforma quotation and test certificate pack.
 
@@ -2580,7 +2580,7 @@ Subsidy eligibility depends on the specific model's active state portal listing 
 - **Verified Chassis & Engine Serials:** Perfectly matching GST invoice documentation.
 - **Commercial Test Report Copy:** Readily recognized by Block Agricultural Extension Officers.
 - **Factory Protected Warranty:** 1-year engine and gearbox manufacturer warranty.
-- **Parts Support:** Order-per-sale procurement of genuine OEM-spec components via verified supplier networks.
+- **Parts Support:** Confirmed-order dispatch procurement of genuine OEM-spec components via verified supplier networks.
 
 Contact KrishiGears sales or your local authorized dealer for an official proforma quotation and test certificate pack.
 
@@ -2627,7 +2627,7 @@ Subsidy eligibility depends on the specific model's active state portal listing 
 - **Verified Chassis & Engine Serials:** Perfectly matching GST invoice documentation.
 - **Commercial Test Report Copy:** Readily recognized by Block Agricultural Extension Officers.
 - **Factory Protected Warranty:** 1-year engine and gearbox manufacturer warranty.
-- **Parts Support:** Order-per-sale procurement of genuine OEM-spec components via verified supplier networks.
+- **Parts Support:** Confirmed-order dispatch procurement of genuine OEM-spec components via verified supplier networks.
 
 Contact KrishiGears sales or your local authorized dealer for an official proforma quotation and test certificate pack.
 
@@ -2674,7 +2674,7 @@ Subsidy eligibility depends on the specific model's active state portal listing 
 - **Verified Chassis & Engine Serials:** Perfectly matching GST invoice documentation.
 - **Commercial Test Report Copy:** Readily recognized by Block Agricultural Extension Officers.
 - **Factory Protected Warranty:** 1-year engine and gearbox manufacturer warranty.
-- **Parts Support:** Order-per-sale procurement of genuine OEM-spec components via verified supplier networks.
+- **Parts Support:** Confirmed-order dispatch procurement of genuine OEM-spec components via verified supplier networks.
 
 Contact KrishiGears sales or your local authorized dealer for an official proforma quotation and test certificate pack.
 
@@ -2721,7 +2721,7 @@ Subsidy eligibility depends on the specific model's active state portal listing 
 - **Verified Chassis & Engine Serials:** Perfectly matching GST invoice documentation.
 - **Commercial Test Report Copy:** Readily recognized by Block Agricultural Extension Officers.
 - **Factory Protected Warranty:** 1-year engine and gearbox manufacturer warranty.
-- **Parts Support:** Order-per-sale procurement of genuine OEM-spec components via verified supplier networks.
+- **Parts Support:** Confirmed-order dispatch procurement of genuine OEM-spec components via verified supplier networks.
 
 Contact KrishiGears sales or your local authorized dealer for an official proforma quotation and test certificate pack.
 
@@ -2768,7 +2768,7 @@ Subsidy eligibility depends on the specific model's active state portal listing 
 - **Verified Chassis & Engine Serials:** Perfectly matching GST invoice documentation.
 - **Commercial Test Report Copy:** Readily recognized by Block Agricultural Extension Officers.
 - **Factory Protected Warranty:** 1-year engine and gearbox manufacturer warranty.
-- **Parts Support:** Order-per-sale procurement of genuine OEM-spec components via verified supplier networks.
+- **Parts Support:** Confirmed-order dispatch procurement of genuine OEM-spec components via verified supplier networks.
 
 Contact KrishiGears sales or your local authorized dealer for an official proforma quotation and test certificate pack.
 
@@ -2815,7 +2815,7 @@ Subsidy eligibility depends on the specific model's active state portal listing 
 - **Verified Chassis & Engine Serials:** Perfectly matching GST invoice documentation.
 - **Commercial Test Report Copy:** Readily recognized by Block Agricultural Extension Officers.
 - **Factory Protected Warranty:** 1-year engine and gearbox manufacturer warranty.
-- **Parts Support:** Order-per-sale procurement of genuine OEM-spec components via verified supplier networks.
+- **Parts Support:** Confirmed-order dispatch procurement of genuine OEM-spec components via verified supplier networks.
 
 Contact KrishiGears sales or your local authorized dealer for an official proforma quotation and test certificate pack.
 
@@ -2862,7 +2862,7 @@ Subsidy eligibility depends on the specific model's active state portal listing 
 - **Verified Chassis & Engine Serials:** Perfectly matching GST invoice documentation.
 - **Commercial Test Report Copy:** Readily recognized by Block Agricultural Extension Officers.
 - **Factory Protected Warranty:** 1-year engine and gearbox manufacturer warranty.
-- **Parts Support:** Order-per-sale procurement of genuine OEM-spec components via verified supplier networks.
+- **Parts Support:** Confirmed-order dispatch procurement of genuine OEM-spec components via verified supplier networks.
 
 Contact KrishiGears sales or your local authorized dealer for an official proforma quotation and test certificate pack.
 
@@ -2909,7 +2909,7 @@ Subsidy eligibility depends on the specific model's active state portal listing 
 - **Verified Chassis & Engine Serials:** Perfectly matching GST invoice documentation.
 - **Commercial Test Report Copy:** Readily recognized by Block Agricultural Extension Officers.
 - **Factory Protected Warranty:** 1-year engine and gearbox manufacturer warranty.
-- **Parts Support:** Order-per-sale procurement of genuine OEM-spec components via verified supplier networks.
+- **Parts Support:** Confirmed-order dispatch procurement of genuine OEM-spec components via verified supplier networks.
 
 Contact KrishiGears sales or your local authorized dealer for an official proforma quotation and test certificate pack.
 
@@ -3565,7 +3565,7 @@ Browse eligible machine categories on [West Bengal Dealer Network](/dealer/west-
 | **KrishiGears KG-FD80 (Industrial)** | 80 Trays | Commercial dehydration units & FPOs | **₹1,76,000** |
 | **KrishiGears KG-FD116 (Industrial)** | 116 Trays | High-volume onion, garlic, ginger & herb plants | **₹2,09,340** |
 
-*Confirm exact freight, electrical phase requirement, tray dimensions, and dispatch timing in your GST quotation before ordering. Machines are ordered per confirmed sale.*
+*Confirm exact freight, electrical phase requirement, tray dimensions, and dispatch timing in your GST quotation before ordering. Machines are dispatched against confirmed order.*
 
 ## 2. Vegetable & Fruit Dehydrator vs Freeze Dryer: Which Should You Buy?
 

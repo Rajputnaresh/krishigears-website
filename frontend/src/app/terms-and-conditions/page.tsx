@@ -46,7 +46,7 @@ export default function TermsAndConditionsPage() {
           <li><strong>Consumer &amp; Retail E-Commerce (FarmingTools.in):</strong> Serving individual farmers, landscapers, and orchardists across India with direct parcel dispatches, genuine attachments, handheld sprayers, and brush cutter components.</li>
         </ul>
         <p className="leading-relaxed text-zinc-300 text-sm">
-          All machines are ordered per confirmed sale and undergo pre-dispatch quality verification at the assigned partner OEM dispatch depot prior to crating and transport handover.
+          All machines are dispatched against confirmed order and undergo pre-dispatch quality verification at the assigned partner OEM dispatch depot prior to crating and transport handover.
         </p>
       </section>
 
