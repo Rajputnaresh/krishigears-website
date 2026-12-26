@@ -15,6 +15,7 @@ const staticRoutes = [
   { path: '/products', prio: '0.9', freq: 'weekly' },
   { path: '/locations', prio: '0.8', freq: 'weekly' },
   { path: '/warranty-and-support', prio: '0.8', freq: 'monthly' },
+  { path: '/brochures', prio: '0.85', freq: 'monthly' },
   { path: '/blog', prio: '0.8', freq: 'weekly' },
   { path: '/glossary', prio: '0.85', freq: 'weekly' },
   { path: '/contact', prio: '0.8', freq: 'monthly' },

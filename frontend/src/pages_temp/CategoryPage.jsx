@@ -3,8 +3,9 @@ import Image from "next/image";
 import { useSyncExternalStore, useMemo } from "react";
 import Link from "next/link";
 import { useParams } from "next/navigation";
-import { ChevronRight, Search, X, SlidersHorizontal, RotateCcw } from "lucide-react";
+import { ChevronRight, Search, X, SlidersHorizontal, RotateCcw, FileDown } from "lucide-react";
 import { CATEGORIES, COMPANY, PRODUCTS, farmingtoolsCategoryUrl } from "@/data/catalog";
+import { brochuresForCategory } from "@/data/brochures";
 import EnquiryDialog from "@/components/EnquiryDialog";
 import ProductCard from "@/components/ProductCard";
 import WhatsAppIcon from "@/components/WhatsAppIcon";
@@ -20,6 +21,7 @@ export default function CategoryPage() {
   const { slug } = useParams();
   const category = CATEGORIES.find((c) => c.slug === slug);
   const items = category ? PRODUCTS.filter((p) => p.category === slug) : [];
+  const catBrochures = category ? brochuresForCategory(slug) : [];
 
   if (!category) {
     return (
@@ -125,6 +127,12 @@ export default function CategoryPage() {
                     <a href={farmingtoolsCategoryUrl(category.slug)} target="_blank" rel="noopener noreferrer" data-testid="cat-buy-online-btn" className="hover:text-lime-400 underline underline-offset-4">
                       FarmingTools Retail ↗
                     </a>
+                    {catBrochures.map((b) => (
+                      <a key={b.slug} href={b.file} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-lime-400 hover:text-lime-300 underline underline-offset-4">
+                        <FileDown className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+                        <span>{catBrochures.length === 1 ? "Download Verified Brochure (PDF)" : `${b.title} (PDF)`}</span>
+                      </a>
+                    ))}
                   </div>
                 </div>
               )}

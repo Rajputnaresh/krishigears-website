@@ -4,6 +4,7 @@ import { notFound } from 'next/navigation';
 import { clampTitle, clampDescription } from "@/lib/seo-metadata";
 import Page from "@/pages_temp/CategoryPage.jsx";
 import { CATEGORIES, PRODUCTS } from "@/data/catalog";
+import { brochuresForEnquiry } from "@/data/brochures";
 import equipmentEnquiries from "@/data/equipmentEnquiries.json";
 import Link from "next/link";
 
@@ -142,7 +143,20 @@ export default async function CategoryDetailPage({
           <h1 className="text-4xl font-bold">{enquiry.name}</h1>
           <p className="font-semibold">{enquiry.audience}</p>
           <p>{enquiry.intro}</p>
-          <Link href="/bulk-order" className="inline-flex min-h-11 items-center rounded bg-emerald-700 px-5 font-semibold text-white">Request a quote</Link>
+          <div className="flex flex-wrap gap-3">
+            <Link href="/bulk-order" className="inline-flex min-h-11 items-center rounded bg-emerald-700 px-5 font-semibold text-white">Request a quote</Link>
+            {brochuresForEnquiry(slug).map((b) => (
+              <a
+                key={b.slug}
+                href={b.file}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex min-h-11 items-center rounded border border-emerald-700 px-5 font-semibold text-emerald-700 hover:bg-emerald-50"
+              >
+                Download Verified Brochure (PDF · {b.sizeKb} KB)
+              </a>
+            ))}
+          </div>
         </header>
         <section className="space-y-3">
           <h2 className="text-2xl font-semibold">{enquiry.contextTitle}</h2>
