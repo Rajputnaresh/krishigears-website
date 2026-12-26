@@ -120,6 +120,18 @@ export const VERIFIED_BROCHURES: BrochureItem[] = [
     categorySlugs: ["farm-machinery"],
     enquirySlugs: [],
   },
+  {
+    slug: "material-handling-equipment",
+    file: "/brochures/material-handling-equipment.pdf",
+    title: "Material Handling Equipment (MHE)",
+    subtitle: "Hand/scale/scissor/reel pallet trucks, hydraulic stackers, drum handlers, scissor lift tables & platform trolleys.",
+    models: "19 Series · 46 SKUs",
+    hsnNote: "HSN 8427 / 8716 · 18% GST*",
+    sizeKb: 754,
+    waKeyword: "MHE",
+    categorySlugs: ["material-handling-equipment"],
+    enquirySlugs: [],
+  },
 ];
 
 export function brochuresForCategory(slug: string): BrochureItem[] {
@@ -164,6 +176,9 @@ export function brochuresForProduct(product: {
   }
   if (cat === "power-weeders" || txt.includes("power weeder") || txt.includes("power tiller") || txt.includes("weeder")) {
     return txt.includes("diesel") ? bySlug("x1-diesel-back-rotary-weeders") : bySlug("power-weeders-centre-rotary-range");
+  }
+  if (cat === "material-handling-equipment" || txt.includes("mhe-") || txt.includes("pallet truck") || txt.includes("pallet stacker") || txt.includes("drum stacker") || txt.includes("drum trolley") || txt.includes("drum carrier") || txt.includes("drum tipper") || txt.includes("scissor lift") || txt.includes("scissor table") || txt.includes("platform trolley") || txt.includes("hydraulic stacker")) {
+    return bySlug("material-handling-equipment");
   }
   return [];
 }

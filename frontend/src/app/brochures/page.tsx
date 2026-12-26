@@ -7,7 +7,7 @@ import { VERIFIED_BROCHURES } from "@/data/brochures";
 export const metadata: Metadata = {
   title: "Verified Product Brochures (PDF)",
   description:
-    "Download 9 verified KrishiGears machinery specification brochures (zero fabricated specs, GST-ready quotation format) for trenchers, dehydrators, power weeders, reapers, brush cutters, augers, chainsaws and chaff cutters.",
+    "Download 10 verified KrishiGears machinery specification brochures (zero fabricated specs, GST-ready quotation format) for trenchers, dehydrators, power weeders, reapers, brush cutters, augers, chainsaws, chaff cutters and material handling equipment.",
   alternates: { canonical: "https://krishigears.com/brochures" },
 };
 
