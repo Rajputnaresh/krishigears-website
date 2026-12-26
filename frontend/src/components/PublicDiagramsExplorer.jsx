@@ -93,7 +93,7 @@ export default function PublicDiagramsExplorer({ initialModel = "KG-186-BR" }) {
               {models.length || 20} Machine <span className="text-lime-400">Sub-Assembly Maps</span>
             </h2>
             <p className="mt-2 text-sm text-zinc-400 leading-relaxed max-w-[52ch] text-pretty">
-              Live quote-only BOM callouts ({totalHotspots || 136} positions) synced from KrishiGears ERP — exploded line-art live for the top 6 models. Green pins jump straight into the generic <span className="font-mono text-zinc-200">L-SKU</span> directory above without losing your RFQ list.
+              Live quote-only BOM callouts ({totalHotspots || 136} positions) synced from KrishiGears ERP — exploded CAD line-art live for all 20 machines. Green pins jump straight into the generic <span className="font-mono text-zinc-200">L-SKU</span> directory above without losing your RFQ list.
             </p>
           </div>
           {selectedCode && (

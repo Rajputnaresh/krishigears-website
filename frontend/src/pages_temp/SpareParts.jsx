@@ -8,6 +8,7 @@ import InteractiveSparesTriage from "@/components/InteractiveSparesTriage";
 import MaintenanceKitsSection from "@/components/MaintenanceKitsSection";
 import GenericSparesDirectory from "@/components/GenericSparesDirectory";
 import PublicDiagramsExplorer from "@/components/PublicDiagramsExplorer";
+import EngineCodeLinks from "@/components/EngineCodeLinks";
 import { trackWhatsAppClick } from "@/lib/analytics";
 import { CITY_STATE_MAP } from "@/data/cityStateMap";
 import { pickRandom } from "@/lib/random";
@@ -187,6 +188,13 @@ export default function SpareParts() {
               </div>
             </div>
           </div>
+        </div>
+      </section>
+
+      <section className="bg-black border-t border-zinc-800 px-6 py-5">
+        <div className="max-w-[1400px] mx-auto flex flex-wrap items-center justify-between gap-3">
+          <h2 className="text-xs font-extrabold text-zinc-200">Browse by Engine Code</h2>
+          <EngineCodeLinks />
         </div>
       </section>
 

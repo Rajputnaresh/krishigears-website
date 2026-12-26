@@ -12,6 +12,7 @@ import PowerWeederGuide from "@/components/PowerWeederGuide";
 import GenericSparesDirectory from "@/components/GenericSparesDirectory";
 import PublicDiagramsExplorer from "@/components/PublicDiagramsExplorer";
 import MaintenanceKitsSection from "@/components/MaintenanceKitsSection";
+import EngineCodeLinks from "@/components/EngineCodeLinks";
 import { productSpecifications, POWER_WEEDER_FAQS, CATEGORY_FAQS } from "@/lib/product-specifications.mjs";
 import { trackWhatsAppClick } from "@/lib/analytics";
 
@@ -141,6 +142,12 @@ export default function CategoryPage() {
 
       {isSparesRoute && (
         <>
+          <section className="bg-surface border-t border-zinc-800 px-6 py-5">
+            <div className="max-w-[1400px] mx-auto flex flex-wrap items-center justify-between gap-3">
+              <h2 className="text-xs font-extrabold text-zinc-200">Shop by Engine Code</h2>
+              <EngineCodeLinks />
+            </div>
+          </section>
           <GenericSparesDirectory location="India" />
           <MaintenanceKitsSection location="India" />
           <PublicDiagramsExplorer initialModel="KG-186-BR" />
