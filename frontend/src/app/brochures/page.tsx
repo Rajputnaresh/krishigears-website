@@ -33,7 +33,7 @@ export default function BrochuresPage() {
       <section className="rounded-2xl border border-lime-500/50 bg-lime-500/10 p-6 md:p-7 flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
         <div className="space-y-1 max-w-2xl">
           <div className="text-xs font-mono font-bold uppercase tracking-wider text-lime-400">
-            All-In-One Master Catalog · 30 Pages · 12 Chapters · 4.9 MB Searchable PDF (v2.0)
+            All-In-One Master Catalog · 30 Pages · 12 Chapters · 4.8 MB Searchable PDF (v2.1)
           </div>
           <h2 className="font-display text-2xl font-black text-white">
             KrishiGears Complete Product Catalog 2026
