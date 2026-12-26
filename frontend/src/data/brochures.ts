@@ -129,3 +129,41 @@ export function brochuresForCategory(slug: string): BrochureItem[] {
 export function brochuresForEnquiry(slug: string): BrochureItem[] {
   return VERIFIED_BROCHURES.filter((b) => b.enquirySlugs.includes(slug));
 }
+
+export function brochuresForProduct(product: {
+  slug?: string;
+  name?: string;
+  category?: string;
+  brand?: string;
+} | null | undefined): BrochureItem[] {
+  if (!product) return [];
+  const cat = String(product.category || "").toLowerCase();
+  if (cat === "power-weeder-spare-parts") return [];
+  const txt = `${product.slug || ""} ${product.name || ""} ${product.brand || ""}`.toLowerCase();
+  if (/\b(spare|carburetor|recoil|piston|clutch|gasket|spark plug|air filter|guide bar|blade only|bearing|cylinder kit|seal kit|harness|trimmer line)\b/.test(txt)) {
+    return [];
+  }
+  const bySlug = (s: string) => VERIFIED_BROCHURES.filter((b) => b.slug === s);
+  if (txt.includes("tr15d") || txt.includes("tr-15d") || txt.includes("tr150") || txt.includes("portable chain trencher") || txt.includes("portable trencher")) return bySlug("kg-tr15d-portable-chain-trencher");
+  if (txt.includes("dehydrator")) return bySlug("food-dehydrators-range");
+  if (txt.includes("vardhman")) return bySlug("vardhman-crop-reapers");
+  if (txt.includes("mw-70") || txt.includes("mw70") || txt.includes("earth auger") || txt.includes("earthing") || txt.includes("post hole") || txt.includes("ea63") || txt.includes("ea70") || txt.includes("lmp-212") || cat === "earth-augers") {
+    return bySlug("earth-augers-and-land-tools");
+  }
+  if (txt.includes("brush cutter") || txt.includes("crop cutter") || txt.includes("gx35lt") || txt.includes("bch-430") || txt.includes("bch-520") || txt.includes("x1-630") || txt.includes("gx50lt") || cat === "brush-cutters") {
+    return bySlug("x1-brush-cutters");
+  }
+  if (txt.includes("chainsaw") || txt.includes("chain saw") || txt.includes("tea harvester") || txt.includes("x1-5900") || txt.includes("x1-6200") || txt.includes("x1-6258") || txt.includes("x1-6500") || txt.includes("x1-7200")) {
+    return bySlug("x1-chainsaws-and-tea-harvesters");
+  }
+  if (txt.includes("wood chipper") || txt.includes("chaff cutter") || txt.includes("sz15p") || txt.includes("sz30p") || txt.includes("9z-")) {
+    return bySlug("x1-wood-chippers-and-chaff-cutters");
+  }
+  if (txt.includes("back rotary") || txt.includes("back-rotary") || txt.includes("rear rotary") || txt.includes("rear-rotary") || txt.includes("186br") || txt.includes("186-br") || txt.includes("188d") || txt.includes("1350") || txt.includes("1000d") || txt.includes("1050d") || txt.includes("1150d")) {
+    return bySlug("x1-diesel-back-rotary-weeders");
+  }
+  if (cat === "power-weeders" || txt.includes("power weeder") || txt.includes("power tiller") || txt.includes("weeder")) {
+    return txt.includes("diesel") ? bySlug("x1-diesel-back-rotary-weeders") : bySlug("power-weeders-centre-rotary-range");
+  }
+  return [];
+}

@@ -4,8 +4,9 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { useParams } from "next/navigation";
-import { Check, ChevronRight, ShieldCheck, Award, Truck, Wrench, Phone, FileText, Play, Video, ExternalLink } from "lucide-react";
+import { Check, ChevronRight, ShieldCheck, Award, Truck, Wrench, Phone, FileText, FileDown, Play, Video, ExternalLink } from "lucide-react";
 import { CATEGORIES, COMPANY, PRODUCTS, farmingtoolsProductUrl } from "@/data/catalog";
+import { brochuresForProduct } from "@/data/brochures";
 import EnquiryDialog from "@/components/EnquiryDialog";
 import WhatsAppIcon from "@/components/WhatsAppIcon";
 import { apiClient } from "@/lib/api";
@@ -307,6 +308,26 @@ export default function ProductDetail() {
                 Browse retail listing →
               </a>
             </div>
+
+            {brochuresForProduct(product).map((b) => (
+              <div key={b.slug} className="mt-4 p-4 rounded-xl border border-lime-500/35 bg-zinc-900/70 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <div>
+                  <div className="text-[11px] font-bold text-lime-400 uppercase tracking-wider">Verified Specification Brochure (PDF)</div>
+                  <div className="text-sm font-bold text-white mt-0.5">{b.title}</div>
+                  <p className="text-xs text-zinc-400 mt-0.5">{b.models} · {b.sizeKb} KB · No prices printed — confirm freight &amp; GST on quote.</p>
+                </div>
+                <a
+                  href={b.file}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-testid="product-brochure-btn"
+                  className="shrink-0 px-4 py-2.5 bg-lime-500 hover:bg-lime-400 text-black text-xs font-extrabold rounded-lg transition inline-flex items-center justify-center gap-1.5 whitespace-nowrap"
+                >
+                  <FileDown className="h-4 w-4 shrink-0" aria-hidden="true" />
+                  Download PDF
+                </a>
+              </div>
+            ))}
 
             {product.brand && product.brand !== "KrishiGears" && (
               <div className="mt-4 p-4 rounded-xl border border-lime-500/30 bg-lime-500/5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
