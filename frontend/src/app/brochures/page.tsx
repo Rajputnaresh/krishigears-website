@@ -7,7 +7,7 @@ import { VERIFIED_BROCHURES } from "@/data/brochures";
 export const metadata: Metadata = {
   title: "Verified Product Brochures (PDF)",
   description:
-    "Download 10 verified KrishiGears machinery specification brochures and the 30-page 2026 Master Catalog PDF for trenchers, weeders, reapers, dehydrators & MHE.",
+    "Download 13 verified KrishiGears machinery specification brochures and the 34-page 2026 Master Catalog PDF for trenchers, weeders, reapers, sprayers, pumps, food processing, dehydrators & MHE.",
   alternates: { canonical: "https://krishigears.com/brochures" },
 };
 
@@ -23,7 +23,7 @@ export default function BrochuresPage() {
           KrishiGears Product Brochures
         </h1>
         <p className="text-zinc-300 leading-relaxed text-base">
-          4-page specification brochures compiled strictly from verified supplier datasheets — no prices printed so
+          Verified category-wise specification brochures compiled strictly from supplier datasheets — no prices printed so
           every quotation reflects current freight, GST, and exact configuration. Official GST billing by{" "}
           <strong className="text-white">{COMPANY.legalName}</strong> (GSTIN:{" "}
           <span className="font-mono">{COMPANY.gst}</span>).
@@ -33,15 +33,16 @@ export default function BrochuresPage() {
       <section className="rounded-2xl border border-lime-500/50 bg-lime-500/10 p-6 md:p-7 flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
         <div className="space-y-1 max-w-2xl">
           <div className="text-xs font-mono font-bold uppercase tracking-wider text-lime-400">
-            All-In-One Master Catalog · 30 Pages · 12 Chapters · 4.8 MB Searchable PDF (v2.1)
+            All-In-One Master Catalog · 34 Pages · 14 Chapters · 5.2 MB Searchable PDF (v3.0)
           </div>
           <h2 className="font-display text-2xl font-black text-white">
             KrishiGears Complete Product Catalog 2026
           </h2>
           <p className="text-sm text-zinc-200">
-            Full category-wise specification book combining all 10 verified photo brochure chapters (trenchers, dehydrators,
-            weeders, reapers, brush cutters, augers, chainsaws, tea harvesters, chippers, chaff cutters &amp; MHE) with all
-            93 commercial food processing lines (222 SKUs) and additional active KrishiGears models. No prices printed.
+            Full category-wise specification book combining all 12 verified photo brochure chapters (trenchers, dehydrators,
+            weeders, reapers, brush cutters, augers, chainsaws, tea harvesters, chippers, chaff cutters, MHE, sprayers/HTP
+            &amp; water pumps/washers) with all 93 commercial food processing lines (222 SKUs), X1-RM40 rice mill &amp;
+            additional active KrishiGears models. No prices printed.
           </p>
         </div>
         <a

@@ -127,9 +127,45 @@ export const VERIFIED_BROCHURES: BrochureItem[] = [
     subtitle: "Hand/scale/scissor/reel pallet trucks, hydraulic stackers, drum handlers, scissor lift tables & platform trolleys.",
     models: "19 Series · 46 SKUs",
     hsnNote: "HSN 8427 / 8716 · 18% GST*",
-    sizeKb: 754,
+    sizeKb: 760,
     waKeyword: "MHE",
     categorySlugs: ["material-handling-equipment"],
+    enquirySlugs: [],
+  },
+  {
+    slug: "x1-sprayers-and-htp-pumps",
+    file: "/brochures/x1-sprayers-and-htp-pumps.pdf",
+    title: "X1 Power Sprayers, HTP Pumps & Spray Hoses",
+    subtitle: "2-stroke & 4-stroke portable sprayers, 25 L knapsack unit, bare HTP 22/30 mm pumps, petrol & electric HTP frames, and 3-layer / 5-ply hoses.",
+    models: "4 Sprayers · 6 HTP · 2 Hoses",
+    hsnNote: "HSN 8424 / 8413 / 3917 · Confirm w/ CA",
+    sizeKb: 1058,
+    waKeyword: "X1SPRAYER",
+    categorySlugs: ["sprayers", "htp-sprayers", "farm-machinery"],
+    enquirySlugs: [],
+  },
+  {
+    slug: "x1-water-pumps-and-pressure-washers",
+    file: "/brochures/x1-water-pumps-and-pressure-washers.pdf",
+    title: "X1 Water Pumps, Pressure Washers & Petrol Engines",
+    subtitle: "1\" to 3\" petrol irrigation water pumps, 220V electric high-pressure washers, and standalone 168F/170F/170T 4-stroke engines.",
+    models: "6 Pumps · 3 Washers · 3 Engines",
+    hsnNote: "HSN 8413 / 8424 / 8407 · Confirm w/ CA",
+    sizeKb: 1003,
+    waKeyword: "X1PUMP",
+    categorySlugs: ["water-pumps", "farm-machinery"],
+    enquirySlugs: [],
+  },
+  {
+    slug: "food-processing-machinery-kg-fp",
+    file: "/brochures/food-processing-machinery-kg-fp.pdf",
+    title: "Commercial Food Processing, Kitchen & Rice Mill",
+    subtitle: "Complete 9-page specification directory of all 93 KG-FP lines (222 SKUs), Valona Milky/Pipe/Rod churners & X1-RM40 electric rice mill.",
+    models: "93 KG-FP Lines (222 SKUs) + RM40",
+    hsnNote: "HSN 8437 / 8438 / 8419 · Confirm w/ CA",
+    sizeKb: 1079,
+    waKeyword: "FOODPROC",
+    categorySlugs: ["food-processing-machinery", "commercial-contractor-fleet"],
     enquirySlugs: [],
   },
 ];
@@ -179,6 +215,15 @@ export function brochuresForProduct(product: {
   }
   if (cat === "material-handling-equipment" || txt.includes("mhe-") || txt.includes("pallet truck") || txt.includes("pallet stacker") || txt.includes("drum stacker") || txt.includes("drum trolley") || txt.includes("drum carrier") || txt.includes("drum tipper") || txt.includes("scissor lift") || txt.includes("scissor table") || txt.includes("platform trolley") || txt.includes("hydraulic stacker")) {
     return bySlug("material-handling-equipment");
+  }
+  if (cat === "sprayers" || cat === "htp-sprayers" || txt.includes("ps34f") || txt.includes("ps35d") || txt.includes("ps35n") || txt.includes("ks35") || txt.includes("psk22") || txt.includes("psk30") || txt.includes("pse22") || txt.includes("pse-30") || txt.includes("htp-22") || txt.includes("htp-30") || txt.includes("power sprayer") || txt.includes("htp pump") || txt.includes("htp sprayer") || txt.includes("spray hose")) {
+    return bySlug("x1-sprayers-and-htp-pumps");
+  }
+  if (cat === "water-pumps" || cat === "pressure-washers" || txt.includes("wp20") || txt.includes("wp30") || txt.includes("wp10") || txt.includes("wp15") || txt.includes("water pump") || txt.includes("pressure washer") || txt.includes("pw-160") || txt.includes("pw-180") || txt.includes("pw-280") || txt.includes("x1-170f") || txt.includes("x1-168f") || txt.includes("x1-170t")) {
+    return bySlug("x1-water-pumps-and-pressure-washers");
+  }
+  if (cat === "food-processing-machinery" || cat === "rice-mills" || txt.includes("kg-fp-") || txt.includes("rm40") || txt.includes("rice mill") || txt.includes("pulveriser") || txt.includes("flour mill") || txt.includes("dough kneader") || txt.includes("valona") || txt.includes("madhani") || txt.includes("bain marie") || txt.includes("khoya") || txt.includes("mawa")) {
+    return bySlug("food-processing-machinery-kg-fp");
   }
   return [];
 }
