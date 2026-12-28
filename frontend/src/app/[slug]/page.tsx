@@ -135,7 +135,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 
   const rawDesc = isSpareParts
     ? (isIndia
-        ? `Factory wholesale OEM power weeder spare parts across India. Carburetors, recoil starters, gearboxes & blades procured per order from vetted component suppliers.`
+        ? `Factory wholesale OEM power weeder spare parts across India. Carburetors, recoil starters, gearboxes & blades supplied PAN-India with GST billing.`
         : `Factory wholesale OEM power weeder spare parts in ${locationName}, ${locationData.state}. Carburetors, recoil starters & gearbox components supplied PAN-India with GST billing.`)
     : (isIndia
         ? `Pan-India B2B supply of KrishiGears ${category.name}. Heavy-duty commercial farm machinery engineered for Indian soils with SMAM subsidy guidance.`

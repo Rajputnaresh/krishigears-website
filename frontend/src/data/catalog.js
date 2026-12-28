@@ -787,7 +787,7 @@ const CURATED_PRODUCTS = [
     "benefits": [
       "OEM dimensional specifications; verify measurements on your existing part before ordering",
       "High-carbon and heat-treated metallurgy for extended operating life",
-      "Genuine replacement spare parts procured per order"
+      "Genuine replacement spare parts (PAN-India GST supply)"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8407",
@@ -827,7 +827,7 @@ const CURATED_PRODUCTS = [
     "benefits": [
       "OEM dimensional specifications; verify measurements on your existing part before ordering",
       "High-carbon and heat-treated metallurgy for extended operating life",
-      "Genuine replacement spare parts procured per order"
+      "Genuine replacement spare parts (PAN-India GST supply)"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8407",
@@ -866,7 +866,7 @@ const CURATED_PRODUCTS = [
     "benefits": [
       "OEM dimensional specifications; verify measurements on your existing part before ordering",
       "High-carbon and heat-treated metallurgy for extended operating life",
-      "Genuine replacement spare parts procured per order"
+      "Genuine replacement spare parts (PAN-India GST supply)"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8407",
@@ -906,7 +906,7 @@ const CURATED_PRODUCTS = [
     "benefits": [
       "OEM dimensional specifications; verify measurements on your existing part before ordering",
       "High-carbon and heat-treated metallurgy for extended operating life",
-      "Genuine replacement spare parts procured per order"
+      "Genuine replacement spare parts (PAN-India GST supply)"
     ],
     "warranty": "Covered against physical transit damage when reported upon delivery",
     "hsn": "8432",
@@ -952,7 +952,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -1066,7 +1066,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -1124,7 +1124,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -1183,7 +1183,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -1241,7 +1241,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -1304,7 +1304,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -1367,7 +1367,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -1425,7 +1425,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -1485,7 +1485,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -1545,7 +1545,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -1606,7 +1606,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -1667,7 +1667,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -1725,7 +1725,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -1783,7 +1783,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -1841,7 +1841,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -2097,7 +2097,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -2155,7 +2155,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -2212,7 +2212,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -2269,7 +2269,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -2323,7 +2323,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -2375,7 +2375,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -2426,7 +2426,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -2477,7 +2477,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -2528,7 +2528,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -2578,7 +2578,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -2629,7 +2629,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -2680,7 +2680,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -2731,7 +2731,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -2782,7 +2782,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -2833,7 +2833,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -2883,7 +2883,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -2933,7 +2933,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -2984,7 +2984,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -3035,7 +3035,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -3086,7 +3086,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -3137,7 +3137,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -3188,7 +3188,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -3239,7 +3239,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -3290,7 +3290,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -3341,7 +3341,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -3392,7 +3392,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -3439,7 +3439,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -3490,7 +3490,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -3541,7 +3541,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -3592,7 +3592,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -3643,7 +3643,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -3693,7 +3693,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -3744,7 +3744,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -3794,7 +3794,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -3844,7 +3844,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -3895,7 +3895,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -3946,7 +3946,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Crop harvesting (Wheat, Paddy, Mustard)",
@@ -3997,7 +3997,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -4047,7 +4047,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Orchard tree pruning & thinning",
@@ -4097,7 +4097,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Estate & farmhouse lawn maintenance",
@@ -4149,7 +4149,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Fencing post hole drilling",
@@ -4199,7 +4199,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Agricultural field irrigation",
@@ -4248,7 +4248,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Crop harvesting (Wheat, Paddy, Mustard)",
@@ -4300,7 +4300,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Estate & farmhouse lawn maintenance",
@@ -4351,7 +4351,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Estate & farmhouse lawn maintenance",
@@ -4402,7 +4402,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Estate & farmhouse lawn maintenance",
@@ -4453,7 +4453,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Dairy farm cattle fodder preparation",
@@ -4499,7 +4499,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Routine seasonal maintenance & overhaul",
@@ -4508,7 +4508,7 @@ const CURATED_PRODUCTS = [
     "benefits": [
       "OEM dimensional specifications; verify measurements on your existing part before ordering",
       "High-carbon and heat-treated metallurgy for extended operating life",
-      "Genuine replacement spare parts procured per order"
+      "Genuine replacement spare parts (PAN-India GST supply)"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8467",
@@ -4548,7 +4548,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Routine seasonal maintenance & overhaul",
@@ -4557,7 +4557,7 @@ const CURATED_PRODUCTS = [
     "benefits": [
       "OEM dimensional specifications; verify measurements on your existing part before ordering",
       "High-carbon and heat-treated metallurgy for extended operating life",
-      "Genuine replacement spare parts procured per order"
+      "Genuine replacement spare parts (PAN-India GST supply)"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "",
@@ -4599,7 +4599,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Routine seasonal maintenance & overhaul",
@@ -4608,7 +4608,7 @@ const CURATED_PRODUCTS = [
     "benefits": [
       "OEM dimensional specifications; verify measurements on your existing part before ordering",
       "High-carbon and heat-treated metallurgy for extended operating life",
-      "Genuine replacement spare parts procured per order"
+      "Genuine replacement spare parts (PAN-India GST supply)"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "",
@@ -4649,7 +4649,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Routine seasonal maintenance & overhaul",
@@ -4658,7 +4658,7 @@ const CURATED_PRODUCTS = [
     "benefits": [
       "OEM dimensional specifications; verify measurements on your existing part before ordering",
       "High-carbon and heat-treated metallurgy for extended operating life",
-      "Genuine replacement spare parts procured per order"
+      "Genuine replacement spare parts (PAN-India GST supply)"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "",
@@ -4698,7 +4698,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Routine seasonal maintenance & overhaul",
@@ -4707,7 +4707,7 @@ const CURATED_PRODUCTS = [
     "benefits": [
       "OEM dimensional specifications; verify measurements on your existing part before ordering",
       "High-carbon and heat-treated metallurgy for extended operating life",
-      "Genuine replacement spare parts procured per order"
+      "Genuine replacement spare parts (PAN-India GST supply)"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "",
@@ -4749,7 +4749,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Routine seasonal maintenance & overhaul",
@@ -4758,7 +4758,7 @@ const CURATED_PRODUCTS = [
     "benefits": [
       "OEM dimensional specifications; verify measurements on your existing part before ordering",
       "High-carbon and heat-treated metallurgy for extended operating life",
-      "Genuine replacement spare parts procured per order"
+      "Genuine replacement spare parts (PAN-India GST supply)"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "",
@@ -4799,7 +4799,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Routine seasonal maintenance & overhaul",
@@ -4808,7 +4808,7 @@ const CURATED_PRODUCTS = [
     "benefits": [
       "OEM dimensional specifications; verify measurements on your existing part before ordering",
       "High-carbon and heat-treated metallurgy for extended operating life",
-      "Genuine replacement spare parts procured per order"
+      "Genuine replacement spare parts (PAN-India GST supply)"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "",
@@ -4850,7 +4850,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Routine seasonal maintenance & overhaul",
@@ -4859,7 +4859,7 @@ const CURATED_PRODUCTS = [
     "benefits": [
       "OEM dimensional specifications; verify measurements on your existing part before ordering",
       "High-carbon and heat-treated metallurgy for extended operating life",
-      "Genuine replacement spare parts procured per order"
+      "Genuine replacement spare parts (PAN-India GST supply)"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "",
@@ -4900,7 +4900,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Routine seasonal maintenance & overhaul",
@@ -4909,7 +4909,7 @@ const CURATED_PRODUCTS = [
     "benefits": [
       "OEM dimensional specifications; verify measurements on your existing part before ordering",
       "High-carbon and heat-treated metallurgy for extended operating life",
-      "Genuine replacement spare parts procured per order"
+      "Genuine replacement spare parts (PAN-India GST supply)"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "",
@@ -4950,7 +4950,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Routine seasonal maintenance & overhaul",
@@ -4959,7 +4959,7 @@ const CURATED_PRODUCTS = [
     "benefits": [
       "OEM dimensional specifications; verify measurements on your existing part before ordering",
       "High-carbon and heat-treated metallurgy for extended operating life",
-      "Genuine replacement spare parts procured per order"
+      "Genuine replacement spare parts (PAN-India GST supply)"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "",
@@ -5000,7 +5000,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Routine seasonal maintenance & overhaul",
@@ -5009,7 +5009,7 @@ const CURATED_PRODUCTS = [
     "benefits": [
       "OEM dimensional specifications; verify measurements on your existing part before ordering",
       "High-carbon and heat-treated metallurgy for extended operating life",
-      "Genuine replacement spare parts procured per order"
+      "Genuine replacement spare parts (PAN-India GST supply)"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "",
@@ -5049,7 +5049,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Estate & farmhouse lawn maintenance",
@@ -5099,7 +5099,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Estate & farmhouse lawn maintenance",
@@ -5150,7 +5150,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Estate & farmhouse lawn maintenance",
@@ -5201,7 +5201,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Estate & farmhouse lawn maintenance",
@@ -5252,7 +5252,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Estate & farmhouse lawn maintenance",
@@ -5303,7 +5303,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Estate & farmhouse lawn maintenance",
@@ -5354,7 +5354,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Estate & farmhouse lawn maintenance",
@@ -5405,7 +5405,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Estate & farmhouse lawn maintenance",
@@ -5456,7 +5456,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Estate & farmhouse lawn maintenance",
@@ -5506,7 +5506,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Estate & farmhouse lawn maintenance",
@@ -5557,7 +5557,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Estate & farmhouse lawn maintenance",
@@ -5607,7 +5607,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Estate & farmhouse lawn maintenance",
@@ -5658,7 +5658,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Estate & farmhouse lawn maintenance",
@@ -5710,7 +5710,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Estate & farmhouse lawn maintenance",
@@ -5761,7 +5761,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Estate & farmhouse lawn maintenance",
@@ -5812,7 +5812,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Estate & farmhouse lawn maintenance",
@@ -5863,7 +5863,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Estate & farmhouse lawn maintenance",
@@ -5915,7 +5915,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Estate & farmhouse lawn maintenance",
@@ -5967,7 +5967,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Estate & farmhouse lawn maintenance",
@@ -6019,7 +6019,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Estate & farmhouse lawn maintenance",
@@ -6071,7 +6071,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Estate & farmhouse lawn maintenance",
@@ -6123,7 +6123,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Estate & farmhouse lawn maintenance",
@@ -6175,7 +6175,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Estate & farmhouse lawn maintenance",
@@ -6226,7 +6226,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Estate & farmhouse lawn maintenance",
@@ -6277,7 +6277,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Commercial farm maintenance",
@@ -6326,7 +6326,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Estate & farmhouse lawn maintenance",
@@ -6377,7 +6377,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Estate & farmhouse lawn maintenance",
@@ -6429,7 +6429,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Estate & farmhouse lawn maintenance",
@@ -6480,7 +6480,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Estate & farmhouse lawn maintenance",
@@ -6532,7 +6532,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Crop harvesting (Wheat, Paddy, Mustard)",
@@ -6579,7 +6579,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Estate & farmhouse lawn maintenance",
@@ -6630,7 +6630,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Estate & farmhouse lawn maintenance",
@@ -6681,7 +6681,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Estate & farmhouse lawn maintenance",
@@ -6733,7 +6733,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Estate & farmhouse lawn maintenance",
@@ -6785,7 +6785,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Estate & farmhouse lawn maintenance",
@@ -6836,7 +6836,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Crop harvesting (Wheat, Paddy, Mustard)",
@@ -6887,7 +6887,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Estate & farmhouse lawn maintenance",
@@ -6938,7 +6938,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Estate & farmhouse lawn maintenance",
@@ -6989,7 +6989,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Estate & farmhouse lawn maintenance",
@@ -7040,7 +7040,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Crop harvesting (Wheat, Paddy, Mustard)",
@@ -7091,7 +7091,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Crop harvesting (Wheat, Paddy, Mustard)",
@@ -7142,7 +7142,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Crop harvesting (Wheat, Paddy, Mustard)",
@@ -7193,7 +7193,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Crop harvesting (Wheat, Paddy, Mustard)",
@@ -7243,7 +7243,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Crop harvesting (Wheat, Paddy, Mustard)",
@@ -7294,7 +7294,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Crop harvesting (Wheat, Paddy, Mustard)",
@@ -7345,7 +7345,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Crop harvesting (Wheat, Paddy, Mustard)",
@@ -7397,7 +7397,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Crop harvesting (Wheat, Paddy, Mustard)",
@@ -7449,7 +7449,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Crop harvesting (Wheat, Paddy, Mustard)",
@@ -7500,7 +7500,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Crop harvesting (Wheat, Paddy, Mustard)",
@@ -7552,7 +7552,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Crop harvesting (Wheat, Paddy, Mustard)",
@@ -7603,7 +7603,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Crop harvesting (Wheat, Paddy, Mustard)",
@@ -7654,7 +7654,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Crop harvesting (Wheat, Paddy, Mustard)",
@@ -7705,7 +7705,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Crop harvesting (Wheat, Paddy, Mustard)",
@@ -7752,7 +7752,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Crop harvesting (Wheat, Paddy, Mustard)",
@@ -7799,7 +7799,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Crop harvesting (Wheat, Paddy, Mustard)",
@@ -7850,7 +7850,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Crop harvesting (Wheat, Paddy, Mustard)",
@@ -7901,7 +7901,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Crop harvesting (Wheat, Paddy, Mustard)",
@@ -7948,7 +7948,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Crop harvesting (Wheat, Paddy, Mustard)",
@@ -7995,7 +7995,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Crop harvesting (Wheat, Paddy, Mustard)",
@@ -8043,7 +8043,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Crop harvesting (Wheat, Paddy, Mustard)",
@@ -8101,7 +8101,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -8160,7 +8160,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -8214,7 +8214,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Paddy (Rice) harvesting",
@@ -8268,7 +8268,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Paddy (Rice) harvesting",
@@ -8322,7 +8322,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Paddy (Rice) harvesting",
@@ -8377,7 +8377,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Paddy (Rice) harvesting",
@@ -8434,7 +8434,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Paddy (Rice) harvesting",
@@ -8494,7 +8494,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Paddy (Rice) harvesting",
@@ -8554,7 +8554,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Paddy (Rice) harvesting",
@@ -8617,7 +8617,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Paddy (Rice) harvesting",
@@ -8678,7 +8678,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Paddy (Rice) harvesting",
@@ -8743,7 +8743,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Paddy (Rice) harvesting",
@@ -9009,7 +9009,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -9070,7 +9070,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -9130,7 +9130,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -9192,7 +9192,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -9255,7 +9255,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -9317,7 +9317,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -9374,7 +9374,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -9432,7 +9432,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -9490,7 +9490,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -9542,7 +9542,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -9595,7 +9595,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -9656,7 +9656,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -9717,7 +9717,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -9777,7 +9777,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -9839,7 +9839,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -9897,7 +9897,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -9957,7 +9957,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -10016,7 +10016,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -10068,7 +10068,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -10126,7 +10126,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -10187,7 +10187,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -10249,7 +10249,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -10312,7 +10312,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -10372,7 +10372,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -10436,7 +10436,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -10497,7 +10497,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -10558,7 +10558,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -10619,7 +10619,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -10683,7 +10683,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -10745,7 +10745,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -10806,7 +10806,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -10865,7 +10865,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -10924,7 +10924,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -10984,7 +10984,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -11034,7 +11034,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Commercial farm maintenance",
@@ -11085,7 +11085,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Commercial farm maintenance",
@@ -11136,7 +11136,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -11189,7 +11189,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -11242,7 +11242,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -11299,7 +11299,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -11356,7 +11356,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -11414,7 +11414,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -11470,7 +11470,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",
@@ -11526,7 +11526,7 @@ const CURATED_PRODUCTS = [
       "Field-ready commercial chassis & transparent model specifications",
       "Precision-engineered transmission case for tough Indian soil",
       "PAN-India insured dispatch from KrishiGears Express Network",
-      "Genuine OEM-spec replacement spare parts procured per order"
+      "Genuine OEM-spec replacement spare parts (PAN-India GST supply)"
     ],
     "applications": [
       "Cotton & Sugarcane inter-cultivation",

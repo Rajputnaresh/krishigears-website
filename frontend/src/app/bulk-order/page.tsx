@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "Bulk Farm Machinery & Spare Parts Wholesale Supply",
-    description: "Wholesale power weeders, KG-TR15D trenchers, KG-FD16 dehydrators, reapers, rice mills & OEM spares procured per order with GST billing.",
+    description: "Wholesale power weeders, KG-TR15D trenchers, KG-FD16 dehydrators, reapers, rice mills & OEM spares supplied PAN-India with official GST billing.",
     url: "https://krishigears.com/bulk-order",
     siteName: "KrishiGears",
     images: [{ url: "/images/products/weeder.webp", width: 800, height: 600, alt: "KrishiGears Bulk Order & Wholesale Spares" }],

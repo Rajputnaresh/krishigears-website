@@ -67,7 +67,7 @@ export default function SpareParts() {
     "@type": "Service",
     "name": `KrishiGears B2B Spare Parts Procurement for ${location}`,
     "serviceType": "Agricultural Machinery Spare Parts Supply",
-    "description": `Model-verified power weeder spare parts, blade sets, engine components, and transmission kits procured per order for dealers, FPOs, and workshops serving ${location}.`,
+    "description": `Model-verified power weeder spare parts, blade sets, engine components, and transmission kits supplied PAN-India for dealers, FPOs, and workshops serving ${location}.`,
     "url": `https://krishigears.com/spare-parts/${rawSlug || citySlug}`,
     "areaServed": {
       "@type": "AdministrativeArea",

@@ -139,7 +139,7 @@ export const STATE_AGRONOMY: Record<string, StateAgronomy> = {
       },
       {
         question: "What is the warranty and service support in Haryana?",
-        answer: "KrishiGears provides a 1-year engine warranty with model-matched replacement parts procured per order across Haryana districts."
+        answer: "KrishiGears provides a 1-year standard service warranty on branded machines with model-matched replacement parts supplied PAN-India across Haryana districts."
       }
     ]
   },
