@@ -140,7 +140,7 @@ export default function Home() {
             <div className="mt-5 sm:mt-6 inline-flex flex-wrap items-center gap-2 sm:gap-3 text-xs sm:text-sm text-zinc-300 bg-zinc-950/90 border border-emerald-500/30 px-3.5 sm:px-4 py-2 sm:py-2.5 rounded-xl shadow-lg">
               <span className="text-zinc-300 font-medium">{t('hero.retailPrompt', '1 मशीन व्यक्तिगत किसान के लिए? (Retail for 1 Machine):')}</span>
               <span className="hidden sm:inline-block px-2 py-0.5 rounded text-[11px] font-bold bg-amber-500/20 text-amber-300 border border-amber-500/30">
-                Official GST Invoice • Model-Verified Specs • Order Per Sale
+                Official GST Invoice • Model-Verified Specs • PAN-India Dispatch
               </span>
               <a
                 href={FARMINGTOOLS_URL}

@@ -119,7 +119,7 @@ export default function Header() {
           <span className="text-zinc-700 hidden xl:inline">|</span>
           <span className="text-zinc-300 hidden xl:inline">Spares: availability and dispatch timing confirmed per order</span>
           <span className="text-zinc-700 hidden 2xl:inline">|</span>
-          <span className="text-zinc-400 hidden 2xl:inline">Machinery: procured from suppliers per sale</span>
+          <span className="text-zinc-400 hidden 2xl:inline">Machinery: PAN-India GST dispatch</span>
         </div>
 
         {/* Right Pinned: Language & Light/Dark Theme Controls */}

@@ -3,13 +3,13 @@ import Page from "@/pages_temp/DealerNetwork.jsx";
 
 export const metadata: Metadata = {
   title: "Dealer Enquiries & Supply Availability",
-  description: "Enquire about machinery, parts and dealership. Procured per sale; confirm supplier availability, delivery coverage and dispatch timing for your PIN code.",
+  description: "Enquire about machinery, parts and dealership with PAN-India GST supply. Confirm availability, delivery coverage and dispatch timing for your PIN code.",
   alternates: {
     canonical: "https://krishigears.com/dealer-network",
   },
   openGraph: {
     title: "Dealer Enquiries & Supply Availability",
-    description: "KrishiGears holds no stock. Machinery and parts are procured per sale. Confirm availability, delivery coverage and dispatch timing before ordering.",
+    description: "Enquire about KrishiGears machinery, parts and dealership with PAN-India GST supply. Confirm availability, delivery coverage and dispatch timing before ordering.",
     url: "https://krishigears.com/dealer-network",
     siteName: "KrishiGears",
     images: [{ url: "/images/products/weeder.webp", width: 800, height: 600, alt: "KrishiGears dealer and supply enquiries" }],

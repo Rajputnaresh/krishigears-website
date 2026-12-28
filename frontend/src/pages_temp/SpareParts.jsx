@@ -148,8 +148,7 @@ export default function SpareParts() {
             <div className="lg:col-span-4">
               <h2 className="kg-h2 mb-4">Spare Parts Sourcing for {location}</h2>
               <p className="text-zinc-300 mb-8 leading-relaxed text-pretty">
-                KrishiGears holds no stock and procures spare parts per order.
-                Send your machine model plate, shaft dimensions and part photos so our desk can verify compatibility and confirm supplier availability.
+                Send your machine model plate, shaft dimensions and part photos so our desk can verify compatibility and confirm current availability and dispatch timing.
               </p>
               <div className="p-6 bg-zinc-900 border border-zinc-800 rounded-md">
                 <h3 className="font-bold text-white mb-4 flex items-center gap-2">

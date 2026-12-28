@@ -44,7 +44,7 @@ export const metadata: Metadata = {
     url: "https://krishigears.com",
     siteName: "KrishiGears",
     title: "KrishiGears — B2B Farm Machinery & Generic Engine-Code Spares · PAN India",
-    description: "B2B agricultural machinery and generic engine-code spare parts enquiries for dealers, FPOs and contractors across India. Procured per sale; availability and dispatch timing require confirmation.",
+    description: "B2B agricultural machinery and generic engine-code spare parts enquiries for dealers, FPOs and contractors across India. Confirm live availability and dispatch timing for your PIN code.",
     images: [
       {
         url: "/logo512.png",
@@ -57,7 +57,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "KrishiGears — B2B Farm Machinery & Generic Engine-Code Spares · PAN India",
-    description: "B2B agricultural machinery and generic engine-code spare parts enquiries for dealers, FPOs and contractors across India. Procured per sale; availability and dispatch timing require confirmation.",
+    description: "B2B agricultural machinery and generic engine-code spare parts enquiries for dealers, FPOs and contractors across India. Confirm live availability and dispatch timing for your PIN code.",
     images: ["/logo512.png"],
   },
   icons: {
@@ -115,7 +115,7 @@ const organizationJsonLd = {
       "name": "KRISHIGEARS INDIA PRIVATE LIMITED — Jaipur Registered Office",
       "image": "https://krishigears.com/logo512.png",
       "telephone": "+91-6006078815",
-      "description": "Jaipur registered office. No walk-in workshop or stocked warehouse. KrishiGears holds no stock; machinery and parts are procured per sale. Confirm a repair destination with support before moving a machine.",
+      "description": "KRISHIGEARS INDIA PRIVATE LIMITED registered office in Jaipur (appointments by confirmation). Confirm dispatch or repair routing with support before visiting or sending a machine.",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Flat No.: T5-202, Mahima Shubh Nilay Apartments, Jaisinghpura, Ajmer Road",

@@ -55,7 +55,7 @@ export const POWER_WEEDER_FAQS = [
   { question: "What do tilling width and tilling depth mean?", answer: "Tilling width is the soil-working span in one pass. Tilling depth is how far the tines work below the soil surface. Both depend on the fitted blades, adjustment and soil conditions; confirm the configuration and units before ordering." },
   { question: "What is the difference between front and back rotary weeders?", answer: "Front and back rotary describe the position of the soil-working rotor relative to the machine wheels. Rotary position does not identify the transmission type. Confirm both separately for the exact model." },
   { question: "Does a backward-rotary weeder always have counter-rotating tines?", answer: "No. Rear or back rotary describes where the rotor is mounted. The direction of tine rotation is a separate specification. Ask for a model-specific manual or demonstration to confirm both." },
-  { question: "Are power weeders in stock and eligible for subsidies?", answer: "KrishiGears holds no stock: machines are ordered from suppliers per sale. Price, availability, dispatch timing and attachments require a supplier-confirmed quotation. Subsidy eligibility depends on the exact model, approved test documentation and current state scheme; it is not guaranteed." },
+  { question: "Are power weeders in stock and eligible for subsidies?", answer: "Price, availability, dispatch timing and attachments are confirmed on your written quotation. Subsidy eligibility depends on the exact model, approved test documentation and current state scheme; it is not guaranteed." },
 ];
 
 // These marketing assertions lack model-specific evidence in the catalogue.

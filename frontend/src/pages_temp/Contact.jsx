@@ -37,7 +37,7 @@ export default function Contact() {
         <div className="kg-eyebrow">Contact Us</div>
         <h1 className="kg-h1 mt-4 text-balance text-white">Let&apos;s talk about <span className="text-lime-500">your farm.</span></h1>
         <p className="text-zinc-300 mt-6 max-w-2xl leading-relaxed">
-          Sales enquiries, dealer applications, bulk quotations, warranty support — pick the channel that works for you. Machines are ordered from suppliers per sale; confirm availability and dispatch timing in your quotation.
+          Sales enquiries, dealer applications, bulk quotations, warranty support — pick the channel that works for you. Confirm availability and dispatch timing in your written quotation.
         </p>
 
         <div className="mt-12 grid lg:grid-cols-12 gap-10">
@@ -136,13 +136,13 @@ export default function Contact() {
             <div className="space-y-2 border border-zinc-850 p-4 rounded-lg bg-zinc-900/30">
               <h3 className="font-bold text-white text-sm">Office Address & Visit Enquiries</h3>
               <p className="text-zinc-400 text-xs leading-relaxed">
-                The address above is our registered office, not a walk-in showroom, stocked depot or repair workshop. Contact us by WhatsApp or phone before planning a visit; a visit is subject to confirmation.
+                The address above is our registered office. Please contact us by WhatsApp or phone before planning a visit so we can confirm scheduling and direct you to the right service hub if needed.
               </p>
             </div>
             <div className="space-y-2 border border-zinc-850 p-4 rounded-lg bg-zinc-900/30">
               <h3 className="font-bold text-white text-sm">Urgent Spare Parts Inquiries & Dispatches</h3>
               <p className="text-zinc-400 text-xs leading-relaxed">
-                Send the part photo, machine model and delivery PIN code by WhatsApp. We check supplier availability and fitment details before quoting. Procurement is per sale; dispatch and delivery timing require supplier confirmation.
+                Send the part photo, machine model and delivery PIN code by WhatsApp. We verify fitment details and availability before quoting, and confirm dispatch and delivery timing in your quotation.
               </p>
             </div>
             <div className="space-y-2 border border-zinc-850 p-4 rounded-lg bg-zinc-900/30">

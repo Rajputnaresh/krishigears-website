@@ -53,8 +53,8 @@ const STATE_DATA = {
 };
 
 const DEALER_BENEFITS = [
-  { icon: "💰", title: "Direct Factory Economics", desc: "Industry-leading margins because we operate a zero-warehouse, factory-direct supply chain" },
-  { icon: "📦", title: "On-Demand Dispatch", desc: "No dead stock. Order directly from our supplier network only when you have a confirmed sale" },
+  { icon: "💰", title: "Direct B2B Economics", desc: "Competitive dealer margins backed by an efficient, GST-documented national supply network" },
+  { icon: "📦", title: "Flexible Order Fulfillment", desc: "Order exact models per customer demand with streamlined dispatch coordination across India" },
   { icon: "🚚", title: "Documented Supply Network", desc: "Full GST invoicing, e-way bills, and transit tracking directly to your showroom" },
   { icon: "🛠️", title: "Technical Support", desc: "Access to our OEM parts network and technical troubleshooting for KG- engines" },
   { icon: "📢", title: "Local Geo-SEO Leads", desc: "We route inquiries generated from our digital platform directly to your dealership" },
@@ -63,11 +63,11 @@ const DEALER_BENEFITS = [
 
 const DEALER_REQUIREMENTS = [
   "Existing agri-input retail shop OR commercial space for showroom",
-  "Commitment to the On-Demand ordering model (No bulk speculative stocking required)",
+  "Commitment to timely order coordination and customer support",
   "GST registration and active PAN card",
   "Two-wheeler for local service calls and field demonstrations",
   "Ability to handle basic KG- engine and rotary maintenance",
-  "Working capital for placing on-demand supplier orders",
+  "Working capital for placing confirmed B2B orders",
 ];
 
 const DEALER_PROCESS = [

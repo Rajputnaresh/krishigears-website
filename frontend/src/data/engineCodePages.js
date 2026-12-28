@@ -98,7 +98,7 @@ export const ENGINE_CODE_PAGES = [
       },
       {
         q: "How does KrishiGears confirm wholesale pricing and freight?",
-        a: "Submit the part codes from this table via WhatsApp RFQ with your 6-digit pincode and quantity. We confirm live supplier stock, GST invoice terms, freight and dispatch lead time per order.",
+        a: "Submit the part codes from this table via WhatsApp RFQ with your 6-digit pincode and quantity. We confirm live availability, GST invoice terms, freight and dispatch lead time on your written quotation.",
       },
     ],
   },

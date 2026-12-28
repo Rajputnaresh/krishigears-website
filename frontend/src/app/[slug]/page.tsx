@@ -136,7 +136,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const rawDesc = isSpareParts
     ? (isIndia
         ? `Factory wholesale OEM power weeder spare parts across India. Carburetors, recoil starters, gearboxes & blades procured per order from vetted component suppliers.`
-        : `Factory wholesale OEM power weeder spare parts in ${locationName}, ${locationData.state}. Carburetors, recoil starters & gearbox components procured per order.`)
+        : `Factory wholesale OEM power weeder spare parts in ${locationName}, ${locationData.state}. Carburetors, recoil starters & gearbox components supplied PAN-India with GST billing.`)
     : (isIndia
         ? `Pan-India B2B supply of KrishiGears ${category.name}. Heavy-duty commercial farm machinery engineered for Indian soils with SMAM subsidy guidance.`
         : `B2B supply of KrishiGears ${category.name} in ${locationName}. Spec-matched for ${locationData.soil_type} and ${locationData.key_crops.slice(0, 2).join(', ')} with DBT subsidy guidance.`);
@@ -289,7 +289,7 @@ export default async function LocationCategoryPage({ params }: { params: Promise
             name: `Where can I buy original KrishiGears machinery and spare parts in ${locationName}?`,
             acceptedAnswer: {
               '@type': 'Answer',
-              text: `Genuine equipment and fitment-checked spares are supplied for enquiries in ${locationName}. KrishiGears holds no stock; equipment is procured per sale from verified OEM suppliers and dispatched directly with GST e-way bills.`
+              text: `Genuine equipment and fitment-checked spares are supplied for enquiries in ${locationName} with official GST invoicing and PAN-India dispatch with e-way bills.`
             }
           },
           {
@@ -297,7 +297,7 @@ export default async function LocationCategoryPage({ params }: { params: Promise
             name: `What is the dispatch delivery timeframe for ${locationName}?`,
             acceptedAnswer: {
               '@type': 'Answer',
-              text: `KrishiGears coordinates dispatch per confirmed sale. Availability and transit schedules require confirmation prior to order placement; delivery timeframes depend on destination freight transport transit.`
+              text: `Availability and transit schedules are confirmed on your written quotation prior to order placement; delivery timeframes depend on destination freight transport transit.`
             }
           },
           {
@@ -704,7 +704,7 @@ export default async function LocationCategoryPage({ params }: { params: Promise
                 <span className="text-lime-400 font-mono text-lg">+</span>
               </summary>
               <p className="text-zinc-400 text-xs sm:text-sm mt-3 pt-3 border-t border-zinc-800/80 leading-relaxed">
-                Genuine equipment and fitment-checked spares are supplied for commercial enquiries in {locationName}. KrishiGears holds no stock; machinery and parts are procured per sale from verified OEM suppliers and dispatched directly with GST e-way bills.
+                Genuine equipment and fitment-checked spares are supplied for commercial enquiries in {locationName} with official GST invoicing and PAN-India dispatch with e-way bills.
               </p>
             </details>
 
@@ -714,7 +714,7 @@ export default async function LocationCategoryPage({ params }: { params: Promise
                 <span className="text-lime-400 font-mono text-lg">+</span>
               </summary>
               <p className="text-zinc-400 text-xs sm:text-sm mt-3 pt-3 border-t border-zinc-800/80 leading-relaxed">
-                KrishiGears coordinates dispatch per confirmed sale. Availability and transit schedules require confirmation prior to order placement; delivery timeframes depend on destination freight transport transit.
+                Availability and transit schedules are confirmed on your written quotation prior to order placement; delivery timeframes depend on destination freight transport transit.
               </p>
             </details>
 

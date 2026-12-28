@@ -27,7 +27,7 @@ export default function PowerWeederGuide({ items }) {
         <Link href="/bulk-order" className="inline-flex min-h-11 items-center rounded-md bg-lime-500 px-4 py-2 font-semibold text-black hover:bg-lime-400">Request a dealer quotation</Link>
       </div>
       <h2 id="weeder-comparison" className="kg-h2">Compare power weeder specifications</h2>
-      <p className="text-zinc-300">Catalog specifications are listed below in their original units. KrishiGears holds no stock; machines are ordered from suppliers per sale. Confirm specifications, attachments, price and dispatch in your quotation.</p>
+      <p className="text-zinc-300">Catalog specifications are listed below in their original units. Confirm exact specifications, attachments, price and dispatch timeline in your written quotation.</p>
       <div className="overflow-x-auto rounded-lg border border-zinc-700" role="region" aria-label="Power weeder specification comparison" tabIndex={0}>
         <table className="w-full text-left text-sm">
           <caption className="p-4 text-left text-zinc-300">Model comparison from the KrishiGears catalog. A dash means the specification is not recorded; request supplier confirmation.</caption>

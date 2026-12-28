@@ -26,7 +26,7 @@ export default function DealerNetwork() {
             <div className="kg-eyebrow">Dealer & Supply Enquiries</div>
             <h1 className="kg-h1 mt-4 text-balance">Dealer enquiries & <span className="text-lime-500">supply availability.</span></h1>
             <p className="mt-6 text-zinc-300 text-lg max-w-xl leading-relaxed">
-              KrishiGears holds no stock. Machinery and parts are procured from suppliers per sale. Share your machine or part requirement and PIN code so we can confirm availability, delivery coverage and dispatch timing before you order.
+              PAN-India GST supply of agricultural machinery and engine-code spare parts. Share your machine or part requirement and PIN code so we can confirm availability, delivery coverage and dispatch timing before you order.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <Link href="/become-a-dealer" data-testid="dn-become-dealer" className="bg-lime-500 hover:bg-lime-400 text-black dark:text-black font-bold px-7 py-4 rounded-md inline-flex items-center gap-2">
@@ -77,7 +77,7 @@ export default function DealerNetwork() {
           <h2 className="kg-h2 mt-3 max-w-3xl">What to <span className="text-lime-500">confirm with us.</span></h2>
           <div className="mt-12 grid md:grid-cols-4 gap-5">
             {[
-              { i: Truck, t: "Procurement & Dispatch", d: "We hold no stock and procure per sale. Confirm supplier availability, freight and dispatch timing before ordering." },
+              { i: Truck, t: "Availability & Dispatch", d: "Confirm current availability, freight charges and estimated dispatch timeline on your written quotation before ordering." },
               { i: ShieldCheck, t: "Warranty & Service", d: "Ask for the warranty terms for your model and confirm a service destination before moving a machine." },
               { i: Headphones, t: "Requirement Details", d: "Share the machine model, part photos or specifications and your PIN code so we can review your enquiry." },
               { i: MapPin, t: "Location Confirmation", d: "Delivery coverage and any dealer or service referral require confirmation for your location and requirement." },
