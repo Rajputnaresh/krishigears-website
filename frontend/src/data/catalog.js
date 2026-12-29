@@ -339,7 +339,7 @@ export const CATEGORIES = [
     icon: Drill,
     image: COVER.earthAuger,
     featured: true,
-    short: "15 HP self-propelled portable chain trenchers (KG-TR15D), 20-ft deep solar earthing rigs (KG-EEA700), and SUS304 commercial food dehydrators.",
+    short: "15 HP self-propelled portable chain trenchers (KG-TR15D), 20-ft deep solar earthing rigs (KG-EEA700), and stainless steel commercial food dehydrators.",
   },
   {
     slug: "earth-augers",

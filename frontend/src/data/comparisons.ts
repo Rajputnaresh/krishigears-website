@@ -349,7 +349,7 @@ export const COMPARISON_PAGES: ComparisonPageData[] = [
     keywords: [
       "food dehydrator vs solar dryer india",
       "commercial food dehydrator price india 2026",
-      "sus304 food dehydrator kg fd16",
+      "stainless steel food dehydrator india",
       "turmeric chili onion flake drying machine",
     ],
     answerCapsule:
@@ -384,7 +384,7 @@ export const COMPARISON_PAGES: ComparisonPageData[] = [
     relatedGuideLabel: "Read KG-FD05 to KG-FD116 Complete Price Guide",
     faqs: [
       {
-        q: "Which crops work best in KrishiGears SUS304 food dehydrators?",
+        q: "Which crops work best in KrishiGears stainless steel food dehydrators?",
         a: "Turmeric, red chili, onion flakes, ginger, garlic, moringa leaves, mango/apple slices, mushrooms, and medicinal herbs benefit from steady low-humidity horizontal hot air.",
       },
     ],

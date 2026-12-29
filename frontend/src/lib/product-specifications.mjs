@@ -148,7 +148,7 @@ export const CATEGORY_FAQS = {
     },
     {
       question: "What capacities are available in KrishiGears commercial stainless steel food dehydrators?",
-      answer: "The KrishiGears KG-FD16 / commercial stainless-steel SUS304 tray dehydrator series offers horizontal convection airflow and digital PID temperature control (30°C–90°C) across multi-tray configurations (12, 16, 24, and 48 trays; pricing confirmed per configuration on quotation)."
+      answer: "The KrishiGears commercial stainless-steel tray dehydrator range covers 5 to 116 trays (electric) plus solar hybrid units across value and heavy-duty series (12, 24, and 48-tray commercial units rated 1000W/2000W/4000W; confirm exact SS grade and freight on written quotation)."
     }
   ],
   "earth-augers": [

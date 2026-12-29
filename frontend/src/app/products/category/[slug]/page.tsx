@@ -53,7 +53,7 @@ export async function generateMetadata({
   const rawDescription = slug === "power-weeders"
     ? "Compare power weeder engine, HP, displacement, transmission and tilling dimensions. Supplier-confirmed quotations for dealer and bulk orders across India."
     : slug === "commercial-contractor-fleet"
-    ? "KrishiGears contractor fleet: KG-TR15D 15 HP portable chain trencher (₹3,50,000), KG-EEA700 20-ft earthing rig & SUS304 commercial dehydrators."
+    ? "KrishiGears contractor fleet: KG-TR15D 15 HP portable chain trencher (₹3,50,000), KG-EEA700 20-ft earthing rig & stainless steel commercial dehydrators."
     : isSpareParts
     ? "Search 1,746 universal generic power weeder, brush cutter & tiller spare parts (1,447 verified photos, 6 kits). Quote-only B2B procurement, GST billed."
     : `B2B supply of KrishiGears ${category.name} for Indian dealers, FPOs & contractors. Model-verified specs, GST invoicing & dealer margin support on quotation.`;

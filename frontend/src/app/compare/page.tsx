@@ -228,7 +228,7 @@ export default function ComparePage() {
             { href: "/blog/back-rotary-power-weeder-price-india-2026-rear-tine-buying-guide", title: "Back-Rotary Power Weeder Guide 2026", desc: "Rear-tine PTO physics for sugarcane & black cotton soil" },
             { href: "/blog/4-stroke-brush-cutter-machine-price-india-2026-buyers-guide", title: "4-Stroke Brush Cutter Buyers Guide 2026", desc: "GX35/GX50 vs 2-stroke, blades & 28mm 9-spline fitment" },
             { href: "/blog/portable-chain-trencher-india-kg-tr15d-solar-drip-cabling-guide", title: "Portable Chain Trencher (KG-TR15D)", desc: "455cc diesel, 150×900mm SC / 300×500–600mm DC solar & drip guide" },
-            { href: "/blog/commercial-stainless-steel-food-dehydrator-machine-india-guide", title: "Commercial Food Dehydrator (KG-FD16)", desc: "SUS304 12/24/48-tray PID spice & vegetable dryer ROI" },
+            { href: "/blog/commercial-stainless-steel-food-dehydrator-machine-india-guide", title: "Commercial Food Dehydrator (12/24/48 Trays)", desc: "Heavy-duty 12/24/48-tray stainless steel spice & vegetable dryer guide" },
             { href: "/blog/solar-earthing-bore-auger-machine-20ft-deep-hole-guide", title: "20-Ft Solar Earthing Rig (KG-EEA700)", desc: "Deep vertical bore earthing vs handheld 63cc–70cc augers" },
             { href: "/blog/back-rotary-vs-front-rotary-power-weeder-india-sugarcane-guide", title: "Back-Rotary vs Front-Rotary Weeder", desc: "KG-186 10 HP diesel vs KG-7500 7.5 HP petrol comparison" },
             { href: "/blog/gehu-dhan-katne-ki-machine-power-reaper-guide-india", title: "Gehu & Dhan Katne Ki Machine", desc: "KG-CR120 / KG-4G120 4-ft reapers vs 80T brush cutters" },

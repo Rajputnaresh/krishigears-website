@@ -72,15 +72,15 @@ export const HERO_SPARES_MACHINES = [
   },
   {
     id: "KG-FD16",
-    name: "KrishiGears KG-FD16 Commercial Food Dehydrator (SUS304)",
+    name: "KrishiGears Commercial Food Dehydrator (12 / 24 / 48 Trays)",
     category: "Commercial Food Processing",
     image: "https://cdn.shopify.com/s/files/1/0776/7028/5470/files/krishigears-kg-fd16-commercial-tray-dehydrator.jpg?v=1795255834",
-    engineSpec: "SUS304 Food-Grade Steel · Digital PID · 12/16/24/48 Trays",
+    engineSpec: "Stainless Steel · 1000W/2000W/4000W · 12/24/48 Trays",
     parts: [
-      { id: 1, nameEn: "PID Digital Temp & Timer Controller", nameHi: "डिजिटल तापमान और टाइमर कंट्रोलर", sku: "FD16-PID-01", fitment: "30°C–90°C · 24H Relay", dispatch: "2-4 days", x: 50, y: 18 },
-      { id: 2, nameEn: "SUS304 Mesh Drying Tray (40×38 cm)", nameHi: "स्टेनलेस स्टील जाली ट्रे", sku: "FD16-TRY-02", fitment: "304 Food-Grade 8mm Mesh", dispatch: "2-4 days", x: 48, y: 46 },
+      { id: 1, nameEn: "Digital Temp & Timer Controller", nameHi: "डिजिटल तापमान और टाइमर कंट्रोलर", sku: "FD16-PID-01", fitment: "Confirm controller model", dispatch: "2-4 days", x: 50, y: 18 },
+      { id: 2, nameEn: "Stainless Steel Mesh Drying Tray", nameHi: "स्टेनलेस स्टील जाली ट्रे", sku: "FD16-TRY-02", fitment: "Confirm tray size & SS grade", dispatch: "2-4 days", x: 48, y: 46 },
       { id: 3, nameEn: "Axial High-Temp Circulation Fan", nameHi: "हीट सर्कुलेशन ब्लोअर फैन", sku: "FD16-FAN-03", fitment: "220V Ball-Bearing Motor", dispatch: "2-4 days", x: 70, y: 44 },
-      { id: 4, nameEn: "Finned U-Type Heating Element (1.5kW)", nameHi: "फिन्ड हीटिंग एलिमेंट कॉइल", sku: "FD16-HTR-04", fitment: "230V AC Stainless Fin", dispatch: "2-4 days", x: 68, y: 58 },
+      { id: 4, nameEn: "Finned U-Type Heating Element", nameHi: "फिन्ड हीटिंग एलिमेंट कॉइल", sku: "FD16-HTR-04", fitment: "Match model wattage (1000–4000W)", dispatch: "2-4 days", x: 68, y: 58 },
       { id: 5, nameEn: "Silicone Magnetic Door Gasket", nameHi: "सिलिकॉन डोर सील रबर", sku: "FD16-GSK-05", fitment: "High-Temp Food Silicone", dispatch: "2-4 days", x: 30, y: 52 },
       { id: 6, nameEn: "K-Type Thermocouple Probe", nameHi: "तापमान सेंसर प्रोब", sku: "FD16-PRB-06", fitment: "Stainless 2-Wire Probe", dispatch: "2-4 days", x: 62, y: 24 }
     ],

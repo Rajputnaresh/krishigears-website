@@ -84,9 +84,9 @@
       { "label": "Support and quotation", "detail": "Request exact model and brand, manuals, warranty, parts availability and commercial terms." }
     ],
     "examples": [
-      { "name": "KrishiGears KG-FD16 — 12-Tray SUS304 Stainless Steel Commercial Food Dehydrator", "attributes": "Usable trays: 12 food-grade SUS304 stainless steel mesh trays; PID digital control (30°C–90°C); 1000 W.", "source": "/products/kg-fd16-dehydrator" },
-      { "name": "KrishiGears KG-FD16 — 24-Tray SUS304 Stainless Steel Commercial Food Dehydrator", "attributes": "Usable trays: 24 food-grade SUS304 stainless steel mesh trays; PID digital control (30°C–90°C); 2000 W.", "source": "/products/kg-fd16-dehydrator" },
-      { "name": "KrishiGears KG-FD16 — 48-Tray SUS304 Stainless Steel Commercial Food Dehydrator", "attributes": "Usable trays: 48 food-grade SUS304 stainless steel mesh trays; PID digital control (30°C–90°C); 4000 W.", "source": "/products/kg-fd16-dehydrator" }
+      { "name": "KrishiGears KG-STG-FD12 — 12-Tray Stainless Steel Commercial Food Dehydrator", "attributes": "12 stainless steel trays; 1000 W; 220V single-phase; confirm exact SS grade on written quotation.", "source": "/products/kg-fd16-dehydrator" },
+      { "name": "KrishiGears KG-STG-FD24 — 24-Tray Stainless Steel Commercial Food Dehydrator", "attributes": "24 stainless steel trays; 2000 W; 220V single-phase; confirm exact SS grade on written quotation.", "source": "/products/kg-fd16-dehydrator" },
+      { "name": "KrishiGears KG-STG-FD48 — 48-Tray Stainless Steel Commercial Food Dehydrator", "attributes": "48 stainless steel trays; 4000 W; 220V single-phase; confirm exact SS grade on written quotation.", "source": "/products/kg-fd16-dehydrator" }
     ],
     "exampleNote": "Commercial tray specifications are provided for project evaluation. Confirm electrical phase requirements, usable tray area, sanitation documentation and wholesale dispatch timing with our engineering team.",
     "safetyTitle": "Food processing and electrical safety",

@@ -102,9 +102,9 @@ const glossaryTerms = [
     impact: "Drills plumb 10-ft to 20-ft deep chemical earthing pits for solar plants and substations safely without handheld torque kickback."
   },
   {
-    term: "SUS304 Stainless Steel Commercial Food Dehydrator (PID Convection)",
+    term: "Stainless Steel Commercial Food Dehydrator (Hot-Air Convection)",
     category: "Agro-Processing",
-    definition: "A hygienic horizontal convection cabinet dryer (KrishiGears KG-FD16 series in 12, 24, and 48 tray sizes) built with food-grade SUS304 stainless steel mesh trays and digital PID temperature control (30°C–90°C).",
+    definition: "A hygienic horizontal convection cabinet dryer (KrishiGears KG-STG series in 12, 24, and 48 tray sizes; 1000W/2000W/4000W) built with stainless steel trays and digital temperature control (confirm exact SS grade — 202 vs 304 — on written quotation).",
     impact: "Enables FPOs and MSMEs to dry sliced onion, ginger, turmeric, moringa, and fruits year-round with consistent moisture and FSSAI compliance."
   },
   {
