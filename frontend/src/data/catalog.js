@@ -1973,7 +1973,7 @@ const CURATED_PRODUCTS = [
       "Digital PID Control",
       "18% GST"
     ],
-    "price": 33340,
+    "price": 45000,
     "comparePrice": 45000,
     "images": [
       "/images/catalog/hero-verified/kg-fd12.webp",
@@ -13664,7 +13664,7 @@ const CURATED_PRODUCTS = [
       "18% GST",
       "Food Dehydrator"
     ],
-    "price": 11340,
+    "price": 15000,
     "comparePrice": 15000,
     "images": [
       "/images/catalog/hero-verified/kg-fd05-08.webp"
@@ -13707,7 +13707,7 @@ const CURATED_PRODUCTS = [
       "18% GST",
       "Food Dehydrator"
     ],
-    "price": 14670,
+    "price": 20000,
     "comparePrice": 20000,
     "images": [
       "/images/catalog/hero-verified/kg-fd05-08.webp"
@@ -13750,7 +13750,7 @@ const CURATED_PRODUCTS = [
       "18% GST",
       "Food Dehydrator"
     ],
-    "price": 17070,
+    "price": 22500,
     "comparePrice": 22500,
     "images": [
       "/images/catalog/hero-verified/kg-fd10.webp"
@@ -13793,7 +13793,7 @@ const CURATED_PRODUCTS = [
       "18% GST",
       "Food Dehydrator"
     ],
-    "price": 21340,
+    "price": 30000,
     "comparePrice": 30000,
     "images": [
       "/images/catalog/hero-verified/kg-fd16-std.webp"
@@ -13836,7 +13836,7 @@ const CURATED_PRODUCTS = [
       "18% GST",
       "Food Dehydrator"
     ],
-    "price": 176000,
+    "price": 230000,
     "comparePrice": 230000,
     "images": [
       "/images/catalog/hero-verified/kg-fd80-116.webp"
@@ -13879,7 +13879,7 @@ const CURATED_PRODUCTS = [
       "18% GST",
       "Food Dehydrator"
     ],
-    "price": 209340,
+    "price": 260000,
     "comparePrice": 260000,
     "images": [
       "/images/catalog/hero-verified/kg-fd80-116.webp"

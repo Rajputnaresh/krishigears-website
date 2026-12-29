@@ -344,7 +344,7 @@ export const COMPARISON_PAGES: ComparisonPageData[] = [
     title: "Commercial Stainless Steel Food Dehydrator vs Solar Dryer (2026 ROI)",
     metaTitle: "Food Dehydrator vs Solar Dryer ROI 2026",
     metaDescription:
-      "Compare KrishiGears KG-FD05 to KG-FD116 SUS304 electric PID dehydrators (₹11,340–₹2,09,340) vs open sun/solar drying on hygiene, uptime & spice color.",
+      "Compare KrishiGears KG-FD05 to KG-FD116 stainless steel electric dehydrators (₹15,000–₹2,60,000 MRP), solar hybrid & freeze dryer (₹3,50,000) vs open sun drying.",
     eyebrow: "Hero Equipment Comparison · Agro-Processing",
     keywords: [
       "food dehydrator vs solar dryer india",
@@ -353,7 +353,7 @@ export const COMPARISON_PAGES: ComparisonPageData[] = [
       "turmeric chili onion flake drying machine",
     ],
     answerCapsule:
-      "Solar and open-sun drying depend heavily on weather, humidity, and daytime hours, risking dust contamination and color loss during monsoon harvests. KrishiGears SUS304 electric PID food dehydrators (KG-FD05 5-tray at ₹11,340 up to KG-FD116 116-tray at ₹2,09,340) deliver controlled 30°C–90°C horizontal airflow 24×7 for consistent FSSAI-ready spice, fruit, and herbal dehydration.",
+      "Solar and open-sun drying depend heavily on weather, humidity, and daytime hours, risking dust contamination and color loss during monsoon harvests. KrishiGears stainless steel electric food dehydrators (KG-FD05 5-tray at ₹15,000 MRP up to KG-FD116 116-tray at ₹2,60,000 MRP, plus KG-SD01/SD02 solar hybrids and KG-DFD06 freeze dryer at ₹3,50,000) deliver controlled indoor airflow 24×7 for consistent FSSAI-ready spice, fruit, and herbal dehydration.",
     disclaimer:
       "Process comparison for FPOs, spice processors, and farm-gate enterprises. Exact power draw, batch weight, and tray dimensions are confirmed per model quotation.",
     rows: [
@@ -366,15 +366,15 @@ export const COMPARISON_PAGES: ComparisonPageData[] = [
       {
         title: "KrishiGears KG-FD05 to KG-FD16 Dehydrators",
         spec: "5, 8, 10 & 16-tray SUS304 digital PID models for pilot & SME drying",
-        priceRef: "₹11,340 – ₹21,340",
+        priceRef: "₹15,000 – ₹30,000 MRP",
         b2bHref: "/products/kg-fd16-dehydrator",
         retailHref: "https://farmingtools.in/collections/commercial-food-dehydrators",
         tag: "SME & Farm-Gate",
       },
       {
-        title: "KrishiGears Industrial 24 / 48 / 80 / 116-Tray Line",
+        title: "KrishiGears Heavy-Duty 12 / 24 / 48 / 80 / 116-Tray Line",
         spec: "Commercial FPO & spice factory continuous dehydration",
-        priceRef: "From ₹33,340 to ₹2,09,340",
+        priceRef: "₹45,000 – ₹2,60,000 MRP",
         b2bHref: "/bulk-order",
         retailHref: "https://farmingtools.in/products/krishigears-kg-fd16-commercial-food-dehydrator",
         tag: "FPO & Factory Scale",

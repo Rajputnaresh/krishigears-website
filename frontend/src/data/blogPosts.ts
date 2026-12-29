@@ -3151,27 +3151,29 @@ A mechanized earth auger drills a uniform, deep post hole in under 45 seconds. K
     created_at: "2026-12-01T10:05:00Z",
     tags: ["Food Dehydrator Machine", "Vegetable Dryer Machine", "KG-FD16", "SUS304 Dehydrator", "Agro Processing"],
     meta_title: "Commercial SS Food Dehydrator Guide (2026)",
-    meta_description: "Compare KrishiGears KG-FD16 SUS304 commercial food & vegetable dehydrator prices (12, 24 & 48 trays from Rs 26,000), PID temp guide & FPO GST ITC.",
-    content: `Open-air sun drying exposes sliced onion, ginger, turmeric, moringa leaves, and seasonal fruits to dust, insects, fungal spoilage, and unpredictable rain losses. Commercial SUS304 stainless steel convection dehydrators give FPOs, SHGs, and food MSMEs hygienic, export-grade moisture control year-round.
+    meta_description: "Compare KrishiGears commercial stainless steel food & vegetable dehydrator MRPs (12, 24 & 48 trays: ₹45,000, ₹64,000, ₹1,20,000 incl. 18% GST), drying guide & FPO GST ITC.",
+    content: `Open-air sun drying exposes sliced onion, ginger, turmeric, moringa leaves, and seasonal fruits to dust, insects, fungal spoilage, and unpredictable rain losses. Commercial stainless steel convection dehydrators give FPOs, SHGs, and food MSMEs hygienic, consistent moisture control year-round.
 
-## 1. KG-FD16 Commercial Tray Dehydrator Lineup (SUS304)
+## 1. KG-STG Commercial Tray Dehydrator Lineup (12 / 24 / 48 Trays)
 
-| Configuration | Tray Capacity | Temperature Control | Ideal Buyer | Retail Benchmark (Incl. GST) |
+| Configuration | Tray Capacity | Rated Power / Series | Ideal Buyer | Official MRP (Incl. 18% GST) |
 | :--- | :--- | :--- | :--- | :--- |
-| **KG-FD16 Compact** | 12 Stainless Trays | PID Digital (30°C–90°C) | Farm startups, SHGs, herbal & moringa drying | ₹26,000 |
-| **KG-FD16 Mid-Commercial** | 24 Stainless Trays | PID Digital + Dual Circulation | Spice MSMEs, dehydrated onion & garlic units | ₹48,000 |
-| **KG-FD16 Industrial** | 48 Stainless Trays | Multi-Zone PID Convection | FPO processing centers & contract dryers | ₹88,000 |
+| **KG-STG-FD12** | 12 Stainless Trays | 1000 W · Commercial Heavy-Duty | Farm startups, SHGs, herbal & moringa drying | **₹45,000** |
+| **KG-STG-FD24** | 24 Stainless Trays | 2000 W · Commercial Heavy-Duty | Spice MSMEs, dehydrated onion & garlic units | **₹64,000** |
+| **KG-STG-FD48** | 48 Stainless Trays | 4000 W · Double-Door Commercial | FPO processing centers & contract dryers | **₹1,20,000** |
+
+*Value-tier electric cabinets start lower: **KG-FD05 (5-tray)** ₹15,000, **KG-FD08 (8-tray)** ₹20,000, **KG-FD10 (10-tray digital)** ₹22,500, and **KG-FD16-STD (16-tray)** ₹30,000. Industrial **KG-FD80 (80-tray)** ₹2,30,000 and **KG-FD116 (116-tray)** ₹2,60,000. Solar hybrid **KG-SD01** ₹53,000 & **KG-SD02** ₹88,000; Freeze Dryer **KG-DFD06** ₹3,50,000. Download our free [16-page KrishiGears Food Dehydrator Cookbook PDF](/brochures/krishigears-food-dehydrator-cookbook-2026.pdf) for 42 vegetarian recipes and 10 Indian agro-spice charts.*
 
 ## 2. Standard Crop Drying Operating Steps
 
 1. **Wash & Uniformly Slice**: Blanch or pre-treat raw produce where required and slice to uniform 3–5mm thickness so moisture evaporates evenly across every tray.
-2. **Load Trays Without Overlapping**: Spread produce in single breathable layers across food-grade SUS304 mesh trays to allow horizontal hot-air circulation.
-3. **Set PID Temperature & Timer**: Use 45°C–55°C for leafy herbs and moringa, 55°C–65°C for fruits and tomato slices, and 60°C–70°C for ginger, turmeric, and onion flakes until target moisture is reached.
+2. **Load Trays Without Overlapping**: Spread produce in single breathable layers across stainless steel mesh trays to allow horizontal hot-air circulation.
+3. **Set Temperature & Timer**: Use 45°C–55°C for leafy herbs and moringa, 55°C–65°C for fruits and tomato slices, and 60°C–70°C for ginger, turmeric, and onion flakes until target moisture is reached.
 
 ## Frequently Asked Questions (Food & Vegetable Dryers)
 
 ### Q: What is the price of a commercial food dehydrator machine in India?
-**Expert Resolution:** Verified KrishiGears SUS304 stainless steel tray dehydrator benchmarks start at ₹26,000 (12 trays), ₹48,000 (24 trays), and ₹88,000 (48 trays) inclusive of GST, with institutional bulk quotes available per order.
+**Expert Resolution:** Official KrishiGears commercial heavy-duty stainless steel tray dehydrator MRPs are **₹45,000** (12-tray \`KG-STG-FD12\`), **₹64,000** (24-tray \`KG-STG-FD24\`), and **₹1,20,000** (48-tray \`KG-STG-FD48\`) inclusive of 18% GST. Value-tier electric models (\`KG-FD05\`–\`KG-FD16-STD\`) start at **₹15,000**, with institutional bulk quotes available on request.
 
 ### Q: Why does SUS304 stainless steel matter for vegetable and spice drying?
 **Expert Resolution:** SUS304 food-grade stainless steel resists corrosion from acidic fruits, onion/garlic vapors, and turmeric moisture while meeting FSSAI hygiene inspection norms.
@@ -3545,42 +3547,53 @@ Browse eligible machine categories on [West Bengal Dealer Network](/dealer/west-
   },
   "food-dehydrator-machine-price-india-kg-fd05-to-kg-fd116-guide": {
     slug: "food-dehydrator-machine-price-india-kg-fd05-to-kg-fd116-guide",
-    title: "Food Dehydrator Machine Price in India (2026): KG-FD05 to KG-FD116 Vegetable & Fruit Dryer Guide",
-    excerpt: "Compare live KrishiGears stainless steel food dehydrator prices in India from ₹11,340 (KG-FD05 5-tray) to ₹2,09,340 (KG-FD116 116-tray). Covers vegetable & fruit drying, hot-air vs freeze dryers, and FPO buying checklist.",
+    title: "Food Dehydrator Machine Price in India (2026): KG-FD05 to KG-FD116, Solar & Freeze Dryer MRP Guide",
+    excerpt: "Compare official KrishiGears stainless steel food dehydrator MRPs in India from ₹15,000 (KG-FD05 5-tray) to ₹2,60,000 (KG-FD116 116-tray), plus solar hybrid (₹53,000–₹88,000) and vacuum freeze dryer (₹3,50,000). Includes free 16-page recipe cookbook PDF.",
     cover_image: "/images/products/dehydrator.webp",
     created_at: "2026-12-19T18:30:00Z",
-    tags: ["Food Dehydrator", "Vegetable Dehydrator", "Fruit Dryer", "Agro Processing", "KG-FD16"],
-    meta_title: "Food Dehydrator Price India 2026 | KG-FD05–FD116",
-    meta_description: "Commercial stainless steel food dehydrator machine price in India: ₹11,340 to ₹2,09,340 (5 to 116 trays). Compare vegetable, fruit & spice drying vs freeze dryers.",
-    content: `**Quick Answer:** Commercial stainless steel electric food dehydrator machine prices in India start at **₹11,340** for a 5-tray unit (\`KG-FD05\`) and scale to **₹21,340** for a 16-tray unit (\`KG-FD16\`) and **₹1,76,000–₹2,09,340** for 80–116 tray industrial units (\`KG-FD80\` / \`KG-FD116\`). These are hot-air tray dryers—distinct from vacuum freeze dryers, which cost substantially more and preserve freeze-dried crunch.
+    tags: ["Food Dehydrator", "Vegetable Dehydrator", "Fruit Dryer", "Solar Dehydrator", "Freeze Dryer", "Agro Processing"],
+    meta_title: "Food Dehydrator Price India 2026 | Full MRP List",
+    meta_description: "Commercial stainless steel food dehydrator MRPs in India: ₹15,000 to ₹2,60,000 (5–116 trays), solar hybrid ₹53,000–₹88,000 & freeze dryer ₹3,50,000 incl. 18% GST.",
+    content: `**Quick Answer:** Official KrishiGears stainless steel electric food dehydrator MRPs (inclusive of 18% GST, HSN 8419) start at **₹15,000** for the 5-tray \`KG-FD05\` and scale to **₹30,000** for the 16-tray value cabinet (\`KG-FD16-STD\`), **₹45,000–₹1,20,000** for heavy-duty commercial cabinets (\`KG-STG-FD12/24/48\`), and **₹2,30,000–₹2,60,000** for industrial \`KG-FD80\` / \`KG-FD116\` plants. Solar hybrid units run **₹53,000–₹88,000**, and the vacuum freeze dryer (\`KG-DFD06\`) is **₹3,50,000**.
 
-## 1. Live KrishiGears Food Dehydrator Price List (2026)
+> **Free Companion Download:** Get the [KrishiGears Food Dehydrator Cookbook & Drying Guide (16-page PDF)](/brochures/krishigears-food-dehydrator-cookbook-2026.pdf) — 42 vegetarian fruit, vegetable, herbal tea & snack recipes plus a 10-crop Indian agro & spice chart.
 
-| Model | Trays | Ideal Use Case | Retail Benchmark (Incl. GST*) |
+## 1. Official KrishiGears Food Dehydrator MRP List (Incl. 18% GST · HSN 8419)
+
+| Model / SKU | Trays / Type | Series Tier | Official MRP (Incl. 18% GST*) |
 | :--- | :--- | :--- | :--- |
-| **KrishiGears KG-FD05** | 5 Trays | Home agro-startups, trial spice/herb batches | **₹11,340** |
-| **KrishiGears KG-FD08** | 8 Trays | Small farm kitchens, dried mango/tomato/methi | **₹14,670** |
-| **KrishiGears KG-FD10 (Digital)** | 10 Trays | Controlled vegetable & fruit drying batches | **₹17,070** |
-| **KrishiGears KG-FD16** | 16 Trays | Growing D2C brands, SHGs & spice processors | **₹21,340** |
-| **KrishiGears KG-FD80 (Industrial)** | 80 Trays | Commercial dehydration units & FPOs | **₹1,76,000** |
-| **KrishiGears KG-FD116 (Industrial)** | 116 Trays | High-volume onion, garlic, ginger & herb plants | **₹2,09,340** |
+| **KrishiGears KG-FD05** | 5 Trays | Electric · Value | **₹15,000** |
+| **KrishiGears KG-FD08** | 8 Trays | Electric · Value | **₹20,000** |
+| **KrishiGears KG-FD10** | 10 Trays (Digital) | Electric · Value | **₹22,500** |
+| **KrishiGears KG-FD16-STD** | 16 Trays | Electric · Value | **₹30,000** |
+| **KrishiGears KG-STG-FD12** | 12 Trays (1000 W) | Electric · Commercial Heavy-Duty | **₹45,000** |
+| **KrishiGears KG-STG-FD24** | 24 Trays (2000 W) | Electric · Commercial Heavy-Duty | **₹64,000** |
+| **KrishiGears KG-STG-FD48** | 48 Trays (4000 W) | Electric · Commercial Heavy-Duty | **₹1,20,000** |
+| **KrishiGears KG-FD80** | 80 Trays (6000 W) | Electric · Industrial | **₹2,30,000** |
+| **KrishiGears KG-FD116** | 116 Trays (7600 W) | Electric · Industrial | **₹2,60,000** |
+| **KrishiGears KG-SD01** | 6 Trays (90 L · 800 W backup) | Solar Hybrid | **₹53,000** |
+| **KrishiGears KG-SD02** | 10 Trays (192 L · 2000 W backup) | Solar Hybrid | **₹88,000** |
+| **KrishiGears KG-DFD06** | Freeze Dryer (DFD-06) | Vacuum Freeze Dryer | **₹3,50,000** |
 
-*Confirm exact freight, electrical phase requirement, tray dimensions, and dispatch timing in your GST quotation before ordering. Machines are dispatched against confirmed order.*
+*Why is the 12-tray commercial cabinet (₹45,000) priced higher than the 16-tray value unit (₹30,000)? \`KG-FD05/08/10/16-STD\` belong to the lighter value/startup chassis series, while \`KG-STG-FD12/24/48\` and \`KG-FD80/116\` are the heavier commercial/industrial cabinet series. Confirm exact stainless-steel grade, electrical phase/MCB sizing, tray dimensions, and pin-code freight on your written GST quotation.*
 
-## 2. Vegetable & Fruit Dehydrator vs Freeze Dryer: Which Should You Buy?
+## 2. Vegetable & Fruit Dehydrator vs Solar Hybrid vs Freeze Dryer
 
 - **Hot-Air Stainless Steel Dehydrators (\`KG-FD05\`–\`KG-FD116\`):** Circulate temperature-controlled warm air to remove moisture efficiently for dried onion flakes, garlic powder, ginger, turmeric, leafy greens, tomato chips, and mango slices. Lowest entry investment and operating cost per kg.
-- **Vacuum Freeze Dryers:** Sublimate ice directly under vacuum to preserve shape and instant rehydration for premium berries, dairy, and ready-to-eat meals, at a much higher capital and power cost. *(Note: KrishiGears solar and freeze-dryer SKUs \`KG-SD01\`, \`KG-SD02\`, and \`KG-DFD06\` remain held in draft awaiting verified photographs—ask our desk for current project-order availability.)*
+- **Solar Hybrid Dehydrators (\`KG-SD01\` / \`KG-SD02\`):** Combine solar panel ventilation with 800 W / 2000 W electric backup heating for off-grid farms, SHGs, and daytime-assisted drying.
+- **Vacuum Freeze Dryer (\`KG-DFD06\`):** Sublimates ice directly under vacuum to preserve shape and instant rehydration for premium berries, dairy, and ready-to-eat meals, at a higher capital and power cost.
 
-## 3. Where to Buy or Request FPO / Dealer Quotes
+## 3. Where to Buy, Download Guides & Request FPO / Dealer Quotes
 
-- **Single-unit online purchase (GST invoice + pan-India transport):** [Commercial Food Dehydrators on FarmingTools.in](https://farmingtools.in/collections/commercial-food-dehydrators)
+- **Online purchase (GST invoice + pan-India transport):** [Commercial Food Dehydrators on FarmingTools.in](https://farmingtools.in/collections/commercial-food-dehydrators)
+- **Free 4-page Spec Brochure:** [Food Dehydrators Range Brochure (PDF)](/brochures/food-dehydrators-range.pdf)
+- **Free 16-page Recipe Cookbook:** [KrishiGears Food Dehydrator Cookbook (PDF)](/brochures/krishigears-food-dehydrator-cookbook-2026.pdf)
 - **Bulk / FPO / SHG quotations (MOQ & freight):** [KrishiGears Bulk Order Desk](/bulk-order) or WhatsApp **+91 60060 78815**
 
 ## Frequently Asked Questions (Food Dehydrator & Vegetable Dryer FAQ)
 
 ### Q: What is the price of a commercial food dehydrator machine in India?
-**Answer:** Stainless steel electric tray dehydrators range from **₹11,340** (\`5-tray KG-FD05\`) and **₹21,340** (\`16-tray KG-FD16\`) up to **₹1,76,000** (\`80-tray KG-FD80\`) and **₹2,09,340** (\`116-tray KG-FD116\`). Final delivered pricing depends on transport zone and confirmed configuration.
+**Answer:** Official KrishiGears stainless steel electric tray dehydrator MRPs start at **₹15,000** (\`5-tray KG-FD05\`) and **₹30,000** (\`16-tray value KG-FD16-STD\`), with heavy-duty commercial units at **₹45,000** (\`12-tray\`), **₹64,000** (\`24-tray\`), and **₹1,20,000** (\`48-tray\`), and industrial plants at **₹2,30,000–₹2,60,000** (\`80–116 trays\`). Solar hybrid models are **₹53,000 / ₹88,000** and the \`KG-DFD06\` vacuum freeze dryer is **₹3,50,000** (all incl. 18% GST*).
 
 ### Q: Can one vegetable dehydrator dry onions, garlic, ginger, and fruits?
 **Answer:** Yes—stainless steel tray dehydrators handle vegetables, fruits, leafy herbs, chillies, and spices by adjusting batch load, slice thickness, and airflow/temperature settings. Always verify exact tray spacing and power supply before scheduling commercial runs.

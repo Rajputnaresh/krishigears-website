@@ -7,7 +7,7 @@ import { VERIFIED_BROCHURES } from "@/data/brochures";
 export const metadata: Metadata = {
   title: "Verified Product Brochures (PDF)",
   description:
-    "Download 13 verified KrishiGears machinery specification brochures and the 34-page 2026 Master Catalog PDF for trenchers, weeders, reapers, sprayers, pumps, food processing, dehydrators & MHE.",
+    "Download 13 verified KrishiGears machinery specification brochures, the 16-page Food Dehydrator Cookbook (42 veg recipes), and the 34-page 2026 Master Catalog PDF.",
   alternates: { canonical: "https://krishigears.com/brochures" },
 };
 

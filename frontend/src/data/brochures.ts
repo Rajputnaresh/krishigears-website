@@ -28,11 +28,23 @@ export const VERIFIED_BROCHURES: BrochureItem[] = [
     slug: "food-dehydrators-range",
     file: "/brochures/food-dehydrators-range.pdf",
     title: "Commercial Food Dehydrators Range",
-    subtitle: "SUS304 stainless-steel electric drying cabinets for fruits, herbs, spices & vegetables.",
-    models: "6 to 48 Tray Cabinets",
+    subtitle: "Stainless-steel electric (5–116 tray), solar hybrid & freeze dryer specifications for fruits, herbs, spices & vegetables.",
+    models: "5–116 Trays · Solar · Freeze Dryer",
     hsnNote: "HSN 8419 · 18% GST*",
     sizeKb: 759,
     waKeyword: "DEHYDRATOR",
+    categorySlugs: ["food-processing-machinery", "commercial-contractor-fleet"],
+    enquirySlugs: ["food-dehydrators"],
+  },
+  {
+    slug: "krishigears-food-dehydrator-cookbook-2026",
+    file: "/brochures/krishigears-food-dehydrator-cookbook-2026.pdf",
+    title: "Food Dehydrator Cookbook & Drying Guide (2026)",
+    subtitle: "16-page illustrated 100%-vegetarian drying handbook: 42 fruit, vegetable, herbal tea & snack recipes, 10-crop Indian agro-spice chart, troubleshooting & 12-model selector.",
+    models: "16 Pages · 42 Veg Recipes · Free",
+    hsnNote: "Companion Guide · No prices printed",
+    sizeKb: 2038,
+    waKeyword: "DEHYDRATOR COOKBOOK",
     categorySlugs: ["food-processing-machinery", "commercial-contractor-fleet"],
     enquirySlugs: ["food-dehydrators"],
   },
@@ -193,7 +205,11 @@ export function brochuresForProduct(product: {
   }
   const bySlug = (s: string) => VERIFIED_BROCHURES.filter((b) => b.slug === s);
   if (txt.includes("tr15d") || txt.includes("tr-15d") || txt.includes("tr150") || txt.includes("portable chain trencher") || txt.includes("portable trencher")) return bySlug("kg-tr15d-portable-chain-trencher");
-  if (txt.includes("dehydrator")) return bySlug("food-dehydrators-range");
+  if (txt.includes("dehydrator") || txt.includes("freeze dryer") || txt.includes("kg-sd0") || txt.includes("kg-dfd")) {
+    return VERIFIED_BROCHURES.filter(
+      (b) => b.slug === "food-dehydrators-range" || b.slug === "krishigears-food-dehydrator-cookbook-2026"
+    );
+  }
   if (txt.includes("vardhman")) return bySlug("vardhman-crop-reapers");
   if (txt.includes("mw-70") || txt.includes("mw70") || txt.includes("earth auger") || txt.includes("earthing") || txt.includes("post hole") || txt.includes("ea63") || txt.includes("ea70") || txt.includes("lmp-212") || cat === "earth-augers") {
     return bySlug("earth-augers-and-land-tools");
