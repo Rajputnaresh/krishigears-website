@@ -3146,10 +3146,10 @@ A mechanized earth auger drills a uniform, deep post hole in under 45 seconds. K
   "commercial-stainless-steel-food-dehydrator-machine-india-guide": {
     slug: "commercial-stainless-steel-food-dehydrator-machine-india-guide",
     title: "Commercial Stainless Steel Food Dehydrator Machine in India: 12, 24 & 48 Tray Guide",
-    excerpt: "Complete buyer guide for FPOs and agro-processors comparing SUS304 stainless steel commercial vegetable, fruit, ginger, turmeric, and spice dehydrators (KG-FD16 series).",
+    excerpt: "Complete buyer guide for FPOs and agro-processors comparing stainless steel commercial vegetable, fruit, ginger, turmeric, and spice dehydrators (12, 24 & 48 trays).",
     cover_image: "/images/products/seeder.webp",
     created_at: "2026-12-01T10:05:00Z",
-    tags: ["Food Dehydrator Machine", "Vegetable Dryer Machine", "KG-FD16", "SUS304 Dehydrator", "Agro Processing"],
+    tags: ["Food Dehydrator Machine", "Vegetable Dryer Machine", "KG-STG-FD12", "SS Food Dehydrator", "Agro Processing"],
     meta_title: "Commercial SS Food Dehydrator Guide (2026)",
     meta_description: "Compare KrishiGears commercial stainless steel food & vegetable dehydrator MRPs (12, 24 & 48 trays: ₹45,000, ₹64,000, ₹1,20,000 incl. 18% GST), drying guide & FPO GST ITC.",
     content: `Open-air sun drying exposes sliced onion, ginger, turmeric, moringa leaves, and seasonal fruits to dust, insects, fungal spoilage, and unpredictable rain losses. Commercial stainless steel convection dehydrators give FPOs, SHGs, and food MSMEs hygienic, consistent moisture control year-round.
