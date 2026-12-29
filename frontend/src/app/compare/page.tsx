@@ -221,7 +221,7 @@ export default function ComparePage() {
         <h2 className="kg-h2 text-white">2026 Technical Buyer &amp; Spec Guides</h2>
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
           {[
-            { href: "/blog/food-dehydrator-machine-price-india-kg-fd05-to-kg-fd116-guide", title: "Food Dehydrator Price India (FD05–FD116)", desc: "Complete 5-tray to 116-tray SS304 PID drying guide & ROI" },
+            { href: "/blog/food-dehydrator-machine-price-india-kg-fd05-to-kg-fd116-guide", title: "Food Dehydrator Price India (FD05–FD116)", desc: "Complete 5-tray to 116-tray stainless-steel electric & solar guide" },
             { href: "/blog/hand-pallet-truck-hydraulic-stacker-drum-lifter-price-india-2026", title: "Pallet Truck & Hydraulic Stacker Guide", desc: "3T/5T hand pallet trucks, stackers, drum lifters & scissor lifts" },
             { href: "/blog/masala-pulverizer-atta-chakki-oil-expeller-price-india-2026", title: "Masala Pulverizer, Chakki & Oil Expeller", desc: "Food processing machinery benchmarks for FPOs & agro units" },
             { href: "/blog/chain-trencher-trench-digger-machine-price-india-tr15d-guide", title: "Chain Trencher Price India (TR15D)", desc: "Pneumatic-tire wheeled trencher SC vs DC comparison" },

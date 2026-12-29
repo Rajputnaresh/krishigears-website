@@ -134,7 +134,7 @@ export const CATEGORY_FAQS = {
     },
     {
       question: "What maintenance and spares are required for commercial reapers?",
-      answer: "Regular lubrication of the cutter bar knife-head and conveyor chains is essential. Replacement serrated knife sections, ledger plates, star wheels, and conveyor belts are procured per verified model order."
+      answer: "Regular lubrication of the cutter bar knife-head and conveyor chains is essential. Replacement serrated knife sections, ledger plates, star wheels, and conveyor belts are available by verified model code."
     }
   ],
   "commercial-contractor-fleet": [
@@ -166,7 +166,7 @@ export const CATEGORY_FAQS = {
     },
     {
       question: "How are KrishiGears earth augers and auger bits dispatched and billed?",
-      answer: "All earth augers and bits are procured per confirmed B2B or contractor order with compliant GST tax invoices; freight charges and dispatch timelines are confirmed in writing on your quotation."
+      answer: "All earth augers and bits are supplied with compliant GST tax invoices; freight charges and dispatch timelines are confirmed in writing on your quotation."
     }
   ],
   "farm-machinery": [
@@ -202,7 +202,7 @@ export const CATEGORY_FAQS = {
     },
     {
       question: "What are the dispatch and delivery timelines for wholesale spare parts orders?",
-      answer: "Spare parts are procured per verified customer order from vetted component suppliers. Dispatch coordination and transit timelines are confirmed upon quotation review, with tracked surface cargo or Speed Post."
+      answer: "Spare parts are supplied by verified model code. Dispatch coordination and transit timelines are confirmed upon quotation review, with tracked surface cargo or Speed Post."
     }
   ]
 };

@@ -433,7 +433,7 @@ const CURATED_PRODUCTS = [
     "benefits": [
       "Cuts inter-cultivation manual labor cost by up to 70%",
       "Compact 840 × 450 × 660 mm chassis for tight crop rows",
-      "Standardized 170F engine spares stocked in-house for 24-48 hr dispatch"
+      "Standardized 170F engine spares available for 24-48 hr dispatch"
     ],
     "warranty": warrantyStd,
     "video": "https://cdn.shopify.com/videos/c/vp/63b749b5372541069c43879300999ce1/63b749b5372541069c43879300999ce1.SD-480p-1.0Mbps-105527131.mp4"
