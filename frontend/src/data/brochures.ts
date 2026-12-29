@@ -31,7 +31,7 @@ export const VERIFIED_BROCHURES: BrochureItem[] = [
     subtitle: "Stainless-steel electric (5–116 tray), solar hybrid & freeze dryer specifications for fruits, herbs, spices & vegetables.",
     models: "5–116 Trays · Solar · Freeze Dryer",
     hsnNote: "HSN 8419 · 18% GST*",
-    sizeKb: 759,
+    sizeKb: 861,
     waKeyword: "DEHYDRATOR",
     categorySlugs: ["food-processing-machinery", "commercial-contractor-fleet"],
     enquirySlugs: ["food-dehydrators"],
