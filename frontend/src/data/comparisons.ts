@@ -286,7 +286,7 @@ export const COMPARISON_PAGES: ComparisonPageData[] = [
     faqs: [
       {
         q: "Can existing dealers stock KrishiGears alongside other brands?",
-        a: "Yes. KrishiGears offers zero-dead-stock wholesale replenishment starting from 2-unit MOQs with GST tax invoices and proforma documentation.",
+        a: "Yes. KrishiGears offers low-MOQ wholesale replenishment starting from 2-unit MOQs with GST tax invoices and proforma documentation.",
       },
     ],
   },

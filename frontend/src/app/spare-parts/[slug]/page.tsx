@@ -9,7 +9,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const districtSlug = slug.includes("-in-") ? slug.split("-in-").pop()! : slug.replace(/^power-weeder-spare-parts-in-/, "").replace(/^power-weeder-spare-parts-/, "");
   const districtName = districtSlug ? districtSlug.replace(/-/g, ' ').replace(/\b\w/g, l => l.toUpperCase()) : "India";
   const title = clampTitle(`${districtName} Power Weeder Spares Desk`, 45);
-  const description = clampDescription(`${districtName} power weeder spare parts & 168F/170F/186F/GX35 fitment check. Procured per verified order across India.`, 155);
+  const description = clampDescription(`${districtName} power weeder spare parts & 168F/170F/186F/GX35 fitment check. Supplied pan-India with fitment verification.`, 155);
 
   return {
     title,

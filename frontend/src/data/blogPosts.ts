@@ -17,7 +17,7 @@ export const BLOG_POSTS: Record<string, BlogPostData> = {
   "power-weeder-spare-parts-wholesale-suppliers-price-list": {
     slug: "power-weeder-spare-parts-wholesale-suppliers-price-list",
     title: "Power Weeder Spare Parts Wholesale: Price List, MOQ & OEM Supply (2026)",
-    excerpt: "Direct factory wholesale supply of power weeder and tiller spare parts for repair shops, dealers & retailers in India. Carburetors, viton oil seals, recoil starters, gearboxes & rotary tines procured per verified order.",
+    excerpt: "Direct factory wholesale supply of power weeder and tiller spare parts for repair shops, dealers & retailers in India. Carburetors, viton oil seals, recoil starters, gearboxes & rotary tines supplied against confirmed model verification.",
     cover_image: "/images/products/weeder.webp",
     created_at: "2026-03-18T10:00:00Z",
     tags: [
@@ -2293,11 +2293,11 @@ The centrifugal clutch engages between 2,800 and 3,200 RPM:
 
 The retail market for small-farm agricultural mechanization in India is experiencing structural growth. Increasing rural labor shortages and seasonal wage spikes have made power weeders, brush cutters, sprayers, and earth augers essential investments for smallholders and commercial farmers alike.
 
-However, traditional agricultural dealerships frequently struggle with seasonal cash crunches, heavy working capital lockup, dead-stock depreciation, and complicated government subsidy portals. This guide presents an operational blueprint for running a profitable, resilient farm machinery dealership built on lean inventory, high-margin OEM spare parts, and streamlined DBT subsidy compliance.
+However, traditional agricultural dealerships frequently struggle with seasonal cash crunches, heavy working capital lockup, excess inventory tie-up, and complicated government subsidy portals. This guide presents an operational blueprint for running a profitable, resilient farm machinery dealership built on lean inventory, high-margin OEM spare parts, and streamlined DBT subsidy compliance.
 
 ---
 
-## 1. Capital Optimization: The Zero-Dead-Stock Model
+## 1. Capital Optimization: The Low-MOQ Dealer Ordering Model
 
 Traditional machinery distribution models required dealers to invest ₹10–15 lakh upfront to stock multiple container-loads of machinery before sowing season began. If monsoon rains were delayed or unseasonal weather altered crop planning, unsold machinery depreciated on showroom floors, incurring high financing costs.
 
@@ -2385,7 +2385,7 @@ Equipment dealers who operate a dedicated 1-bay service workshop retain over 85%
 Farmers purchasing weeders through state portals (SMAM, DBT Agriculture) require official GST-compliant tax invoices, engine/chassis number verification, and portal-accepted test documentation where applicable. KrishiGears checks model-specific documentation availability with dealers before portal lock-in.
 
 ### 3. Spare Parts Continuity
-A low initial purchase price is counterproductive if replacement tines, recoil springs, or carburetors cannot be sourced during active tilling season. KrishiGears coordinates genuine OEM-spec replacement spares procured per verified order.
+A low initial purchase price is counterproductive if replacement tines, recoil springs, or carburetors cannot be sourced during active tilling season. KrishiGears coordinates genuine OEM-spec replacement spares supplied against confirmed model verification.
 `
   },
   "smam-subsidy-portal-registration-power-weeder-guide": {
@@ -3136,7 +3136,7 @@ A mechanized earth auger drills a uniform, deep post hole in under 45 seconds. K
 **Expert Resolution:** Single Chain (₹3,50,000 benchmark) digs deeper and narrower (120×900, 150×900, 200×800, 200×1,000 mm) for LV cables and drip mainlines, while Double Chain (₹3,90,000 benchmark) digs wider and shallower (250×700, 300×500–600 mm) for dual armored ducts and wider headers.
 
 ### Q: Does KrishiGears supply trencher replacement chains and carbide teeth?
-**Expert Resolution:** Yes. Replacement digging chains, alternating left-middle-right (2+1+2) cutter blades, and wear sprockets are procured per confirmed model order with GST invoicing and dispatch timing shared on quotation.
+**Expert Resolution:** Yes. Replacement digging chains, alternating left-middle-right (2+1+2) cutter blades, and wear sprockets are available on confirmed model orders with GST invoicing and dispatch timing shared on quotation.
 
 ---
 

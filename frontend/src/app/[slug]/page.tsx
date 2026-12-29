@@ -355,7 +355,7 @@ export default async function LocationCategoryPage({ params }: { params: Promise
 
           <p className="text-zinc-300 text-base md:text-lg max-w-3xl leading-relaxed mt-4">
             {isSpareParts ? (
-              <>Direct factory wholesale supply of OEM power weeder and power tiller spare parts for repair shops, dealers & retail stockists in {locationName}, {data.state}. Carburetors, recoil starters, Viton oil seals, gearboxes, and HRC 45+ rotary tines procured per verified order from vetted suppliers.</>
+              <>Direct factory wholesale supply of OEM power weeder and power tiller spare parts for repair shops, dealers & retail stockists in {locationName}, {data.state}. Carburetors, recoil starters, Viton oil seals, gearboxes, and HRC 45+ rotary tines supplied with official GST invoicing and tracked dispatch.</>
             ) : (
               <>Authorized B2B supply of KrishiGears {category.name.toLowerCase()} for commercial dealers, agro-service centers, and farming cooperatives in {locationName}. Spec-optimized for {data.soil_type.toLowerCase()} and local cultivation of {data.key_crops.join(', ')}.</>
             )}

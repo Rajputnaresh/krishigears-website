@@ -125,7 +125,7 @@ export default function SparesFitmentGuidePage() {
           <div className="p-4 sm:p-5 rounded-lg border border-amber-500/40 bg-amber-950/20 text-amber-200 text-sm space-y-2" role="note">
             <div className="font-semibold text-amber-300">Procurement &amp; Fitment Verification Policy</div>
             <p>
-              <strong>Procurement Notice:</strong> KrishiGears holds no physical stock. Machinery and spare parts are procured per verified order from vetted component suppliers. Dispatch timing, availability, and freight costs are confirmed upon quotation review.
+              <strong>Procurement Notice:</strong> Every order is verified for fitment and specification prior to dispatch. Availability, dispatch timing, and freight costs are confirmed upon quotation review.
             </p>
             <p>
               <strong>Measurement Disclaimer:</strong> Photos assist our technical review but do not guarantee fitment without physical measurement of dimensions (vernier caliper, bolt-hole spacing, shaft diameter, spline tooth count). Always measure your existing part before placing an order.
@@ -649,7 +649,7 @@ export default function SparesFitmentGuidePage() {
             <div className="p-4 rounded-lg border border-zinc-800 bg-zinc-900/30 space-y-2">
               <div className="font-bold text-white">Q8: How does KrishiGears and FarmingTools process spare parts orders and guarantee fitment?</div>
               <p className="text-zinc-300 text-xs sm:text-sm">
-                KrishiGears holds no physical stock and procures all spare parts per verified customer order from vetted component suppliers. We do not provide sight-unseen fitment guarantees. To verify compatibility, customers share clear photos of their engine nameplate, old part, and vernier measurements via WhatsApp (+91 60060 78815) for technical verification prior to formal quotation and dispatch.
+                KrishiGears verifies compatibility before confirming dispatch for every spare-part order. We do not provide sight-unseen fitment guarantees. To verify compatibility, customers share clear photos of their engine nameplate, old part, and vernier measurements via WhatsApp (+91 60060 78815) for technical verification prior to formal quotation and dispatch.
               </p>
             </div>
           </div>

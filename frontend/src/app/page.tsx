@@ -157,8 +157,8 @@ export default function Home() {
             <div className="mt-8 sm:mt-12 md:mt-16 grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4 max-w-3xl">
               {[
                 { v: "15%–25%", l: "Machine Margin", sub: "Up to 35% on Spares · MOQ 2" },
-                { v: "PAN India", l: "Tracked Dispatch", sub: "Procured Per Confirmed Order" },
-                { v: "2 Units", l: "Zero Dead-Stock MOQ", sub: "On-Demand Factory Order" },
+                { v: "PAN India", l: "Tracked Dispatch", sub: "GST Invoiced & LR Tracked" },
+                { v: "2 Units", l: "Flexible Dealer MOQ", sub: "GST-Billed Direct Dispatch" },
                 { v: "GST 5%/18%", l: "ITC & DBT Ready", sub: "HSN & Serial Plate Docs" },
               ].map((s) => (
                 <div key={s.l} className="rounded border border-zinc-800 bg-zinc-950/60 px-2.5 py-2 sm:px-3.5 sm:py-2.5">
@@ -209,7 +209,7 @@ export default function Home() {
                   <Store className="h-6 w-6" />
                 </div>
                 <div className="text-xs font-bold uppercase tracking-widest text-lime-400">For Machinery Dealers</div>
-                <h3 className="text-xl font-bold text-white mt-1">15%–25% Direct Machine Margins (Up to 35% on Spares) with Zero Dead-Stock</h3>
+                <h3 className="text-xl font-bold text-white mt-1">15%–25% Direct Machine Margins (Up to 35% on Spares) with Flexible 2-Unit MOQ</h3>
                 <p className="text-zinc-400 text-sm mt-3 leading-relaxed">
                   Break free from 8% legacy distributor quotas. Order in micro-batches from just 2 units on demand and protect your working capital.
                 </p>
@@ -220,7 +220,7 @@ export default function Home() {
                   </li>
                   <li className="flex items-start gap-2">
                     <CheckCircle2 className="h-4 w-4 text-lime-400 shrink-0 mt-0.5" />
-                    <span><strong>Spares Support:</strong> Model-matched components procured per verified order.</span>
+                    <span><strong>Spares Support:</strong> Model-matched components supplied against confirmed model verification.</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <CheckCircle2 className="h-4 w-4 text-lime-400 shrink-0 mt-0.5" />

@@ -190,7 +190,7 @@ export default function ComparePage() {
             <ShieldCheck className="h-5 w-5 text-lime-400" /> Looking for Dealer / Bulk / FPO Pricing?
           </h3>
           <p className="text-sm text-zinc-300 leading-relaxed">
-            Zero dead-stock replenishment model with starter MOQ from 2 machines, HSN-compliant GST invoices (5% / 18%), and
+            Low-MOQ replenishment model with starter MOQ from 2 machines, HSN-compliant GST invoices (5% / 18%), and
             verified supplier dispatch timelines quoted in writing.
           </p>
           <div className="flex flex-wrap gap-3 pt-1">

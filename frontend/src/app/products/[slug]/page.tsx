@@ -118,7 +118,7 @@ export default async function ProductDetailPage({
     "url": `https://krishigears.com/products/${product.slug}`,
     "additionalProperty": productSpecifications(product),
     "image": product.images?.[0] ? (product.images[0].startsWith("http") ? product.images[0] : `https://krishigears.com${product.images[0]}`) : "https://krishigears.com/images/products/weeder.webp",
-    "description": `${product.name} catalogue specifications. Model: ${product.model || product.slug}. Commercial farm machinery and genuine spare parts procured per verified order with GST invoice across India.`,
+    "description": `${product.name} catalogue specifications. Model: ${product.model || product.slug}. Commercial farm machinery and genuine spare parts supplied with official GST invoicing across India.`,
     "sku": product.model || product.slug,
     "mpn": product.model || product.slug,
     "brand": {

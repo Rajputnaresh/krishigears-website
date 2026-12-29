@@ -4,7 +4,7 @@ import { DEALER_FAQS } from "@/lib/product-specifications.mjs";
 
 export const metadata: Metadata = {
   title: "Power Weeder Dealership: Apply PAN India",
-  description: "Apply for a KrishiGears dealership: 15%-25% machine margins, up to 35% on OEM spares, 2-unit MOQ, zero dead-stock, and confirmed-order dispatch procurement support.",
+  description: "Apply for a KrishiGears dealership: 15%-25% machine margins, up to 35% on OEM spares, 2-unit MOQ, flexible 2-unit MOQ, and GST-billed pan-India dispatch support.",
   keywords: [
     "power weeder dealership kaise le",
     "power weeder dealership",

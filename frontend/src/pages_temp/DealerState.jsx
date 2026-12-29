@@ -229,7 +229,7 @@ export default function DealerState({ districts = [], stateName: propStateName, 
           <div className="kg-eyebrow">Logistics & Supply Chain</div>
           <h2 className="kg-h2 mt-3">Factory Dispatch & Transport Hubs serving {stateName}.</h2>
           <p className="text-zinc-300 text-sm mt-2 max-w-2xl">
-            OEM spare parts and commercial machinery are procured per confirmed order from partner OEM depots and supplier networks to regional transport hubs across {stateName}:
+            OEM spare parts and commercial machinery are dispatched with official GST billing to regional transport hubs across {stateName}:
           </p>
           <div className="mt-8 grid md:grid-cols-3 gap-4">
             <div className="p-5 border border-zinc-800 bg-surface-dark rounded-lg space-y-2">

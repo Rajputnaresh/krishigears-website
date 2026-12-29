@@ -80,7 +80,7 @@ export const CATEGORY_FAQS = {
     },
     {
       question: "How fast can spare parts be delivered to remote districts?",
-      answer: "KrishiGears holds no warehouse stock; replacement spare parts are procured per confirmed order from vetted component suppliers. Dispatch timing, carrier options, and transit estimates are confirmed in your quotation."
+      answer: "Replacement spare parts are dispatched pan-India against confirmed quotations with LR tracking. Dispatch timing, carrier options, and transit estimates are confirmed in your quotation."
     }
   ],
   "lawn-mowers": [
@@ -94,7 +94,7 @@ export const CATEGORY_FAQS = {
     },
     {
       question: "Are replacement blades and cutting cylinders available?",
-      answer: "Yes. High-carbon rotary blades, bedknife blades, cylinder reels, throttle cables, and drive belts are procured per verified order after confirming model and shaft measurements."
+      answer: "Yes. High-carbon rotary blades, bedknife blades, cylinder reels, throttle cables, and drive belts are supplied after confirming model and shaft measurements."
     },
     {
       question: "What are the dealer margins and warranty for commercial mowers?",
@@ -116,7 +116,7 @@ export const CATEGORY_FAQS = {
     },
     {
       question: "What is the wholesale MOQ and spare parts policy for brush cutters?",
-      answer: "Wholesale starter orders typically start from 3 units. Fast-moving spare parts including carburetors, spark plug caps, ignition coils, clutch shoes, and recoil assemblies are procured per verified order with dispatch timing confirmed on your quotation."
+      answer: "Wholesale starter orders typically start from 3 units. Fast-moving spare parts including carburetors, spark plug caps, ignition coils, clutch shoes, and recoil assemblies are supplied with official GST invoicing and dispatch timing confirmed on your quotation."
     }
   ],
   "crop-reapers": [
@@ -238,7 +238,7 @@ export const WARRANTY_FAQS = [
   },
   {
     question: "Do you ship spare parts PAN India and provide GST invoices?",
-    answer: "Yes. Generic engine-code replacement spare parts are procured per verified order and dispatched across India with official GST invoices (GSTIN: 08AANCK2216L1ZA). Subsidy eligibility depends on the exact machine model and current state DBT/SMAM norms."
+    answer: "Yes. Generic engine-code replacement spare parts are supplied and dispatched across India with official GST invoices (GSTIN: 08AANCK2216L1ZA). Subsidy eligibility depends on the exact machine model and current state DBT/SMAM norms."
   }
 ];
 
@@ -276,7 +276,7 @@ export const BULK_ORDER_FAQS = [
   },
   {
     question: "What are the delivery timelines across Indian states?",
-    answer: "Machinery and spare parts are procured per confirmed order from vetted component suppliers and partner OEM assembly depots. Dispatch timing and freight charges are confirmed upon quotation review, with live LR consignment tracking."
+    answer: "Machinery and spare parts are supplied against confirmed quotation from vetted component suppliers and partner OEM assembly depots. Dispatch timing and freight charges are confirmed upon quotation review, with live LR consignment tracking."
   }
 ];
 

@@ -18996,7 +18996,7 @@ export const TRUST_BADGES = [
   },
   {
     "icon": "handshake",
-    "label": "Zero Dead-Stock (Starter MOQ: 2 Units)"
+    "label": "Low-MOQ Supply (Starter MOQ: 2 Units)"
   },
   {
     "icon": "shield",

@@ -57,12 +57,12 @@ export default function BecomeDealer() {
           <div className="kg-eyebrow">Dealer Application</div>
           <h1 className="kg-h1 mt-4 text-balance">Become a <span className="text-lime-500">KrishiGears</span> dealer.</h1>
           <p className="text-zinc-300 mt-6 leading-relaxed">
-            Join India's fastest-growing agricultural machinery dealer network. Enjoy industry-leading <strong className="text-lime-400 font-semibold">15%–25% machine margins (up to 35% on OEM spares)</strong>, zero dead-stock risk with 2-unit MOQ, and reliable confirmed-order dispatch spare parts procurement support.
+            Join India's fastest-growing agricultural machinery dealer network. Enjoy industry-leading <strong className="text-lime-400 font-semibold">15%–25% machine margins (up to 35% on OEM spares)</strong>, low-MOQ ordering flexibility with 2-unit MOQ, and reliable confirmed-order dispatch spare parts procurement support.
           </p>
           <ul className="mt-8 space-y-3">
             {[
               "Protected 15%–25% machine margins · up to 35% on generic engine-code spares",
-              "Zero dead-stock working capital: Micro-batch ordering from just 2 units",
+              "Flexible dealer working capital: Micro-batch ordering from just 2 units",
               "Jaipur dispatch coordination on critical spares & belts per confirmed order",
               "Free in-crate 'First-Aid Spares Kit' (filters, cables, belt) with every unit",
               "Exclusive protected block/tehsil dealership territories",
