@@ -219,12 +219,99 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
     ],
   };
 
+  const AUDIO_GUIDE_MAP: Record<string, { title: string; tracks: Array<{ label: string; lang: string; src: string; duration: string }> }> = {
+    weeder: {
+      title: 'Listen: Petrol vs Diesel Power Weeder Buyer Guide',
+      tracks: [
+        { label: 'Hindi', lang: 'hi', src: '/audio/guide_weeder_petrol_vs_diesel_hi.mp3', duration: 'PT67S' },
+        { label: 'Marathi', lang: 'mr', src: '/audio/guide_weeder_petrol_vs_diesel_mr.mp3', duration: 'PT47S' },
+        { label: 'English', lang: 'en', src: '/audio/guide_weeder_petrol_vs_diesel_en.mp3', duration: 'PT63S' },
+      ],
+    },
+    dehydrator: {
+      title: 'Listen: Commercial Food Dehydrator Business Guide',
+      tracks: [
+        { label: 'Hindi', lang: 'hi', src: '/audio/guide_dehydrator_business_hi.mp3', duration: 'PT63S' },
+        { label: 'Marathi', lang: 'mr', src: '/audio/guide_dehydrator_business_mr.mp3', duration: 'PT40S' },
+        { label: 'English', lang: 'en', src: '/audio/guide_dehydrator_business_en.mp3', duration: 'PT57S' },
+      ],
+    },
+    checklist: {
+      title: 'Listen: 5-Point Safe Online Machinery Buying Checklist',
+      tracks: [
+        { label: 'Hindi', lang: 'hi', src: '/audio/guide_pre_dispatch_checklist_hi.mp3', duration: 'PT43S' },
+        { label: 'Marathi', lang: 'mr', src: '/audio/guide_pre_dispatch_checklist_mr.mp3', duration: 'PT30S' },
+        { label: 'English', lang: 'en', src: '/audio/guide_pre_dispatch_checklist_en.mp3', duration: 'PT35S' },
+      ],
+    },
+  };
+
+  const audioKey =
+    slug.includes('dehydrator') ? 'dehydrator'
+    : (slug.includes('rear-rotary') || slug.includes('back-rotary')) ? 'weeder'
+    : (slug.includes('trencher') || slug.includes('earthing-bore-auger') || slug.includes('power-reaper') || slug.includes('dealership')) ? 'checklist'
+    : null;
+  const audioGuide = audioKey ? AUDIO_GUIDE_MAP[audioKey] : null;
+
+  const audioJsonLd = audioGuide
+    ? audioGuide.tracks.map((t) => ({
+        '@type': 'AudioObject',
+        name: `${audioGuide.title} (${t.label})`,
+        contentUrl: `https://krishigears.com${t.src}`,
+        encodingFormat: 'audio/mpeg',
+        inLanguage: t.lang,
+        duration: t.duration,
+        uploadDate: '2026-12-30T00:00:00+05:30',
+        publisher: { '@id': 'https://krishigears.com/#organization' },
+      }))
+    : [];
+
   return (
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdGraph) }}
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            ...jsonLdGraph,
+            '@graph': [...jsonLdGraph['@graph'], ...audioJsonLd],
+          }),
+        }}
       />
+      {audioGuide && (
+        <section
+          aria-label="Audio buyer guide"
+          className="mx-auto max-w-4xl px-4 pt-6"
+        >
+          <div className="rounded-2xl border border-slate-200 bg-slate-50 p-5 shadow-sm">
+            <div className="mb-3 flex items-center justify-between gap-2">
+              <h2 className="text-base font-bold text-slate-900">
+                {audioGuide.title}
+              </h2>
+              <span className="rounded-full border border-green-200 bg-green-50 px-2.5 py-0.5 text-xs font-semibold text-green-800">
+                HI · MR · EN
+              </span>
+            </div>
+            <div className="grid gap-3 md:grid-cols-3">
+              {audioGuide.tracks.map((t) => (
+                <div
+                  key={t.src}
+                  className="rounded-xl border border-slate-200 bg-white p-3"
+                >
+                  <div className="mb-1.5 text-xs font-semibold text-slate-700">
+                    {t.label} Audio Guide
+                  </div>
+                  <audio
+                    controls
+                    preload="none"
+                    src={t.src}
+                    className="h-9 w-full"
+                  />
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
       <BlogPostView initialPost={post} />
     </>
   );

@@ -193,11 +193,81 @@ export default async function ProductDetailPage({
     ],
   };
 
+  const HERO_REEL_MAP: Record<string, { src: string; poster: string; title: string; duration: string }> = {
+    "kg-186-backrotary": {
+      src: "/videos/kg-186br-back-rotary-hindi-eleven.mp4",
+      poster: "/videos/kg-186br-back-rotary-hindi-eleven-poster.jpg",
+      title: "KrishiGears KG-186-BR 10 HP Diesel Back Rotary Weeder (Hindi)",
+      duration: "PT32S",
+    },
+    "x1-186br-backrotary": {
+      src: "/videos/kg-186br-back-rotary-hindi-eleven.mp4",
+      poster: "/videos/kg-186br-back-rotary-hindi-eleven-poster.jpg",
+      title: "10 HP Diesel Back Rotary Weeder Overview (Hindi)",
+      duration: "PT32S",
+    },
+    "kg-eea700-earthing-auger": {
+      src: "/videos/kg-eea700-earthing-auger-hindi-eleven.mp4",
+      poster: "/videos/kg-eea700-earthing-auger-hindi-eleven-poster.jpg",
+      title: "KrishiGears KG-EEA700 Deep Earthing Auger Rig (Hindi)",
+      duration: "PT33S",
+    },
+    "kg-fd16-dehydrator": {
+      src: "/videos/kg-fd16-food-dehydrator-hindi-eleven.mp4",
+      poster: "/videos/kg-fd16-food-dehydrator-hindi-eleven-poster.jpg",
+      title: "KrishiGears Stainless Steel Food Dehydrator Range (Hindi)",
+      duration: "PT35S",
+    },
+    "kg-fd16-std-dehydrator": {
+      src: "/videos/kg-fd16-food-dehydrator-hindi-eleven.mp4",
+      poster: "/videos/kg-fd16-food-dehydrator-hindi-eleven-poster.jpg",
+      title: "KrishiGears Stainless Steel Food Dehydrator Range (Hindi)",
+      duration: "PT35S",
+    },
+    "vardhman-2fd": {
+      src: "/videos/vardhman-power-reaper-hindi-eleven.mp4",
+      poster: "/videos/vardhman-power-reaper-hindi-eleven-poster.jpg",
+      title: "Self-Propelled Multi-Crop Power Reaper Overview (Hindi)",
+      duration: "PT30S",
+    },
+    "vardhman-2fp": {
+      src: "/videos/vardhman-power-reaper-hindi-eleven.mp4",
+      poster: "/videos/vardhman-power-reaper-hindi-eleven-poster.jpg",
+      title: "Self-Propelled Multi-Crop Power Reaper Overview (Hindi)",
+      duration: "PT30S",
+    },
+    "vardhman-2fpc": {
+      src: "/videos/vardhman-power-reaper-hindi-eleven.mp4",
+      poster: "/videos/vardhman-power-reaper-hindi-eleven-poster.jpg",
+      title: "Self-Propelled Multi-Crop Power Reaper Overview (Hindi)",
+      duration: "PT30S",
+    },
+    "vardhman-3fd": {
+      src: "/videos/vardhman-power-reaper-hindi-eleven.mp4",
+      poster: "/videos/vardhman-power-reaper-hindi-eleven-poster.jpg",
+      title: "Self-Propelled Multi-Crop Power Reaper Overview (Hindi)",
+      duration: "PT30S",
+    },
+  };
+  const heroReel = HERO_REEL_MAP[slug] || null;
+
   const rawVideo = String((product as any).video || "");
   const isMp4 = /\.mp4(\?|$)/i.test(rawVideo);
   const ytMatch = rawVideo.match(/(?:youtu\.be\/|youtube\.com\/(?:embed\/|v\/|watch\?v=|watch\?.+&v=))([\w-]{11})/);
   const ytId = ytMatch ? ytMatch[1] : null;
-  const videoJsonLd = ytId
+  const videoJsonLd = heroReel
+    ? {
+        "@context": "https://schema.org",
+        "@type": "VideoObject",
+        "name": heroReel.title,
+        "description": `${product.name} Hindi product overview reel by KrishiGears.`,
+        "thumbnailUrl": [`https://krishigears.com${heroReel.poster}`],
+        "uploadDate": "2026-12-30T00:00:00+05:30",
+        "duration": heroReel.duration,
+        "contentUrl": `https://krishigears.com${heroReel.src}`,
+        "publisher": { "@id": "https://krishigears.com/#organization" },
+      }
+    : ytId
     ? {
         "@context": "https://schema.org",
         "@type": "VideoObject",
@@ -239,6 +309,39 @@ export default async function ProductDetailPage({
         />
       )}
       <Page key={slug} />
+      {heroReel && (
+        <section className="mx-auto max-w-5xl px-4 py-8">
+          <div className="flex flex-col items-center gap-5 rounded-2xl border border-slate-200 bg-slate-50 p-6 md:flex-row">
+            <div className="w-full max-w-[260px] shrink-0 overflow-hidden rounded-2xl border border-slate-200 bg-slate-900 shadow-sm">
+              <video
+                controls
+                preload="none"
+                playsInline
+                poster={heroReel.poster}
+                src={heroReel.src}
+                className="aspect-[9/16] w-full object-cover"
+              />
+            </div>
+            <div className="space-y-2 text-left">
+              <span className="inline-block rounded-full border border-green-200 bg-green-50 px-3 py-0.5 text-xs font-semibold text-green-800">
+                Hindi Quick Overview
+              </span>
+              <h2 className="text-xl font-bold text-slate-900">{heroReel.title}</h2>
+              <p className="text-sm text-slate-600">
+                Watch a crisp vertical walkthrough covering field use cases, GST billing, 6-month OEM engine warranty, and pan-India dispatch support.
+              </p>
+              <a
+                href={`https://wa.me/916006078815?text=${encodeURIComponent(`Hi KrishiGears, please share the official quote & spec sheet for ${product.name}`)}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center rounded-xl bg-green-700 px-4 py-2 text-sm font-semibold text-white hover:bg-green-800"
+              >
+                Ask for Quote on WhatsApp
+              </a>
+            </div>
+          </div>
+        </section>
+      )}
     </>
   );
 }
