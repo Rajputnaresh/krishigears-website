@@ -414,7 +414,7 @@ export function getStateAgronomy(slug: string): StateAgronomy {
       },
       {
         question: `What warranty is provided on KrishiGears machines in ${readable}?`,
-        answer: `KrishiGears provides a 1-year engine warranty, genuine OEM-spec replacement spares, and delivery via tracked express logistics.`
+        answer: `Branded machines carry KrishiGears' 1-Year Standard Service Warranty (free remote video diagnosis & waived RMA hub labour; OEM-approved core defect parts back-to-back), genuine OEM-spec replacement spares, and delivery via tracked express logistics.`
       }
     ]
   };

@@ -98,7 +98,7 @@ export const CATEGORY_FAQS = {
     },
     {
       question: "What are the dealer margins and warranty for commercial mowers?",
-      answer: "Dealers receive protected 15% to 25% margins on commercial lawn mowers with a 12-month manufacturer warranty on the engine and primary chassis."
+      answer: "Dealers receive protected 15% to 25% margins on commercial lawn mowers with our 1-Year Standard Service Warranty on branded machines (free remote video diagnosis and waived RMA hub labour; OEM-approved core defect parts back-to-back; wear parts and two-way freight chargeable)."
     }
   ],
   "brush-cutters": [

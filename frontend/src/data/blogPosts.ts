@@ -2352,7 +2352,7 @@ Equipment dealers who operate a dedicated 1-bay service workshop retain over 85%
 **Resolution:** Under KrishiGears' on-demand partner structure, an existing agri-input retailer or new entrepreneur can launch with ₹75,000 to ₹1.5 lakh in working capital (covering 2 display machines and a fast-moving mixed spare parts carton), compared to ₹10+ lakh in traditional distributor arrangements.
 
 ### Q: How do dealers handle warranty claims on engine and transmission failures?
-**Resolution:** KrishiGears provides a 12-month manufacturer warranty on primary castings, engine blocks, and gearboxes. Dealers photograph the defective component and serial plate; approved replacement parts are procured and dispatched via tracked courier coordinated from our Jaipur desk.
+**Resolution:** Branded machines carry our 1-Year Standard Service Warranty (12 months from GST invoice date: free remote video diagnosis and waived repair labour at our RMA-designated service hub; core manufacturing-defect parts strictly back-to-back where OEM-approved; wear parts and two-way warranty freight payable by customer). Generic/unbranded items carry no warranty. Dealers photograph the defective component and serial plate for triage; verified transit damage gets the broken replacement part dispatched directly (part-only) with pre-dispatch + 48-hr unedited unboxing video.
 `
   },
 

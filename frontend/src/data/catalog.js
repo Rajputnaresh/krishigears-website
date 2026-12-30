@@ -1994,7 +1994,7 @@ const CURATED_PRODUCTS = [
       "100% Food-Grade SUS304 stainless steel chamber, shelves, and drip trays",
       "Even horizontal airflow eliminates tray rotation during commercial drying cycles",
       "Precision PID thermal regulation preserves color, aroma, and essential nutrients",
-      "Supplied with verified GST invoice and commercial 1-year heating element warranty"
+      "Supplied with verified GST invoice and 1-Year Standard Service Warranty (branded machines; OEM-approved core parts back-to-back)"
     ],
     "applications": [
       "Dehydration of onion flakes, garlic powder, ginger slices, and turmeric roots",
@@ -14758,7 +14758,7 @@ const CURATED_PRODUCTS = [
       "Models": "11 variants",
       "Price Range": "₹14,790 – ₹25,810",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "1HP Discover 8\"x4\"": "₹14,790 (KG-FP-01-01)",
       "1HP Semi Modular 8\"x4\"": "₹15,580 (KG-FP-01-02)",
       "1HP Galaxy 8\"x4\"": "₹16,210 (KG-FP-01-03)",
@@ -14769,7 +14769,7 @@ const CURATED_PRODUCTS = [
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -14807,7 +14807,7 @@ const CURATED_PRODUCTS = [
       "Models": "6 variants",
       "Price Range": "₹15,890 – ₹28,950",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "2HP Pulveriser Fully Auto 10\"x4\"": "₹16,370 (KG-FP-02-01)",
       "3HP Pulveriser Fully Auto 10\"x5\"": "₹21,720 (KG-FP-02-02)",
       "2HP Pulveriser Semi Auto 10\"x4\"": "₹15,890 (KG-FP-02-03)",
@@ -14818,7 +14818,7 @@ const CURATED_PRODUCTS = [
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -14856,7 +14856,7 @@ const CURATED_PRODUCTS = [
       "Models": "9 variants",
       "Price Range": "₹24,080 – ₹95,820",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "2HP Pulveriser 10\"x4\"": "₹24,080 (KG-FP-03-01)",
       "3HP Pulveriser 10\"x5\"": "₹27,220 (KG-FP-03-02)",
       "3HP Pulveriser 10\"x6\"": "₹28,800 (KG-FP-03-03)",
@@ -14867,7 +14867,7 @@ const CURATED_PRODUCTS = [
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -14905,7 +14905,7 @@ const CURATED_PRODUCTS = [
       "Models": "4 variants",
       "Price Range": "₹18,100 – ₹38,080",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "2HP MS Pulveriser 10\"x4\"": "₹18,100 (KG-FP-04-01)",
       "3HP MS Pulveriser 10\"x5\"": "₹23,130 (KG-FP-04-02)",
       "3HP MS Pulveriser 10\"x6\"": "₹31,470 (KG-FP-04-03)",
@@ -14914,7 +14914,7 @@ const CURATED_PRODUCTS = [
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -14952,7 +14952,7 @@ const CURATED_PRODUCTS = [
       "Models": "7 variants",
       "Price Range": "₹14,160 – ₹46,420",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "Pulveriser Without Motor 10\"x4\" CI": "₹15,740 (KG-FP-05-01)",
       "Pulveriser Without Motor 12\"x5\" CI": "₹20,770 (KG-FP-05-02)",
       "Chamber 14\"x7\" & 6\"x3\" CI": "₹46,420 (KG-FP-05-03)",
@@ -14963,7 +14963,7 @@ const CURATED_PRODUCTS = [
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -15001,13 +15001,13 @@ const CURATED_PRODUCTS = [
       "Models": "1 variants",
       "Price Range": "₹51,290",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "3HP Blower Pulveriser 10\"x5\"": "₹51,290 (KG-FP-06-01)"
     },
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -15045,7 +15045,7 @@ const CURATED_PRODUCTS = [
       "Models": "3 variants",
       "Price Range": "₹11,490 – ₹16,680",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "Table Top Flourmill 1HP 6 Inch": "₹11,490 (KG-FP-07-01)",
       "Table Top Flourmill 1.25HP 6 Inch": "₹12,590 (KG-FP-07-02)",
       "Table Top Flourmill 2HP 6 Inch": "₹16,680 (KG-FP-07-03)"
@@ -15053,7 +15053,7 @@ const CURATED_PRODUCTS = [
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -15091,7 +15091,7 @@ const CURATED_PRODUCTS = [
       "Models": "4 variants",
       "Price Range": "₹9,130 – ₹31,000",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "2Kg Dough Kneader 0.25HP": "₹9,130 (KG-FP-08-01)",
       "5Kg Dough Kneader 0.5HP": "₹17,310 (KG-FP-08-02)",
       "10Kg Dough Kneader 1HP": "₹29,740 (KG-FP-08-03)",
@@ -15100,7 +15100,7 @@ const CURATED_PRODUCTS = [
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -15138,7 +15138,7 @@ const CURATED_PRODUCTS = [
       "Models": "5 variants",
       "Price Range": "₹31,470 – ₹89,680",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "10Kg Dough Kneader 1HP": "₹31,470 (KG-FP-09-01)",
       "15Kg Dough Kneader 1HP": "₹33,040 (KG-FP-09-02)",
       "20Kg Dough Kneader 1.5HP": "₹41,380 (KG-FP-09-03)",
@@ -15148,7 +15148,7 @@ const CURATED_PRODUCTS = [
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -15186,13 +15186,13 @@ const CURATED_PRODUCTS = [
       "Models": "1 variants",
       "Price Range": "₹50,350",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "0.5HP 1500 to 2000 Pcs. / Hour 20g": "₹50,350 (KG-FP-10-01)"
     },
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -15230,13 +15230,13 @@ const CURATED_PRODUCTS = [
       "Models": "1 variants",
       "Price Range": "₹58,220",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "Size : 2-3 Kg 4gm to 80gm": "₹58,220 (KG-FP-11-01)"
     },
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -15274,13 +15274,13 @@ const CURATED_PRODUCTS = [
       "Models": "1 variants",
       "Price Range": "₹66,080",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "Bhatti 900 to 1000 Pcs.": "₹66,080 (KG-FP-12-01)"
     },
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -15318,14 +15318,14 @@ const CURATED_PRODUCTS = [
       "Models": "2 variants",
       "Price Range": "₹4,720 – ₹94,400",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "Semi Automatic Chapati Machine 900": "₹94,400 (KG-FP-13-01)",
       "Stand -": "₹4,720 (KG-FP-13-02)"
     },
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -15363,7 +15363,7 @@ const CURATED_PRODUCTS = [
       "Models": "3 variants",
       "Price Range": "₹243,870 – ₹503,470",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "Automatic Chapati Machine - 500 Pc": "₹243,870 (KG-FP-14-01)",
       "Automatic Chapati Machine - 1000 P": "₹267,470 (KG-FP-14-02)",
       "Automatic Chapati Machine - 2000 P": "₹503,470 (KG-FP-14-03)"
@@ -15371,7 +15371,7 @@ const CURATED_PRODUCTS = [
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -15409,7 +15409,7 @@ const CURATED_PRODUCTS = [
       "Models": "4 variants",
       "Price Range": "₹12,900 – ₹69,230",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "2HP Gravy Machine 6\"x3\"": "₹12,900 (KG-FP-15-01)",
       "3HP Gravy Machine 9\"x4\"": "₹16,210 (KG-FP-15-02)",
       "5HP Gravy Machine 12\"x4\"": "₹31,470 (KG-FP-15-03)",
@@ -15418,7 +15418,7 @@ const CURATED_PRODUCTS = [
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -15456,7 +15456,7 @@ const CURATED_PRODUCTS = [
       "Models": "4 variants",
       "Price Range": "₹11,650 – ₹14,160",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "1.5HP Mixer Grinder 5 Ltr.": "₹11,650 (KG-FP-16-01)",
       "2HP Mixer Grinder 5 Ltr.": "₹12,590 (KG-FP-16-02)",
       "2HP Mixer Grinder 10 Ltr.": "₹13,220 (KG-FP-16-03)",
@@ -15465,7 +15465,7 @@ const CURATED_PRODUCTS = [
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -15503,7 +15503,7 @@ const CURATED_PRODUCTS = [
       "Models": "4 variants",
       "Price Range": "₹13,060 – ₹21,720",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "1.5HP Mixer Grinder 5 Ltr.": "₹13,060 (KG-FP-17-01)",
       "2HP Mixer Grinder 5 Ltr.": "₹14,480 (KG-FP-17-02)",
       "2HP Mixer Grinder 10 Ltr.": "₹15,420 (KG-FP-17-03)",
@@ -15512,7 +15512,7 @@ const CURATED_PRODUCTS = [
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -15550,7 +15550,7 @@ const CURATED_PRODUCTS = [
       "Models": "4 variants",
       "Price Range": "₹15,420 – ₹22,820",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "1.5HP Mixer Grinder 5 Ltr.": "₹15,420 (KG-FP-18-01)",
       "2HP Mixer Grinder 5 Ltr.": "₹16,210 (KG-FP-18-02)",
       "2HP Mixer Grinder 10 Ltr.": "₹17,000 (KG-FP-18-03)",
@@ -15559,7 +15559,7 @@ const CURATED_PRODUCTS = [
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -15597,7 +15597,7 @@ const CURATED_PRODUCTS = [
       "Models": "3 variants",
       "Price Range": "₹33,520 – ₹56,640",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "1HP Mixer Grinder 10 Ltr.": "₹33,520 (KG-FP-19-01)",
       "1.5HP Mixer Grinder 15 Ltr.": "₹41,850 (KG-FP-19-02)",
       "2HP Mixer Grinder 20 Ltr.": "₹56,640 (KG-FP-19-03)"
@@ -15605,7 +15605,7 @@ const CURATED_PRODUCTS = [
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -15643,13 +15643,13 @@ const CURATED_PRODUCTS = [
       "Models": "1 variants",
       "Price Range": "₹21,240",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "1HP Vegetable Cutter 8 Nos.": "₹21,240 (KG-FP-20-01)"
     },
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -15687,13 +15687,13 @@ const CURATED_PRODUCTS = [
       "Models": "1 variants",
       "Price Range": "₹53,500",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "2HP Vegetable Cutter 7 Nos.": "₹53,500 (KG-FP-21-01)"
     },
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -15731,13 +15731,13 @@ const CURATED_PRODUCTS = [
       "Models": "1 variants",
       "Price Range": "₹30,680",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "1HP Vegetable Cutter - Deluxe 7 No": "₹30,680 (KG-FP-22-01)"
     },
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -15775,13 +15775,13 @@ const CURATED_PRODUCTS = [
       "Models": "1 variants",
       "Price Range": "₹14,950",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "1HP Vegetable Chopper Machine 40-5": "₹14,950 (KG-FP-23-01)"
     },
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -15819,13 +15819,13 @@ const CURATED_PRODUCTS = [
       "Models": "1 variants",
       "Price Range": "₹15,740",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "1HP Kadukas Machine 2 (Slice & Shr": "₹15,740 (KG-FP-24-01)"
     },
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -15863,13 +15863,13 @@ const CURATED_PRODUCTS = [
       "Models": "1 variants",
       "Price Range": "₹6,610",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "Hand Operated Chilli Cutter S.S. &": "₹6,610 (KG-FP-25-01)"
     },
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -15907,14 +15907,14 @@ const CURATED_PRODUCTS = [
       "Models": "2 variants",
       "Price Range": "₹11,170 – ₹20,770",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "1HP Chilli Cutter 6.5\"x3.5\"": "₹11,170 (KG-FP-26-01)",
       "2HP Chilli Cutter 8\"x4\"": "₹20,770 (KG-FP-26-02)"
     },
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -15952,13 +15952,13 @@ const CURATED_PRODUCTS = [
       "Models": "1 variants",
       "Price Range": "₹20,770",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "Bhuka Machine With Motor & Stand 1": "₹20,770 (KG-FP-27-01)"
     },
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -15996,13 +15996,13 @@ const CURATED_PRODUCTS = [
       "Models": "1 variants",
       "Price Range": "₹6,610",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "Bhuka Machine Without Motor & Stan": "₹6,610 (KG-FP-28-01)"
     },
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -16040,13 +16040,13 @@ const CURATED_PRODUCTS = [
       "Models": "1 variants",
       "Price Range": "₹24,390",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "1HP Cabbage Cutting Machine DIA 14": "₹24,390 (KG-FP-29-01)"
     },
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -16084,13 +16084,13 @@ const CURATED_PRODUCTS = [
       "Models": "1 variants",
       "Price Range": "₹15,740",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "0.5HP Onion Slicer Machine 100-150": "₹15,740 (KG-FP-30-01)"
     },
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -16128,14 +16128,14 @@ const CURATED_PRODUCTS = [
       "Models": "2 variants",
       "Price Range": "₹7,240 – ₹19,200",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "1HP Keema Machine Box/Stand": "₹19,200 (KG-FP-31-01)",
       "Keema Machine - Without Motor -": "₹7,240 (KG-FP-31-02)"
     },
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -16173,7 +16173,7 @@ const CURATED_PRODUCTS = [
       "Models": "3 variants",
       "Price Range": "₹33,830 – ₹41,700",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "10Kg Besan Mixing Machine 1HP": "₹33,830 (KG-FP-32-01)",
       "15Kg Besan Mixing Machine 1HP": "₹37,760 (KG-FP-32-02)",
       "20Kg Besan Mixing Machine 1.5HP": "₹41,700 (KG-FP-32-03)"
@@ -16181,7 +16181,7 @@ const CURATED_PRODUCTS = [
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -16219,7 +16219,7 @@ const CURATED_PRODUCTS = [
       "Models": "3 variants",
       "Price Range": "₹23,600 – ₹53,500",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "7\" Namkeen Machine 0.5HP": "₹23,600 (KG-FP-33-01)",
       "9\" Namkeen Machine 1HP": "₹25,960 (KG-FP-33-02)",
       "10\" Namkeen Machine 1.5HP": "₹53,500 (KG-FP-33-03)"
@@ -16227,7 +16227,7 @@ const CURATED_PRODUCTS = [
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -16265,13 +16265,13 @@ const CURATED_PRODUCTS = [
       "Models": "1 variants",
       "Price Range": "₹24,080",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "0.25HP Fafda Making Machine 152x70": "₹24,080 (KG-FP-34-01)"
     },
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -16309,13 +16309,13 @@ const CURATED_PRODUCTS = [
       "Models": "1 variants",
       "Price Range": "₹92,830",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "1.5HP Nylon Sev Machine 20 Nos.": "₹92,830 (KG-FP-35-01)"
     },
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -16353,7 +16353,7 @@ const CURATED_PRODUCTS = [
       "Models": "4 variants",
       "Price Range": "₹21,240 – ₹40,440",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "10Kg Potato Peeler - 1HP 14x13 Inc": "₹21,240 (KG-FP-36-01)",
       "15Kg Potato Peeler - 1HP 15.5x15 I": "₹27,380 (KG-FP-36-02)",
       "20Kg Potato Peeler 1.5HP 15.5x18 I": "₹32,260 (KG-FP-36-03)",
@@ -16362,7 +16362,7 @@ const CURATED_PRODUCTS = [
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -16400,13 +16400,13 @@ const CURATED_PRODUCTS = [
       "Models": "1 variants",
       "Price Range": "₹28,320",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "0.5HP Potato Slicer Machine 3": "₹28,320 (KG-FP-37-01)"
     },
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -16444,13 +16444,13 @@ const CURATED_PRODUCTS = [
       "Models": "1 variants",
       "Price Range": "₹28,320",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "1HP Banana Slicer Machine 3": "₹28,320 (KG-FP-38-01)"
     },
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -16488,13 +16488,13 @@ const CURATED_PRODUCTS = [
       "Models": "1 variants",
       "Price Range": "₹29,900",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "10Kg Reguler Dryer Machine - 1HP 1": "₹29,900 (KG-FP-39-01)"
     },
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -16532,14 +16532,14 @@ const CURATED_PRODUCTS = [
       "Models": "2 variants",
       "Price Range": "₹34,620 – ₹49,560",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "15Kg Tilting Dryer Machine - 1HP 1": "₹34,620 (KG-FP-40-01)",
       "30Kg Tilting Dryer Machine - 1.5HP": "₹49,560 (KG-FP-40-02)"
     },
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -16577,13 +16577,13 @@ const CURATED_PRODUCTS = [
       "Models": "1 variants",
       "Price Range": "₹3,620",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "Casting Body - French Fry Cutter 7": "₹3,620 (KG-FP-41-01)"
     },
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -16621,13 +16621,13 @@ const CURATED_PRODUCTS = [
       "Models": "1 variants",
       "Price Range": "₹2,520",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "Plastic Die - French Fry Cutter 7m": "₹2,520 (KG-FP-42-01)"
     },
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -16665,13 +16665,13 @@ const CURATED_PRODUCTS = [
       "Models": "1 variants",
       "Price Range": "₹24,390",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "Box) 7mm / 10mm": "₹24,390 (KG-FP-43-01)"
     },
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -16709,14 +16709,14 @@ const CURATED_PRODUCTS = [
       "Models": "2 variants",
       "Price Range": "₹2,520 – ₹3,940",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "2 Blade - Manual Potato Chips Cutt": "₹2,520 (KG-FP-44-01)",
       "3 Blade - Manual Potato Chips Cutt": "₹3,940 (KG-FP-44-02)"
     },
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -16754,7 +16754,7 @@ const CURATED_PRODUCTS = [
       "Models": "4 variants",
       "Price Range": "₹30,530 – ₹94,400",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "1.5 Feet Masala/Namkeen Mixer Mach": "₹30,530 (KG-FP-45-01)",
       "2 Feet Masala/Namkeen Mixer Machin": "₹36,980 (KG-FP-45-02)",
       "3 Feet Masala/Namkeen Mixer Machin": "₹72,380 (KG-FP-45-03)",
@@ -16763,7 +16763,7 @@ const CURATED_PRODUCTS = [
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -16801,13 +16801,13 @@ const CURATED_PRODUCTS = [
       "Models": "1 variants",
       "Price Range": "₹42,480",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "0.5HP Pan Coating - Tilting (20 In": "₹42,480 (KG-FP-46-01)"
     },
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -16845,14 +16845,14 @@ const CURATED_PRODUCTS = [
       "Models": "2 variants",
       "Price Range": "₹49,560 – ₹62,940",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "1HP Pan Coating - Tilting (24 Inch": "₹49,560 (KG-FP-47-01)",
       "1HP Pan Coating - Square (27 Inch)": "₹62,940 (KG-FP-47-02)"
     },
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -16890,14 +16890,14 @@ const CURATED_PRODUCTS = [
       "Models": "2 variants",
       "Price Range": "₹11,490 – ₹14,160",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "12 Ltr. Electric Kadai - Table Top": "₹11,490 (KG-FP-48-01)",
       "15 Ltr. Electric Kadai - Table Top": "₹14,160 (KG-FP-48-02)"
     },
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -16935,7 +16935,7 @@ const CURATED_PRODUCTS = [
       "Models": "4 variants",
       "Price Range": "₹23,920 – ₹36,190",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "12 Ltr. Electric Kadai - Stand Typ": "₹23,920 (KG-FP-49-01)",
       "15 Ltr. Electric Kadai - Stand Typ": "₹27,220 (KG-FP-49-02)",
       "20 Ltr. Electric Kadai - Stand Typ": "₹28,800 (KG-FP-49-03)",
@@ -16944,7 +16944,7 @@ const CURATED_PRODUCTS = [
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -16982,7 +16982,7 @@ const CURATED_PRODUCTS = [
       "Models": "4 variants",
       "Price Range": "₹51,920 – ₹102,270",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "30 Ltr. Electric Kadai - Batch Fry": "₹51,920 (KG-FP-50-01)",
       "50 Ltr. Electric Kadai - Batch Fry": "₹70,800 (KG-FP-50-02)",
       "75 Ltr. Electric Kadai - Batch Fry": "₹84,960 (KG-FP-50-03)",
@@ -16991,7 +16991,7 @@ const CURATED_PRODUCTS = [
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -17029,7 +17029,7 @@ const CURATED_PRODUCTS = [
       "Models": "3 variants",
       "Price Range": "₹16,520 – ₹37,290",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "SS Chula - Single Burner": "₹16,520 (KG-FP-51-01)",
       "SS Chula - Double Burner": "₹25,650 (KG-FP-51-02)",
       "SS Chula - Three Burner": "₹37,290 (KG-FP-51-03)"
@@ -17037,7 +17037,7 @@ const CURATED_PRODUCTS = [
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -17075,7 +17075,7 @@ const CURATED_PRODUCTS = [
       "Models": "5 variants",
       "Price Range": "₹20,770 – ₹37,130",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "4 Bowl Bain Marie": "₹20,770 (KG-FP-52-01)",
       "6 Bowl Bain Marie": "₹26,440 (KG-FP-52-02)",
       "8 Bowl Bain Marie": "₹32,260 (KG-FP-52-03)",
@@ -17085,7 +17085,7 @@ const CURATED_PRODUCTS = [
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -17123,13 +17123,13 @@ const CURATED_PRODUCTS = [
       "Models": "1 variants",
       "Price Range": "₹26,750",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "0.25HP Samosa Patti Machine (Rolle": "₹26,750 (KG-FP-53-01)"
     },
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -17167,13 +17167,13 @@ const CURATED_PRODUCTS = [
       "Models": "1 variants",
       "Price Range": "₹49,560",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "2 Worm Sheet Machine - 1.5HP 8 Inc": "₹49,560 (KG-FP-54-01)"
     },
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -17211,13 +17211,13 @@ const CURATED_PRODUCTS = [
       "Models": "1 variants",
       "Price Range": "₹64,510",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "(Bowl Size : 2-3Kg) 8 Inch x 12 mm": "₹64,510 (KG-FP-55-01)"
     },
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -17255,13 +17255,13 @@ const CURATED_PRODUCTS = [
       "Models": "1 variants",
       "Price Range": "₹11,800",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "Manchurian (Gota) Making Machine 5": "₹11,800 (KG-FP-56-01)"
     },
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -17299,13 +17299,13 @@ const CURATED_PRODUCTS = [
       "Models": "1 variants",
       "Price Range": "₹58,220",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "0.5HP Automatic Manchurian Machine": "₹58,220 (KG-FP-57-01)"
     },
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -17343,13 +17343,13 @@ const CURATED_PRODUCTS = [
       "Models": "1 variants",
       "Price Range": "₹17,940",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "400 Watt Oil Expeller 0.25HP": "₹17,940 (KG-FP-58-01)"
     },
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -17387,14 +17387,14 @@ const CURATED_PRODUCTS = [
       "Models": "2 variants",
       "Price Range": "₹24,080 – ₹56,640",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "600 Watt Oil Expeller 0.5HP": "₹24,080 (KG-FP-59-01)",
       "1600 Watt Oil Expeller 1HP": "₹56,640 (KG-FP-59-02)"
     },
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -17432,14 +17432,14 @@ const CURATED_PRODUCTS = [
       "Models": "2 variants",
       "Price Range": "₹8,970 – ₹14,160",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "Sandwich Griller - Single 11\"x11\"": "₹8,970 (KG-FP-60-01)",
       "Sandwich Griller - Jumbo 16\"x16\"": "₹14,160 (KG-FP-60-02)"
     },
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -17477,13 +17477,13 @@ const CURATED_PRODUCTS = [
       "Models": "1 variants",
       "Price Range": "₹10,230",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "Sandwich Toaster 11\"x12\"": "₹10,230 (KG-FP-61-01)"
     },
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -17521,7 +17521,7 @@ const CURATED_PRODUCTS = [
       "Models": "4 variants",
       "Price Range": "₹9,920 – ₹22,340",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "10x16 Pizza Oven 4 Pizza": "₹9,920 (KG-FP-62-01)",
       "12x18 Pizza Oven 6 Pizza": "₹15,740 (KG-FP-62-02)",
       "18x18 Pizza Oven 8 Pizza": "₹20,770 (KG-FP-62-03)",
@@ -17530,7 +17530,7 @@ const CURATED_PRODUCTS = [
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -17568,7 +17568,7 @@ const CURATED_PRODUCTS = [
       "Models": "5 variants",
       "Price Range": "₹11,330 – ₹24,390",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "400 Gram - Instant Masala Grinder ": "₹11,330 (KG-FP-63-01)",
       "500 Gram - Instant Masala Grinder ": "₹12,430 (KG-FP-63-02)",
       "1000 Gram - Instant Masala Grinder": "₹15,740 (KG-FP-63-03)",
@@ -17578,7 +17578,7 @@ const CURATED_PRODUCTS = [
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -17616,14 +17616,14 @@ const CURATED_PRODUCTS = [
       "Models": "2 variants",
       "Price Range": "₹12,280 – ₹53,500",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "3HP Masala Grinder 12\"x5\"": "₹53,500 (KG-FP-64-01)",
       "0.25HP Garlic Peeler": "₹12,280 (KG-FP-64-02)"
     },
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -17661,7 +17661,7 @@ const CURATED_PRODUCTS = [
       "Models": "4 variants",
       "Price Range": "₹30,530 – ₹38,710",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "6 Tray Idly Steamer 14\"x18\"": "₹30,530 (KG-FP-65-01)",
       "8 Tray Idly Steamer 14\"x18\"": "₹33,830 (KG-FP-65-02)",
       "10 Tray Idly Steamer 14\"x18\"": "₹37,130 (KG-FP-65-03)",
@@ -17670,7 +17670,7 @@ const CURATED_PRODUCTS = [
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -17708,7 +17708,7 @@ const CURATED_PRODUCTS = [
       "Models": "4 variants",
       "Price Range": "₹32,260 – ₹41,700",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "6 Tray Khaman Steamer 14\"x18\"x2.5\"": "₹32,260 (KG-FP-66-01)",
       "8 Tray Khaman Steamer 14\"x18\"x2.5\"": "₹37,130 (KG-FP-66-02)",
       "10 Tray Khaman Steamer 14\"x18\"x2.5": "₹39,340 (KG-FP-66-03)",
@@ -17717,7 +17717,7 @@ const CURATED_PRODUCTS = [
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -17755,7 +17755,7 @@ const CURATED_PRODUCTS = [
       "Models": "6 variants",
       "Price Range": "₹39,340 – ₹113,280",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "5Kg Khichiya Machine - 0.5HP": "₹39,340 (KG-FP-67-01)",
       "10Kg Khichiya Machine - 1HP": "₹45,470 (KG-FP-67-02)",
       "15Kg Khichiya Machine - 1HP": "₹47,200 (KG-FP-67-03)",
@@ -17766,7 +17766,7 @@ const CURATED_PRODUCTS = [
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -17804,13 +17804,13 @@ const CURATED_PRODUCTS = [
       "Models": "1 variants",
       "Price Range": "₹25,180",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "0.5HP Papad Rolling Machine 50-60 ": "₹25,180 (KG-FP-68-01)"
     },
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -17848,7 +17848,7 @@ const CURATED_PRODUCTS = [
       "Models": "3 variants",
       "Price Range": "₹11,170 – ₹17,780",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "0.25HP Multi Juicer - Small 2 Glas": "₹11,170 (KG-FP-69-01)",
       "0.5HP Multi Juicer - Medium 4 Glas": "₹14,790 (KG-FP-69-02)",
       "1HP Multi Juicer - Big 8 Glass/Bat": "₹17,780 (KG-FP-69-03)"
@@ -17856,7 +17856,7 @@ const CURATED_PRODUCTS = [
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -17894,13 +17894,13 @@ const CURATED_PRODUCTS = [
       "Models": "1 variants",
       "Price Range": "₹19,670",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "0.5HP Orange Juicer Machine Alumin": "₹19,670 (KG-FP-70-01)"
     },
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -17938,14 +17938,14 @@ const CURATED_PRODUCTS = [
       "Models": "2 variants",
       "Price Range": "₹34,620 – ₹37,760",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "1.5HP Sugarcane Juicer - Shakti Th": "₹34,620 (KG-FP-71-01)",
       "1.5HP Sugarcane Juicer - Maha Shak": "₹37,760 (KG-FP-71-02)"
     },
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -17983,13 +17983,13 @@ const CURATED_PRODUCTS = [
       "Models": "1 variants",
       "Price Range": "₹26,750",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "Fuel Consumption 1 Ltr. per hour D": "₹26,750 (KG-FP-72-01)"
     },
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -18027,7 +18027,7 @@ const CURATED_PRODUCTS = [
       "Models": "4 variants",
       "Price Range": "₹42,010 – ₹198,240",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "50Kg Mango Pulp - Small 1HP": "₹42,010 (KG-FP-73-01)",
       "200Kg Mango Pulp - Medium 1.5HP": "₹60,580 (KG-FP-73-02)",
       "400Kg Mango Pulp - Jumbo 1.5HP": "₹77,100 (KG-FP-73-03)",
@@ -18036,7 +18036,7 @@ const CURATED_PRODUCTS = [
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -18074,13 +18074,13 @@ const CURATED_PRODUCTS = [
       "Models": "1 variants",
       "Price Range": "₹10,860",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "1HP Coconut Scraper 10-15 Kg": "₹10,860 (KG-FP-74-01)"
     },
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -18118,13 +18118,13 @@ const CURATED_PRODUCTS = [
       "Models": "1 variants",
       "Price Range": "₹22,340",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "0.25HP Dry Fruit Tukda 30-35 Kg": "₹22,340 (KG-FP-75-01)"
     },
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -18162,13 +18162,13 @@ const CURATED_PRODUCTS = [
       "Models": "1 variants",
       "Price Range": "₹21,400",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "1HP Dry Fruit Chips & Powder Machi": "₹21,400 (KG-FP-76-01)"
     },
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -18206,13 +18206,13 @@ const CURATED_PRODUCTS = [
       "Models": "1 variants",
       "Price Range": "₹21,240",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "1HP Wet Dal / Kaju Paste Machine 3": "₹21,240 (KG-FP-77-01)"
     },
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -18250,14 +18250,14 @@ const CURATED_PRODUCTS = [
       "Models": "2 variants",
       "Price Range": "₹92,520 – ₹108,250",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "55 Ltr. Mawa Khoya Machine 0.5HP": "₹92,520 (KG-FP-78-01)",
       "110 Ltr. Mawa Khoya Machine 1HP": "₹108,250 (KG-FP-78-02)"
     },
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -18295,14 +18295,14 @@ const CURATED_PRODUCTS = [
       "Models": "2 variants",
       "Price Range": "₹100,700 – ₹116,430",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "55 Ltr. Mawa Khoya Machine - Tilti": "₹100,700 (KG-FP-79-01)",
       "110 Ltr. Mawa Khoya Machine - Tilt": "₹116,430 (KG-FP-79-02)"
     },
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -18340,13 +18340,13 @@ const CURATED_PRODUCTS = [
       "Models": "1 variants",
       "Price Range": "₹78,670",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "1.5HP Kaju Musti Machine 28 Inch": "₹78,670 (KG-FP-80-01)"
     },
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -18384,7 +18384,7 @@ const CURATED_PRODUCTS = [
       "Models": "3 variants",
       "Price Range": "₹138,460 – ₹223,420",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "2 Feet Halwa Machine 0.5HP": "₹138,460 (KG-FP-81-01)",
       "3 Feet Halwa Machine 1HP": "₹163,630 (KG-FP-81-02)",
       "4 Feet Halwa Machine 2HP": "₹223,420 (KG-FP-81-03)"
@@ -18392,7 +18392,7 @@ const CURATED_PRODUCTS = [
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -18430,13 +18430,13 @@ const CURATED_PRODUCTS = [
       "Models": "1 variants",
       "Price Range": "₹165,200",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "1.5HP Besan Laddu Machine 40 to 45": "₹165,200 (KG-FP-82-01)"
     },
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -18474,13 +18474,13 @@ const CURATED_PRODUCTS = [
       "Models": "1 variants",
       "Price Range": "₹324,110",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "Three (1HP, 120v, 180v) 5 to 60 Gr": "₹324,110 (KG-FP-83-01)"
     },
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -18518,13 +18518,13 @@ const CURATED_PRODUCTS = [
       "Models": "1 variants",
       "Price Range": "₹3,310",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "Salad Cutting Machine - 3 Blade St": "₹3,310 (KG-FP-84-01)"
     },
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -18562,13 +18562,13 @@ const CURATED_PRODUCTS = [
       "Models": "1 variants",
       "Price Range": "₹3,940",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "Black MS Body 10 Ltr.": "₹3,940 (KG-FP-85-01)"
     },
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -18606,13 +18606,13 @@ const CURATED_PRODUCTS = [
       "Models": "1 variants",
       "Price Range": "₹6,300",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "Steel Body 10 Ltr.": "₹6,300 (KG-FP-86-01)"
     },
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -18650,13 +18650,13 @@ const CURATED_PRODUCTS = [
       "Models": "1 variants",
       "Price Range": "₹15,580",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "SS Body 250 Gram": "₹15,580 (KG-FP-87-01)"
     },
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -18694,13 +18694,13 @@ const CURATED_PRODUCTS = [
       "Models": "1 variants",
       "Price Range": "₹17,000",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "MS Body 250 Gram": "₹17,000 (KG-FP-88-01)"
     },
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -18738,7 +18738,7 @@ const CURATED_PRODUCTS = [
       "Models": "4 variants",
       "Price Range": "₹15,740 – ₹22,820",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "18\"x36\"x12\"": "₹15,740 (KG-FP-89-01)",
       "18\"x36\"x32\"": "₹17,310 (KG-FP-89-02)",
       "24\"x36\"x12\"": "₹19,670 (KG-FP-89-03)",
@@ -18747,7 +18747,7 @@ const CURATED_PRODUCTS = [
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -18785,7 +18785,7 @@ const CURATED_PRODUCTS = [
       "Models": "4 variants",
       "Price Range": "₹14,950 – ₹23,130",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "18\"x36\"x12\"": "₹14,950 (KG-FP-90-01)",
       "18\"x36\"x32\"": "₹16,520 (KG-FP-90-02)",
       "18\"x48\"x12\"": "₹20,770 (KG-FP-90-03)",
@@ -18794,7 +18794,7 @@ const CURATED_PRODUCTS = [
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -18832,13 +18832,13 @@ const CURATED_PRODUCTS = [
       "Models": "1 variants",
       "Price Range": "₹3,620",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "4 Ltr. Deep Fryer Electric Single": "₹3,620 (KG-FP-91-01)"
     },
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -18876,14 +18876,14 @@ const CURATED_PRODUCTS = [
       "Models": "2 variants",
       "Price Range": "₹4,720 – ₹6,930",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "8 Ltr. Deep Fryer Electric Single": "₹4,720 (KG-FP-92-01)",
       "8 Ltr. Deep Fryer Electric Double": "₹6,930 (KG-FP-92-02)"
     },
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [
@@ -18921,7 +18921,7 @@ const CURATED_PRODUCTS = [
       "Models": "6 variants",
       "Price Range": "₹4,720 – ₹10,860",
       "GST": "18% (HSN 8437 / 8438)",
-      "Warranty": "12 months ex-works",
+      "Warranty": "1-Year Service Warranty (branded machines)",
       "10 Ltr. Valona 80 watt 10 Inch": "₹4,720 (KG-FP-93-01)",
       "30 Ltr. Valona 85 watt 10 Inch": "₹6,300 (KG-FP-93-02)",
       "40 Ltr. Valona 125 watt 14 Inch": "₹6,930 (KG-FP-93-03)",
@@ -18932,7 +18932,7 @@ const CURATED_PRODUCTS = [
     "features": [
       "Heavy-duty commercial food-processing & value-addition build",
       "Multiple motor / chamber / capacity configurations available",
-      "12-month ex-works manufacturing warranty & 18% GST invoice",
+      "1-Year Standard Service Warranty (branded machines) & 18% GST invoice",
       "Pan-India freight dispatch coordinated by KrishiGears"
     ],
     "applications": [

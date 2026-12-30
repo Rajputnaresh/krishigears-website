@@ -372,7 +372,7 @@ export const SUPPLIER_PRODUCTS = [
 "slug": "kg-dx-spp-6300",
 "category": "farm-machinery",
 "featured": false,
-"name": "KrishiGears KG-DX-SPP-6300 Seeders — Commercial Agritech Grade · 6 Months Pan-India",
+"name": "KrishiGears KG-DX-SPP-6300 Seeders — Commercial Agritech Grade · 1-Year Service Warranty (Branded)",
 "model": "KG-DX-SPP-6300",
 "badges": [
 "B2B Quote",
@@ -383,14 +383,14 @@ export const SUPPLIER_PRODUCTS = [
 ],
 "specs": {
 "Build": "Commercial Agritech Grade",
-"Warranty": "6 Months Pan-India",
+"Warranty": "1-Year Service Warranty (Branded)",
 "Spare Parts": "100% Fitment Guaranteed",
 "Model": "KG-DX-SPP-6300"
 },
 "features": [
-"KrishiGears KG-DX-SPP-6300 — Seeders — Commercial Agritech Grade · 6 Months Pan-India",
+"KrishiGears KG-DX-SPP-6300 — Seeders — Commercial Agritech Grade · 1-Year Service Warranty (Branded)",
 "Build: Commercial Agritech Grade",
-"Warranty: 6 Months Pan-India",
+"Warranty: 1-Year Service Warranty (Branded)",
 "Spare Parts: 100% Fitment Guaranteed",
 "Model: KG-DX-SPP-6300",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
@@ -405,7 +405,7 @@ export const SUPPLIER_PRODUCTS = [
 "slug": "kg-ea-5200",
 "category": "farm-machinery",
 "featured": false,
-"name": "KrishiGears KG-EA-5200 Seeders — Commercial Agritech Grade · 6 Months Pan-India",
+"name": "KrishiGears KG-EA-5200 Seeders — Commercial Agritech Grade · 1-Year Service Warranty (Branded)",
 "model": "KG-EA-5200",
 "badges": [
 "B2B Quote",
@@ -416,14 +416,14 @@ export const SUPPLIER_PRODUCTS = [
 ],
 "specs": {
 "Build": "Commercial Agritech Grade",
-"Warranty": "6 Months Pan-India",
+"Warranty": "1-Year Service Warranty (Branded)",
 "Spare Parts": "100% Fitment Guaranteed",
 "Model": "KG-EA-5200"
 },
 "features": [
-"KrishiGears KG-EA-5200 — Seeders — Commercial Agritech Grade · 6 Months Pan-India",
+"KrishiGears KG-EA-5200 — Seeders — Commercial Agritech Grade · 1-Year Service Warranty (Branded)",
 "Build: Commercial Agritech Grade",
-"Warranty: 6 Months Pan-India",
+"Warranty: 1-Year Service Warranty (Branded)",
 "Spare Parts: 100% Fitment Guaranteed",
 "Model: KG-EA-5200",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
@@ -664,7 +664,7 @@ export const SUPPLIER_PRODUCTS = [
 "slug": "kg-rapl-ea-2s-5210",
 "category": "farm-machinery",
 "featured": false,
-"name": "KrishiGears KG-RAPL-EA-2S-5210 Seeders — Commercial Agritech Grade · 6 Months Pan-India",
+"name": "KrishiGears KG-RAPL-EA-2S-5210 Seeders — Commercial Agritech Grade · 1-Year Service Warranty (Branded)",
 "model": "KG-RAPL-EA-2S-5210",
 "badges": [
 "B2B Quote",
@@ -676,14 +676,14 @@ export const SUPPLIER_PRODUCTS = [
 ],
 "specs": {
 "Build": "Commercial Agritech Grade",
-"Warranty": "6 Months Pan-India",
+"Warranty": "1-Year Service Warranty (Branded)",
 "Spare Parts": "100% Fitment Guaranteed",
 "Model": "KG-RAPL-EA-2S-5210"
 },
 "features": [
-"KrishiGears KG-RAPL-EA-2S-5210 — Seeders — Commercial Agritech Grade · 6 Months Pan-India",
+"KrishiGears KG-RAPL-EA-2S-5210 — Seeders — Commercial Agritech Grade · 1-Year Service Warranty (Branded)",
 "Build: Commercial Agritech Grade",
-"Warranty: 6 Months Pan-India",
+"Warranty: 1-Year Service Warranty (Branded)",
 "Spare Parts: 100% Fitment Guaranteed",
 "Model: KG-RAPL-EA-2S-5210",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
@@ -698,7 +698,7 @@ export const SUPPLIER_PRODUCTS = [
 "slug": "kg-rapl-ea-2s-6310",
 "category": "farm-machinery",
 "featured": false,
-"name": "KrishiGears KG-RAPL-EA-2S-6310 Seeders — Commercial Agritech Grade · 6 Months Pan-India",
+"name": "KrishiGears KG-RAPL-EA-2S-6310 Seeders — Commercial Agritech Grade · 1-Year Service Warranty (Branded)",
 "model": "KG-RAPL-EA-2S-6310",
 "badges": [
 "B2B Quote",
@@ -711,14 +711,14 @@ export const SUPPLIER_PRODUCTS = [
 ],
 "specs": {
 "Build": "Commercial Agritech Grade",
-"Warranty": "6 Months Pan-India",
+"Warranty": "1-Year Service Warranty (Branded)",
 "Spare Parts": "100% Fitment Guaranteed",
 "Model": "KG-RAPL-EA-2S-6310"
 },
 "features": [
-"KrishiGears KG-RAPL-EA-2S-6310 — Seeders — Commercial Agritech Grade · 6 Months Pan-India",
+"KrishiGears KG-RAPL-EA-2S-6310 — Seeders — Commercial Agritech Grade · 1-Year Service Warranty (Branded)",
 "Build: Commercial Agritech Grade",
-"Warranty: 6 Months Pan-India",
+"Warranty: 1-Year Service Warranty (Branded)",
 "Spare Parts: 100% Fitment Guaranteed",
 "Model: KG-RAPL-EA-2S-6310",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
@@ -746,14 +746,14 @@ export const SUPPLIER_PRODUCTS = [
 ],
 "specs": {
 "Build": "Commercial Agritech Grade",
-"Warranty": "6 Months Pan-India",
+"Warranty": "1-Year Service Warranty (Branded)",
 "Spare Parts": "100% Fitment Guaranteed",
 "Model": "KG-RAPL-PS-41G"
 },
 "features": [
 "KrishiGears KG-RAPL-PS-41G — Htp Sprayers",
 "Build: Commercial Agritech Grade",
-"Warranty: 6 Months Pan-India",
+"Warranty: 1-Year Service Warranty (Branded)",
 "Spare Parts: 100% Fitment Guaranteed",
 "Model: KG-RAPL-PS-41G",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
@@ -768,7 +768,7 @@ export const SUPPLIER_PRODUCTS = [
 "slug": "kg-rapl-bs-1612dm-rapl-20dm-12v",
 "category": "farm-machinery",
 "featured": false,
-"name": "KrishiGears KG-RAPL-BS-1612DM-RAPL-20DM-12V Sprayers — Commercial Agritech Grade · 6 Months Pan-India",
+"name": "KrishiGears KG-RAPL-BS-1612DM-RAPL-20DM-12V Sprayers — Commercial Agritech Grade · 1-Year Service Warranty (Branded)",
 "model": "KG-RAPL-BS-1612DM-RAPL-20DM-12V",
 "badges": [
 "B2B Quote",
@@ -780,14 +780,14 @@ export const SUPPLIER_PRODUCTS = [
 ],
 "specs": {
 "Build": "Commercial Agritech Grade",
-"Warranty": "6 Months Pan-India",
+"Warranty": "1-Year Service Warranty (Branded)",
 "Spare Parts": "100% Fitment Guaranteed",
 "Model": "KG-RAPL-BS-1612DM-RAPL-20DM-12V"
 },
 "features": [
-"KrishiGears KG-RAPL-BS-1612DM-RAPL-20DM-12V — Sprayers — Commercial Agritech Grade · 6 Months Pan-India",
+"KrishiGears KG-RAPL-BS-1612DM-RAPL-20DM-12V — Sprayers — Commercial Agritech Grade · 1-Year Service Warranty (Branded)",
 "Build: Commercial Agritech Grade",
-"Warranty: 6 Months Pan-India",
+"Warranty: 1-Year Service Warranty (Branded)",
 "Spare Parts: 100% Fitment Guaranteed",
 "Model: KG-RAPL-BS-1612DM-RAPL-20DM-12V",
 "GST tax invoice (HSN 8424 · 5% GST) with pan-India dispatch"
@@ -802,7 +802,7 @@ export const SUPPLIER_PRODUCTS = [
 "slug": "kg-rapl-wp-98g",
 "category": "farm-machinery",
 "featured": false,
-"name": "KrishiGears KG-RAPL-WP-98G Water Pumps — Commercial Agritech Grade · 6 Months Pan-India",
+"name": "KrishiGears KG-RAPL-WP-98G Water Pumps — Commercial Agritech Grade · 1-Year Service Warranty (Branded)",
 "model": "KG-RAPL-WP-98G",
 "badges": [
 "B2B Quote",
@@ -816,14 +816,14 @@ export const SUPPLIER_PRODUCTS = [
 ],
 "specs": {
 "Build": "Commercial Agritech Grade",
-"Warranty": "6 Months Pan-India",
+"Warranty": "1-Year Service Warranty (Branded)",
 "Spare Parts": "100% Fitment Guaranteed",
 "Model": "KG-RAPL-WP-98G"
 },
 "features": [
-"KrishiGears KG-RAPL-WP-98G — Water Pumps — Commercial Agritech Grade · 6 Months Pan-India",
+"KrishiGears KG-RAPL-WP-98G — Water Pumps — Commercial Agritech Grade · 1-Year Service Warranty (Branded)",
 "Build: Commercial Agritech Grade",
-"Warranty: 6 Months Pan-India",
+"Warranty: 1-Year Service Warranty (Branded)",
 "Spare Parts: 100% Fitment Guaranteed",
 "Model: KG-RAPL-WP-98G",
 "GST tax invoice (HSN 8413 · 18% GST) with pan-India dispatch"
@@ -1855,14 +1855,14 @@ export const SUPPLIER_PRODUCTS = [
 ],
 "specs": {
 "Build": "Commercial Agritech Grade",
-"Warranty": "6 Months Pan-India Support",
+"Warranty": "1-Year Service Warranty (Branded) Support",
 "GST Billed": "100% Tax Invoice Included",
 "Model": "KG-BC-DW"
 },
 "features": [
 "KrishiGears KG-BC-DW — SP Brush Cutter",
 "Build: Commercial Agritech Grade",
-"Warranty: 6 Months Pan-India Support",
+"Warranty: 1-Year Service Warranty (Branded) Support",
 "GST Billed: 100% Tax Invoice Included",
 "Model: KG-BC-DW",
 "GST tax invoice (HSN 8467 · 18% GST) with pan-India dispatch"

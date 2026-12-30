@@ -328,7 +328,7 @@ export default async function ProductDetailPage({
               </span>
               <h2 className="text-xl font-bold text-slate-900">{heroReel.title}</h2>
               <p className="text-sm text-slate-600">
-                Watch a crisp vertical walkthrough covering field use cases, GST billing, 6-month OEM engine warranty, and pan-India dispatch support.
+                Watch a crisp vertical walkthrough covering field use cases, GST billing, 1-Year Standard Service Warranty (branded machines), and pan-India dispatch support.
               </p>
               <a
                 href={`https://wa.me/916006078815?text=${encodeURIComponent(`Hi KrishiGears, please share the official quote & spec sheet for ${product.name}`)}`}

@@ -185,7 +185,7 @@ const blankProduct = {
   slug: "", category: CATEGORIES[0].slug, name: "", model: "",
   badges: [], images: [""], specs: [{ id: "spec-0", k: "", v: "" }],
   features: [""], applications: [""], benefits: [""],
-  warranty: "12 months manufacturer warranty + KrishiGears after-sales service network.",
+  warranty: "1-Year Standard Service Warranty (branded machines only: free remote video diagnosis & waived RMA hub labour; OEM-approved core defect parts back-to-back; wear parts & two-way freight chargeable). Generic/unbranded items carry no warranty.",
   active: true, featured: false, sort_order: 999,
 };
 
