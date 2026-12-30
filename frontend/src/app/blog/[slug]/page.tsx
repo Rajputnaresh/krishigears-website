@@ -220,14 +220,8 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
   };
 
   const AUDIO_GUIDE_MAP: Record<string, { title: string; tracks: Array<{ label: string; lang: string; src: string; duration: string }> }> = {
-    weeder: {
-      title: 'Listen: Petrol vs Diesel Power Weeder Buyer Guide',
-      tracks: [
-        { label: 'Hindi', lang: 'hi', src: '/audio/guide_weeder_petrol_vs_diesel_hi.mp3', duration: 'PT67S' },
-        { label: 'Marathi', lang: 'mr', src: '/audio/guide_weeder_petrol_vs_diesel_mr.mp3', duration: 'PT47S' },
-        { label: 'English', lang: 'en', src: '/audio/guide_weeder_petrol_vs_diesel_en.mp3', duration: 'PT63S' },
-      ],
-    },
+    // Only policy-clean spoken guides live here; weeder (hi/mr/en) and checklist (hi)
+    // are paused until re-voiced under the 2026-12-26 1-Year Standard Service Warranty policy.
     dehydrator: {
       title: 'Listen: Commercial Food Dehydrator Business Guide',
       tracks: [
@@ -239,7 +233,6 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
     checklist: {
       title: 'Listen: 5-Point Safe Online Machinery Buying Checklist',
       tracks: [
-        { label: 'Hindi', lang: 'hi', src: '/audio/guide_pre_dispatch_checklist_hi.mp3', duration: 'PT43S' },
         { label: 'Marathi', lang: 'mr', src: '/audio/guide_pre_dispatch_checklist_mr.mp3', duration: 'PT30S' },
         { label: 'English', lang: 'en', src: '/audio/guide_pre_dispatch_checklist_en.mp3', duration: 'PT35S' },
       ],
@@ -248,7 +241,6 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
 
   const audioKey =
     slug.includes('dehydrator') ? 'dehydrator'
-    : (slug.includes('rear-rotary') || slug.includes('back-rotary')) ? 'weeder'
     : (slug.includes('trencher') || slug.includes('earthing-bore-auger') || slug.includes('power-reaper') || slug.includes('dealership')) ? 'checklist'
     : null;
   const audioGuide = audioKey ? AUDIO_GUIDE_MAP[audioKey] : null;

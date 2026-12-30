@@ -194,24 +194,8 @@ export default async function ProductDetailPage({
   };
 
   const HERO_REEL_MAP: Record<string, { src: string; poster: string; title: string; duration: string }> = {
-    "kg-186-backrotary": {
-      src: "/videos/kg-186br-back-rotary-hindi-eleven.mp4",
-      poster: "/videos/kg-186br-back-rotary-hindi-eleven-poster.jpg",
-      title: "KrishiGears KG-186-BR 10 HP Diesel Back Rotary Weeder (Hindi)",
-      duration: "PT32S",
-    },
-    "x1-186br-backrotary": {
-      src: "/videos/kg-186br-back-rotary-hindi-eleven.mp4",
-      poster: "/videos/kg-186br-back-rotary-hindi-eleven-poster.jpg",
-      title: "10 HP Diesel Back Rotary Weeder Overview (Hindi)",
-      duration: "PT32S",
-    },
-    "kg-eea700-earthing-auger": {
-      src: "/videos/kg-eea700-earthing-auger-hindi-eleven.mp4",
-      poster: "/videos/kg-eea700-earthing-auger-hindi-eleven-poster.jpg",
-      title: "KrishiGears KG-EEA700 Deep Earthing Auger Rig (Hindi)",
-      duration: "PT33S",
-    },
+    // Only policy-clean spoken reels live here; kg-186br, kg-eea700, and power-reaper
+    // Hindi VOs are paused until re-voiced under the 2026-12-26 1-Year Standard Service Warranty policy.
     "kg-fd16-dehydrator": {
       src: "/videos/kg-fd16-food-dehydrator-hindi-eleven.mp4",
       poster: "/videos/kg-fd16-food-dehydrator-hindi-eleven-poster.jpg",
@@ -223,30 +207,6 @@ export default async function ProductDetailPage({
       poster: "/videos/kg-fd16-food-dehydrator-hindi-eleven-poster.jpg",
       title: "KrishiGears Stainless Steel Food Dehydrator Range (Hindi)",
       duration: "PT35S",
-    },
-    "vardhman-2fd": {
-      src: "/videos/vardhman-power-reaper-hindi-eleven.mp4",
-      poster: "/videos/vardhman-power-reaper-hindi-eleven-poster.jpg",
-      title: "Self-Propelled Multi-Crop Power Reaper Overview (Hindi)",
-      duration: "PT30S",
-    },
-    "vardhman-2fp": {
-      src: "/videos/vardhman-power-reaper-hindi-eleven.mp4",
-      poster: "/videos/vardhman-power-reaper-hindi-eleven-poster.jpg",
-      title: "Self-Propelled Multi-Crop Power Reaper Overview (Hindi)",
-      duration: "PT30S",
-    },
-    "vardhman-2fpc": {
-      src: "/videos/vardhman-power-reaper-hindi-eleven.mp4",
-      poster: "/videos/vardhman-power-reaper-hindi-eleven-poster.jpg",
-      title: "Self-Propelled Multi-Crop Power Reaper Overview (Hindi)",
-      duration: "PT30S",
-    },
-    "vardhman-3fd": {
-      src: "/videos/vardhman-power-reaper-hindi-eleven.mp4",
-      poster: "/videos/vardhman-power-reaper-hindi-eleven-poster.jpg",
-      title: "Self-Propelled Multi-Crop Power Reaper Overview (Hindi)",
-      duration: "PT30S",
     },
   };
   const heroReel = HERO_REEL_MAP[slug] || null;
