@@ -31,6 +31,7 @@ const staticRoutes = [
   { path: '/dealer-network', prio: '0.9', freq: 'weekly' },
   { path: '/become-a-dealer', prio: '0.9', freq: 'weekly' },
   { path: '/bulk-order', prio: '0.9', freq: 'weekly' },
+  { path: '/agricultural-drones', prio: '0.85', freq: 'weekly' },
   { path: '/products', prio: '0.9', freq: 'weekly' },
   { path: '/locations', prio: '0.8', freq: 'weekly' },
   { path: '/warranty-and-support', prio: '0.8', freq: 'monthly' },
