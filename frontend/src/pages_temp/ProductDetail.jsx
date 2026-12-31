@@ -6,7 +6,7 @@ import Image from "next/image";
 import { useParams } from "next/navigation";
 import { Check, ChevronRight, ShieldCheck, Award, Truck, Wrench, Phone, FileText, FileDown, Play, Video, ExternalLink } from "lucide-react";
 import { CATEGORIES, COMPANY, PRODUCTS, farmingtoolsProductUrl } from "@/data/catalog";
-import { brochuresForProduct, productBrochureFor } from "@/data/brochures";
+import { brochuresForProduct, productBrochureFor, directRetailUrlFor } from "@/data/brochures";
 import EnquiryDialog from "@/components/EnquiryDialog";
 import WhatsAppIcon from "@/components/WhatsAppIcon";
 import { apiClient } from "@/lib/api";
@@ -83,7 +83,7 @@ export default function ProductDetail() {
   const waMsg = encodeURIComponent(
     `Hello KrishiGears, I'm interested in ${product.name}${product.model ? ` (${product.model})` : ""} for bulk/dealer/institutional supply. Please share details.`
   );
-  const retailUrl = farmingtoolsProductUrl(product);
+  const retailUrl = directRetailUrlFor(product) || farmingtoolsProductUrl(product);
   const isPowerWeeder = product.category === "power-weeders";
   const features = productCopyItems(product.features).filter(feature => !isPowerWeeder || !/^(Easy for|Fuel efficient|Perfectly balanced|Precision-engineered)/i.test(feature));
   
@@ -294,18 +294,18 @@ export default function ProductDetail() {
               <div>
                 <div className="flex items-center gap-2">
                   <span className="text-[11px] font-bold text-emerald-400 uppercase tracking-wider">Farmer Retail Purchase</span>
-                  <span className="text-[10px] font-semibold bg-amber-500/20 text-amber-300 px-2 py-0.5 rounded border border-amber-500/30">Check current retail terms</span>
+                  <span className="text-[10px] font-semibold bg-emerald-500/15 text-emerald-200 px-2 py-0.5 rounded border border-emerald-500/35">Official Storefront</span>
                 </div>
-                <p className="text-xs text-zinc-300 mt-1">Retail listings may be for a different brand or configuration. Verify the actual brand, model, availability, price, freight and included accessories on FarmingTools.in before ordering.</p>
+                <p className="text-xs text-zinc-200 mt-1">Buying a single unit? Check live retail price, exact variant, freight and current terms directly on FarmingTools.in (our retail storefront).</p>
               </div>
               <a
                 href={retailUrl}
                 target="_blank"
                 rel="noreferrer"
                 data-testid="product-buy-online-btn"
-                className="shrink-0 px-4 py-2 bg-emerald-700 hover:bg-emerald-600 text-white text-xs font-bold rounded-lg border border-emerald-600 hover:border-lime-400 transition inline-flex items-center justify-center gap-1.5 shadow-md shadow-emerald-950/40"
+                className="shrink-0 min-h-[44px] px-4 py-2 bg-emerald-700 hover:bg-emerald-600 text-white text-xs font-bold rounded-lg border border-emerald-500/60 hover:border-lime-400 transition inline-flex items-center justify-center gap-1.5 shadow-md shadow-emerald-950/40 whitespace-nowrap"
               >
-                Browse retail listing →
+                {retailUrl.includes("/products/") ? "View on FarmingTools.in →" : "Browse retail store →"}
               </a>
             </div>
 
@@ -315,18 +315,18 @@ export default function ProductDetail() {
               return (
                 <>
                   {specPdf && (
-                    <div className="mt-4 p-4 rounded-xl border border-lime-500/55 bg-emerald-950/35 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                    <div className="mt-4 p-4 rounded-xl border border-lime-500/50 bg-zinc-900/95 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                       <div>
                         <div className="text-[11px] font-bold text-lime-400 uppercase tracking-wider">Product Specification Sheet (1-Page PDF)</div>
                         <div className="text-sm font-bold text-white mt-0.5">{product.name}</div>
-                        <p className="text-xs text-zinc-300 mt-0.5">1-page A4 vector PDF · {specPdf.sizeKb} KB · QR WhatsApp quote · No prices printed.</p>
+                        <p className="text-xs text-zinc-200 mt-0.5">1-page A4 vector PDF · {specPdf.sizeKb} KB · QR WhatsApp quote · No prices printed.</p>
                       </div>
                       <a
                         href={specPdf.file}
                         target="_blank"
                         rel="noopener noreferrer"
                         data-testid="product-spec-pdf-btn"
-                        className="shrink-0 px-4 py-2.5 bg-lime-500 hover:bg-lime-400 text-black text-xs font-extrabold rounded-lg transition inline-flex items-center justify-center gap-1.5 whitespace-nowrap"
+                        className="shrink-0 min-h-[44px] px-4 py-2.5 bg-lime-500 hover:bg-lime-400 text-black text-xs font-extrabold rounded-lg transition inline-flex items-center justify-center gap-1.5 whitespace-nowrap"
                       >
                         <FileDown className="h-4 w-4 shrink-0" aria-hidden="true" />
                         Spec Sheet PDF
@@ -334,18 +334,18 @@ export default function ProductDetail() {
                     </div>
                   )}
                   {rangePdfs.map((b) => (
-                    <div key={b.slug} className="mt-3 p-3.5 rounded-xl border border-zinc-700/80 bg-zinc-900/70 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                    <div key={b.slug} className="mt-3 p-3.5 rounded-xl border border-zinc-700 bg-zinc-950 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                       <div>
                         <div className="text-[11px] font-bold text-emerald-400 uppercase tracking-wider">Companion Range Brochure / Guide (PDF)</div>
                         <div className="text-sm font-bold text-white mt-0.5">{b.title}</div>
-                        <p className="text-xs text-zinc-400 mt-0.5">{b.models} · {b.sizeKb} KB · No prices printed — confirm freight &amp; GST on quote.</p>
+                        <p className="text-xs text-zinc-300 mt-0.5">{b.models} · {b.sizeKb} KB · No prices printed — confirm freight &amp; GST on quote.</p>
                       </div>
                       <a
                         href={b.file}
                         target="_blank"
                         rel="noopener noreferrer"
                         data-testid="product-brochure-btn"
-                        className="shrink-0 px-4 py-2 bg-zinc-800 hover:bg-zinc-700 border border-lime-500/40 text-lime-300 text-xs font-bold rounded-lg transition inline-flex items-center justify-center gap-1.5 whitespace-nowrap"
+                        className="shrink-0 min-h-[44px] px-4 py-2 bg-zinc-800 hover:bg-zinc-700 border border-lime-500/50 text-lime-300 text-xs font-bold rounded-lg transition inline-flex items-center justify-center gap-1.5 whitespace-nowrap"
                       >
                         <FileDown className="h-4 w-4 shrink-0" aria-hidden="true" />
                         Download PDF

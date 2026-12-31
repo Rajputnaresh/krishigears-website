@@ -2,6 +2,7 @@ import { productSpecifications, getProductGSTRate } from "@/lib/product-specific
 import { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { PRODUCTS, CATEGORIES } from '@/data/catalog';
+import { productBrochureFor } from '@/data/brochures';
 import Page from "@/pages_temp/ProductDetail.jsx";
 import { clampTitle, clampDescription } from "@/lib/seo-metadata";
 
@@ -127,6 +128,19 @@ export default async function ProductDetailPage({
     },
     "category": product.category || "Agricultural Machinery",
   };
+
+  const specPdf = productBrochureFor(product);
+  if (specPdf) {
+    productJsonLd.subjectOf = {
+      "@type": "DigitalDocument",
+      "name": `${product.name} — 1-Page Specification Sheet (PDF)`,
+      "encodingFormat": "application/pdf",
+      "url": `https://krishigears.com${specPdf.file}`,
+      "contentUrl": `https://krishigears.com${specPdf.file}`,
+      "fileFormat": "application/pdf",
+      "inLanguage": "en-IN",
+    };
+  }
 
   if (hasValidPrice) {
     productJsonLd.offers = {

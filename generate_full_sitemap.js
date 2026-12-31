@@ -3,7 +3,26 @@ const path = require('path');
 
 const locs = require('./frontend/src/data/locations.json');
 const equipmentEnquiries = require('./frontend/src/data/equipmentEnquiries.json');
+const productBrochures = require('./frontend/src/data/productBrochures.json');
 const SITE_URL = 'https://krishigears.com';
+
+const rangeBrochureFiles = [
+  'krishigears-complete-catalog-2026.pdf',
+  'kg-tr15d-portable-chain-trencher.pdf',
+  'food-dehydrators-range.pdf',
+  'krishigears-food-dehydrator-cookbook-2026.pdf',
+  'power-weeders-centre-rotary-range.pdf',
+  'vardhman-crop-reapers.pdf',
+  'x1-diesel-back-rotary-weeders.pdf',
+  'x1-brush-cutters.pdf',
+  'earth-augers-and-land-tools.pdf',
+  'x1-chainsaws-and-tea-harvesters.pdf',
+  'x1-wood-chippers-and-chaff-cutters.pdf',
+  'material-handling-equipment.pdf',
+  'x1-sprayers-and-htp-pumps.pdf',
+  'x1-water-pumps-and-pressure-washers.pdf',
+  'food-processing-machinery-kg-fp.pdf',
+];
 
 // Sole sitemap generator: npm prebuild and the legacy Python entrypoint use this file.
 const staticRoutes = [
@@ -114,8 +133,17 @@ Object.keys(locs).forEach(name => {
   });
 });
 
+rangeBrochureFiles.forEach(file => {
+  xml += `  <url><loc>${SITE_URL}/brochures/${file}</loc><changefreq>monthly</changefreq><priority>0.75</priority></url>\n`;
+});
+
+const productBrochureSlugs = Object.keys(productBrochures.sizes_kb || {}).sort();
+productBrochureSlugs.forEach(slug => {
+  xml += `  <url><loc>${SITE_URL}/brochures/products/${slug}.pdf</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>\n`;
+});
+
 xml += '</urlset>\n';
 
 const outPath = path.join(__dirname, 'frontend/public/sitemap.xml');
 fs.writeFileSync(outPath, xml);
-console.log(`Generated sitemap with ${staticRoutes.length + products.length + categories.length + states.length + blogSlugs.length + geoCount} URLs to ${outPath}`);
+console.log(`Generated sitemap with ${staticRoutes.length + products.length + categories.length + states.length + blogSlugs.length + geoCount + rangeBrochureFiles.length + productBrochureSlugs.length} URLs to ${outPath}`);

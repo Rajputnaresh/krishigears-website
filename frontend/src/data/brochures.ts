@@ -104,7 +104,7 @@ export const VERIFIED_BROCHURES: BrochureItem[] = [
     title: "Earth Augers, Drill Bits, Mower & Mini Weeder",
     subtitle: "63–70cc post-hole earth augers, spiral drill bit reference, 212cc lawn mower & mini weeder.",
     models: "5 X1 Units + Auger Bit Ref.",
-    hsnNote: "HSN 8467 / 8432 · Confirm w/ CA",
+    hsnNote: "HSN 8467 / 8432 · Confirm GST on quote*",
     sizeKb: 821,
     waKeyword: "EARTHAUGER",
     categorySlugs: ["earth-augers", "lawn-mowers"],
@@ -128,7 +128,7 @@ export const VERIFIED_BROCHURES: BrochureItem[] = [
     title: "X1 Wood Chippers & 9Z Chaff Cutters",
     subtitle: "Petrol wood chippers (6–12 cm capacity) and 4–5 blade 220V/3 HP fodder chaff cutters.",
     models: "SZ15P, SZ30P & 4 × 9Z Series",
-    hsnNote: "HSN 8436 · Confirm w/ CA",
+    hsnNote: "HSN 8436 · Confirm GST on quote*",
     sizeKb: 915,
     waKeyword: "CHAFFCUTTER",
     categorySlugs: ["farm-machinery"],
@@ -152,7 +152,7 @@ export const VERIFIED_BROCHURES: BrochureItem[] = [
     title: "X1 Power Sprayers, HTP Pumps & Spray Hoses",
     subtitle: "2-stroke & 4-stroke portable sprayers, 25 L knapsack unit, bare HTP 22/30 mm pumps, petrol & electric HTP frames, and 3-layer / 5-ply hoses.",
     models: "4 Sprayers · 6 HTP · 2 Hoses",
-    hsnNote: "HSN 8424 / 8413 / 3917 · Confirm w/ CA",
+    hsnNote: "HSN 8424 / 8413 / 3917 · Confirm GST on quote*",
     sizeKb: 1059,
     waKeyword: "X1SPRAYER",
     categorySlugs: ["sprayers", "htp-sprayers", "farm-machinery"],
@@ -164,7 +164,7 @@ export const VERIFIED_BROCHURES: BrochureItem[] = [
     title: "X1 Water Pumps, Pressure Washers & Petrol Engines",
     subtitle: "1\" to 3\" petrol irrigation water pumps, 220V electric high-pressure washers, and standalone 168F/170F/170T 4-stroke engines.",
     models: "6 Pumps · 3 Washers · 3 Engines",
-    hsnNote: "HSN 8413 / 8424 / 8407 · Confirm w/ CA",
+    hsnNote: "HSN 8413 / 8424 / 8407 · Confirm GST on quote*",
     sizeKb: 1004,
     waKeyword: "X1PUMP",
     categorySlugs: ["water-pumps", "farm-machinery"],
@@ -176,7 +176,7 @@ export const VERIFIED_BROCHURES: BrochureItem[] = [
     title: "Commercial Food Processing, Kitchen & Rice Mill",
     subtitle: "Complete 9-page specification directory of all 93 KG-FP lines (222 SKUs), Valona Milky/Pipe/Rod churners & X1-RM40 electric rice mill.",
     models: "93 KG-FP Lines (222 SKUs) + RM40",
-    hsnNote: "HSN 8437 / 8438 / 8419 · Confirm w/ CA",
+    hsnNote: "HSN 8437 / 8438 / 8419 · Confirm GST on quote*",
     sizeKb: 1080,
     waKeyword: "FOODPROC",
     categorySlugs: ["food-processing-machinery", "commercial-contractor-fleet"],
@@ -195,8 +195,18 @@ export function brochuresForEnquiry(slug: string): BrochureItem[] {
 const PRODUCT_BROCHURE_SIZES: Record<string, number> =
   (productBrochuresManifest as { sizes_kb?: Record<string, number> }).sizes_kb || {};
 
+const PRODUCT_SHOPIFY_HANDLES: Record<string, string> =
+  (productBrochuresManifest as { shopify_handles?: Record<string, string> }).shopify_handles || {};
+
 export const PRODUCT_BROCHURES_COUNT: number =
   (productBrochuresManifest as { count?: number }).count || Object.keys(PRODUCT_BROCHURE_SIZES).length;
+
+export function directRetailUrlFor(product: { slug?: string } | null | undefined): string | null {
+  const slug = String(product?.slug || "").trim();
+  if (!slug) return null;
+  const handle = PRODUCT_SHOPIFY_HANDLES[slug];
+  return handle ? `https://farmingtools.in/products/${handle}` : null;
+}
 
 export function productBrochureFor(product: { slug?: string } | null | undefined): {
   slug: string;

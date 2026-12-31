@@ -13937,7 +13937,7 @@ const CURATED_PRODUCTS = [
     },
     "features": [
       "Commercial-grade steel construction for warehouse, mandi & agri-processing floors",
-      "Multiple capacities / fork dimensions available on quotation",
+      "Multiple capacities and configurations available on quotation",
       "18% GST invoice and Pan-India dispatch from KrishiGears"
     ],
     "applications": [
@@ -13947,7 +13947,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "Reduces manual lifting fatigue and speeds dispatch loading",
-      "Verified 25% gross margin retail floor with bulk dealer pricing on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8427",
@@ -13982,7 +13982,7 @@ const CURATED_PRODUCTS = [
     },
     "features": [
       "Commercial-grade steel construction for warehouse, mandi & agri-processing floors",
-      "Multiple capacities / fork dimensions available on quotation",
+      "Multiple capacities and configurations available on quotation",
       "18% GST invoice and Pan-India dispatch from KrishiGears"
     ],
     "applications": [
@@ -13992,7 +13992,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "Reduces manual lifting fatigue and speeds dispatch loading",
-      "Verified 25% gross margin retail floor with bulk dealer pricing on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8427",
@@ -14027,7 +14027,7 @@ const CURATED_PRODUCTS = [
     },
     "features": [
       "Commercial-grade steel construction for warehouse, mandi & agri-processing floors",
-      "Multiple capacities / fork dimensions available on quotation",
+      "Multiple capacities and configurations available on quotation",
       "18% GST invoice and Pan-India dispatch from KrishiGears"
     ],
     "applications": [
@@ -14037,7 +14037,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "Reduces manual lifting fatigue and speeds dispatch loading",
-      "Verified 25% gross margin retail floor with bulk dealer pricing on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8427",
@@ -14070,7 +14070,7 @@ const CURATED_PRODUCTS = [
     },
     "features": [
       "Commercial-grade steel construction for warehouse, mandi & agri-processing floors",
-      "Multiple capacities / fork dimensions available on quotation",
+      "Multiple capacities and configurations available on quotation",
       "18% GST invoice and Pan-India dispatch from KrishiGears"
     ],
     "applications": [
@@ -14080,7 +14080,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "Reduces manual lifting fatigue and speeds dispatch loading",
-      "Verified 25% gross margin retail floor with bulk dealer pricing on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8427",
@@ -14112,7 +14112,7 @@ const CURATED_PRODUCTS = [
     },
     "features": [
       "Commercial-grade steel construction for warehouse, mandi & agri-processing floors",
-      "Multiple capacities / fork dimensions available on quotation",
+      "Multiple capacities and configurations available on quotation",
       "18% GST invoice and Pan-India dispatch from KrishiGears"
     ],
     "applications": [
@@ -14122,7 +14122,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "Reduces manual lifting fatigue and speeds dispatch loading",
-      "Verified 25% gross margin retail floor with bulk dealer pricing on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8427",
@@ -14156,7 +14156,7 @@ const CURATED_PRODUCTS = [
     },
     "features": [
       "Commercial-grade steel construction for warehouse, mandi & agri-processing floors",
-      "Multiple capacities / fork dimensions available on quotation",
+      "Multiple capacities and configurations available on quotation",
       "18% GST invoice and Pan-India dispatch from KrishiGears"
     ],
     "applications": [
@@ -14166,7 +14166,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "Reduces manual lifting fatigue and speeds dispatch loading",
-      "Verified 25% gross margin retail floor with bulk dealer pricing on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8427",
@@ -14201,7 +14201,7 @@ const CURATED_PRODUCTS = [
     },
     "features": [
       "Commercial-grade steel construction for warehouse, mandi & agri-processing floors",
-      "Multiple capacities / fork dimensions available on quotation",
+      "Multiple capacities and configurations available on quotation",
       "18% GST invoice and Pan-India dispatch from KrishiGears"
     ],
     "applications": [
@@ -14211,7 +14211,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "Reduces manual lifting fatigue and speeds dispatch loading",
-      "Verified 25% gross margin retail floor with bulk dealer pricing on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8427",
@@ -14246,7 +14246,7 @@ const CURATED_PRODUCTS = [
     },
     "features": [
       "Commercial-grade steel construction for warehouse, mandi & agri-processing floors",
-      "Multiple capacities / fork dimensions available on quotation",
+      "Multiple capacities and configurations available on quotation",
       "18% GST invoice and Pan-India dispatch from KrishiGears"
     ],
     "applications": [
@@ -14256,7 +14256,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "Reduces manual lifting fatigue and speeds dispatch loading",
-      "Verified 25% gross margin retail floor with bulk dealer pricing on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8427",
@@ -14289,7 +14289,7 @@ const CURATED_PRODUCTS = [
     },
     "features": [
       "Commercial-grade steel construction for warehouse, mandi & agri-processing floors",
-      "Multiple capacities / fork dimensions available on quotation",
+      "Multiple capacities and configurations available on quotation",
       "18% GST invoice and Pan-India dispatch from KrishiGears"
     ],
     "applications": [
@@ -14299,7 +14299,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "Reduces manual lifting fatigue and speeds dispatch loading",
-      "Verified 25% gross margin retail floor with bulk dealer pricing on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8427",
@@ -14333,7 +14333,7 @@ const CURATED_PRODUCTS = [
     },
     "features": [
       "Commercial-grade steel construction for warehouse, mandi & agri-processing floors",
-      "Multiple capacities / fork dimensions available on quotation",
+      "Multiple capacities and configurations available on quotation",
       "18% GST invoice and Pan-India dispatch from KrishiGears"
     ],
     "applications": [
@@ -14343,7 +14343,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "Reduces manual lifting fatigue and speeds dispatch loading",
-      "Verified 25% gross margin retail floor with bulk dealer pricing on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8427",
@@ -14375,7 +14375,7 @@ const CURATED_PRODUCTS = [
     },
     "features": [
       "Commercial-grade steel construction for warehouse, mandi & agri-processing floors",
-      "Multiple capacities / fork dimensions available on quotation",
+      "Multiple capacities and configurations available on quotation",
       "18% GST invoice and Pan-India dispatch from KrishiGears"
     ],
     "applications": [
@@ -14385,7 +14385,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "Reduces manual lifting fatigue and speeds dispatch loading",
-      "Verified 25% gross margin retail floor with bulk dealer pricing on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8427",
@@ -14417,7 +14417,7 @@ const CURATED_PRODUCTS = [
     },
     "features": [
       "Commercial-grade steel construction for warehouse, mandi & agri-processing floors",
-      "Multiple capacities / fork dimensions available on quotation",
+      "Multiple capacities and configurations available on quotation",
       "18% GST invoice and Pan-India dispatch from KrishiGears"
     ],
     "applications": [
@@ -14427,7 +14427,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "Reduces manual lifting fatigue and speeds dispatch loading",
-      "Verified 25% gross margin retail floor with bulk dealer pricing on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8427",
@@ -14459,7 +14459,7 @@ const CURATED_PRODUCTS = [
     },
     "features": [
       "Commercial-grade steel construction for warehouse, mandi & agri-processing floors",
-      "Multiple capacities / fork dimensions available on quotation",
+      "Multiple capacities and configurations available on quotation",
       "18% GST invoice and Pan-India dispatch from KrishiGears"
     ],
     "applications": [
@@ -14469,7 +14469,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "Reduces manual lifting fatigue and speeds dispatch loading",
-      "Verified 25% gross margin retail floor with bulk dealer pricing on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8427",
@@ -14501,7 +14501,7 @@ const CURATED_PRODUCTS = [
     },
     "features": [
       "Commercial-grade steel construction for warehouse, mandi & agri-processing floors",
-      "Multiple capacities / fork dimensions available on quotation",
+      "Multiple capacities and configurations available on quotation",
       "18% GST invoice and Pan-India dispatch from KrishiGears"
     ],
     "applications": [
@@ -14511,7 +14511,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "Reduces manual lifting fatigue and speeds dispatch loading",
-      "Verified 25% gross margin retail floor with bulk dealer pricing on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8427",
@@ -14543,7 +14543,7 @@ const CURATED_PRODUCTS = [
     },
     "features": [
       "Commercial-grade steel construction for warehouse, mandi & agri-processing floors",
-      "Multiple capacities / fork dimensions available on quotation",
+      "Multiple capacities and configurations available on quotation",
       "18% GST invoice and Pan-India dispatch from KrishiGears"
     ],
     "applications": [
@@ -14553,7 +14553,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "Reduces manual lifting fatigue and speeds dispatch loading",
-      "Verified 25% gross margin retail floor with bulk dealer pricing on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8427",
@@ -14587,7 +14587,7 @@ const CURATED_PRODUCTS = [
     },
     "features": [
       "Commercial-grade steel construction for warehouse, mandi & agri-processing floors",
-      "Multiple capacities / fork dimensions available on quotation",
+      "Multiple capacities and configurations available on quotation",
       "18% GST invoice and Pan-India dispatch from KrishiGears"
     ],
     "applications": [
@@ -14597,7 +14597,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "Reduces manual lifting fatigue and speeds dispatch loading",
-      "Verified 25% gross margin retail floor with bulk dealer pricing on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8427",
@@ -14630,7 +14630,7 @@ const CURATED_PRODUCTS = [
     },
     "features": [
       "Commercial-grade steel construction for warehouse, mandi & agri-processing floors",
-      "Multiple capacities / fork dimensions available on quotation",
+      "Multiple capacities and configurations available on quotation",
       "18% GST invoice and Pan-India dispatch from KrishiGears"
     ],
     "applications": [
@@ -14640,7 +14640,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "Reduces manual lifting fatigue and speeds dispatch loading",
-      "Verified 25% gross margin retail floor with bulk dealer pricing on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8427",
@@ -14673,7 +14673,7 @@ const CURATED_PRODUCTS = [
     },
     "features": [
       "Commercial-grade steel construction for warehouse, mandi & agri-processing floors",
-      "Multiple capacities / fork dimensions available on quotation",
+      "Multiple capacities and configurations available on quotation",
       "18% GST invoice and Pan-India dispatch from KrishiGears"
     ],
     "applications": [
@@ -14683,7 +14683,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "Reduces manual lifting fatigue and speeds dispatch loading",
-      "Verified 25% gross margin retail floor with bulk dealer pricing on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8427",
@@ -14718,7 +14718,7 @@ const CURATED_PRODUCTS = [
     },
     "features": [
       "Commercial-grade steel construction for warehouse, mandi & agri-processing floors",
-      "Multiple capacities / fork dimensions available on quotation",
+      "Multiple capacities and configurations available on quotation",
       "18% GST invoice and Pan-India dispatch from KrishiGears"
     ],
     "applications": [
@@ -14728,7 +14728,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "Reduces manual lifting fatigue and speeds dispatch loading",
-      "Verified 25% gross margin retail floor with bulk dealer pricing on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8427",
@@ -14777,7 +14777,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -14826,7 +14826,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -14875,7 +14875,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -14922,7 +14922,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -14971,7 +14971,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -15015,7 +15015,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -15061,7 +15061,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -15108,7 +15108,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -15156,7 +15156,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -15200,7 +15200,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -15244,7 +15244,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -15288,7 +15288,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -15333,7 +15333,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -15379,7 +15379,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -15426,7 +15426,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -15473,7 +15473,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -15520,7 +15520,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -15567,7 +15567,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -15613,7 +15613,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -15657,7 +15657,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -15701,7 +15701,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -15745,7 +15745,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -15789,7 +15789,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -15833,7 +15833,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -15877,7 +15877,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -15922,7 +15922,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -15966,7 +15966,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -16010,7 +16010,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -16054,7 +16054,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -16098,7 +16098,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -16143,7 +16143,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -16189,7 +16189,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -16235,7 +16235,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -16279,7 +16279,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -16323,7 +16323,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -16370,7 +16370,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -16414,7 +16414,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -16458,7 +16458,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -16502,7 +16502,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -16547,7 +16547,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -16591,7 +16591,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -16635,7 +16635,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -16679,7 +16679,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -16724,7 +16724,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -16771,7 +16771,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -16815,7 +16815,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -16860,7 +16860,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -16905,7 +16905,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -16952,7 +16952,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -16999,7 +16999,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -17045,7 +17045,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -17093,7 +17093,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -17137,7 +17137,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -17181,7 +17181,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -17225,7 +17225,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -17269,7 +17269,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -17313,7 +17313,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -17357,7 +17357,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -17402,7 +17402,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -17447,7 +17447,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -17491,7 +17491,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -17538,7 +17538,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -17586,7 +17586,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -17631,7 +17631,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -17678,7 +17678,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -17725,7 +17725,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -17774,7 +17774,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -17818,7 +17818,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -17864,7 +17864,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -17908,7 +17908,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -17953,7 +17953,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -17997,7 +17997,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -18044,7 +18044,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -18088,7 +18088,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -18132,7 +18132,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -18176,7 +18176,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -18220,7 +18220,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -18265,7 +18265,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -18310,7 +18310,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -18354,7 +18354,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -18400,7 +18400,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -18444,7 +18444,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -18488,7 +18488,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -18532,7 +18532,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -18576,7 +18576,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -18620,7 +18620,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -18664,7 +18664,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -18708,7 +18708,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -18755,7 +18755,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -18802,7 +18802,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -18846,7 +18846,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -18891,7 +18891,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",
@@ -18940,7 +18940,7 @@ const CURATED_PRODUCTS = [
     ],
     "benefits": [
       "High daily throughput with consistent commercial output",
-      "Transparent GST-inclusive retail floor with bulk dealer slabs on RFQ"
+      "GST-billed supply with bulk dealer & institutional pricing on RFQ"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "hsn": "8438",

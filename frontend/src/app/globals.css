@@ -474,8 +474,11 @@ html.sunlight .text-emerald-700 {
 html.sunlight .bg-emerald-500\/10,
 html.sunlight .bg-emerald-500\/15,
 html.sunlight .bg-emerald-500\/20,
+html.sunlight .bg-emerald-950,
 html.sunlight .bg-emerald-950\/25,
-html.sunlight .bg-emerald-950\/40 {
+html.sunlight .bg-emerald-950\/35,
+html.sunlight .bg-emerald-950\/40,
+html.sunlight .bg-emerald-950\/80 {
     background-color: #ECFDF5 !important;
 }
 html.sunlight .border-emerald-400,
