@@ -172,7 +172,7 @@ export default function ProductDetail() {
                     data-testid={`product-thumb-${i}`}
                     className={`aspect-square overflow-hidden rounded-lg border-2 p-1 bg-zinc-950/60 transition-all duration-200 active:scale-95 cursor-pointer ${active === i ? "border-lime-500 shadow-md ring-2 ring-lime-500/30" : "border-zinc-800/80 hover:border-zinc-700 opacity-75 hover:opacity-100"}`}
                   >
-                    <Image src={src} alt="" width={100} height={100} className="w-full h-full object-contain" />
+                    <Image src={src} alt={`${product.name} — view ${i + 1}`} width={100} height={100} className="w-full h-full object-contain" />
                   </button>
                 ))}
               </div>

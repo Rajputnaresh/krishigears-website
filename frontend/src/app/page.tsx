@@ -789,7 +789,7 @@ export default function Home() {
       {/* ========== DEALER OPPORTUNITY ========== */}
       <section data-testid="dealer-cta-section" className="kg-section relative overflow-hidden">
         <div className="absolute inset-0">
-          <img src={INDIA_MAP} alt="" width={1400} height={800} loading="lazy" className="w-full h-full object-cover opacity-30" />
+          <img src={INDIA_MAP} alt="KrishiGears pan-India dealer and dispatch coverage map" width={1400} height={800} loading="lazy" className="w-full h-full object-cover opacity-30" />
           <div className="absolute inset-0 bg-gradient-to-r from-black via-black/80 to-transparent"></div>
         </div>
         <div className="max-w-[1400px] mx-auto relative grid lg:grid-cols-2 gap-12 items-center">
