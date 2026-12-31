@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { FileDown, ShieldCheck, MessageCircle } from "lucide-react";
 import { COMPANY } from "@/data/catalog";
-import { VERIFIED_BROCHURES } from "@/data/brochures";
+import { VERIFIED_BROCHURES, PRODUCT_BROCHURES_COUNT } from "@/data/brochures";
 
 export const metadata: Metadata = {
   title: "Verified Product Brochures (PDF)",
@@ -54,6 +54,27 @@ export default function BrochuresPage() {
           <FileDown className="h-4 w-4 shrink-0" aria-hidden="true" />
           Download Master PDF
         </a>
+      </section>
+
+      <section className="rounded-2xl border border-emerald-700/40 bg-emerald-950/25 p-5 md:p-6 flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+        <div className="space-y-1 max-w-2xl">
+          <div className="text-xs font-mono font-bold uppercase tracking-wider text-emerald-400">
+            Individual Product Spec Sheets · {PRODUCT_BROCHURES_COUNT} Models
+          </div>
+          <h2 className="font-display text-lg font-bold text-white">
+            Need a 1-page PDF for a single machine?
+          </h2>
+          <p className="text-sm text-zinc-300">
+            Every active KrishiGears product page now includes a dedicated 1-page A4 vector spec sheet (verified
+            specs, QR WhatsApp quote &amp; uniform warranty terms — no prices printed).
+          </p>
+        </div>
+        <Link
+          href="/products"
+          className="inline-flex min-h-[42px] shrink-0 items-center justify-center rounded-lg border border-lime-500/50 px-5 py-2 text-sm font-bold text-lime-400 hover:bg-lime-500/10 whitespace-nowrap transition"
+        >
+          Browse All Products →
+        </Link>
       </section>
 
       <section className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">

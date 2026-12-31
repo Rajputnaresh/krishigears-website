@@ -1969,8 +1969,8 @@ const CURATED_PRODUCTS = [
     "brand": "KrishiGears",
     "badges": [
       "12 / 24 / 48 Trays",
-      "SUS304 Food-Grade",
-      "Digital PID Control",
+      "Stainless Steel",
+      "220V Single-Phase",
       "18% GST"
     ],
     "price": 45000,
@@ -1981,31 +1981,29 @@ const CURATED_PRODUCTS = [
       "/images/catalog/hero-verified/kg-fd48.webp"
     ],
     "specs": {
-      "Tray Capacity": "16 Removable SUS304 Food-Grade Stainless Steel Trays (400 x 380 mm)",
-      "Heating Power": "1500 Watts High-Efficiency Heating Element",
-      "Circulation System": "Dual Rear-Mounted Horizontal Convection Circulation Fans",
-      "Temperature Range": "30°C to 90°C (Digital Touchscreen Microprocessor Control)",
-      "Timer Range": "0 to 24 Hours with Automatic Auto-Cool & Shutoff",
-      "Door Construction": "High-Impact Tempered Visual Glass with Magnetic Latches & LED Lighting",
-      "Dimensions": "550mm (W) x 420mm (D) x 680mm (H) | Approx 23.5 kg"
+      "Series & SKUs": "KG-STG-FD12 (12T) · KG-STG-FD24 (24T) · KG-STG-FD48 (48T)",
+      "Rated Power": "1000W (12T) · 2000W (24T) · 4000W (48T)",
+      "Supply Voltage": "220V / 50 Hz Single-Phase",
+      "Construction": "Stainless Steel Cabinet & Mesh Trays (confirm SS grade on quote)",
+      "HSN & GST": "HSN 8419 · 18% GST"
     },
     "features": [
-      "Commercial agribusiness dehydration machine for farm-level value addition",
-      "100% Food-Grade SUS304 stainless steel chamber, shelves, and drip trays",
-      "Even horizontal airflow eliminates tray rotation during commercial drying cycles",
-      "Precision PID thermal regulation preserves color, aroma, and essential nutrients",
+      "Commercial heavy-duty stainless steel tray dehydrators for FPOs, SHGs & spice units",
+      "Three verified configurations: 12-tray (1000W), 24-tray (2000W) & 48-tray (4000W)",
+      "Forced hot-air circulation for fruits, vegetables, spices, ginger, turmeric & herbs",
+      "Confirm exact SS grade (body vs trays), dimensions, MCB rating & freight on written quote",
       "Supplied with verified GST invoice and 1-Year Standard Service Warranty (branded machines; OEM-approved core parts back-to-back)"
     ],
     "applications": [
       "Dehydration of onion flakes, garlic powder, ginger slices, and turmeric roots",
       "Drying of high-value culinary herbs, moringa leaves, and medicinal botanicals",
       "Dehydration of seasonal fruits (mango, banana, apple chips, tomatoes)",
-      "Processing of mushrooms, chili flakes, and solar dry replacement"
+      "Processing of mushrooms, chili flakes, and indoor year-round drying"
     ],
     "benefits": [
-      "Transforms perishable farm surplus into 12-month shelf-stable premium value products",
+      "Transforms perishable farm surplus into shelf-stable value-added products",
       "Eliminates dust, insect, and bird contamination inherent in open-air sun drying",
-      "Low operating cost: draws approx. 1.2 units of electricity per operating hour"
+      "Companion 16-page vegetarian recipe cookbook PDF included free"
     ],
     "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
     "video": "https://cdn.shopify.com/videos/c/vp/9e7fa4ef1bba4fa588db3863a8d8bfa5/9e7fa4ef1bba4fa588db3863a8d8bfa5.SD-480p-0.9Mbps-103907844.mp4",
@@ -13846,7 +13844,7 @@ const CURATED_PRODUCTS = [
       "Model": "KG-FD80",
       "Trays": "80 SS Trays (Multi-Door Industrial)",
       "Material": "Food-grade Stainless Steel",
-      "Power": "220V 50Hz Single Phase",
+      "Power": "6000W · 220V 50Hz Single Phase",
       "HSN": "8419"
     },
     "features": [
@@ -13889,7 +13887,7 @@ const CURATED_PRODUCTS = [
       "Model": "KG-FD116",
       "Trays": "116 SS Trays (Multi-Door Industrial)",
       "Material": "Food-grade Stainless Steel",
-      "Power": "220V 50Hz Single Phase",
+      "Power": "7600W · 220V 50Hz Single Phase",
       "HSN": "8419"
     },
     "features": [

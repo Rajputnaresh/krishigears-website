@@ -1,3 +1,5 @@
+import productBrochuresManifest from "./productBrochures.json";
+
 export interface BrochureItem {
   slug: string;
   file: string;
@@ -190,6 +192,28 @@ export function brochuresForEnquiry(slug: string): BrochureItem[] {
   return VERIFIED_BROCHURES.filter((b) => b.enquirySlugs.includes(slug));
 }
 
+const PRODUCT_BROCHURE_SIZES: Record<string, number> =
+  (productBrochuresManifest as { sizes_kb?: Record<string, number> }).sizes_kb || {};
+
+export const PRODUCT_BROCHURES_COUNT: number =
+  (productBrochuresManifest as { count?: number }).count || Object.keys(PRODUCT_BROCHURE_SIZES).length;
+
+export function productBrochureFor(product: { slug?: string } | null | undefined): {
+  slug: string;
+  file: string;
+  sizeKb: number;
+} | null {
+  const slug = String(product?.slug || "").trim();
+  if (!slug) return null;
+  const sizeKb = PRODUCT_BROCHURE_SIZES[slug];
+  if (!sizeKb) return null;
+  return {
+    slug,
+    file: `/brochures/products/${slug}.pdf`,
+    sizeKb,
+  };
+}
+
 export function brochuresForProduct(product: {
   slug?: string;
   name?: string;
@@ -200,10 +224,26 @@ export function brochuresForProduct(product: {
   const cat = String(product.category || "").toLowerCase();
   if (cat === "power-weeder-spare-parts") return [];
   const txt = `${product.slug || ""} ${product.name || ""} ${product.brand || ""}`.toLowerCase();
+  const bySlug = (s: string) => VERIFIED_BROCHURES.filter((b) => b.slug === s);
+  if (
+    cat === "material-handling-equipment" ||
+    txt.includes("mhe-") ||
+    txt.includes("pallet truck") ||
+    txt.includes("pallet stacker") ||
+    txt.includes("drum stacker") ||
+    txt.includes("drum trolley") ||
+    txt.includes("drum carrier") ||
+    txt.includes("drum tipper") ||
+    txt.includes("scissor lift") ||
+    txt.includes("scissor table") ||
+    txt.includes("platform trolley") ||
+    txt.includes("hydraulic stacker")
+  ) {
+    return bySlug("material-handling-equipment");
+  }
   if (/\b(spare|carburetor|recoil|piston|clutch|gasket|spark plug|air filter|guide bar|blade only|bearing|cylinder kit|seal kit|harness|trimmer line)\b/.test(txt)) {
     return [];
   }
-  const bySlug = (s: string) => VERIFIED_BROCHURES.filter((b) => b.slug === s);
   if (txt.includes("tr15d") || txt.includes("tr-15d") || txt.includes("tr150") || txt.includes("portable chain trencher") || txt.includes("portable trencher")) return bySlug("kg-tr15d-portable-chain-trencher");
   if (txt.includes("dehydrator") || txt.includes("freeze dryer") || txt.includes("kg-sd0") || txt.includes("kg-dfd")) {
     return VERIFIED_BROCHURES.filter(
