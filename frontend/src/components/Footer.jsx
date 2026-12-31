@@ -70,6 +70,7 @@ export default function Footer() {
             </a>
           ))}
           <a href="https://www.threads.com/@krishigears" target="_blank" rel="noopener noreferrer" aria-label="KrishiGears Threads" className="h-9 px-3 inline-flex items-center border border-zinc-700 rounded-md hover:border-lime-500 hover:text-lime-400 text-zinc-300 text-xs font-semibold transition">Threads</a>
+          <a href="https://www.pinterest.com/krishigears" target="_blank" rel="noopener noreferrer" aria-label="KrishiGears Pinterest" className="h-9 px-3 inline-flex items-center border border-zinc-700 rounded-md hover:border-lime-500 hover:text-lime-400 text-zinc-300 text-xs font-semibold transition">Pinterest</a>
           <a href="https://www.linkedin.com/in/krishigears-hamesha-786a7a411/" target="_blank" rel="noopener noreferrer" aria-label="KrishiGears LinkedIn" className="h-9 px-3 inline-flex items-center border border-zinc-700 rounded-md hover:border-lime-500 hover:text-lime-400 text-zinc-300 text-xs font-semibold transition">LinkedIn</a>
           </div>
         </div>
