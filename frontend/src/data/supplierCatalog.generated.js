@@ -7532,12 +7532,12 @@ export const SUPPLIER_PRODUCTS = [
 "product_type": "Brush Cutters"
 },
 {
-"brand": "KrishiGears",
+"brand": "Riga Italy",
 "slug": "kg-kpd-1350-2",
 "category": "power-weeders",
 "featured": false,
-"name": "KrishiGears KG-KPD-1350-2 E",
-"model": "KG-KPD-1350-2",
+"name": "Riga Italy KPD-1350 E Diesel Power Weeder",
+"model": "KPD-1350 E",
 "badges": [
 "B2B Quote",
 "GST Billed"
@@ -13284,12 +13284,12 @@ export const SUPPLIER_PRODUCTS = [
 "product_type": "Power Weeders"
 },
 {
-"brand": "KrishiGears",
+"brand": "Riga Italy",
 "slug": "kg-kp-500",
 "category": "power-weeders",
 "featured": false,
-"name": "KrishiGears KG-KP-500 Power Weeders",
-"model": "KG-KP-500",
+"name": "Riga Italy KP-500 Power Weeder",
+"model": "KP-500",
 "badges": [
 "B2B Quote",
 "GST Billed"
@@ -13299,12 +13299,12 @@ export const SUPPLIER_PRODUCTS = [
 ],
 "specs": {
 "Machine Type": "Power Weeders",
-"Model": "KG-KP-500"
+"Model": "KP-500"
 },
 "features": [
-"KrishiGears KG-KP-500 — Power Weeders",
+"Riga Italy KP-500 — Power Weeder",
 "Machine Type: Power Weeders",
-"Model: KG-KP-500",
+"Model: KP-500",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
 "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
@@ -13461,12 +13461,12 @@ export const SUPPLIER_PRODUCTS = [
 "product_type": "Power Weeders"
 },
 {
-"brand": "KrishiGears",
+"brand": "Riga Italy",
 "slug": "kg-sc-1000-z",
 "category": "power-weeders",
 "featured": false,
-"name": "KrishiGears KG-SC-1000-Z Power Weeders",
-"model": "KG-SC-1000-Z",
+"name": "Riga Italy SC-1000-Z Power Weeder",
+"model": "SC-1000-Z",
 "badges": [
 "B2B Quote",
 "GST Billed"
@@ -13476,12 +13476,12 @@ export const SUPPLIER_PRODUCTS = [
 ],
 "specs": {
 "Machine Type": "Power Weeders",
-"Model": "KG-SC-1000-Z"
+"Model": "SC-1000-Z"
 },
 "features": [
-"KrishiGears KG-SC-1000-Z — Power Weeders",
+"Riga Italy SC-1000-Z — Power Weeder",
 "Machine Type: Power Weeders",
-"Model: KG-SC-1000-Z",
+"Model: SC-1000-Z",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
 "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
@@ -13519,12 +13519,12 @@ export const SUPPLIER_PRODUCTS = [
 "product_type": "Power Weeders"
 },
 {
-"brand": "KrishiGears",
+"brand": "Riga Italy",
 "slug": "kg-kp-850a",
 "category": "power-weeders",
 "featured": false,
-"name": "KrishiGears KG-KP-850A Power Weeders",
-"model": "KG-KP-850A",
+"name": "Riga Italy KP-850A Power Weeder",
+"model": "KP-850A",
 "badges": [
 "B2B Quote",
 "GST Billed"
@@ -13534,12 +13534,12 @@ export const SUPPLIER_PRODUCTS = [
 ],
 "specs": {
 "Machine Type": "Power Weeders",
-"Model": "KG-KP-850A"
+"Model": "KP-850A"
 },
 "features": [
-"KrishiGears KG-KP-850A — Power Weeders",
+"Riga Italy KP-850A — Power Weeder",
 "Machine Type: Power Weeders",
-"Model: KG-KP-850A",
+"Model: KP-850A",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
 "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
