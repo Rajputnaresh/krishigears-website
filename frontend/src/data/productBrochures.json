@@ -253,7 +253,7 @@
     "kg-kp-850a": 43,
     "kg-kpd-1000": 40,
     "kg-kpd-1350-1": 40,
-    "kg-kpd-1350-2": 43,
+    "kg-kpd-1350-2": 44,
     "kg-kpde-1000": 40,
     "kg-ks34": 37,
     "kg-ks35": 35,
@@ -651,6 +651,7 @@
     "x1-186br-backrotary": 49
   },
   "shopify_handles": {
+    "double-wolf-950a-back-rotary": "double-wolf-950a-back-rotary-power-weeder",
     "kg-1000d": "stg-x1-power-x1-1000d",
     "kg-100m": "royal-kissan-100-meter-hose",
     "kg-12-teeth": "rbd-12-teeth-manual-seeder",

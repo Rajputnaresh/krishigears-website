@@ -7546,13 +7546,20 @@ export const SUPPLIER_PRODUCTS = [
 "/media/catalog/kg-kpd-1350-2-1.png"
 ],
 "specs": {
-"Detail": "186FA",
-"Model": "KG-KPD-1350-2"
+"Engine": "186FA 4-Stroke Diesel",
+"Rated Power": "10 HP nominal",
+"Displacement": "406 cc",
+"Fuel": "Diesel · 5.5 L Tank",
+"Starting": "Manual & Electric Start",
+"Tilling Width": "1350 mm",
+"Blades": "40 Blades",
+"Tyre Size": "5.00 x 12",
+"Model": "KPD-1350 E (KG-KPD-1350-2)"
 },
 "features": [
-"KrishiGears KG-KPD-1350-2 — E",
-"Detail: 186FA",
-"Model: KG-KPD-1350-2",
+"186FA 4-stroke diesel engine (10 HP nominal, 406 cc, 5.5 L tank)",
+"Dual manual & electric start with 1350 mm tilling width and 40 blades",
+"Heavy-duty 5.00 x 12 agricultural tyres",
 "GST tax invoice (HSN 8432 · 5% GST) with pan-India dispatch"
 ],
 "warranty": "1-Year Standard Service Warranty (free remote video diagnosis & repair labour; OEM manufacturing-defect core parts back-to-back where approved; wear parts, consumables & two-way freight payable by customer). Generic/unbranded & engine-code items: no warranty. No 2nd-year plan. Token non-refundable on change of mind. Transit damage: broken replacement part dispatched with pre-dispatch + 48-hr unedited unboxing video showing engine plate/serial. Terms apply.",
